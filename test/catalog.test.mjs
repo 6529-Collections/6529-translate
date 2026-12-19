@@ -10,11 +10,24 @@ const source = {
 };
 
 test("all declared translations match the source contract", () => {
-  assert.ok(checkCatalog().messages > 0);
+  const search = checkCatalog();
+  const artwork = checkCatalog("artwork-share");
+  assert.equal(search.locales, 12);
+  assert.deepEqual(Object.keys(artwork.reviews).sort(), Object.keys(search.reviews).sort());
+  assert.equal(artwork.messages, 39);
+  const brief = makeBrief("en-GB", "artwork-share");
+  assert.equal(Object.keys(brief.current).length, artwork.messages);
+  assert.equal(brief.context.prefix, "artworkShare.");
+  assert.deepEqual(Object.keys(brief.source).filter(key => key.startsWith("saveToDevice.")).sort(), [
+    "saveToDevice.denied", "saveToDevice.failed", "saveToDevice.savedToDownloads", "saveToDevice.savedToGallery",
+  ]);
+  assert.throws(() => makeBrief("en-US", "../header-search"));
+  assert.throws(() => checkCatalog("unknown"));
 });
 
 test("placeholders may move and an English variant can inherit", () => {
   checkStrings(source, "en-GB", { "headerSearch.a": "{category} search for {query}" }, true);
+  assert.throws(() => checkStrings(source, "en-GB", { "headerSearch.clear": "Reset search" }, true));
 });
 
 for (const value of ["", " ", "{query}", "{category} {query} {query}", "{category} {term}", "<b>{query}</b> {category}", "{query} {category} {"]) {
@@ -48,4 +61,60 @@ test("translation context includes the correct screen, glossary and target langu
   assert.equal(brief.inheritsSource, false);
   assert.equal(makeBrief("en-GB").inheritsSource, true);
   assert.throws(() => makeBrief("unknown"));
+});
+
+const artwork = makeBrief("en-US", "artwork-share").source;
+function check(patch) {
+  assert.throws(() => checkStrings(artwork, "en-US", { ...artwork, ...patch }, false, "artwork-share"));
+}
+
+test("UK artwork wording can diverge from inherited English as a complete draft", () => {
+  const entries = { ...artwork, "artworkShare.title": "Share this artwork" };
+  assert.throws(() => checkStrings(artwork, "en-GB", {}, true, "artwork-share"));
+  assert.throws(() => checkStrings(artwork, "en-GB", entries, true, "artwork-share"),
+    /change the en-GB status to draft/);
+  checkStrings(artwork, "en-GB", entries, false, "artwork-share");
+  delete entries["artworkShare.title"];
+  assert.throws(() => checkStrings(artwork, "en-GB", entries, false, "artwork-share"));
+});
+
+test("landscape ratios use the locale decimal separator and preserve commas in labels", () => {
+  const ratioCheck = (locale, landscape) => {
+    const entries = { ...artwork, "artworkShare.format.landscape": landscape };
+    return () => checkStrings(artwork, locale, entries, false, "artwork-share");
+  };
+  assert.doesNotThrow(ratioCheck("de-DE", "Querformat, Web · 1,91:1"));
+  assert.throws(ratioCheck("de-DE", "Querformat · 1.91:1"));
+  assert.throws(ratioCheck("en-US", "Landscape · 1,91:1"));
+  assert.doesNotThrow(ratioCheck("en-US", "Landscape · 1.91:1"));
+});
+
+test("artwork strings reject line breaks, lost placeholders and bad controls", () => {
+  check({ "artworkShare.copyLink": "Copy link · <b>" });
+  check({ "artworkShare.copyLink": "Copy link\n extra" });
+  check({ "artworkShare.copyLink": "Copy link {title}" });
+  check({ "artworkShare.captionWithoutArtist": "{title}\n{collection}" });
+  check({ "artworkShare.captionWithArtist": "{title}\n{artist}\n{collection}\n{url}" });
+  check({ "artworkShare.ready": "Ready\u0007!" });
+});
+
+test("artwork strings enforce accessible distinct Copy buttons and platform names", () => {
+  check({ "artworkShare.copyCaption": "Copy link" });
+  check({ "artworkShare.copy": "Copy", "artworkShare.copyLink": "Link" });
+  check({ "artworkShare.copyCaption": "Caption" });
+  check({ "artworkShare.facebook": "Meta" });
+  check({ "artworkShare.farcaster": "Warpcast" });
+  check({ "artworkShare.x": "Twitter" });
+  check({ "artworkShare.instagramHelp": "Help" });
+});
+
+test("artwork strings require save failure messages and unchanged ratios", () => {
+  check({ "saveToDevice.failed": "" });
+  const missing = { ...artwork };
+  delete missing["saveToDevice.denied"];
+  assert.throws(() => checkStrings(artwork, "en-US", missing, false, "artwork-share"));
+  check({ "artworkShare.imageDetails": "PNG · {width} × {height} · extra" });
+  for (const [key, value] of [["portrait", "4:5"], ["square", "1:1"], ["story", "9:16"], ["landscape", "1.91:1"]]) {
+    check({ [`artworkShare.format.${key}`]: `PNG · ${value} · changed` });
+  }
 });

@@ -30,6 +30,12 @@ more forms than the app supports, try a natural phrase with the count after
 the label. Flag any case that needs a format change. Check the text at narrow
 widths, with larger text and when read aloud.
 
+For artwork sharing, try captions with and without an artist. Keep the title,
+credit and link on separate lines. Preserve platform names, PNG and aspect
+ratios. Check both Copy buttons against their accessible names. Listen to the
+image preparation, ready and error messages. Verify that save failures still
+explain what to try next.
+
 ## Review
 
 Return a flat JSON object of message IDs and translated strings. For a review,

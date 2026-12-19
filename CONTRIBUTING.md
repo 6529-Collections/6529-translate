@@ -1,6 +1,6 @@
 # Help translate 6529
 
-1. Pick a language in [header search](catalogs/header-search/). Read [the context](catalogs/header-search/context.json) and [glossary](glossary/terms.json).
+1. Pick a language in [header search](catalogs/header-search/) or [artwork sharing](catalogs/artwork-share/). Read its `context.json` and [glossary](glossary/terms.json).
 2. Use the pencil in GitHub to edit a JSON value. Keep its key and each named placeholder. Use natural word order. Keep the text short enough to fit and clear when read aloud. Describe what you changed and which language you speak.
 3. Open a pull request. Mention the relevant screen and how the translation sounds with a real example. Use fictional examples only. Keep your contribution to one language at a time.
 4. If working locally, run `node --test` and `node tools/catalog.mjs` with Node 22 or later. Sign your own commits with `git commit -s` or GitHub's signoff option.
@@ -12,13 +12,19 @@ review the first version. We check placeholders, accessible names, plurals
 and how the copy fits in the app. We can publish after these checks.
 Speakers can improve the wording at any time through a pull request.
 
-For a correction, edit just the language file. The catalog check reports
+For most corrections, edit just the language file. UK English search entries
+override individual US messages. For artwork sharing, keep every key in
+`en-GB.json`. While its status is `inherited`, all messages must match US
+English. To introduce UK-specific wording, also change the `en-GB` status to
+`draft` in [the artwork sharing manifest](catalogs/artwork-share/manifest.json).
+
+The catalog check reports
 when a change falls outside the last AI review. Maintainers record a new
 review revision after checking the updated text. Keep the source, names
 and meaning intact, especially for money, signing and recovery.
 
-Submit only work you have the right to contribute. Code and the search
-catalog, including translated text, are submitted under [Apache-2.0](LICENSE).
+Submit only work you have the right to contribute. Code and both
+catalogs, including translated text, are submitted under [Apache-2.0](LICENSE).
 For glossary contributions, explicitly affirm in your PR that you dedicate
 your own eligible definitions to [CC0 1.0](glossary/README.md).
 Do not copy artwork, user posts, brand assets or unrelated third-party text.
