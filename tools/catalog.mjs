@@ -24,6 +24,18 @@ const productNames = /(?<![A-Za-z])(?:Wave|Drop|TDH|NFT|NIC|REP|ETH|WETH|The Mem
 function checkSitewide(source, value, where) {
   const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
   assert.deepEqual(numbers(value), numbers(source), "Number mismatch " + where);
+  // ETH must not be satisfied by the last three characters of WETH.
+  const assets = (s) => (s.match(/(?<![A-Za-z])W?ETH(?![A-Za-z])/gu) ?? []).sort();
+  const units = assets(source);
+  if (units.length) assert.deepEqual(assets(value), units, "Asset mismatch " + where);
+  if (units.length || source.includes("%")) {
+    // Keep each decimal intact even when translations reorder several amounts.
+    for (const amount of new Set(source.match(/[0-9]+\.[0-9]+/gu))) {
+      const pattern = new RegExp("(?<![0-9])" + amount.replace(".", "[.,]") + "(?![0-9])", "gu");
+      assert.equal((value.match(pattern) ?? []).length, (source.match(pattern) ?? []).length,
+        "Decimal mismatch " + where);
+    }
+  }
   for (const marker of ["\n", "**", "@{"]) {
     assert.equal(value.split(marker).length, source.split(marker).length, "Missing or added " + JSON.stringify(marker) + " in " + where);
   }
@@ -61,6 +73,18 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     assert.deepEqual(tokens(value), tokens(source[id]), "Placeholder mismatch " + where);
   }
   if (catalog === "sitewide") {
+    const instructions = {
+      "browserConnector.network.grantOff": ["chainIdentity.session.heading", "chainIdentity.session.disable"],
+      "collect.blend.intro": ["collect.strategy.buy"],
+    };
+    for (const [message, labels] of Object.entries(instructions)) {
+      if (!Object.hasOwn(entries, message)) continue;
+      for (const key of labels) {
+        if (!Object.hasOwn(source, key)) continue;
+        assert.ok(entries[message].includes(entries[key] ?? source[key]),
+          message + " must include " + locale + " " + key);
+      }
+    }
     const accessibleNames = {
       "emma.review.share": ["emma.review.shareAsset"],
       "emma.review.saveOrShare": ["emma.review.saveOrShareAsset"],

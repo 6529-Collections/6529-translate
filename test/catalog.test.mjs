@@ -207,3 +207,45 @@ test("drag-and-drop instructions distinguish the verb from the post type", () =>
   check({ "drop.upload.dropHere": "Déposez les fichiers ici" });
   assert.throws(() => check({ "drop.title": "Voir le message" }), /Missing Drop/);
 });
+
+test("browser signing instructions use the displayed heading and turn-off action", () => {
+  const source = {
+    "browserConnector.network.grantOff": "Choose Turn off under Sign on this browser.",
+    "chainIdentity.session.heading": "Sign on this browser",
+    "chainIdentity.session.disable": "Turn off",
+  };
+  const labels = {
+    "chainIdentity.session.heading": "Firmar en este navegador",
+    "chainIdentity.session.disable": "Desactivar",
+  };
+  const check = (text) => checkStrings(source, "es-ES", {
+    ...labels, "browserConnector.network.grantOff": text,
+  }, false, "sitewide");
+  check("En «Firmar en este navegador», elige «Desactivar».");
+  assert.throws(() => check("En «Iniciar sesión», elige «Desactivar»."), /session\.heading/);
+  assert.throws(() => check("En «Firmar en este navegador», elige «Activar»."), /session\.disable/);
+  checkStrings(source, "es-ES", labels, false, "sitewide");
+  checkStrings(source, "es-ES", {
+    "browserConnector.network.grantOff": "Elige Turn off en Sign on this browser.",
+  }, false, "sitewide");
+});
+
+test("offer guidance references the visible collection action", () => {
+  const source = { "collect.blend.intro": "Choose Collect now.", "collect.strategy.buy": "Collect now" };
+  const check = (text) => checkStrings(source, "tr-TR", {
+    "collect.blend.intro": text, "collect.strategy.buy": "Şimdi topla",
+  }, false, "sitewide");
+  check("Şimdi topla’yı seç.");
+  assert.throws(() => check("Şimdi satın al’ı seç."), /collect\.strategy\.buy/);
+});
+
+test("sitewide amounts preserve decimal values and distinguish ETH from WETH", () => {
+  const check = (source, value, locale = "de-DE") => checkStrings({ "pay.text": source }, locale,
+    { "pay.text": value }, false, "sitewide");
+  check("1.05 ETH and 2.5 WETH", "2,5 WETH und 1,05 ETH");
+  check("Pay 1,234.56 ETH", "1.234,56 ETH zahlen");
+  check("Pay 2 ETH", "支付2ETH即可", "zh-Hans");
+  assert.throws(() => check("Pay 2 ETH", "2 WETH zahlen"), /Asset mismatch/);
+  assert.throws(() => check("Pay 1.05 ETH", "05,1 ETH zahlen"), /Decimal mismatch/);
+  assert.throws(() => check("Fee 2.5%", "Gebühr 5,2 %"), /Decimal mismatch/);
+});

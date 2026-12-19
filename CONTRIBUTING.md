@@ -21,9 +21,16 @@ amount, unit, line break, emphasis marker and named argument. A message
 like `@{handle}` contains a name supplied by the app. Leave it intact.
 Never paste personal details, addresses, requests, links or logs in examples.
 
+Read a transaction history entry as a complete sentence. The app uses
+`.ask` for a request or a failed attempt and `.did` for a completed action.
+Check each action with all three states. The `{until}` value can already
+include a date phrase or say that there is no end date. Avoid repeating
+the preposition. In instructions, quote the label people see on the
+control so they can find it.
+
 Sitewide language files are partial. An absent key might already have a
 translation in the app. Check there before proposing an addition. Use
-the dedicated search and artwork catalogs for messages they own. Check
+the dedicated search and sharing catalogs for messages they own. Check
 the wording against the English source and read aloud any announcement
 that describes the result of a button press.
 
