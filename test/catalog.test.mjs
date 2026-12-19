@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { checkStrings, checkCatalog, revision, reviewStatus } from "../tools/catalog.mjs";
+import { checkStrings, checkCatalog, checkSitewideCoverage, revision, reviewStatus } from "../tools/catalog.mjs";
 import { makeBrief } from "../tools/brief.mjs";
 
 const source = {
@@ -158,7 +158,7 @@ test("page sharing preserves accessible labels, status and retry instructions", 
   }
 });
 
-test("sitewide translations are sparse and keep the original formatting and meaning cues", () => {
+test("sitewide translation excerpts keep the original formatting and meaning cues", () => {
   const sample = {
     "waves.example": "Wave {name}\nSend **2 ETH** to @{handle}",
     "waves.other": "Back",
@@ -178,10 +178,13 @@ test("sitewide translations are sparse and keep the original formatting and mean
 
 test("sitewide source and translations agree with their manifest", () => {
   const catalog = checkCatalog("sitewide");
-  assert.equal(catalog.locales, 11);
+  assert.equal(catalog.locales, 12);
   assert.equal(catalog.reviews["en-US"], "source");
   assert.equal(catalog.counts["en-US"], catalog.messages);
-  assert.ok(catalog.counts["ko-KR"] > 0);
+  for (const [locale, count] of Object.entries(catalog.counts)) {
+    if (locale === "en-GB") assert.ok(count > 0 && count < catalog.messages);
+    else assert.equal(count, catalog.messages, locale);
+  }
   assert.ok(makeBrief("ko-KR", "sitewide").current["navigation.skipToMain"]);
 });
 
@@ -319,4 +322,73 @@ test("the winning position example remains valid picker input", () => {
     "ja-JP", { [key]: value }, false, "sitewide");
   check("入賞順位（例：1-3, 5, 7-9）");
   assert.throws(() => check("入賞順位（例：1～3、5、7～9）"), /Invalid position example/);
+});
+
+test("UK sitewide entries preserve explicit wording and inherit only missing IDs", () => {
+  const { source, current, inheritsSource } = makeBrief("en-GB", "sitewide");
+  assert.equal(inheritsSource, true);
+  assert.equal(makeBrief("de-DE", "sitewide").inheritsSource, false);
+  assert.equal(current["desktop.home.playArtwork"], source["desktop.home.playArtwork"]);
+  assert.equal(Object.hasOwn(current, "navigation.skipToMain"), false);
+  assert.equal(source["navigation.skipToMain"], "Skip to main content");
+  assert.ok(Object.keys(current).some(id => current[id] !== source[id]));
+  assert.throws(() => checkStrings(source, "en-GB", { "unknown.id": "Extra" }, false, "sitewide"), /Unknown key/);
+});
+
+test("sitewide and dedicated catalogs own distinct message IDs", () => {
+  const owners = new Map();
+  for (const catalog of ["header-search", "artwork-share", "page-share", "sitewide"]) {
+    for (const key of Object.keys(makeBrief("en-US", catalog).source)) {
+      assert.ok(!owners.has(key), key + " already belongs to " + owners.get(key));
+      owners.set(key, catalog);
+    }
+  }
+});
+
+test("sitewide translations retain product terms in imported messages", () => {
+  const key = "waves.create.groups.validation.invalidDescription";
+  const { source, current } = makeBrief("fr-FR", "sitewide");
+  const check = (value) => checkStrings({ [key]: source[key] }, "fr-FR", { [key]: value }, false, "sitewide");
+  check(current[key]);
+  assert.throws(() => check(current[key].replace("Drop", "soumission")), /Missing Drop/);
+  assert.throws(() => check(current[key].replace("Drop", "drop")), /Missing Drop/);
+});
+
+test("zone examples, delegation host and consolidation details survive translation", () => {
+  const { source, current } = makeBrief("es-ES", "sitewide");
+  for (const [key, term] of [
+    ["displayTimeZone.search.empty", "Europe/Lisbon"],
+    ["identityMove.nftDelegation.arrived", "nftdelegation.com"],
+    ["network.tdhConsolidation.rules.effects.body", "00:00 UTC"],
+    ["network.tdhConsolidation.rules.effects.body", "CIC"],
+    ["network.tdhConsolidation.rules.effects.body", "Genesis/Nakamoto"],
+    ["network.tdhConsolidation.rules.effects.body", "Gradient"],
+  ]) {
+    const check = (text) => checkStrings({ [key]: source[key] }, "es-ES", { [key]: text }, false, "sitewide");
+    check(current[key]);
+    assert.throws(() => check(current[key].replace(term, term.replace(/[A-Za-z]/u, "x"))), /Changed/);
+  }
+});
+
+test("unavailable metrics retain their own visible labels", () => {
+  const base = "theMemes.card.metric.floorPrice";
+  const unavailable = base + "Unavailable";
+  const source = { [base]: "Floor Price: {value}", [unavailable]: "Floor Price: N/A" };
+  const check = (text) => checkStrings(source, "es-ES",
+    { [base]: "Precio mínimo: {value}", [unavailable]: text }, false, "sitewide");
+  check("Precio mínimo: N/D");
+  assert.throws(() => check("Oferta más alta: N/D"), /Missing metric label/);
+  assert.throws(() => check("N/D"), /Missing metric label/);
+});
+
+test("sitewide completeness permits inheritance only for UK English", () => {
+  const source = { "common.save": "Save", "common.back": "Back" };
+  const uk = { inherits: "en-US" };
+  const partial = { "common.save": "Save" };
+  checkSitewideCoverage(source, "en-GB", uk, partial);
+  checkSitewideCoverage(source, "de-DE", {}, { "common.save": "Speichern", "common.back": "Zurück" });
+  assert.throws(() => checkSitewideCoverage(source, "en-GB", {}, partial), /explicitly inherit/);
+  assert.throws(() => checkSitewideCoverage(source, "en-GB", { inherits: "fr-FR" }, partial), /explicitly inherit/);
+  assert.throws(() => checkSitewideCoverage(source, "fr-FR", uk, partial), /Only UK English/);
+  assert.throws(() => checkSitewideCoverage(source, "de-DE", {}, partial), /Missing sitewide translation de-DE common.back/);
 });

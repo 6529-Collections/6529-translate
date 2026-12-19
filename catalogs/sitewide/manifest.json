@@ -1,9 +1,14 @@
 {
+  "version": 1,
   "source": "en-US",
-  "sourceRevision": "e7ea5e8484081ead24174441b1e9d915a0ef56d2396f70454872dc27a10bfc53",
+  "sourceRevision": "95393dbf5642ecc11cf946abb4cbc2ae1f26643ff907ea89c6f432d291db07f3",
   "locales": {
     "en-US": {
       "status": "source"
+    },
+    "en-GB": {
+      "status": "draft",
+      "inherits": "en-US"
     },
     "pt-BR": {
       "status": "ai-reviewed",
@@ -45,5 +50,6 @@
       "status": "ai-reviewed",
       "reviewRevision": "355611ef53ff166e3ecf72b2743b1702d3df41dde72029ae3b41c82ab4c706dc"
     }
-  }
+  },
+  "license": "Apache-2.0"
 }

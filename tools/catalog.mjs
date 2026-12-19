@@ -73,6 +73,30 @@ function checkSitewide(source, value, where) {
   assert.doesNotMatch(value, /https?:|javascript:|www\.|\]\(|\x60|[\u200b\u200e\u200f\u2060\ufeff]/iu, where);
 }
 
+function checkSitewideExamples(source, entries, locale) {
+  const literals = {
+    "displayTimeZone.search.empty": ["Europe/Lisbon"],
+    "identityMove.nftDelegation.arrived": ["nftdelegation.com"],
+    "network.tdhConsolidation.rules.effects.body": ["Genesis/Nakamoto", "Gradient", "CIC", "00:00 UTC"],
+  };
+  for (const [key, terms] of Object.entries(literals)) {
+    if (!Object.hasOwn(source, key)) continue;
+    for (const term of terms) {
+      assert.equal((entries[key] ?? source[key]).split(term).length, source[key].split(term).length,
+        "Changed " + term + " in " + locale + " " + key);
+    }
+  }
+  for (const name of ["floorPrice", "highestOffer", "marketCap"]) {
+    const key = "theMemes.card.metric." + name;
+    const missing = key + "Unavailable";
+    if (!Object.hasOwn(source, key) || !Object.hasOwn(source, missing)) continue;
+    const [before, after] = (entries[key] ?? source[key]).split("{value}");
+    const label = entries[missing] ?? source[missing];
+    assert.ok(label.startsWith(before) && label.endsWith(after) && label.length > before.length + after.length,
+      "Missing metric label or unavailable value in " + locale + " " + missing);
+  }
+}
+
 function checkWaveControls(source, entries, locale) {
   const names = {
     "waves.linkPreview.tiktok.openOnTikTok": ["waves.linkPreview.tiktok.openOnTikTokLabel"],
@@ -131,6 +155,7 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
   }
   if (catalog === "sitewide") {
     checkWaveControls(source, entries, locale);
+    checkSitewideExamples(source, entries, locale);
     const instructions = {
       "browserConnector.network.grantOff": ["chainIdentity.session.heading", "chainIdentity.session.disable"],
       "collect.blend.intro": ["collect.strategy.buy"],
@@ -253,6 +278,17 @@ export function reviewStatus(entry, sourceRevision, data) {
     : "changed since review";
 }
 
+export function checkSitewideCoverage(source, locale, entry, data) {
+  if (locale === "en-GB") {
+    assert.equal(entry.inherits, "en-US", "UK messages must explicitly inherit missing US entries");
+    return;
+  }
+  assert.equal(entry.inherits, undefined, "Only UK English may inherit sitewide messages");
+  for (const key of Object.keys(source)) {
+    assert.ok(Object.hasOwn(data, key), "Missing sitewide translation " + locale + " " + key);
+  }
+}
+
 export function checkCatalog(catalog = "header-search") {
   const root = catalogRoot(catalog);
   const read = (file) => readFileSync(new URL(file, root), "utf8").replaceAll("\r\n", "\n");
@@ -280,7 +316,7 @@ export function checkCatalog(catalog = "header-search") {
   assert.equal(meta.sourceRevision, revision([source, context]), "Source or context changed. Refresh the translation review.");
   assert.deepEqual(readdirSync(root).sort(), ["context.json", "manifest.json", ...Object.keys(meta.locales).map(loc => loc + ".json")].sort());
   if (catalog === "sitewide") {
-    assert.deepEqual(Object.keys(meta.locales).sort(), ["de-DE", "en-US", "es-ES", "fr-FR", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "tr-TR", "zh-Hans", "zh-Hant"]);
+    assert.deepEqual(Object.keys(meta.locales).sort(), ["de-DE", "en-GB", "en-US", "es-ES", "fr-FR", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "tr-TR", "zh-Hans", "zh-Hant"]);
   }
   const reviews = {};
   const counts = {};
@@ -291,6 +327,7 @@ export function checkCatalog(catalog = "header-search") {
     if (entry.status === "inherited") assert.equal(locale, "en-GB");
     const file = locale + ".json";
     const data = parse(file);
+    if (catalog === "sitewide") checkSitewideCoverage(source, locale, entry, data);
     // Canonical formatting makes duplicate keys and ambiguous escapes visible.
     assert.equal(read(file), JSON.stringify(data, null, 2) + "\n", "Use one entry per line with two spaces and no duplicate keys in " + file);
     checkStrings(source, locale, data, entry.status === "inherited", catalog);

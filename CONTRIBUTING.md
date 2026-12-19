@@ -28,11 +28,13 @@ include a date phrase or say that there is no end date. Avoid repeating
 the preposition. In instructions, quote the label people see on the
 control so they can find it.
 
-Sitewide language files are partial. An absent key might already have a
-translation in the app. Check there before proposing an addition. Use
-the dedicated search and sharing catalogs for messages they own. Check
-the wording against the English source and read aloud any announcement
-that describes the result of a button press.
+Each non-English sitewide file must contain every US source key. For UK
+English, keep explicit overrides in `en-GB.json` and let missing keys inherit
+US English as declared by `inherits` in the manifest. An explicit UK entry
+can match US wording and still identify the language of a label. Use the
+dedicated search and sharing catalogs for messages they own. Check the
+wording against the English source and read aloud any announcement that
+describes the result of a button press.
 
 ## Dedicated catalogs
 

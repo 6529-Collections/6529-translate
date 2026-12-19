@@ -8,9 +8,10 @@ controls have the same meaning.
 
 The [sitewide catalog](catalogs/sitewide/) adds navigation, common actions,
 accessibility announcements, Waves, profiles and other app screens. It
-pairs [US English](catalogs/sitewide/en-US.json) with partial translations
-in the ten non-English locales below. UK English keeps the app's existing
-overrides. See the [screen notes](catalogs/sitewide/context.json) and
+pairs [US English](catalogs/sitewide/en-US.json) with complete dictionaries
+for the ten non-English locales below. [UK English](catalogs/sitewide/en-GB.json)
+provides explicit overrides and inherits all other IDs from US English.
+See the [screen notes](catalogs/sitewide/context.json) and
 [review manifest](catalogs/sitewide/manifest.json).
 
 ## Try a translation
@@ -44,6 +45,17 @@ The [search manifest](catalogs/header-search/manifest.json),
 [artwork-share manifest](catalogs/artwork-share/manifest.json) and
 [page-share manifest](catalogs/page-share/manifest.json) record which
 revision each review covered. Each app chooses when to update its copy.
+The sitewide dictionaries also include existing app wording. Coverage counts
+say which IDs are present. Run the catalog check to see whether each review
+still applies to the current text.
+
+## Where to edit messages
+
+Use this repository as the source of truth for shared and product-specific
+interface messages, including US English and UK English. Submit wording
+changes here. An app can ship a pinned copy so it works offline. Update the
+pin and regenerate the copy when adopting corrections. Keep formatting,
+language selection and the placement of controls in the app.
 
 ## Use the catalog in an app
 
@@ -54,12 +66,13 @@ when using the app. Keep native menus and accessibility behavior in each app.
 
 - Read strings by stable ID. For search, fall back to US English for missing
   UK entries. Both sharing catalogs supply a full UK file.
-- Sitewide files supplement existing app translations. Load only the selected
-  locale. Prefer dedicated catalogs and existing app translations, then the
-  sitewide entry, then US English. A missing key can mean that the app already
-  translates it. Use a sitewide translation only when its English source
-  matches the app text exactly. Keep interpolation values separate from the
-  translated text and render them as text.
+- Load only the selected locale. Use each dedicated catalog for its own
+  IDs. For other IDs, first compare the sitewide US source with the app text.
+  Only use exact matches. When an app still has local overrides, keep their
+  priority and omit duplicate entries from the build. Review differences
+  before retiring an override. Preserve explicit UK entries, even when their
+  text matches US English. Missing UK IDs use US English. Keep interpolation
+  values separate and render them as text.
 - Preserve the full product name `Safe{Wallet}` as literal text. Its braces do
   not enclose a parameter. Substitute named parameters such as `{nonce}` as text.
   The first catalog uses simple named arguments and paired plural keys. Use
