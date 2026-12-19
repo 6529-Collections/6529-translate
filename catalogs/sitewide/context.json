@@ -8,5 +8,27 @@
     "drop": "Post controls including moving between parts of a post.",
     "profile": "Profile views and controls.",
     "transactions": "Wallet activity. Keep amounts, units, consequences and timing exact. In history, combine requested and failed states with the requested action (.ask), and performed actions with .did. A pause affects results while voting continues."
+  },
+  "controlGroups": {
+    "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
+    "common.avatar": "Profile image label. Keep the display name {name} and use natural word order.",
+    "common.avatarPossessive": "Profile image label. Adapt the possessive form around {name} to your language.",
+    "common.profilePicture": "Profile picture for the person whose display name is {name}.",
+    "common.copy": "Button that copies to the clipboard.",
+    "common.copied": "Status that confirms a successful copy.",
+    "common.copyTokenSelection": "Copy the selected NFT token IDs to the clipboard.",
+    "common.loadMore": "Button that requests more results.",
+    "common.markAsUnread": "Action that changes a message to unread.",
+    "common.nextStep": "Move to the next step.",
+    "common.noResults": "Empty state after a search or filter.",
+    "common.open": "Command that opens an item.",
+    "common.pleaseTryAgain": "Recovery instruction after an error.",
+    "common.processing": "Status during form submission.",
+    "common.submit": "Submit a form or an artwork.",
+    "common.view": "Open an item for viewing.",
+    "waves.loadingWaves": "Visible Wave picker and preview loading text. Keep the three dots in English. The waves.loadingStatus key names the loading region for assistive technology.",
+    "waves.unableToLoad": "The viewer’s list of Waves could not load.",
+    "waves.waveDetails": "Identify the Wave preview using its title, {name}.",
+    "waves.openDrop": "Open drop opens a single post. Keep Drop as a product noun in translation."
   }
 }

@@ -273,3 +273,27 @@ test("Safe{Wallet} stays literal alongside interpolated fields", () => {
   assert.throws(() => check("Bei {nonce} mit {Wallet}"), /Safe/);
   assert.throws(() => check("Safe{Wallet} bei {amount}"), /Placeholder/);
 });
+
+test("viewer directions distinguish turning from panning after fallback", () => {
+  const labels = {
+    "profileCms.interactive.lookLeft": "Look left",
+    "profileCms.interactive.panLeft": "Pan left",
+    "profileCms.interactive.panRight": "Pan right",
+  };
+  const check = (pan) => checkStrings(labels, "de-DE", {
+    "profileCms.interactive.lookLeft": "Nach links schauen",
+    "profileCms.interactive.panLeft": pan,
+  }, false, "sitewide");
+  check("Nach links verschieben");
+  assert.throws(() => check("Nach links schauen"), /Ambiguous viewer action/);
+  assert.throws(() => check("Pan right"), /Ambiguous viewer action/);
+});
+
+test("sitewide control notes point to a message or a message group", () => {
+  const { context, source } = makeBrief("ko-KR", "sitewide");
+  const keys = Object.keys(source);
+  for (const [id, note] of Object.entries(context.controlGroups)) {
+    assert.ok(note.trim(), id);
+    assert.ok(Object.hasOwn(source, id) || keys.some((key) => key.startsWith(id + ".")), id);
+  }
+});
