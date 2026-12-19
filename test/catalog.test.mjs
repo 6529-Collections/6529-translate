@@ -119,6 +119,45 @@ test("artwork strings require save failure messages and unchanged ratios", () =>
   }
 });
 
+const page = makeBrief("en-GB", "page-share");
+
+test("page sharing covers all locales, with a full UK catalog", () => {
+  const report = checkCatalog("page-share");
+  assert.deepEqual(Object.keys(report.reviews).sort(), Object.keys(checkCatalog().reviews).sort());
+  assert.equal(report.messages, 62);
+  assert.equal(page.context.prefix, "headerShare.");
+  assert.ok(page.source["headerPageShare.trigger.ariaLabel"]);
+  assert.equal(Object.keys(page.current).length, report.messages);
+  assert.throws(() => checkStrings(page.source, "en-GB", {}, true, "page-share"));
+  const draft = { ...page.source, "headerShare.shareModal.title": "Share page" };
+  assert.throws(() => checkStrings(page.source, "en-GB", draft, true, "page-share"), /status to draft/);
+  checkStrings(page.source, "en-GB", draft, false, "page-share");
+});
+
+test("page sharing preserves accessible labels, status and retry instructions", () => {
+  for (const [key, replacement] of [
+    ["trigger.ariaLabel", "Open page options"],
+    ["copy.ariaLabel", "Copy"],
+    ["copy.failed", "Copied"],
+    ["connectionNotice.errorMessage", "Try again."],
+    ["shareModal.backdropAriaLabel", "Close share modal"],
+    ["connectModal.backdropAriaLabel", "Close connect device modal"],
+    ["connectModal.as", "Connect"],
+    ["connectModal.secure", "Connect only"],
+    ["connectModal.asSecure", "Connect as {name}"],
+    ["connectModal.desktopMinimumVersion", "Requires 6529 Desktop Classic."],
+    ["connectModal.newDesktopTitle", "Connect 6529 Desktop Classic"],
+    ["core.open", "Open in 6529 Desktop"],
+    ["qr.secureAlt", "Current page QR code"],
+    ["qr.shareConnectionAlt", "Connect 6529 Mobile"],
+    ["social.x", "Share on Xbox"],
+    ["social.farcaster", "Share on Warpcast"],
+  ]) {
+    const changed = { ...page.source, ["headerShare." + key]: replacement };
+    assert.throws(() => checkStrings(page.source, "en-US", changed, false, "page-share"), key);
+  }
+});
+
 test("sitewide translations are sparse and keep the original formatting and meaning cues", () => {
   const sample = {
     "waves.example": "Wave {name}\nSend **2 ETH** to @{handle}",

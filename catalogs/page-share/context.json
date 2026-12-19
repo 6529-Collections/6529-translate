@@ -1,0 +1,46 @@
+{
+  "purpose": "Share a page on 6529 or connect a device. Distinguish the public page QR code from private setup.",
+  "prefix": "headerShare.",
+  "additionalKeys": [
+    "headerPageShare.trigger.ariaLabel",
+    "headerPageShare.trigger.title"
+  ],
+  "notes": {
+    "headerShare.connectModal.mobileTitle": "Title for the mobile connection option. 6529 Mobile is a product name and stays exactly as written. Do not translate Mobile here.",
+    "headerShare.connectModal.desktopTitle": "Title for the classic desktop connection option. 6529 Desktop Classic is a product name and stays exactly as written in this occurrence.",
+    "headerShare.connectModal.only": "Option label meaning connect without the additional protections. Keep it parallel with headerShare.connectModal.secure and headerShare.connectModal.as.",
+    "headerShare.connectModal.secure": "Option label that combines secure connection with both protections. Translate post signing and DM encryption fully as signing posts and encrypting private/direct messages. Both options must remain clear. Do not shorten to a vague security label.",
+    "headerShare.connectModal.oneTime": "Safety warning explaining that the code works only once and the device must be one the user owns. Preserve the full safety warning without softening either point.",
+    "headerShare.menu.desktop": "Standalone menu option meaning a desktop device type. Translate Desktop naturally as a device type here. This is not the product name and must remain distinct from Desktop Classic.",
+    "headerShare.qr.shareConnectionAlt": "Alternative text for the QR code used to connect 6529 Mobile. Keep 6529 Mobile and QR exact.",
+    "headerShare.connectionNotice.legacyMessage": "Explanation that the user's current authentication cannot connect a device and they must update to the new secure session. Preserve the update requirement and authentication meaning.",
+    "headerShare.connectionNotice.loadingMessage": "Status sentence explaining that a one-time connection code is being created. Keep the one-time meaning and complete sentence.",
+    "headerShare.connectionRefresh.ready": "Status label indicating the connection code is ready. Keep it as a ready state.",
+    "headerShare.copy.copied": "State label shown after a successful copy. Keep it as confirmation, not a new action.",
+    "headerShare.social.x": "Social share action for X. Keep X exactly as written.",
+    "headerShare.social.farcaster": "Social share action for Farcaster. Keep Farcaster exactly as written.",
+    "headerShare.social.desktop": "Action that opens the page in 6529 Desktop. Keep 6529 Desktop exact and distinct from Desktop Classic.",
+    "headerShare.social.more": "Short visible button for the system share option. Keep it short and avoid adding punctuation, tokens, markup, or a longer phrase.",
+    "headerShare.social.systemShare": "Accessible description for sharing with another app via system sharing. Translate system sharing plainly.",
+    "headerShare.trigger.ariaLabel": "Include the visible trigger.text label. Capitalization can change.",
+    "headerShare.connectModal.asSecure": "Keep {name} and describe both post signing and private message encryption.",
+    "headerShare.connectModal.desktopMinimumVersion": "Keep 6529 Desktop Classic and {version}. Make clear that later versions also work.",
+    "headerShare.connectModal.downloadAppsAriaLabel": "Describe opening the 6529 app downloads page.",
+    "headerShare.menu.desktopClassic": "Keep Desktop Classic unchanged.",
+    "headerShare.qr.secureAlt": "Identify the private device setup QR code. Never include its contents.",
+    "headerShare.connectionNotice.errorMessage": "Use the exact translated connectionRefresh.action label to tell the user how to retry.",
+    "headerShare.connectionNotice.unauthenticatedMessage": "Explain that users must connect and authenticate their wallet before connecting a device.",
+    "headerShare.copy.ariaLabel": "Match copy.default, allowing capitalization changes.",
+    "headerShare.copy.failed": "Announce that copying the link failed.",
+    "headerPageShare.trigger.ariaLabel": "Name the action of sharing a page in the header menu."
+  },
+  "parameters": {
+    "name": "Account name. Keep unchanged.",
+    "version": "Minimum supported version of 6529 Desktop Classic."
+  },
+  "pluralPolicy": "No plural forms are needed.",
+  "examples": {
+    "name": "Example Artist",
+    "version": "2.3.4"
+  }
+}

@@ -1,6 +1,6 @@
 # Help translate 6529
 
-1. Pick a language in [header search](catalogs/header-search/), [artwork sharing](catalogs/artwork-share/) or [sitewide](catalogs/sitewide/). Read its `context.json` and [glossary](glossary/terms.json).
+1. Pick a language in [header search](catalogs/header-search/), [artwork sharing](catalogs/artwork-share/), [page sharing](catalogs/page-share/) or [sitewide](catalogs/sitewide/). Read its `context.json` and [glossary](glossary/terms.json).
 2. Use the pencil in GitHub to edit a JSON value. Keep its key and each named placeholder. Use natural word order. Keep the text short enough to fit and clear when read aloud. Describe what you changed and which language you speak.
 3. Open a pull request. Mention the relevant screen and how the translation sounds with a real example. Use fictional examples only. Keep your contribution to one language at a time.
 4. If working locally, run `node --test` and `node tools/catalog.mjs` with Node 22 or later. Sign your own commits with `git commit -s` or GitHub's signoff option.
@@ -30,10 +30,12 @@ that describes the result of a button press.
 ## Dedicated catalogs
 
 For most corrections, edit just the language file. UK English search entries
-override individual US messages. For artwork sharing, keep every key in
+override individual US messages. For both sharing catalogs, keep every key in
 `en-GB.json`. While its status is `inherited`, all messages must match US
 English. To introduce UK-specific wording, also change the `en-GB` status to
-`draft` in [the artwork sharing manifest](catalogs/artwork-share/manifest.json).
+`draft` in the relevant
+[artwork sharing](catalogs/artwork-share/manifest.json) or
+[page sharing](catalogs/page-share/manifest.json) manifest.
 
 The catalog check reports
 when a change falls outside the last AI review. Maintainers record a new
