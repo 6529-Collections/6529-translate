@@ -60,8 +60,10 @@ when using the app. Keep native menus and accessibility behavior in each app.
   translates it. Use a sitewide translation only when its English source
   matches the app text exactly. Keep interpolation values separate from the
   translated text and render them as text.
-- Substitute named parameters as text. The first catalog uses simple named
-  arguments and paired plural keys. Use locale-aware formatting in the app.
+- Preserve the full product name `Safe{Wallet}` as literal text. Its braces do
+  not enclose a parameter. Substitute named parameters such as `{nonce}` as text.
+  The first catalog uses simple named arguments and paired plural keys. Use
+  locale-aware formatting in the app.
 - Keep visible labels and accessible names together. Check keyboard use,
   announcements and text wrapping in context.
 - New features can have separate catalogs. Keep different meanings separate

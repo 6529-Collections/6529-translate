@@ -15,11 +15,30 @@ export function revision(value) {
   return createHash("sha256").update(JSON.stringify(value)).digest("hex");
 }
 
+function parameterText(value) {
+  return value.replaceAll("Safe{Wallet}", "");
+}
+
 function tokens(value) {
-  return [...value.matchAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g)].map(([v]) => v).sort();
+  return [...parameterText(value).matchAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g)].map(([v]) => v).sort();
 }
 
 const productNames = /(?<![A-Za-z])(?:Wave|Drop|TDH|NFT|NIC|REP|ETH|WETH|The Memes|Meme Lab|NextGen|ReMemes|6529 Stream|6529 AI|6529 Gradient|Network Nerd)(?=s?(?:[^A-Za-z]|$))/gu;
+
+// A translation may reorder payments or put the symbol before the amount.
+// Compare complete pairs, including duplicates and named amounts.
+const paymentAmount = /(?:(?<![0-9])[0-9]+(?:[.,][0-9]+)*|\{[A-Za-z][A-Za-z0-9_]*\})/u.source;
+const currency = /(?<![A-Za-z])(W?ETH)(?![A-Za-z])/u.source;
+const payment = new RegExp("(" + paymentAmount + ")\\s*" + currency + "|" + currency + "\\s*(" + paymentAmount + ")", "gu");
+
+function assetAmounts(text) {
+  const pairs = [];
+  for (const [, before, suffix, prefix, after] of text.matchAll(payment)) {
+    // Preserve digit groups while accepting both decimal punctuation conventions.
+    pairs.push((prefix ?? suffix) + ":" + (before ?? after).replaceAll(",", "."));
+  }
+  return pairs.sort();
+}
 
 function checkSitewide(source, value, where) {
   const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
@@ -39,12 +58,17 @@ function checkSitewide(source, value, where) {
   for (const marker of ["\n", "**", "@{"]) {
     assert.equal(value.split(marker).length, source.split(marker).length, "Missing or added " + JSON.stringify(marker) + " in " + where);
   }
+  if (units.length) {
+    const expected = assetAmounts(source);
+    if (expected.length) assert.deepEqual(assetAmounts(value), expected, "Amount and asset mismatch " + where);
+  }
   // In file pickers "Drop" is a verb, not the name of a post.
   const text = source.replace(/^Drop (?=files here$|a CSV file here, or choose a file$)/u, "");
   for (const term of new Set(text.match(productNames))) {
     assert.ok(value.split(term).length >= source.split(term).length, "Missing " + term + " in " + where);
   }
   assert.equal(value.replaceAll("％", "%").split("%").length, source.split("%").length, "Percent mismatch " + where);
+  assert.equal(value.split("Safe{Wallet}").length, source.split("Safe{Wallet}").length, "Safe{Wallet} mismatch " + where);
   assert.equal(value.split("6529.io").length, source.split("6529.io").length, "Product domain mismatch " + where);
   assert.doesNotMatch(value, /https?:|javascript:|www\.|\]\(|\x60|[\u200b\u200e\u200f\u2060\ufeff]/iu, where);
 }
@@ -69,7 +93,7 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     if (catalog === "sitewide") checkSitewide(source[id], value, where);
     assert.doesNotMatch(caption || catalog === "sitewide" ? value.replaceAll("\n", "") : value,
       /[<>\u0000-\u001f\u007f-\u009f\u2028-\u202e\u2066-\u2069]/u, where);
-    assert.doesNotMatch(value.replaceAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g, ""), /[{}]/, where);
+    assert.doesNotMatch(parameterText(value).replaceAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g, ""), /[{}]/, where);
     assert.deepEqual(tokens(value), tokens(source[id]), "Placeholder mismatch " + where);
   }
   if (catalog === "sitewide") {
@@ -78,10 +102,11 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
       "collect.blend.intro": ["collect.strategy.buy"],
     };
     for (const [message, labels] of Object.entries(instructions)) {
-      if (!Object.hasOwn(entries, message)) continue;
+      if (!Object.hasOwn(source, message)) continue;
+      const instruction = entries[message] ?? source[message];
       for (const key of labels) {
         if (!Object.hasOwn(source, key)) continue;
-        assert.ok(entries[message].includes(entries[key] ?? source[key]),
+        assert.ok(instruction.includes(entries[key] ?? source[key]),
           message + " must include " + locale + " " + key);
       }
     }

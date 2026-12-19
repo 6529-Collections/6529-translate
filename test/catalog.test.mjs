@@ -224,7 +224,8 @@ test("browser signing instructions use the displayed heading and turn-off action
   check("En «Firmar en este navegador», elige «Desactivar».");
   assert.throws(() => check("En «Iniciar sesión», elige «Desactivar»."), /session\.heading/);
   assert.throws(() => check("En «Firmar en este navegador», elige «Activar»."), /session\.disable/);
-  checkStrings(source, "es-ES", labels, false, "sitewide");
+  assert.throws(() => checkStrings(source, "es-ES", labels, false, "sitewide"), /session\.heading/);
+  checkStrings(source, "en-GB", { "chainIdentity.session.heading": "Sign on this browser" }, false, "sitewide");
   checkStrings(source, "es-ES", {
     "browserConnector.network.grantOff": "Elige Turn off en Sign on this browser.",
   }, false, "sitewide");
@@ -236,6 +237,9 @@ test("offer guidance references the visible collection action", () => {
     "collect.blend.intro": text, "collect.strategy.buy": "Şimdi topla",
   }, false, "sitewide");
   check("Şimdi topla’yı seç.");
+  assert.throws(() => checkStrings(source, "tr-TR", {
+    "collect.strategy.buy": "Şimdi topla",
+  }, false, "sitewide"), /collect\.strategy\.buy/);
   assert.throws(() => check("Şimdi satın al’ı seç."), /collect\.strategy\.buy/);
 });
 
@@ -248,4 +252,24 @@ test("sitewide amounts preserve decimal values and distinguish ETH from WETH", (
   assert.throws(() => check("Pay 2 ETH", "2 WETH zahlen"), /Asset mismatch/);
   assert.throws(() => check("Pay 1.05 ETH", "05,1 ETH zahlen"), /Decimal mismatch/);
   assert.throws(() => check("Fee 2.5%", "Gebühr 5,2 %"), /Decimal mismatch/);
+});
+
+test("sitewide amounts stay paired with their own asset in either order", () => {
+  const check = (source, value) => checkStrings({ pay: source }, "de-DE", { pay: value }, false, "sitewide");
+  const source = "Pay 1 ETH and 2 WETH";
+  check(source, "Zahle WETH 2 und ETH 1");
+  check(source, "2 WETH und 1 ETH zahlen");
+  check("1,234.56 ETH and 3.5 WETH", "WETH 3,5 und 1.234,56 ETH");
+  assert.throws(() => check(source, "Zahle 2 ETH und 1 WETH"), /Amount and asset/);
+  assert.throws(() => check(source, "Zahle ETH 2 und WETH 1"), /Amount and asset/);
+  assert.throws(() => check("1.5 ETH and 3.5 WETH", "3,5 ETH und 1,5 WETH"), /Amount and asset/);
+  assert.throws(() => check("{a} ETH and {b} WETH", "{b} ETH und {a} WETH"), /Amount and asset/);
+  assert.throws(() => check("1 ETH, 1 ETH, 2 WETH", "1 ETH, 1 WETH, 2 ETH"), /Amount and asset/);
+});
+
+test("Safe{Wallet} stays literal alongside interpolated fields", () => {
+  const check = (value) => checkStrings({ pay: "Safe{Wallet} at {nonce}" }, "de-DE", { pay: value }, false, "sitewide");
+  check("Safe{Wallet} bei {nonce}");
+  assert.throws(() => check("Bei {nonce} mit {Wallet}"), /Safe/);
+  assert.throws(() => check("Safe{Wallet} bei {amount}"), /Placeholder/);
 });
