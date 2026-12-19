@@ -46,5 +46,6 @@
   "headerSearch.recent.title": "最近の検索",
   "headerSearch.scopeLabel": "結果タイプ",
   "headerSearch.scope.allResults": "すべての結果",
-  "headerSearch.viewAllCategory": "{category}をすべて見る"
+  "headerSearch.viewAllCategory": "{category}をすべて見る",
+  "headerSearch.profile.stats": "TDH: {tdh} - レベル: {level}"
 }

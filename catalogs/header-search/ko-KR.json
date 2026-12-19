@@ -46,5 +46,6 @@
   "headerSearch.recent.title": "최근 검색",
   "headerSearch.scopeLabel": "결과 유형",
   "headerSearch.scope.allResults": "모든 결과",
-  "headerSearch.viewAllCategory": "{category} 모두 보기"
+  "headerSearch.viewAllCategory": "{category} 모두 보기",
+  "headerSearch.profile.stats": "TDH: {tdh} - 레벨: {level}"
 }

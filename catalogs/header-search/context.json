@@ -6,7 +6,8 @@
     "headerSearch.inputLabel": "Programmatic label for the search field.",
     "headerSearch.results.status.other": "A single screen reader announcement after results arrive.",
     "headerSearch.results.queryPrefix": "Legacy visible prefix before the quoted user query. Prefer the complete status sentence for announcements.",
-    "headerSearch.category.waves": "The product term Waves stays unchanged."
+    "headerSearch.category.waves": "The product term Waves stays unchanged.",
+    "headerSearch.profile.stats": "Secondary line on a profile result. Keep TDH unchanged. The level is the profile rank."
   },
   "parameters": {
     "author": "display name from the community",
@@ -15,7 +16,9 @@
     "categories": "localized list of result types",
     "minLength": "minimum character count",
     "count": "formatted result or character count",
-    "query": "search text exactly as entered"
+    "query": "search text exactly as entered",
+    "tdh": "formatted whole TDH amount, rounded down",
+    "level": "formatted profile level"
   },
   "pluralPolicy": "The web pilot uses paired .one and .other keys. Verify locale-specific forms before promoting additional languages, especially Russian. Do not concatenate translated sentences."
 }

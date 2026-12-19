@@ -24,7 +24,7 @@ a JSON value in GitHub. No app checkout is needed.
 | Turkish | [Türkiye](catalogs/header-search/tr-TR.json) |
 | Russian | [Russia](catalogs/header-search/ru-RU.json) |
 
-**Scope.** This first catalog has 48 source messages. New translations are
+**Scope.** This first catalog has 49 source messages. New translations are
 machine-assisted drafts for review. The [manifest](catalogs/header-search/manifest.json)
 records the status of each locale. A file here does not establish language
 support for an app. Some languages need additional plural forms before use.

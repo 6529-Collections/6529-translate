@@ -46,5 +46,6 @@
   "headerSearch.recent.title": "最近搜索",
   "headerSearch.scopeLabel": "结果类型",
   "headerSearch.scope.allResults": "所有结果",
-  "headerSearch.viewAllCategory": "查看全部{category}"
+  "headerSearch.viewAllCategory": "查看全部{category}",
+  "headerSearch.profile.stats": "TDH: {tdh} - 等级: {level}"
 }

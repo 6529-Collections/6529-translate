@@ -46,5 +46,6 @@
   "headerSearch.recent.title": "Son aramalar",
   "headerSearch.scopeLabel": "Sonuç türü",
   "headerSearch.scope.allResults": "tüm sonuçlar",
-  "headerSearch.viewAllCategory": "Tüm {category} sonuçlarını gör"
+  "headerSearch.viewAllCategory": "Tüm {category} sonuçlarını gör",
+  "headerSearch.profile.stats": "TDH: {tdh} - Seviye: {level}"
 }

@@ -46,5 +46,6 @@
   "headerSearch.recent.title": "Búsquedas recientes",
   "headerSearch.scopeLabel": "Tipo de resultado",
   "headerSearch.scope.allResults": "todos los resultados",
-  "headerSearch.viewAllCategory": "Ver todo en {category}"
+  "headerSearch.viewAllCategory": "Ver todo en {category}",
+  "headerSearch.profile.stats": "TDH: {tdh} - Nivel: {level}"
 }
