@@ -288,3 +288,12 @@ test("viewer directions distinguish turning from panning after fallback", () => 
   assert.throws(() => check("Nach links schauen"), /Ambiguous viewer action/);
   assert.throws(() => check("Pan right"), /Ambiguous viewer action/);
 });
+
+test("sitewide control notes point to a message or a message group", () => {
+  const { context, source } = makeBrief("ko-KR", "sitewide");
+  const keys = Object.keys(source);
+  for (const [id, note] of Object.entries(context.controlGroups)) {
+    assert.ok(note.trim(), id);
+    assert.ok(Object.hasOwn(source, id) || keys.some((key) => key.startsWith(id + ".")), id);
+  }
+});

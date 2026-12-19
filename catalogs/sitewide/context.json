@@ -11,10 +11,24 @@
   },
   "controlGroups": {
     "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
-    "common.actions": "Open and View are commands for a page or Drop. Submit sends a form or work. Copy starts a clipboard action and Copied confirms success. Mark as unread changes a message’s state.",
-    "common.profileImages": "In avatar and profile picture descriptions, {name} is a display name. Use natural word order for both avatar variants.",
-    "waves.preview": "The preview label identifies a Wave by its title, {name}. Loading and error messages refer to the viewer’s list of Waves.",
-    "common.selectionAndSteps": "Copy token selection copies the selected NFT token IDs. Processing describes an ongoing form submission. Next advances to the next step.",
+    "common.avatar": "Profile image label. Keep the display name {name} and use natural word order.",
+    "common.avatarPossessive": "Profile image label. Adapt the possessive form around {name} to your language.",
+    "common.profilePicture": "Profile picture for the person whose display name is {name}.",
+    "common.copy": "Button that copies to the clipboard.",
+    "common.copied": "Status that confirms a successful copy.",
+    "common.copyTokenSelection": "Copy the selected NFT token IDs to the clipboard.",
+    "common.loadMore": "Button that requests more results.",
+    "common.markAsUnread": "Action that changes a message to unread.",
+    "common.nextStep": "Move to the next step.",
+    "common.noResults": "Empty state after a search or filter.",
+    "common.open": "Command that opens an item.",
+    "common.pleaseTryAgain": "Recovery instruction after an error.",
+    "common.processing": "Status during form submission.",
+    "common.submit": "Submit a form or an artwork.",
+    "common.view": "Open an item for viewing.",
+    "waves.loadingWaves": "Visible Wave picker and preview loading text. Keep the three dots in English. The waves.loadingStatus key names the loading region for assistive technology.",
+    "waves.unableToLoad": "The viewer’s list of Waves could not load.",
+    "waves.waveDetails": "Identify the Wave preview using its title, {name}.",
     "waves.openDrop": "Open drop opens a single post. Keep Drop as a product noun in translation."
   }
 }
