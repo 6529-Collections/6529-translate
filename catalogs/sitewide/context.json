@@ -67,7 +67,7 @@
     "customSnapshot.addWallets": "Count the wallets already in the list and the custom snapshots that will be created. {wallets} and {snapshots} are formatted counts. A snapshot capacity and the maximum batch size are different limits.",
     "waves.artSubmission.upload.maxSize": "The upload limit includes its localized unit. This file control uses decimal megabytes.",
     "waves.linkPreview.farcaster": "Use the author's name for an image from a cast. A channel can have its own icon and a profile can have a separate avatar. Keep display names unchanged.",
-    "identityFilter": "Add, remove or clear wallet filters in search. These controls never change a wallet, connection or account. Preserve the complete identity in the remove action.",
+    "identityFilter": "Identity filters accept handles, ENS names and wallet addresses. The clearSearch action removes all selected wallet filters from search. Filter actions never change accounts, wallets or connections. Preserve the complete identity in the remove action.",
     "network.actions.active": "Append an active indication to the exact localized visible action. Preserve {label}.",
     "profile": "Names and handles are opaque display values. Preserve the @ prefix before {handle}. An image described as a profile picture belongs to the named profile.",
     "waves.streamControls.dragCurationTab": "Accessible name for dragging a tab within a Wave. The existing curation label is {label}.",
