@@ -484,3 +484,14 @@ test("Squiggle spectrum explanations use the locale's decimal separator", () => 
     }
   }
 });
+
+test("file kind labels stay distinct after localization and fallback", () => {
+  const archive = "linkPreview.file.kind.archive";
+  const unknown = "linkPreview.file.kind.unknown";
+  const sample = { [archive]: "Archive", [unknown]: "File" };
+  const check = (locale, entries) => checkStrings(sample, locale, entries, false, "sitewide");
+  check("es-ES", { [archive]: "Comprimido", [unknown]: "Archivo" });
+  assert.throws(() => check("es-ES", { [archive]: "Archivo", [unknown]: "archivo" }), /Duplicate file kind/);
+  assert.throws(() => check("pt-BR", { [archive]: "Arquivo", [unknown]: "Arquivo" }), /Duplicate file kind/);
+  assert.throws(() => check("en-GB", { [archive]: "File" }), /Duplicate file kind/);
+});

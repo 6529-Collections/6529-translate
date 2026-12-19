@@ -12,15 +12,15 @@
     },
     "pt-BR": {
       "status": "ai-reviewed",
-      "reviewRevision": "6b5dcc1a34140d9d3c46c55e740fb46e6ae88b9ae07c637f26068e8b7bfe04eb"
+      "reviewRevision": "4d8c827ac98a78fd0e85cb2d4e3978c6d8e179bcc503eec2b9bf83f892663654"
     },
     "es-ES": {
       "status": "ai-reviewed",
-      "reviewRevision": "29e9f5fb743a093349b6eff60c99bf82a6e2e28029639a51c440e7f3b5809d01"
+      "reviewRevision": "30a0c25c900baea7886aac7763f86df332e0810edd6bf91a6a744a1f8f2165e3"
     },
     "fr-FR": {
       "status": "ai-reviewed",
-      "reviewRevision": "b4249a86bb07ba29aa0fb1d27f609c15fadb05af9a51ab37ddf21bda1d6834fc"
+      "reviewRevision": "c6d5169c704bb3feaf4693785041da7f8cd617580092162c5b2cb18decaab7e0"
     },
     "de-DE": {
       "status": "ai-reviewed",
@@ -32,7 +32,7 @@
     },
     "ko-KR": {
       "status": "ai-reviewed",
-      "reviewRevision": "4eb357f58e74eff1bb8d74cd9be26522bc2a1d06120029a06aa28ae0fa98835f"
+      "reviewRevision": "c2e6447d44e6282c965ae8fe7facab54f2a0430687941510e494c9523d1445cd"
     },
     "zh-Hans": {
       "status": "ai-reviewed",

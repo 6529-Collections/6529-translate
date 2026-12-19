@@ -97,6 +97,16 @@ function checkSitewideExamples(source, entries, locale) {
   }
 }
 
+function checkFileKindLabels(source, entries, locale) {
+  const labels = new Map();
+  for (const id of Object.keys(source)) {
+    if (!id.startsWith("linkPreview.file.kind.")) continue;
+    const label = (entries[id] ?? source[id]).normalize().toLocaleLowerCase(locale);
+    assert.ok(!labels.has(label), "Duplicate file kind " + locale + " " + id + " and " + labels.get(label));
+    labels.set(label, id);
+  }
+}
+
 function checkWaveControls(source, entries, locale) {
   const names = {
     "waves.linkPreview.tiktok.openOnTikTok": ["waves.linkPreview.tiktok.openOnTikTokLabel"],
@@ -154,6 +164,7 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     assert.deepEqual(tokens(value), tokens(source[id]), "Placeholder mismatch " + where);
   }
   if (catalog === "sitewide") {
+    checkFileKindLabels(source, entries, locale);
     checkWaveControls(source, entries, locale);
     checkSitewideExamples(source, entries, locale);
     const instructions = {
