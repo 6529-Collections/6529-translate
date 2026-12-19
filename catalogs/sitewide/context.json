@@ -55,7 +55,14 @@
     "identityPage.scale.more": "The first fixed placeholder contains the greater-than sign and the value is the displayed number.",
     "browserConnector.network.wave": "Only the group allowed to post new chat messages changes. Current access, future group membership, saved lists and NFT ownership checks have different meanings. A refused request returns no signature.",
     "desktopPage.guide.update": "Use the exact action names shown in the update notice and About 6529 Desktop. Keep every control between its original markers.",
-    "desktopPage.knownIssues.body": "Quote the displayed browser continuation and update actions. Retain the historical release names and their instructions."
+    "desktopPage.knownIssues.body": "Quote the displayed browser continuation and update actions. Retain the historical release names and their instructions.",
+    "navigation.sidebar": "Names for the primary sidebar and the controls that close or toggle it. Distinguish the menu overlay from the right sidebar.",
+    "mappingTools": "File picker and drop target. Keep CSV literal and describe the click alternative to dragging.",
+    "rep.categories": "Names for the REP category sections and their loading state. Keep REP as the product label.",
+    "waves.composition.quorumProposal": "Visible field labels, input hints, step names and urgency options for a QUORUM proposal. Keep QUORUM literal and preserve the step numbers. Never translate the submitted proposal.",
+    "waves.linkPreview.farcaster.framePreviewAlt": "Fallback name for an embedded frame image when the publisher did not supply a title.",
+    "profile.avatar.fileSizeError": "The upper bound is inclusive. The app passes the localized size and unit in {limit}. Do not add another unit.",
+    "nextgenGallery.token": "Blackbox opens the artwork on a black background. Lightbox shows the same viewer on a light gray background. Distinguish them by background color. Use the same token term as nearby controls. Tooltips and accessible names share a meaning. The visible loading text uses an ellipsis."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
