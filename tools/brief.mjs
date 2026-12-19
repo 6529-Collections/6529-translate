@@ -20,7 +20,8 @@ export function makeBrief(target, catalog = "header-search") {
     context: catalogJson("context.json"),
     source: catalogJson("en-US.json"),
     current: catalogJson(target + ".json"),
-    inheritsSource: manifest.locales[target].status === "inherited",
+    inheritsSource: manifest.locales[target].status === "inherited" ||
+      manifest.locales[target].inherits === manifest.source,
   };
 }
 
