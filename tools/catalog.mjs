@@ -305,6 +305,36 @@ export function checkProtectedParts(source, bindings, locale, entries) {
   }
 }
 
+export function checkInstructions(source, locale, data) {
+  const label = id => data[id] ?? source[id];
+  const context = id => locale + " " + id;
+  const security = label("preferences.tabs.security");
+  for (const id of ["e2ee.action.devices", "e2ee.devices.open"]) {
+    assert.equal(label(id), security, context(id));
+  }
+  const recovery = "e2ee.backup.setup.done.body";
+  for (const control of ["preferences.tabs.security", "e2ee.backup.action.restore"]) {
+    assert.ok(label(recovery).includes(label(control)),
+      "Missing recovery control " + context(control));
+  }
+
+  function checkCaption(message, index, control) {
+    const caption = "{fixed" + index + "}" + label(control) + "{fixed" + (index + 1) + "}";
+    assert.ok(label(message).includes(caption),
+      "Incorrect control in " + context(message) + " " + control);
+  }
+  const guide = "desktopPage.guide.update";
+  const issues = "desktopPage.knownIssues.body";
+  ["desktopUpdate.download", "desktopUpdate.restart", "desktopUpdate.retry", "desktopUpdate.openPage"]
+    .forEach((id, index) => {
+      checkCaption(guide, index * 2, id);
+      checkCaption(issues, 9 + index * 2, id);
+    });
+  ["desktop.appInfo.title", "desktop.update.checkNow", "desktop.update.settingCheck", "desktop.update.settingAuto"]
+    .forEach((id, index) => checkCaption(guide, 8 + index * 2, id));
+  checkCaption(issues, 2, "desktopWalletRequest.continueInBrowser");
+}
+
 export function checkSitewideCoverage(source, locale, entry, data) {
   if (locale === "en-GB") {
     assert.equal(entry.inherits, "en-US", "UK messages must explicitly inherit missing US entries");
@@ -357,11 +387,7 @@ export function checkCatalog(catalog = "header-search") {
     if (catalog === "sitewide") {
       checkSitewideCoverage(source, locale, entry, data);
       checkProtectedParts(source, context.protectedParts ?? {}, locale, data);
-      for (const control of ["e2ee.action.devices", "e2ee.backup.action.restore"]) {
-        const instruction = "e2ee.backup.setup.done.body";
-        assert.ok((data[instruction] ?? source[instruction]).includes(data[control] ?? source[control]),
-          "Missing recovery control " + locale + " " + control);
-      }
+      checkInstructions(source, locale, data);
       const success = "theMemes.mint.transaction.success";
       assert.equal(data[success] ?? source[success], "SEIZED!", locale + " " + success);
     }
