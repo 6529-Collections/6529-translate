@@ -459,8 +459,10 @@ test("localized market metrics retain the label and distinguish missing values f
   for (const locale of ["de-DE", "es-ES", "fr-FR", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "tr-TR", "zh-Hans", "zh-Hant"]) {
     const { current } = makeBrief(locale, "sitewide");
     const missing = current["theMemes.detail.live.market.unavailable"];
-    assert.ok(missing && !/^(?:N\/[AD]|n\. v\.|-|0)$/iu.test(missing), locale);
+    assert.ok(missing && !/^(?:N\/[AD]|Н\/Д|n\. v\.|-|0)$/iu.test(missing), locale);
     assert.notEqual(current["e2ee.backupLine.notApplicable"], missing);
+    assert.equal(current["theMemes.detail.art.values.notAvailable"], missing, locale);
+    assert.equal(current["theMemes.detail.activity.volume.unavailable"], missing, locale);
     for (const family of ["theMemes", "memeLab"]) {
       const metrics = ["floorPrice", "highestOffer", "marketCap"];
       if (family === "memeLab") metrics.push("volume");
@@ -468,6 +470,17 @@ test("localized market metrics retain the label and distinguish missing values f
         const key = family + ".card.metric." + name;
         assert.equal(current[key + "Unavailable"], current[key].replace("{value}", missing), locale + " " + key);
       }
+    }
+  }
+});
+
+test("Squiggle spectrum explanations use the locale's decimal separator", () => {
+  for (const locale of ["de-DE", "es-ES", "fr-FR", "pt-BR", "ru-RU", "tr-TR"]) {
+    const { current } = makeBrief(locale, "sitewide");
+    const format = new Intl.NumberFormat(locale);
+    const samples = { "spectrum.HyperRainbow": 0.5, spectrumsIntro: 0.5, spectrumsLabels: 0.5, spectrumsVonMises: 2.6 };
+    for (const [name, value] of Object.entries(samples)) {
+      assert.ok(current["museum.squiggle.types." + name].includes(format.format(value)), locale + " " + name);
     }
   }
 });
