@@ -43,6 +43,11 @@ to use later versions. Make sure users can tell which option includes both
 post signing and direct message encryption. Read the retry instruction
 alongside the button it names. Use fictional names and versions only.
 
+Keep the same voice across sharing screens. In Turkish (tr-TR), use informal
+*sen* and sentence case. In Korean (ko-KR), use 해요체 for messages and
+questions. In Simplified Chinese (zh-Hans), address the reader as 你.
+Give the dialog close button and its backdrop distinct accessible names.
+
 ## Review
 
 Return a flat JSON object of message IDs and translated strings. For a review,

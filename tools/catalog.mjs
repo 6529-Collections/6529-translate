@@ -58,6 +58,8 @@ function checkPageShare(merged, locale, lower) {
   assert.ok(get("connectionNotice.errorMessage").includes(get("connectionRefresh.action")),
     "Missing retry action in " + locale);
   for (const [a, b] of [
+    ["shareModal.closeAriaLabel", "shareModal.backdropAriaLabel"],
+    ["connectModal.closeAriaLabel", "connectModal.backdropAriaLabel"],
     ["connectModal.only", "connectModal.secure"],
     ["connectModal.as", "connectModal.asSecure"],
     ["menu.desktop", "menu.desktopClassic"],
