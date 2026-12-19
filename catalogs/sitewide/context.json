@@ -62,7 +62,10 @@
     "waves.composition.quorumProposal": "Visible field labels, input hints, step names and urgency options for a QUORUM proposal. Keep QUORUM literal and preserve the step numbers. Never translate the submitted proposal.",
     "waves.linkPreview.farcaster.framePreviewAlt": "Fallback name for an embedded frame image when the publisher did not supply a title.",
     "profile.avatar.fileSizeError": "The upper bound is inclusive. The app passes the localized size and unit in {limit}. Do not add another unit.",
-    "nextgenGallery.token": "Blackbox opens the artwork on a black background. Lightbox shows the same viewer on a light gray background. Distinguish them by background color. Use the same token term as nearby controls. Tooltips and accessible names share a meaning. The visible loading text uses an ellipsis."
+    "nextgenGallery.token": "Blackbox opens the artwork on a black background. Lightbox shows the same viewer on a light gray background. Distinguish them by background color. Use the same token term as nearby controls. Tooltips and accessible names share a meaning. The visible loading text uses an ellipsis.",
+    "customSnapshot.addWallets": "Count the wallets already in the list and the custom snapshots that will be created. {wallets} and {snapshots} are formatted counts. A snapshot capacity and the maximum batch size are different limits.",
+    "waves.artSubmission.upload.maxSize": "The upload limit includes its localized unit. This file control uses decimal megabytes.",
+    "waves.linkPreview.farcaster": "Use the author's name for an image from a cast. A channel can have its own icon and a profile can have a separate avatar. Keep display names unchanged."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
