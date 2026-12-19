@@ -110,6 +110,16 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
           message + " must include " + locale + " " + key);
       }
     }
+    const viewerLabels = new Set();
+    for (const action of ["look", "pan"]) {
+      for (const direction of ["Up", "Down", "Left", "Right"]) {
+        const key = "profileCms.interactive." + action + direction;
+        if (!Object.hasOwn(source, key)) continue;
+        const label = (entries[key] ?? source[key]).normalize("NFC").toLocaleLowerCase(locale);
+        assert.ok(!viewerLabels.has(label), "Ambiguous viewer action in " + locale + " " + key);
+        viewerLabels.add(label);
+      }
+    }
     const accessibleNames = {
       "emma.review.share": ["emma.review.shareAsset"],
       "emma.review.saveOrShare": ["emma.review.saveOrShareAsset"],

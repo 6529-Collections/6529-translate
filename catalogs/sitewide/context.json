@@ -8,5 +8,13 @@
     "drop": "Post controls including moving between parts of a post.",
     "profile": "Profile views and controls.",
     "transactions": "Wallet activity. Keep amounts, units, consequences and timing exact. In history, combine requested and failed states with the requested action (.ask), and performed actions with .did. A pause affects results while voting continues."
+  },
+  "controlGroups": {
+    "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
+    "common.actions": "Open and View are commands for a page or Drop. Submit sends a form or work. Copy starts a clipboard action and Copied confirms success. Mark as unread changes a message’s state.",
+    "common.profileImages": "In avatar and profile picture descriptions, {name} is a display name. Use natural word order for both avatar variants.",
+    "waves.preview": "The preview label identifies a Wave by its title, {name}. Loading and error messages refer to the viewer’s list of Waves.",
+    "common.selectionAndSteps": "Copy token selection copies the selected NFT token IDs. Processing describes an ongoing form submission. Next advances to the next step.",
+    "waves.openDrop": "Open drop opens a single post. Keep Drop as a product noun in translation."
   }
 }
