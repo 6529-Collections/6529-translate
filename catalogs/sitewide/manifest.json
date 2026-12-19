@@ -12,19 +12,19 @@
     },
     "pt-BR": {
       "status": "ai-reviewed",
-      "reviewRevision": "f3bbb1566929565623e5bc40418556c8bf22e4a1c15b34464ba5754356c770d5"
+      "reviewRevision": "d1fa91da134e8af2926cd380e89885d1369312d3647a7cfab0b513111f21d133"
     },
     "es-ES": {
       "status": "ai-reviewed",
-      "reviewRevision": "69f8b34b7591e72cef507ba263660012d927cff3af3c65d99b779f410744a627"
+      "reviewRevision": "94bc7ec35d1e8997a47e4331df478889f1ba1fff99f89999575bab8481fec557"
     },
     "fr-FR": {
       "status": "ai-reviewed",
-      "reviewRevision": "b071d8e99ae0241c6ffe6e6f337a7fa19ed5e023c06573a70f95b273c342f848"
+      "reviewRevision": "f7502d4f9ff7c626c41fecbf9bc809a5024b94bce3bcf6d3012a6ca888e4f243"
     },
     "de-DE": {
       "status": "ai-reviewed",
-      "reviewRevision": "0b14894023d567864b5402a7b81bccad04d8e223e9506fe913a80c9aa952d809"
+      "reviewRevision": "94f1c31cc199d58985d72edc564af4398e264daa55e1954e6b44f721b41db3d3"
     },
     "ja-JP": {
       "status": "ai-reviewed",
@@ -36,19 +36,19 @@
     },
     "zh-Hans": {
       "status": "ai-reviewed",
-      "reviewRevision": "90da7f40863ddfffe8ee2648086c800115ce93c26b00ff2624f30ad3e5d285b3"
+      "reviewRevision": "b3c89d9b0b6deb7f054884f6ebcdd37e7e8aeea5e03acdca5ee2aba5ecf91823"
     },
     "zh-Hant": {
       "status": "ai-reviewed",
-      "reviewRevision": "9a801ba688acc87b1731c22cdf3bb6b1a7e22bdb6ef7a34fa298b002b732bfd7"
+      "reviewRevision": "7cb56997e0694dd1168c3f70550043875dedaef6d80b5b3544632b04bb392e8c"
     },
     "tr-TR": {
       "status": "ai-reviewed",
-      "reviewRevision": "df49e94f2deda443c5f3455c6a43493e64d7ccfc3ca3c1572d7208df4725dd11"
+      "reviewRevision": "db86a8a66871c74cc39bd9a2ba199732fba1b936da64f042f940e87b27ca4309"
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "6050d2a7f65da36294e521421214e8c2c8b0c8102f047664e29707bdb399af21"
+      "reviewRevision": "d5eca411576f49bac9f22e65dad63a51b8969af523b673dfd5c31085f01bf3cd"
     }
   },
   "license": "Apache-2.0"

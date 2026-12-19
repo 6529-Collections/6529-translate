@@ -19028,7 +19028,7 @@
   "waves.linkPreview.artBlocks.viewLiveRenderLabel": "Voir en temps réel : rendu sur Art Blocks",
   "waves.linkPreview.dropLinkActions.actionsLabel": "Actions du lien",
   "waves.linkPreview.dropLinkActions.dismissLabel": "Fermer les actions du lien",
-  "waves.linkPreview.farcaster.framePreviewAlt": "Aperçu du cadre",
+  "waves.linkPreview.farcaster.framePreviewAlt": "Aperçu du frame",
   "waves.linkPreview.farcaster.latestCast": "Dernier cast",
   "waves.linkPreview.farcaster.openFrameUrl": "Ouvrir l’URL du frame",
   "waves.linkPreview.farcaster.openInWarpcast": "Ouvrir dans Warpcast",
