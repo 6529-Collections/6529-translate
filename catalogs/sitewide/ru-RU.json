@@ -2483,7 +2483,7 @@
   "chainIdentity.requests.loadError": "6529.io сейчас не может показать запросы для этого кошелька.",
   "chainIdentity.requests.mustWait": "Этот кошелёк слишком недавно вышел из другой identity, чтобы пока присоединиться к этой.",
   "chainIdentity.requests.noHandle": "идентичность {id}",
-  "chainIdentity.requests.noHandleStart": "Identity {id}",
+  "chainIdentity.requests.noHandleStart": "Идентичность {id}",
   "chainIdentity.requests.notFromIdentity": "Кошелёк, отправивший запрос, не является одним из кошельков {identity}, поэтому подписать этот запрос нельзя.",
   "chainIdentity.requests.notJoin": "Этот запрос не относится к присоединению кошелька, которое может проверить эта страница, поэтому подписать его здесь нельзя.",
   "chainIdentity.requests.otherChangeFirst": "Сначала {identity} внесла другое изменение.",

@@ -19394,7 +19394,7 @@
   "wavesMove.newWavesClosed": "Dal işlemleri 6529 Ağı'na taşınırken yeni Waves'ler henüz açık değil.",
   "wavesMove.notice": "Oylar, girişler ve dal ayarları 6529 Ağı'na taşınıyor. {freezeWeekday} {freezeTime} UTC'den itibaren, {switchOnWeekday} {switchOnTime} UTC'ye kadar bunları değiştiremezsiniz. Sohbet çalışmaya devam eder.",
   "wavesMove.noticeLabel": "Waves 6529 Network'e taşınıyor",
-  "wavesMove.onChainRefused": "Bu Wave 6529 Network’e taşındığı için bu değişiklik bu sitede yapılamaz.",
+  "wavesMove.onChainRefused": "Bu Wave 6529 Network'e taşındığı için bu değişiklik bu sitede yapılamaz.",
   "wavesMove.paused": "6529 Ağı'na taşınma nedeniyle duraklatıldı.",
   "wavesMove.pollClosed": "Bu anket, dal 6529 Ağı'na taşındığında kapandı.",
   "wavesMove.pollCountUnverified": "Bu dalda kaç anketin açık olduğunu doğrulayamadık. Hiçbir şey imzalanmadı.",

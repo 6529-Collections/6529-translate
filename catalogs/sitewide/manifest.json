@@ -35,15 +35,15 @@
     },
     "zh-Hant": {
       "status": "ai-reviewed",
-      "reviewRevision": "95703b16c8931236a9c8c20155df601c520377d25736c0312dc64a3c2a6260cc"
+      "reviewRevision": "f78079f8c94404402a0e546af35a0402b804ba336ca5cd9fa00bb47405a8d786"
     },
     "tr-TR": {
       "status": "ai-reviewed",
-      "reviewRevision": "bd58076cd0fc14f917659d0f5ea6e25e534cd059c24a7a9cd01a778daeeb7b73"
+      "reviewRevision": "f1d0ec416cf0d15a714f055516fd45b969dc2890ae8270d5cb8c8d0f0add22ba"
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "8c9a07ed866ffda09f8c47d888e8cc5403bb9434242a50823a10d11f1bdc056d"
+      "reviewRevision": "f1d7eed7c47f736f8de77c6763d2ea30bc6386f9220886c81b6691fece5db63f"
     }
   }
 }

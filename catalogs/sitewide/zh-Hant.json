@@ -11930,7 +11930,7 @@
   "provenance.governance.calls.empty": "尚無呼叫。請在上方新增一筆。",
   "provenance.governance.calls.heading": "要建立的呼叫",
   "provenance.governance.calls.remove": "移除呼叫 {index}",
-  "provenance.governance.description": "供Provenance 註冊表之擁有者 Safe 的簽署者建立、檢查、簽署並提議治理交易的頁面。",
+  "provenance.governance.description": "供 Provenance 註冊表之擁有者 Safe 的簽署者建立、檢查、簽署並提議治理交易的頁面。",
   "provenance.governance.eyebrow": "Provenance 註冊表 · 擁有者 Safe",
   "provenance.governance.form.add": "新增呼叫",
   "provenance.governance.form.algorithm": "摘要演算法",
