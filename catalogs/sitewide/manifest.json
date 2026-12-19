@@ -1,0 +1,49 @@
+{
+  "source": "en-US",
+  "sourceRevision": "61f02061143071fc44bb73735cc25df84dcc6db6ce5a13fc94d3d3395f0cc35d",
+  "locales": {
+    "en-US": {
+      "status": "source"
+    },
+    "pt-BR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "43bf731c9a11a9463001cad21755fee6c10a5c87c34fa79dc40f457b98447690"
+    },
+    "es-ES": {
+      "status": "ai-reviewed",
+      "reviewRevision": "225e4a876aab9344fc8cce3cd7b3fd13282643a61b1129e7c6a53f4d78cde571"
+    },
+    "fr-FR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "6321724227f5be218900e7a472be6fcdcd70894209dface5a04aba59ccd9bacf"
+    },
+    "de-DE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "2de433672ed118d8472bea51ab33840b2ff4247f4ac2ce5dff0dc3c0ac264af3"
+    },
+    "ja-JP": {
+      "status": "ai-reviewed",
+      "reviewRevision": "d0014a9800204c206c1680939ab598a3493b634275e0c555f6ccc166bf9d3a17"
+    },
+    "ko-KR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "d3c2af3d5c64f6afa386cd686d9e7246e6f67b60a0d4e3b40dae2d0fade71a5a"
+    },
+    "zh-Hans": {
+      "status": "ai-reviewed",
+      "reviewRevision": "aa529d54ed43034464c951841477462910e41e8076e5c587b0c44ee86cdcf3dd"
+    },
+    "zh-Hant": {
+      "status": "ai-reviewed",
+      "reviewRevision": "10030b097f38709bd4643a4c421fb08ee4edaaf71ca8d086bc02d069ac5ae337"
+    },
+    "tr-TR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ab1b8a0e7205b496ef5dbb43f5b2048c5645243ec5622ad6a5247028f1f29948"
+    },
+    "ru-RU": {
+      "status": "ai-reviewed",
+      "reviewRevision": "29ab55e116ec6b2fb73db759a98554d805a71a1c91c5cbdbf05aa5ba2418393e"
+    }
+  }
+}

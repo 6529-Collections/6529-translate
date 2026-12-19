@@ -157,3 +157,119 @@ test("page sharing preserves accessible labels, status and retry instructions", 
     assert.throws(() => checkStrings(page.source, "en-US", changed, false, "page-share"), key);
   }
 });
+
+test("sitewide translations are sparse and keep the original formatting and meaning cues", () => {
+  const sample = {
+    "waves.example": "Wave {name}\nSend **2 ETH** to @{handle}",
+    "waves.other": "Back",
+  };
+  const checkValue = (value) => checkStrings(sample, "fr-FR", { "waves.example": value }, false, "sitewide");
+  const text = "Wave {name}\nEnvoyer **2 ETH** à @{handle}";
+  checkValue(text);
+  for (const part of ["Wave", "{name}", "\n", "**", "2", "ETH", "@", "{handle}"]) {
+    assert.throws(() => checkValue(text.replace(part, "")));
+  }
+  for (const suffix of ["<b>", "{count}", "{", "\u202e", " https://example.org", " [link](other)"]) {
+    assert.throws(() => checkValue(text + suffix));
+  }
+  assert.throws(() => checkStrings(sample, "fr-FR", {}, false, "sitewide"));
+  assert.throws(() => checkStrings(sample, "fr-FR", { "waves.typo": "Retour" }, false, "sitewide"));
+});
+
+test("sitewide source and translations agree with their manifest", () => {
+  const catalog = checkCatalog("sitewide");
+  assert.equal(catalog.locales, 11);
+  assert.equal(catalog.reviews["en-US"], "source");
+  assert.equal(catalog.counts["en-US"], catalog.messages);
+  assert.ok(catalog.counts["ko-KR"] > 0);
+  assert.ok(makeBrief("ko-KR", "sitewide").current["navigation.skipToMain"]);
+});
+
+test("EMMA export names start with the visible label", () => {
+  const source = { "emma.review.share": "Share", "emma.review.shareAsset": "Share {asset} CSV" };
+  const checkExport = (name) => checkStrings(source, "de-DE",
+    { "emma.review.share": "Teilen", "emma.review.shareAsset": name }, false, "sitewide");
+  checkExport("Teilen – {asset}-CSV");
+  assert.throws(() => checkExport("{asset}-CSV teilen"), /visible label/);
+});
+
+test("download accessible names retain the visible label", () => {
+  const source = { "media.download": "Download", "saveToDevice.downloadNamed": "Download {name}" };
+  const checkDownload = (name) => checkStrings(source, "ja-JP",
+    { "media.download": "ダウンロード", "saveToDevice.downloadNamed": name }, false, "sitewide");
+  checkDownload("ダウンロード – {name}");
+  assert.throws(() => checkDownload("{name}をダウンロード"), /visible label/);
+});
+
+test("drag-and-drop instructions distinguish the verb from the post type", () => {
+  const source = { "drop.upload.dropHere": "Drop files here", "drop.title": "View Drop" };
+  const check = (entries) => checkStrings(source, "fr-FR", entries, false, "sitewide");
+  check({ "drop.upload.dropHere": "Déposez les fichiers ici" });
+  assert.throws(() => check({ "drop.title": "Voir le message" }), /Missing Drop/);
+});
+
+test("browser signing instructions use the displayed heading and turn-off action", () => {
+  const source = {
+    "browserConnector.network.grantOff": "Choose Turn off under Sign on this browser.",
+    "chainIdentity.session.heading": "Sign on this browser",
+    "chainIdentity.session.disable": "Turn off",
+  };
+  const labels = {
+    "chainIdentity.session.heading": "Firmar en este navegador",
+    "chainIdentity.session.disable": "Desactivar",
+  };
+  const check = (text) => checkStrings(source, "es-ES", {
+    ...labels, "browserConnector.network.grantOff": text,
+  }, false, "sitewide");
+  check("En «Firmar en este navegador», elige «Desactivar».");
+  assert.throws(() => check("En «Iniciar sesión», elige «Desactivar»."), /session\.heading/);
+  assert.throws(() => check("En «Firmar en este navegador», elige «Activar»."), /session\.disable/);
+  assert.throws(() => checkStrings(source, "es-ES", labels, false, "sitewide"), /session\.heading/);
+  checkStrings(source, "en-GB", { "chainIdentity.session.heading": "Sign on this browser" }, false, "sitewide");
+  checkStrings(source, "es-ES", {
+    "browserConnector.network.grantOff": "Elige Turn off en Sign on this browser.",
+  }, false, "sitewide");
+});
+
+test("offer guidance references the visible collection action", () => {
+  const source = { "collect.blend.intro": "Choose Collect now.", "collect.strategy.buy": "Collect now" };
+  const check = (text) => checkStrings(source, "tr-TR", {
+    "collect.blend.intro": text, "collect.strategy.buy": "Şimdi topla",
+  }, false, "sitewide");
+  check("Şimdi topla’yı seç.");
+  assert.throws(() => checkStrings(source, "tr-TR", {
+    "collect.strategy.buy": "Şimdi topla",
+  }, false, "sitewide"), /collect\.strategy\.buy/);
+  assert.throws(() => check("Şimdi satın al’ı seç."), /collect\.strategy\.buy/);
+});
+
+test("sitewide amounts preserve decimal values and distinguish ETH from WETH", () => {
+  const check = (source, value, locale = "de-DE") => checkStrings({ "pay.text": source }, locale,
+    { "pay.text": value }, false, "sitewide");
+  check("1.05 ETH and 2.5 WETH", "2,5 WETH und 1,05 ETH");
+  check("Pay 1,234.56 ETH", "1.234,56 ETH zahlen");
+  check("Pay 2 ETH", "支付2ETH即可", "zh-Hans");
+  assert.throws(() => check("Pay 2 ETH", "2 WETH zahlen"), /Asset mismatch/);
+  assert.throws(() => check("Pay 1.05 ETH", "05,1 ETH zahlen"), /Decimal mismatch/);
+  assert.throws(() => check("Fee 2.5%", "Gebühr 5,2 %"), /Decimal mismatch/);
+});
+
+test("sitewide amounts stay paired with their own asset in either order", () => {
+  const check = (source, value) => checkStrings({ pay: source }, "de-DE", { pay: value }, false, "sitewide");
+  const source = "Pay 1 ETH and 2 WETH";
+  check(source, "Zahle WETH 2 und ETH 1");
+  check(source, "2 WETH und 1 ETH zahlen");
+  check("1,234.56 ETH and 3.5 WETH", "WETH 3,5 und 1.234,56 ETH");
+  assert.throws(() => check(source, "Zahle 2 ETH und 1 WETH"), /Amount and asset/);
+  assert.throws(() => check(source, "Zahle ETH 2 und WETH 1"), /Amount and asset/);
+  assert.throws(() => check("1.5 ETH and 3.5 WETH", "3,5 ETH und 1,5 WETH"), /Amount and asset/);
+  assert.throws(() => check("{a} ETH and {b} WETH", "{b} ETH und {a} WETH"), /Amount and asset/);
+  assert.throws(() => check("1 ETH, 1 ETH, 2 WETH", "1 ETH, 1 WETH, 2 ETH"), /Amount and asset/);
+});
+
+test("Safe{Wallet} stays literal alongside interpolated fields", () => {
+  const check = (value) => checkStrings({ pay: "Safe{Wallet} at {nonce}" }, "de-DE", { pay: value }, false, "sitewide");
+  check("Safe{Wallet} bei {nonce}");
+  assert.throws(() => check("Bei {nonce} mit {Wallet}"), /Safe/);
+  assert.throws(() => check("Safe{Wallet} bei {amount}"), /Placeholder/);
+});

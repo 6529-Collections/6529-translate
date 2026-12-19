@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
 import assert from "node:assert/strict";
 
-const catalogs = ["header-search", "artwork-share", "page-share"];
+const catalogs = ["header-search", "artwork-share", "page-share", "sitewide"];
 
 export function catalogRoot(catalog) {
   assert.ok(catalogs.includes(catalog), "Unknown catalog " + catalog);
@@ -15,8 +15,62 @@ export function revision(value) {
   return createHash("sha256").update(JSON.stringify(value)).digest("hex");
 }
 
+function parameterText(value) {
+  return value.replaceAll("Safe{Wallet}", "");
+}
+
 function tokens(value) {
-  return [...value.matchAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g)].map(([v]) => v).sort();
+  return [...parameterText(value).matchAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g)].map(([v]) => v).sort();
+}
+
+const productNames = /(?<![A-Za-z])(?:Wave|Drop|TDH|NFT|NIC|REP|ETH|WETH|The Memes|Meme Lab|NextGen|ReMemes|6529 Stream|6529 AI|6529 Gradient|Network Nerd)(?=s?(?:[^A-Za-z]|$))/gu;
+
+// A translation may reorder payments or put the symbol before the amount.
+// Compare complete pairs, including duplicates and named amounts.
+const paymentAmount = /(?:(?<![0-9])[0-9]+(?:[.,][0-9]+)*|\{[A-Za-z][A-Za-z0-9_]*\})/u.source;
+const currency = /(?<![A-Za-z])(W?ETH)(?![A-Za-z])/u.source;
+const payment = new RegExp("(" + paymentAmount + ")\\s*" + currency + "|" + currency + "\\s*(" + paymentAmount + ")", "gu");
+
+function assetAmounts(text) {
+  const pairs = [];
+  for (const [, before, suffix, prefix, after] of text.matchAll(payment)) {
+    // Preserve digit groups while accepting both decimal punctuation conventions.
+    pairs.push((prefix ?? suffix) + ":" + (before ?? after).replaceAll(",", "."));
+  }
+  return pairs.sort();
+}
+
+function checkSitewide(source, value, where) {
+  const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
+  assert.deepEqual(numbers(value), numbers(source), "Number mismatch " + where);
+  // ETH must not be satisfied by the last three characters of WETH.
+  const assets = (s) => (s.match(/(?<![A-Za-z])W?ETH(?![A-Za-z])/gu) ?? []).sort();
+  const units = assets(source);
+  if (units.length) assert.deepEqual(assets(value), units, "Asset mismatch " + where);
+  if (units.length || source.includes("%")) {
+    // Keep each decimal intact even when translations reorder several amounts.
+    for (const amount of new Set(source.match(/[0-9]+\.[0-9]+/gu))) {
+      const pattern = new RegExp("(?<![0-9])" + amount.replace(".", "[.,]") + "(?![0-9])", "gu");
+      assert.equal((value.match(pattern) ?? []).length, (source.match(pattern) ?? []).length,
+        "Decimal mismatch " + where);
+    }
+  }
+  for (const marker of ["\n", "**", "@{"]) {
+    assert.equal(value.split(marker).length, source.split(marker).length, "Missing or added " + JSON.stringify(marker) + " in " + where);
+  }
+  if (units.length) {
+    const expected = assetAmounts(source);
+    if (expected.length) assert.deepEqual(assetAmounts(value), expected, "Amount and asset mismatch " + where);
+  }
+  // In file pickers "Drop" is a verb, not the name of a post.
+  const text = source.replace(/^Drop (?=files here$|a CSV file here, or choose a file$)/u, "");
+  for (const term of new Set(text.match(productNames))) {
+    assert.ok(value.split(term).length >= source.split(term).length, "Missing " + term + " in " + where);
+  }
+  assert.equal(value.replaceAll("％", "%").split("%").length, source.split("%").length, "Percent mismatch " + where);
+  assert.equal(value.split("Safe{Wallet}").length, source.split("Safe{Wallet}").length, "Safe{Wallet} mismatch " + where);
+  assert.equal(value.split("6529.io").length, source.split("6529.io").length, "Product domain mismatch " + where);
+  assert.doesNotMatch(value, /https?:|javascript:|www\.|\]\(|\x60|[\u200b\u200e\u200f\u2060\ufeff]/iu, where);
 }
 
 export function checkStrings(source, locale, entries, inherit = false, catalog = "header-search") {
@@ -27,7 +81,8 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
       `Inherited en-GB ${catalog} messages must match en-US. ` +
       "For UK-specific wording, change the en-GB status to draft in manifest.json.");
   }
-  if (!inherit) assert.deepEqual(Object.keys(entries).sort(), Object.keys(source).sort(), locale);
+  if (catalog === "sitewide") assert.ok(Object.keys(entries).length, "Empty " + locale);
+  else if (!inherit) assert.deepEqual(Object.keys(entries).sort(), Object.keys(source).sort(), locale);
   for (const [id, value] of Object.entries(entries)) {
     const where = locale + " " + id;
     assert.ok(Object.hasOwn(source, id), "Unknown key " + where);
@@ -35,10 +90,43 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     assert.ok(value.trim() && value.trim() === value, "Empty or padded " + where);
     const caption = catalog === "artwork-share" &&
       ["artworkShare.captionWithArtist", "artworkShare.captionWithoutArtist"].includes(id);
-    assert.doesNotMatch(caption ? value.replaceAll("\n", "") : value,
+    if (catalog === "sitewide") checkSitewide(source[id], value, where);
+    assert.doesNotMatch(caption || catalog === "sitewide" ? value.replaceAll("\n", "") : value,
       /[<>\u0000-\u001f\u007f-\u009f\u2028-\u202e\u2066-\u2069]/u, where);
-    assert.doesNotMatch(value.replaceAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g, ""), /[{}]/, where);
+    assert.doesNotMatch(parameterText(value).replaceAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g, ""), /[{}]/, where);
     assert.deepEqual(tokens(value), tokens(source[id]), "Placeholder mismatch " + where);
+  }
+  if (catalog === "sitewide") {
+    const instructions = {
+      "browserConnector.network.grantOff": ["chainIdentity.session.heading", "chainIdentity.session.disable"],
+      "collect.blend.intro": ["collect.strategy.buy"],
+    };
+    for (const [message, labels] of Object.entries(instructions)) {
+      if (!Object.hasOwn(source, message)) continue;
+      const instruction = entries[message] ?? source[message];
+      for (const key of labels) {
+        if (!Object.hasOwn(source, key)) continue;
+        assert.ok(instruction.includes(entries[key] ?? source[key]),
+          message + " must include " + locale + " " + key);
+      }
+    }
+    const accessibleNames = {
+      "emma.review.share": ["emma.review.shareAsset"],
+      "emma.review.saveOrShare": ["emma.review.saveOrShareAsset"],
+      "media.saveOrShare": ["media.saveOrShareNamed", "nextgen.token.saveOrShareResolution", "waves.voteInsights.saveOrShareAllVoters"],
+      "media.download": ["media.downloadFile", "saveToDevice.downloadNamed", "nextgen.token.downloadImage", "nextgen.token.downloadResolution"],
+      "saveToDevice.share": ["saveToDevice.shareNamed", "saveToDevice.shareResolution", "saveToDevice.shareTokenImage", "saveToDevice.shareAllVoters"],
+    };
+    for (const [action, names] of Object.entries(accessibleNames)) {
+      if (!Object.hasOwn(source, action)) continue;
+      const label = entries[action] ?? source[action];
+      for (const key of names) {
+        if (!Object.hasOwn(source, key)) continue;
+        const name = entries[key] ?? source[key];
+        assert.ok(name.startsWith(label), "Missing visible label for " + locale + " " + key);
+      }
+    }
+    return;
   }
   const merged = { ...source, ...entries };
   const lower = (s) => s.normalize("NFC").toLocaleLowerCase(locale);
@@ -130,6 +218,11 @@ export function checkCatalog(catalog = "header-search") {
   const source = parse("en-US.json");
   assert.ok(Object.keys(source).length > 0);
   for (const [key, value] of Object.entries(source)) {
+    if (catalog === "sitewide") {
+      assert.match(key, /^[A-Za-z][A-Za-z0-9]*\..+$/u);
+      assert.doesNotMatch(key, /^(?:artworkShare|headerSearch|headerShare|headerPageShare)\.|^saveToDevice\.(?:denied|failed|savedToDownloads|savedToGallery)$/u);
+      continue;
+    }
     assert.ok(key.startsWith(context.prefix) || context.additionalKeys?.includes(key), key);
     for (const token of tokens(value)) assert.ok(Object.hasOwn(context.parameters, token.slice(1,-1)), token);
     if (key.endsWith(".one") || key.endsWith(".other")) {
@@ -142,7 +235,11 @@ export function checkCatalog(catalog = "header-search") {
   assert.equal(meta.locales["en-US"].status, "source");
   assert.equal(meta.sourceRevision, revision([source, context]), "Source or context changed. Refresh the translation review.");
   assert.deepEqual(readdirSync(root).sort(), ["context.json", "manifest.json", ...Object.keys(meta.locales).map(loc => loc + ".json")].sort());
+  if (catalog === "sitewide") {
+    assert.deepEqual(Object.keys(meta.locales).sort(), ["de-DE", "en-US", "es-ES", "fr-FR", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "tr-TR", "zh-Hans", "zh-Hant"]);
+  }
   const reviews = {};
+  const counts = {};
   for (const [locale, entry] of Object.entries(meta.locales)) {
     assert.equal(Intl.getCanonicalLocales(locale)[0], locale);
     assert.ok(["source","inherited","draft","ai-reviewed","reviewed"].includes(entry.status), locale);
@@ -156,13 +253,14 @@ export function checkCatalog(catalog = "header-search") {
     if (entry.status === "ai-reviewed") {
       assert.match(entry.reviewRevision, /^[a-f0-9]{64}$/u);
     }
+    counts[locale] = Object.keys(data).length;
     reviews[locale] = reviewStatus(entry, meta.sourceRevision, data);
     if (entry.status === "reviewed") {
       assert.match(entry.review, /^https:\/\/github\.com\/6529-Collections\/6529-translate\/pull\/\d+$/);
       assert.equal(entry.reviewRevision, revision([meta.sourceRevision, data]));
     }
   }
-  return { messages: Object.keys(source).length, locales: Object.keys(meta.locales).length, reviews };
+  return { messages: Object.keys(source).length, locales: Object.keys(meta.locales).length, reviews, counts };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
