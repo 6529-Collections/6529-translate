@@ -21,6 +21,12 @@ amount, unit, line break, emphasis marker and named argument. A message
 like `@{handle}` contains a name supplied by the app. Leave it intact.
 Never paste personal details, addresses, requests, links or logs in examples.
 
+Leave numbered placeholders such as `{fixed0}` and `{fixed1}` in order.
+They mark fixed characters from the app, including formatting, links,
+commands and spacing. Translate the words between them. The app checks
+the original source against the recorded digest before restoring these
+characters. A change to a fixed part requires a matching app change.
+
 Read a transaction history entry as a complete sentence. The app uses
 `.ask` for a request or a failed attempt and `.did` for a completed action.
 Check each action with all three states. The `{until}` value can already

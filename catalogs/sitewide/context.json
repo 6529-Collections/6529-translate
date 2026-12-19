@@ -49,6 +49,876 @@
     "displayTimeZone.search.empty": "Keep the query and the time zone identifier Europe/Lisbon. The city name can be localized.",
     "identityMove.nftDelegation.arrived": "The visitor followed a link to nftdelegation.com. Preserve that name as plain text.",
     "network.tdhConsolidation.rules.effects.body": "Profile merging is permanent. Preserve acquisition times for transfers between these wallets, the CIC and TDH order, and the distinction between the first update and the full 00:00 UTC snapshot.",
-    "theMemes.card.metric": "For unavailable floor price, highest offer and market cap, keep the same label and indicate missing data. A missing value does not mean zero."
+    "theMemes.card.metric": "For unavailable floor price, highest offer and market cap, keep the same label and indicate missing data. A missing value does not mean zero.",
+    "e2ee.backup.setup.done.body": "Use the exact Devices & security and Restore messages control names in this instruction. A recovery code restores a backup.",
+    "theMemes.mint.transaction.success": "Keep the SEIZED! success label unchanged.",
+    "desktopPage.guide.linux": "The numbered placeholders in protected messages stand for fixed source text, such as links, markup or code. Keep each in its original position relative to the other markers and preserve runtime placeholders.",
+    "identityPage.scale.less": "The first fixed placeholder contains the less-than sign and the value is the displayed number.",
+    "identityPage.scale.more": "The first fixed placeholder contains the greater-than sign and the value is the displayed number.",
+    "browserConnector.network.wave": "Only the group allowed to post new chat messages changes. Current access, future group membership, saved lists and NFT ownership checks have different meanings. A refused request returns no signature."
+  },
+  "protectedParts": {
+    "ai.knownIssues.fixedUpdate": {
+      "sha256": "3b685c73580a0160570f62465a5e8dad1cb8f47a5e6ccf2c5e55f74d9ceba290",
+      "ranges": [
+        [
+          23,
+          24
+        ],
+        [
+          43,
+          49
+        ]
+      ]
+    },
+    "ai.models.howToRead.memory": {
+      "sha256": "c24aff62fb260a72258661aeaadf907e5307a78e36ca9ff41a355ba891a694ae",
+      "ranges": [
+        [
+          0,
+          2
+        ],
+        [
+          8,
+          10
+        ]
+      ]
+    },
+    "ai.models.howToRead.scores": {
+      "sha256": "5f75bbc7c08e49d255df02327070f8dfa236a05d7d02c5138eeac5310402f998",
+      "ranges": [
+        [
+          0,
+          2
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          222,
+          224
+        ],
+        [
+          225,
+          227
+        ]
+      ]
+    },
+    "ai.models.howToRead.today": {
+      "sha256": "277b91d8083f15d50d96cf1918627e126593479321895d551b0ebb018d36a66e",
+      "ranges": [
+        [
+          0,
+          2
+        ],
+        [
+          23,
+          25
+        ]
+      ]
+    },
+    "ai.pinned.notes.conditional": {
+      "sha256": "c883f9f643d0081042f593c008cca508544925458324c9ceb24bc7926a719aa8",
+      "ranges": [
+        [
+          0,
+          2
+        ],
+        [
+          13,
+          15
+        ]
+      ]
+    },
+    "ai.pinned.notes.serves": {
+      "sha256": "2a39c7d578a4c5df1007c1759abd22ff61dcaca6ff7ab320a35ce39c7826feb2",
+      "ranges": [
+        [
+          0,
+          2
+        ],
+        [
+          16,
+          18
+        ]
+      ]
+    },
+    "ai.use.issues": {
+      "sha256": "3f40881dceedc0d286e2a05a4c1f43022397538e0150915426322ad606d6e829",
+      "ranges": [
+        [
+          23,
+          24
+        ],
+        [
+          36,
+          55
+        ]
+      ]
+    },
+    "artworkDocumentation.save.licenseGuidance": {
+      "sha256": "bb9bf3c729fdd4c3d4270e4f99eecb6aee8428aacc195e9b9aaf6bd4fd8301ac",
+      "ranges": [
+        [
+          65,
+          73
+        ]
+      ]
+    },
+    "artworkDocumentation.validation.invalid_uri": {
+      "sha256": "faea49ffe130c09fae930a37342e684a7397aa5580a8dee9e07d3efc23bf74f0",
+      "ranges": [
+        [
+          17,
+          25
+        ],
+        [
+          27,
+          34
+        ],
+        [
+          38,
+          43
+        ]
+      ]
+    },
+    "chainIdentity.profile.badWebsite": {
+      "sha256": "e4bbf703abb8e7e6a79081ea3e1fedaed33babbb7c4701090d3633ff25ff442b",
+      "ranges": [
+        [
+          9,
+          16
+        ],
+        [
+          20,
+          28
+        ]
+      ]
+    },
+    "delegation.collection.row.tokenId": {
+      "sha256": "9486e1783c80351fa40fb4e9325f53a28b51305ead381d0ed10b3d854427b1f3",
+      "ranges": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "desktopPage.downloadRoute.notFound": {
+      "sha256": "f1d7b37672778ea64f4cf03f1e86df72ae885077baa8d11acb5acb240df26ade",
+      "ranges": [
+        [
+          106,
+          129
+        ]
+      ]
+    },
+    "desktopPage.guide.before": {
+      "sha256": "51126496fb5ecb7afb2185d0d3b5f7d9b95c04c136d37344ad2756827a00736a",
+      "ranges": [
+        [
+          23,
+          25
+        ],
+        [
+          46,
+          48
+        ],
+        [
+          61,
+          63
+        ],
+        [
+          87,
+          89
+        ],
+        [
+          219,
+          221
+        ],
+        [
+          250,
+          252
+        ],
+        [
+          263,
+          264
+        ],
+        [
+          277,
+          288
+        ]
+      ]
+    },
+    "desktopPage.guide.browserSigning": {
+      "sha256": "2248da760eb9512d7c337dc9ffbf6e35ab221f47a2db42afe87bd095f13362eb",
+      "ranges": [
+        [
+          290,
+          292
+        ],
+        [
+          304,
+          306
+        ],
+        [
+          313,
+          315
+        ],
+        [
+          334,
+          336
+        ],
+        [
+          578,
+          580
+        ],
+        [
+          586,
+          588
+        ],
+        [
+          812,
+          814
+        ],
+        [
+          820,
+          822
+        ],
+        [
+          1326,
+          1328
+        ],
+        [
+          1344,
+          1346
+        ],
+        [
+          1457,
+          1459
+        ],
+        [
+          1474,
+          1476
+        ],
+        [
+          1630,
+          1631
+        ],
+        [
+          1643,
+          1667
+        ]
+      ]
+    },
+    "desktopPage.guide.file.macos": {
+      "sha256": "3d449180dc332d267bf90d68d80f61be99e434d857d6a7bbe07b405b42ccbbf4",
+      "ranges": [
+        [
+          52,
+          58
+        ]
+      ]
+    },
+    "desktopPage.guide.file.windows": {
+      "sha256": "004f5136ff3aa2629d6ea1e8fcd037eea8a1e4b7587b3ea59404a5609749bf28",
+      "ranges": [
+        [
+          55,
+          79
+        ]
+      ]
+    },
+    "desktopPage.guide.linux": {
+      "sha256": "33cb22dac434aa1d32d693f4f557cd5f472e4f8683ca32cfcd2d2184a403d6db",
+      "ranges": [
+        [
+          79,
+          106
+        ],
+        [
+          120,
+          150
+        ],
+        [
+          260,
+          270
+        ],
+        [
+          280,
+          281
+        ]
+      ]
+    },
+    "desktopPage.guide.logs": {
+      "sha256": "a4809ef8094b4b442b72af25d143021da53a1858323aca32628980c9da3743e1",
+      "ranges": [
+        [
+          95,
+          111
+        ],
+        [
+          159,
+          184
+        ],
+        [
+          244,
+          246
+        ],
+        [
+          253,
+          255
+        ],
+        [
+          257,
+          294
+        ],
+        [
+          346,
+          348
+        ],
+        [
+          351,
+          353
+        ],
+        [
+          355,
+          387
+        ],
+        [
+          407,
+          409
+        ],
+        [
+          411,
+          413
+        ],
+        [
+          420,
+          422
+        ],
+        [
+          434,
+          436
+        ]
+      ]
+    },
+    "desktopPage.guide.logs.linux": {
+      "sha256": "c60f1da5f96d09f45b36241812205796d48932201134257b4d3bd7c98f1620f7",
+      "ranges": [
+        [
+          2,
+          4
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          13,
+          50
+        ]
+      ]
+    },
+    "desktopPage.guide.mac": {
+      "sha256": "c95ef62028f6884d2ec1e9153f526607ccee86bb7c7342c50bdcbf457affba22",
+      "ranges": [
+        [
+          219,
+          221
+        ],
+        [
+          225,
+          227
+        ]
+      ]
+    },
+    "desktopPage.guide.signIn": {
+      "sha256": "1876abf5851da49887e7212a851412e77450ffc492f61651b8071692a9a3f193",
+      "ranges": [
+        [
+          72,
+          74
+        ],
+        [
+          88,
+          90
+        ],
+        [
+          124,
+          126
+        ],
+        [
+          150,
+          152
+        ],
+        [
+          223,
+          225
+        ],
+        [
+          245,
+          247
+        ]
+      ]
+    },
+    "desktopPage.guide.update": {
+      "sha256": "6938531ce93dc023af03bccdc5eaed6f2884d8478b8fac78f61e162574402939",
+      "ranges": [
+        [
+          72,
+          74
+        ],
+        [
+          89,
+          91
+        ],
+        [
+          118,
+          120
+        ],
+        [
+          137,
+          139
+        ],
+        [
+          152,
+          154
+        ],
+        [
+          163,
+          165
+        ],
+        [
+          273,
+          275
+        ],
+        [
+          293,
+          295
+        ],
+        [
+          412,
+          414
+        ],
+        [
+          432,
+          434
+        ],
+        [
+          481,
+          483
+        ],
+        [
+          492,
+          494
+        ],
+        [
+          512,
+          514
+        ],
+        [
+          536,
+          538
+        ],
+        [
+          543,
+          545
+        ],
+        [
+          574,
+          576
+        ],
+        [
+          629,
+          630
+        ],
+        [
+          643,
+          669
+        ],
+        [
+          815,
+          817
+        ],
+        [
+          825,
+          827
+        ],
+        [
+          945,
+          946
+        ],
+        [
+          946,
+          969
+        ],
+        [
+          969,
+          995
+        ]
+      ]
+    },
+    "desktopPage.guide.update.linux": {
+      "sha256": "2d674ccf05e73441ed4a89b42d6640dff4a4e5d11893c8781317bf1386924094",
+      "ranges": [
+        [
+          144,
+          145
+        ],
+        [
+          158,
+          184
+        ]
+      ]
+    },
+    "desktopPage.guide.windows": {
+      "sha256": "8b784f7fa744847b150979796b70320cb80d94566d99063cca2e22667aebd1ba",
+      "ranges": [
+        [
+          223,
+          225
+        ],
+        [
+          236,
+          238
+        ]
+      ]
+    },
+    "desktopPage.knownIssues.body": {
+      "sha256": "b53cad1f342751c4bb78a410991c0149e0d5b9b2919264dd2aded83d4a964fe2",
+      "ranges": [
+        [
+          223,
+          236
+        ],
+        [
+          274,
+          287
+        ],
+        [
+          2097,
+          2099
+        ],
+        [
+          2123,
+          2125
+        ],
+        [
+          2452,
+          2454
+        ],
+        [
+          2462,
+          2464
+        ],
+        [
+          2582,
+          2583
+        ],
+        [
+          2583,
+          2606
+        ],
+        [
+          2606,
+          2632
+        ],
+        [
+          2756,
+          2758
+        ],
+        [
+          2773,
+          2775
+        ],
+        [
+          2802,
+          2804
+        ],
+        [
+          2821,
+          2823
+        ],
+        [
+          2836,
+          2838
+        ],
+        [
+          2847,
+          2849
+        ],
+        [
+          2957,
+          2959
+        ],
+        [
+          2977,
+          2979
+        ],
+        [
+          3087,
+          3088
+        ],
+        [
+          3101,
+          3127
+        ]
+      ]
+    },
+    "desktopPage.knownIssues.classic": {
+      "sha256": "6c3d676897f3c04e9f47ce1e5cfecf8bef77f9109a79127642949eafd833b70a",
+      "ranges": [
+        [
+          202,
+          204
+        ],
+        [
+          217,
+          219
+        ],
+        [
+          531,
+          533
+        ],
+        [
+          570,
+          572
+        ],
+        [
+          738,
+          740
+        ],
+        [
+          766,
+          768
+        ]
+      ]
+    },
+    "desktopPage.knownIssues.linux.listed": {
+      "sha256": "51884eb0c9c2a5109fa61a2ff9dca5de7a75ff173c08a87f6fd36e71a89b9053",
+      "ranges": [
+        [
+          201,
+          202
+        ],
+        [
+          215,
+          241
+        ],
+        [
+          660,
+          670
+        ],
+        [
+          684,
+          697
+        ],
+        [
+          776,
+          777
+        ],
+        [
+          790,
+          816
+        ]
+      ]
+    },
+    "desktopPage.knownIssues.mac.olderMacos": {
+      "sha256": "adfd2b21a84689f54b157dcdf7ecfc60a073b32d6491066bcba53efaf36b272b",
+      "ranges": [
+        [
+          262,
+          264
+        ],
+        [
+          282,
+          284
+        ],
+        [
+          336,
+          338
+        ],
+        [
+          367,
+          369
+        ]
+      ]
+    },
+    "e2ee.deviceStatus.expiring": {
+      "sha256": "331f639909e2f3125bd9a62052d5f66935eefaed6521f1fdd2394baca98b55b0",
+      "ranges": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "emma.limited": {
+      "sha256": "1e0365d938005de63aabee227a4d5d1958925a52b3f2528aaaf224ffc370ad81",
+      "ranges": [
+        [
+          15,
+          16
+        ]
+      ]
+    },
+    "emma.unlimited": {
+      "sha256": "63bfc978f6415bcc5a7b95b86b9151dc4b6ad7e56f0ea25fc0135bffb84302eb",
+      "ranges": [
+        [
+          15,
+          16
+        ]
+      ]
+    },
+    "home.statement.after": {
+      "sha256": "fe656cbe5ad95120fa5eb8bb9c5f4ad296e8b0a176a2b43e6371d058fc00e00c",
+      "ranges": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "home.statement.before": {
+      "sha256": "4f2c0a35d26388231e2924916434c7fe10c5669db2b0ce77805cbb694a0c06e5",
+      "ranges": [
+        [
+          70,
+          71
+        ]
+      ]
+    },
+    "identityPage.scale.less": {
+      "sha256": "00704c644bfe9118132e2b0dd7c6b735db5e2d603b523f8b8b4f260c53cb6d4c",
+      "ranges": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "identityPage.scale.more": {
+      "sha256": "8a1ac51f2d7be22624a7ff2933d06634275b1a0107e6733b52cef2add5f37b55",
+      "ranges": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "join6529.hero.loggedOut.subtitle": {
+      "sha256": "28e942bb208a22e3a20bfa2e7a3e28db57219ca9cf99f2370c6663ed111efc7b",
+      "ranges": [
+        [
+          44,
+          55
+        ],
+        [
+          88,
+          100
+        ]
+      ]
+    },
+    "legacyBrowser.ios.body": {
+      "sha256": "20aefc2f741ec2ba1e18248344b4599f3142c515917c5d0545af449a1cee24b8",
+      "ranges": [
+        [
+          19,
+          20
+        ],
+        [
+          29,
+          30
+        ]
+      ]
+    },
+    "museum.catalogue.shell.caption.artistsSeparator": {
+      "sha256": "0a07f659461970d8d8dcefe4fff96a1745599810dc7d47391e95c803b7b2072c",
+      "ranges": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "museum.catalogue.shell.caption.dateSeparator": {
+      "sha256": "0a07f659461970d8d8dcefe4fff96a1745599810dc7d47391e95c803b7b2072c",
+      "ranges": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "network.tdhHistoric.details.categoryA.additionalSetMaximum": {
+      "sha256": "39e56d365f1095bf53bd1c8b8972afa7b93d296f0c7c289987575cb5e4423ae8",
+      "ranges": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "provenance.wizard.network.invalidRpc": {
+      "sha256": "7cb777646dbd0bf90dc2f585274559fc74a3383834d18eb72198cd1363af6629",
+      "ranges": [
+        [
+          84,
+          107
+        ]
+      ]
+    },
+    "streamSepolia.link.addressHelp": {
+      "sha256": "3e41e4f285806ec44c1adb3fee85c4e66783348ba0410fed052d62cde91184e5",
+      "ranges": [
+        [
+          15,
+          25
+        ]
+      ]
+    },
+    "streamSepolia.link.badAddress": {
+      "sha256": "425956a44e8ca0ca1b92f8647562131c04d593c38a220c612f58d98ed56c857f",
+      "ranges": [
+        [
+          63,
+          77
+        ],
+        [
+          81,
+          95
+        ]
+      ]
+    },
+    "user.profile.identity.statements.customLinkUrlPlaceholder": {
+      "sha256": "f47b644d19d2df55ce39d2d4442fcb7cf9948fb315e833cd69518a6949bc86ed",
+      "ranges": [
+        [
+          0,
+          26
+        ]
+      ]
+    },
+    "waves.voteRationale.prefixTotal": {
+      "sha256": "f90826d6a5e2c63814299612a3e209b51f22f25fa2fe482d59cda10838f08206",
+      "ranges": [
+        [
+          48,
+          50
+        ]
+      ]
+    },
+    "waves.voteRationale.prefixTotalAndChange": {
+      "sha256": "dd91e0d63d92ad10002cfa454528d1425c36dd0e980251215da78fa987145b1b",
+      "ranges": [
+        [
+          75,
+          77
+        ]
+      ]
+    }
   }
 }
