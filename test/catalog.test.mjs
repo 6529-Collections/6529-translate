@@ -118,3 +118,53 @@ test("artwork strings require save failure messages and unchanged ratios", () =>
     check({ [`artworkShare.format.${key}`]: `PNG · ${value} · changed` });
   }
 });
+
+test("sitewide translations are sparse and keep the original formatting and meaning cues", () => {
+  const sample = {
+    "waves.example": "Wave {name}\nSend **2 ETH** to @{handle}",
+    "waves.other": "Back",
+  };
+  const checkValue = (value) => checkStrings(sample, "fr-FR", { "waves.example": value }, false, "sitewide");
+  const text = "Wave {name}\nEnvoyer **2 ETH** à @{handle}";
+  checkValue(text);
+  for (const part of ["Wave", "{name}", "\n", "**", "2", "ETH", "@", "{handle}"]) {
+    assert.throws(() => checkValue(text.replace(part, "")));
+  }
+  for (const suffix of ["<b>", "{count}", "{", "\u202e", " https://example.org", " [link](other)"]) {
+    assert.throws(() => checkValue(text + suffix));
+  }
+  assert.throws(() => checkStrings(sample, "fr-FR", {}, false, "sitewide"));
+  assert.throws(() => checkStrings(sample, "fr-FR", { "waves.typo": "Retour" }, false, "sitewide"));
+});
+
+test("sitewide source and translations agree with their manifest", () => {
+  const catalog = checkCatalog("sitewide");
+  assert.equal(catalog.locales, 11);
+  assert.equal(catalog.reviews["en-US"], "source");
+  assert.equal(catalog.counts["en-US"], catalog.messages);
+  assert.ok(catalog.counts["ko-KR"] > 0);
+  assert.ok(makeBrief("ko-KR", "sitewide").current["navigation.skipToMain"]);
+});
+
+test("EMMA export names start with the visible label", () => {
+  const source = { "emma.review.share": "Share", "emma.review.shareAsset": "Share {asset} CSV" };
+  const checkExport = (name) => checkStrings(source, "de-DE",
+    { "emma.review.share": "Teilen", "emma.review.shareAsset": name }, false, "sitewide");
+  checkExport("Teilen – {asset}-CSV");
+  assert.throws(() => checkExport("{asset}-CSV teilen"), /visible label/);
+});
+
+test("download accessible names retain the visible label", () => {
+  const source = { "media.download": "Download", "saveToDevice.downloadNamed": "Download {name}" };
+  const checkDownload = (name) => checkStrings(source, "ja-JP",
+    { "media.download": "ダウンロード", "saveToDevice.downloadNamed": name }, false, "sitewide");
+  checkDownload("ダウンロード – {name}");
+  assert.throws(() => checkDownload("{name}をダウンロード"), /visible label/);
+});
+
+test("drag-and-drop instructions distinguish the verb from the post type", () => {
+  const source = { "drop.upload.dropHere": "Drop files here", "drop.title": "View Drop" };
+  const check = (entries) => checkStrings(source, "fr-FR", entries, false, "sitewide");
+  check({ "drop.upload.dropHere": "Déposez les fichiers ici" });
+  assert.throws(() => check({ "drop.title": "Voir le message" }), /Missing Drop/);
+});

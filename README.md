@@ -5,6 +5,13 @@ The [search](catalogs/header-search/) and [artwork sharing](catalogs/artwork-sha
 catalogs cover the same 12 locales. Apps can reuse these messages when the
 controls have the same meaning.
 
+The [sitewide catalog](catalogs/sitewide/) adds navigation, common actions,
+accessibility announcements, Waves, profiles and other app screens. It
+pairs [US English](catalogs/sitewide/en-US.json) with partial translations
+in the ten non-English locales below. UK English keeps the app's existing
+overrides. See the [screen notes](catalogs/sitewide/context.json) and
+[review manifest](catalogs/sitewide/manifest.json).
+
 ## Try a translation
 
 Read the [search notes](catalogs/header-search/context.json) or the
@@ -43,6 +50,12 @@ when using the app. Keep native menus and accessibility behavior in each app.
 
 - Read strings by stable ID. For search, fall back to US English for missing
   UK entries. Artwork sharing supplies a full UK file.
+- Sitewide files supplement existing app translations. Load only the selected
+  locale. Prefer dedicated catalogs and existing app translations, then the
+  sitewide entry, then US English. A missing key can mean that the app already
+  translates it. Use a sitewide translation only when its English source
+  matches the app text exactly. Keep interpolation values separate from the
+  translated text and render them as text.
 - Substitute named parameters as text. The first catalog uses simple named
   arguments and paired plural keys. Use locale-aware formatting in the app.
 - Keep visible labels and accessible names together. Check keyboard use,
@@ -54,7 +67,9 @@ when using the app. Keep native menus and accessibility behavior in each app.
 
 With Node.js 22 or later, run `node tools/catalog.mjs` and `node --test`.
 For a translation or review, run `node tools/brief.mjs pt-BR artwork-share`.
-Replace `pt-BR` with the target language tag. Omitting the catalog selects
+For sitewide copy, use `node tools/brief.mjs ja-JP sitewide`. The resulting
+JSON includes the entire catalog. Filter it locally to the feature you need.
+Replace the language tag with the target locale. Omitting the catalog selects
 `header-search`. The command prints the [project brief](BRIEF.md),
 glossary, screen context, source messages and current translations as JSON.
 It makes no network requests.
@@ -64,6 +79,6 @@ compute the new source revision with `revision([source, context])` from
 
 ## Reuse
 
-Code and both catalogs use [Apache-2.0](LICENSE).
+Code and all catalogs use [Apache-2.0](LICENSE).
 [NOTICE](NOTICE) records the source and changes. The original
 [glossary definitions](glossary/README.md) use CC0 1.0.
