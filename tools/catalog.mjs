@@ -310,7 +310,13 @@ export function checkProtectedParts(source, bindings, locale, entries) {
     }
   }
   for (const [id, value] of Object.entries(entries)) {
-    if (!Object.hasOwn(bindings, id) && !value.includes("{fixed")) continue;
+    // {fixed} is a runtime value. Only numbered fixed slots bind source ranges.
+    if (value.includes("{fixed}") || source[id]?.includes("{fixed}")) {
+      const count = text => text.split("{fixed}").length - 1;
+      assert.equal(count(value), count(source[id] ?? ""), "Runtime {fixed} count " + id);
+    }
+    if (!Object.hasOwn(bindings, id) && !value.replaceAll("{fixed}", "").includes("{fixed")) continue;
+    assert.ok(!value.replace(/\{fixed[0-9]*\}/gu, "").includes("{fixed"), "Malformed protected slot " + id);
     assert.ok(Object.hasOwn(bindings, id), "Missing protected ranges " + id);
     assert.deepEqual(slots(value), slots(source[id]), "Protected slot sequence " + locale + " " + id);
   }

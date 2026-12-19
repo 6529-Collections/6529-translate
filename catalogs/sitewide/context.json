@@ -48,7 +48,6 @@
     "tokenPicker": "NFT collection and token selection. Floor means the lowest price. Supply is the total number of tokens in the collection. Repeat the translated Select All and Deselect All labels exactly in instructions and accessible names. Keep {count} in the button with the token count.",
     "displayTimeZone.search.empty": "Keep the query and the time zone identifier Europe/Lisbon. The city name can be localized.",
     "identityMove.nftDelegation.arrived": "The visitor followed a link to nftdelegation.com. Preserve that name as plain text.",
-    "network.tdhConsolidation.rules.effects.body": "Profile merging is permanent. Preserve acquisition times for transfers between these wallets, the CIC and TDH order, and the distinction between the first update and the full 00:00 UTC snapshot.",
     "theMemes.card.metric": "For unavailable floor price, highest offer and market cap, keep the same label and indicate missing data. A missing value does not mean zero.",
     "e2ee.backup.setup.done.body": "Use the exact Devices & security and Restore messages control names in this instruction. A recovery code restores a backup.",
     "theMemes.mint.transaction.success": "Keep the SEIZED! success label unchanged.",
@@ -854,15 +853,6 @@
         ]
       ]
     },
-    "network.tdhHistoric.details.categoryA.additionalSetMaximum": {
-      "sha256": "39e56d365f1095bf53bd1c8b8972afa7b93d296f0c7c289987575cb5e4423ae8",
-      "ranges": [
-        [
-          0,
-          1
-        ]
-      ]
-    },
     "provenance.wizard.network.invalidRpc": {
       "sha256": "7cb777646dbd0bf90dc2f585274559fc74a3383834d18eb72198cd1363af6629",
       "ranges": [
@@ -918,6 +908,15 @@
         [
           75,
           77
+        ]
+      ]
+    },
+    "explained.tdh.how.rates.ruleCents": {
+      "sha256": "b6f4e1da473e9f08ffe83d49f82833f995240701a6bb8f25a67ee05554ff8b97",
+      "ranges": [
+        [
+          0,
+          5
         ]
       ]
     }

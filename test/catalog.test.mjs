@@ -356,6 +356,12 @@ test("sitewide translations retain product terms in imported messages", () => {
 
 test("zone examples, delegation host and consolidation details survive translation", () => {
   const { source, current } = makeBrief("es-ES", "sitewide");
+  // Staging moved this page. Keep the same term checks on a fixture.
+  const id = "network.tdhConsolidation.rules.effects.body";
+  assert.equal(Object.hasOwn(source, id), false);
+  assert.equal(Object.hasOwn(current, id), false);
+  const english = { ...source, [id]: "Genesis/Nakamoto and Gradient boosts, CIC, 00:00 UTC" };
+  const spanish = { ...current, [id]: "Multiplicadores Genesis/Nakamoto y Gradient, CIC, 00:00 UTC" };
   for (const [key, term] of [
     ["displayTimeZone.search.empty", "Europe/Lisbon"],
     ["identityMove.nftDelegation.arrived", "nftdelegation.com"],
@@ -364,9 +370,9 @@ test("zone examples, delegation host and consolidation details survive translati
     ["network.tdhConsolidation.rules.effects.body", "Genesis/Nakamoto"],
     ["network.tdhConsolidation.rules.effects.body", "Gradient"],
   ]) {
-    const check = (text) => checkStrings({ [key]: source[key] }, "es-ES", { [key]: text }, false, "sitewide");
-    check(current[key]);
-    assert.throws(() => check(current[key].replace(term, term.replace(/[A-Za-z]/u, "x"))), /Changed/);
+    const check = (text) => checkStrings({ [key]: english[key] }, "es-ES", { [key]: text }, false, "sitewide");
+    check(spanish[key]);
+    assert.throws(() => check(spanish[key].replace(term, term.replace(/[A-Za-z]/u, "x"))), /Changed/);
   }
 });
 
@@ -402,6 +408,16 @@ test("German media labels use German spelling in controls and announcements", ()
       assert.doesNotMatch(text, /Geraet|oeffnen|verfuegbar|unterstuetzt|gueltig|Schliessen|Zurueck|auswaehlen/iu, key);
     }
   }
+});
+
+test("a runtime {fixed} does not consume or replace a protected slot", () => {
+  const source = { note: "Resolved in {fixed}" };
+  checkProtectedParts(source, {}, "en-US", source);
+  checkProtectedParts(source, {}, "es-ES", { note: "Resuelto en {fixed}" });
+  for (const text of ["", "{fixed}{fixed}", "{fixed0}", "{fixed}{fixed0}", "{fixed}{fixedX}", "{fixed}{fixed"]) {
+    assert.throws(() => checkProtectedParts(source, {}, "es-ES", { note: text }));
+  }
+  assert.throws(() => checkProtectedParts({ note: "Done" }, {}, "es-ES", { note: "{fixed}" }));
 });
 
 test("fixed slots bind to ordered ranges and survive translation in order", () => {
