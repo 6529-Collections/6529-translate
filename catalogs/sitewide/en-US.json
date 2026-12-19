@@ -6868,7 +6868,7 @@
   "identityFilter.apply": "Done",
   "identityFilter.clearAll": "Clear all",
   "identityFilter.clearAllTooltip": "Clear All",
-  "identityFilter.clearSearch": "Clear all search wallets",
+  "identityFilter.clearSearch": "Clear all wallet filters from search",
   "identityFilter.description": "Add handles, ENS names, or wallet addresses. Results update as filters change.",
   "identityFilter.duplicate": "That identity is already included.",
   "identityFilter.empty": "No identity filters added. Showing everyone.",

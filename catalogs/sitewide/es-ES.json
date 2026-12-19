@@ -19656,7 +19656,7 @@
   "waves.streamControls.directMessages.createProfileToMessage": "Crea un perfil para empezar a enviar mensajes",
   "waves.streamControls.directMessages.setUpProfile": "Configura tu perfil",
   "waves.streamControls.directMessages.welcomeToSeize": "Te damos la bienvenida a Seize",
-  "waves.streamControls.dragCurationTab": "Arrastra la pestaña de curación de {label}",
+  "waves.streamControls.dragCurationTab": "Arrastrar la pestaña de curación de {label}",
   "waves.streamControls.eligibility.connectProfile": "Conecta un perfil para ver tu progreso hacia la elegibilidad.",
   "waves.streamControls.eligibility.getNominated": "Recibir una nominación",
   "waves.streamControls.eligibility.loading": "Cargando...",
