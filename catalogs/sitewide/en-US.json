@@ -17408,7 +17408,7 @@
   "waves.chainSettings.refusal.closed": "This wave is closed.",
   "waves.chainSettings.refusal.connectWallet": "Connect your wallet to change this wave's settings on the 6529 Network.",
   "waves.chainSettings.refusal.groupNotOnChain": "That group isn't on the 6529 Network, so a wave there can't use it. Make the group again here, or choose another.",
-  "waves.chainSettings.refusal.inDesktop": "6529 Desktop can't change a wave's groups on the 6529 Network yet, so nothing was signed. Open this wave on 6529.io in your web browser to change them.",
+  "waves.chainSettings.refusal.inDesktop": "Desktop can’t review this group change. Nothing was signed. Open the Wave on 6529.io in your web browser.",
   "waves.chainSettings.refusal.inFlight": "Another change to this wave's settings is on its way. Wait for it to finish, then try again.",
   "waves.chainSettings.refusal.mismatch": "The 6529 Network's record of this wave doesn't match 6529.io's, so nothing was signed. Reload the page and try again.",
   "waves.chainSettings.refusal.nameLength": "A wave's name has {min} to {max} characters.",
