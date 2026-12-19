@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { checkStrings, checkCatalog, checkSitewideCoverage, revision, reviewStatus } from "../tools/catalog.mjs";
+import { checkStrings, checkCatalog, checkProtectedParts, checkSitewideCoverage, revision, reviewStatus } from "../tools/catalog.mjs";
 import { makeBrief } from "../tools/brief.mjs";
 
 const source = {
@@ -401,5 +401,22 @@ test("German media labels use German spelling in controls and announcements", ()
     if (/^(?:displayTimeZone|drop\.media|qrScanner|media|shareImage)\./u.test(key)) {
       assert.doesNotMatch(text, /Geraet|oeffnen|verfuegbar|unterstuetzt|gueltig|Schliessen|Zurueck|auswaehlen/iu, key);
     }
+  }
+});
+
+test("fixed slots bind to ordered ranges and survive translation in order", () => {
+  const source = { note: "Open {fixed0}Help{fixed1}" };
+  const binding = { sha256: "a".repeat(64), ranges: [[5, 6], [10, 12]] };
+  const table = { note: binding };
+  checkProtectedParts(source, table, "en-US", source);
+  checkProtectedParts(source, table, "es-ES", { note: "Abrir {fixed0}Ayuda{fixed1}" });
+  checkProtectedParts(source, table, "en-GB", {});
+  for (const text of ["{fixed1}Help{fixed0}", "{fixed0}Help", "{fixed0}Help{fixed0}", "Help"]) {
+    assert.throws(() => checkProtectedParts(source, table, "es-ES", { note: text }), /slot sequence/);
+  }
+  assert.throws(() => checkProtectedParts(source, {}, "en-US", source), /Missing protected/);
+  assert.throws(() => checkProtectedParts(source, { unknown: binding }, "en-US", source), /Unknown/);
+  for (const ranges of [[[0, 2], [1, 3]], [[1, 1]], [[-1, 2]], [[0, 0.5]], []]) {
+    assert.throws(() => checkProtectedParts(source, { note: { ...binding, ranges } }, "en-US", source));
   }
 });

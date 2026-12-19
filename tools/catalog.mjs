@@ -278,6 +278,33 @@ export function reviewStatus(entry, sourceRevision, data) {
     : "changed since review";
 }
 
+// A fixed slot preserves part of the app source. Only the consuming app
+// can verify the digest and reinsert the original characters.
+export function checkProtectedParts(source, bindings, locale, entries) {
+  const slots = text => text.match(/\{fixed[0-9]+\}/gu) ?? [];
+  if (locale === "en-US") {
+    for (const [id, binding] of Object.entries(bindings)) {
+      assert.ok(Object.hasOwn(source, id), "Unknown protected key " + id);
+      assert.deepEqual(Object.keys(binding).sort(), ["ranges", "sha256"], id);
+      assert.match(binding.sha256, /^[0-9a-f]{64}$/u, id);
+      const { ranges } = binding;
+      assert.ok(Array.isArray(ranges) && ranges.length > 0, id);
+      let end = 0;
+      for (const range of ranges) {
+        assert.ok(Array.isArray(range) && range.length === 2 && range.every(Number.isSafeInteger), id);
+        assert.ok(range[0] >= end && range[1] > range[0], "Invalid protected range " + id);
+        end = range[1];
+      }
+      assert.deepEqual(slots(source[id]), ranges.map((_, i) => "{fixed" + i + "}"), id);
+    }
+  }
+  for (const [id, value] of Object.entries(entries)) {
+    if (!Object.hasOwn(bindings, id) && !value.includes("{fixed")) continue;
+    assert.ok(Object.hasOwn(bindings, id), "Missing protected ranges " + id);
+    assert.deepEqual(slots(value), slots(source[id]), "Protected slot sequence " + locale + " " + id);
+  }
+}
+
 export function checkSitewideCoverage(source, locale, entry, data) {
   if (locale === "en-GB") {
     assert.equal(entry.inherits, "en-US", "UK messages must explicitly inherit missing US entries");
@@ -327,7 +354,17 @@ export function checkCatalog(catalog = "header-search") {
     if (entry.status === "inherited") assert.equal(locale, "en-GB");
     const file = locale + ".json";
     const data = parse(file);
-    if (catalog === "sitewide") checkSitewideCoverage(source, locale, entry, data);
+    if (catalog === "sitewide") {
+      checkSitewideCoverage(source, locale, entry, data);
+      checkProtectedParts(source, context.protectedParts ?? {}, locale, data);
+      for (const control of ["e2ee.action.devices", "e2ee.backup.action.restore"]) {
+        const instruction = "e2ee.backup.setup.done.body";
+        assert.ok((data[instruction] ?? source[instruction]).includes(data[control] ?? source[control]),
+          "Missing recovery control " + locale + " " + control);
+      }
+      const success = "theMemes.mint.transaction.success";
+      assert.equal(data[success] ?? source[success], "SEIZED!", locale + " " + success);
+    }
     // Canonical formatting makes duplicate keys and ambiguous escapes visible.
     assert.equal(read(file), JSON.stringify(data, null, 2) + "\n", "Use one entry per line with two spaces and no duplicate keys in " + file);
     checkStrings(source, locale, data, entry.status === "inherited", catalog);
