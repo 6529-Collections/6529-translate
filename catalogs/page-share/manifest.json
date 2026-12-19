@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "source": "en-US",
+  "sourceRevision": "3746158d99460b098f4b8592515b9bbcb33616da2f46bc82aa0d2905eddaf688",
+  "license": "Apache-2.0",
+  "locales": {
+    "en-US": {
+      "status": "source"
+    },
+    "en-GB": {
+      "status": "inherited"
+    },
+    "es-ES": {
+      "status": "ai-reviewed",
+      "reviewRevision": "a0e8e5cf7700ba0521034eaf8355570783351f078bf907b44c1548a9a63cd3a2"
+    },
+    "pt-BR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "b7ea28cab3b846e6a7d720e2edf3dc08ebe2301fd17fff4875df08e88cb401f8"
+    },
+    "ja-JP": {
+      "status": "ai-reviewed",
+      "reviewRevision": "773e0d3ce673039aec9b6f2cff71ebe19ce3a9ecbd2d80837b4bbf5207734e78"
+    },
+    "zh-Hans": {
+      "status": "ai-reviewed",
+      "reviewRevision": "dada4088c5ad14f7616f66f2d38ac0aa808f99590e472d46069c84f7d99bab37"
+    },
+    "zh-Hant": {
+      "status": "ai-reviewed",
+      "reviewRevision": "2b3d4538f296267025678fe2702c97f54edc62262ffc14d81059912b189a4623"
+    },
+    "ko-KR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "2db33f78b7614cf0fbde87f22b043a2920640c6fe3c50e8140202c9cbb28b443"
+    },
+    "fr-FR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "7d5fd721e7938b8b5d7f0766c8ccd5f398f44f803092e2950e793646da6c18f6"
+    },
+    "de-DE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "4c3e3c9ca1b2ebb5c7ac205ec57cc092b0688cd5c315b70d39c0aba7034a586e"
+    },
+    "tr-TR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "871b5f0512d5e4fe225420cfb24be61ed92f1baa54517f8792f142aa18baef5d"
+    },
+    "ru-RU": {
+      "status": "ai-reviewed",
+      "reviewRevision": "e46c7a210a178cad162dcf51c4864ae6e6ec1bf744e1a839674ca228ba8e92fd"
+    }
+  },
+  "reviewProcess": {
+    "translation": "DeepSeek V4.1 Flash",
+    "review": "DeepSeek V4.1 Flash and Codex",
+    "scope": "AI review of page sharing and device connection messages. Community corrections welcome."
+  }
+}

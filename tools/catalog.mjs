@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { resolve } from "node:path";
 import assert from "node:assert/strict";
 
-const catalogs = ["header-search", "artwork-share"];
+const catalogs = ["header-search", "artwork-share", "page-share"];
 
 export function catalogRoot(catalog) {
   assert.ok(catalogs.includes(catalog), "Unknown catalog " + catalog);
@@ -22,9 +22,9 @@ function tokens(value) {
 export function checkStrings(source, locale, entries, inherit = false, catalog = "header-search") {
   assert.ok(catalogs.includes(catalog), "Unknown catalog " + catalog);
   assert.ok(entries && typeof entries === "object" && !Array.isArray(entries), locale);
-  if (inherit && catalog === "artwork-share") {
+  if (inherit && catalog !== "header-search") {
     assert.deepEqual(entries, source,
-      "Inherited en-GB artwork-share messages must match en-US. " +
+      `Inherited en-GB ${catalog} messages must match en-US. ` +
       "For UK-specific wording, change the en-GB status to draft in manifest.json.");
   }
   if (!inherit) assert.deepEqual(Object.keys(entries).sort(), Object.keys(source).sort(), locale);
@@ -42,9 +42,46 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
   }
   const merged = { ...source, ...entries };
   const lower = (s) => s.normalize("NFC").toLocaleLowerCase(locale);
+  if (catalog === "page-share") return checkPageShare(merged, locale, lower);
   if (catalog === "artwork-share") return checkArtwork(merged, locale, lower);
   assert.ok(lower(merged["headerSearch.clear"]).includes(lower(merged["headerSearch.clearShort"])),
     "Visible Clear label missing from accessible name in " + locale);
+}
+
+function checkPageShare(merged, locale, lower) {
+  const get = (key) => merged["headerShare." + key];
+  assert.ok(lower(get("trigger.ariaLabel")).includes(lower(get("trigger.text"))),
+    "Missing visible Share label in " + locale);
+  assert.equal(lower(get("copy.ariaLabel")), lower(get("copy.default")), locale);
+  assert.equal(new Set(["copy.default", "copy.copied", "copy.failed"].map(key => lower(get(key)))).size,
+    3, "Ambiguous copy status in " + locale);
+  assert.ok(get("connectionNotice.errorMessage").includes(get("connectionRefresh.action")),
+    "Missing retry action in " + locale);
+  for (const [a, b] of [
+    ["connectModal.only", "connectModal.secure"],
+    ["connectModal.as", "connectModal.asSecure"],
+    ["menu.desktop", "menu.desktopClassic"],
+    ["qr.browserAlt", "qr.secureAlt"],
+  ]) {
+    assert.notEqual(lower(get(a)), lower(get(b)), "Ambiguous " + a + " in " + locale);
+  }
+  assert.equal(get("menu.desktopClassic"), "Desktop Classic", locale);
+  assert.equal(get("core.alt"), "6529 Desktop Classic", locale);
+  assert.match(get("social.x"), /\bX\b/u, locale);
+  assert.match(get("social.farcaster"), /\bFarcaster\b/u, locale);
+  assert.match(get("connectModal.downloadAppsAriaLabel"), /6529/u, locale);
+  for (const key of ["connectModal.mobileTitle", "qr.shareConnectionAlt"]) {
+    assert.match(get(key), /6529 Mobile\b/u, locale + " " + key);
+  }
+  for (const key of ["connectModal.newDesktopTitle", "social.desktop"]) {
+    assert.match(get(key), /6529 Desktop\b(?!\s+Classic)/u, locale + " " + key);
+  }
+  for (const key of ["connectModal.desktopTitle", "connectModal.desktopMinimumVersion", "core.open"]) {
+    assert.match(get(key), /6529 Desktop Classic\b/u, locale + " " + key);
+  }
+  for (const key of ["menu.qrTarget", "qr.browserAlt", "qr.mobileAlt", "qr.shareConnectionAlt", "qr.secureAlt"]) {
+    assert.match(get(key), /QR/u, locale + " " + key);
+  }
 }
 
 function checkArtwork(merged, locale, lower) {
