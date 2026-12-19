@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { checkStrings, checkCatalog, checkProtectedParts, checkSitewideCoverage, revision, reviewStatus } from "../tools/catalog.mjs";
+import { checkStrings, checkCatalog, checkInstructions, checkProtectedParts, checkSitewideCoverage, revision, reviewStatus } from "../tools/catalog.mjs";
 import { makeBrief } from "../tools/brief.mjs";
 
 const source = {
@@ -418,5 +418,56 @@ test("fixed slots bind to ordered ranges and survive translation in order", () =
   assert.throws(() => checkProtectedParts(source, { unknown: binding }, "en-US", source), /Unknown/);
   for (const ranges of [[[0, 2], [1, 3]], [[1, 1]], [[-1, 2]], [[0, 0.5]], []]) {
     assert.throws(() => checkProtectedParts(source, { note: { ...binding, ranges } }, "en-US", source));
+  }
+});
+
+test("recovery instructions name the Preferences tab and the restore action", () => {
+  const { source, current } = makeBrief("de-DE", "sitewide");
+  const key = "e2ee.backup.setup.done.body";
+  const tab = current["preferences.tabs.security"];
+  const restore = current["e2ee.backup.action.restore"];
+  assert.equal(tab, "Geräte & Sicherheit");
+  assert.equal(current["e2ee.action.devices"], tab);
+  assert.equal(current["e2ee.devices.open"], tab);
+  assert.ok(current[key].includes(tab) && current[key].includes(restore));
+  for (const [label, wrong] of [[tab, "Geräte und Sicherheit"], [restore, current["e2ee.backup.restore.submit"]]]) {
+    assert.throws(() => checkInstructions(source, "de-DE", {
+      ...current, [key]: current[key].replace(label, wrong),
+    }));
+  }
+});
+
+test("Desktop instructions follow the active controls even if the source changes case", () => {
+  const { source, current } = makeBrief("de-DE", "sitewide");
+  for (const [key, slot, control] of [
+    ["desktopPage.guide.update", 0, "desktopUpdate.download"],
+    ["desktopPage.guide.update", 6, "desktopUpdate.openPage"],
+    ["desktopPage.knownIssues.body", 2, "desktopWalletRequest.continueInBrowser"],
+    ["desktopPage.knownIssues.body", 11, "desktopUpdate.restart"],
+    ["desktopPage.knownIssues.body", 13, "desktopUpdate.retry"],
+  ]) {
+    const label = current[control];
+    const quoted = "{fixed" + slot + "}" + label + "{fixed" + (slot + 1) + "}";
+    assert.ok(current[key].includes(quoted), control);
+    assert.throws(() => checkInstructions(source, "de-DE", {
+      ...current, [key]: current[key].replace(quoted, quoted.replace(label, label.toLowerCase())),
+    }));
+  }
+});
+
+test("localized market metrics retain the label and distinguish missing values from zero", () => {
+  for (const locale of ["de-DE", "es-ES", "fr-FR", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "tr-TR", "zh-Hans", "zh-Hant"]) {
+    const { current } = makeBrief(locale, "sitewide");
+    const missing = current["theMemes.detail.live.market.unavailable"];
+    assert.ok(missing && !/^(?:N\/[AD]|n\. v\.|-|0)$/iu.test(missing), locale);
+    assert.notEqual(current["e2ee.backupLine.notApplicable"], missing);
+    for (const family of ["theMemes", "memeLab"]) {
+      const metrics = ["floorPrice", "highestOffer", "marketCap"];
+      if (family === "memeLab") metrics.push("volume");
+      for (const name of metrics) {
+        const key = family + ".card.metric." + name;
+        assert.equal(current[key + "Unavailable"], current[key].replace("{value}", missing), locale + " " + key);
+      }
+    }
   }
 });

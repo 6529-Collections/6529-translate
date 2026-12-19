@@ -1,6 +1,6 @@
 {
   "description": "Public interface text for 6529. The first part of each ID identifies the screen or feature. Each non-English file covers all IDs. UK English inherits missing messages from US English.",
-  "usage": "Translate all interface text, including headings, controls, descriptions and announcements. Never translate user content. Preserve count forms, action labels, warnings, names, numbers, line breaks and named arguments. Keep the product name Safe{Wallet} literal.",
+  "usage": "Translate all interface text, including headings, controls, descriptions and announcements. Never translate user content. Preserve count forms, action labels, warnings, names, numbers, line breaks and named arguments. Keep the product name Safe{Wallet} literal. The numbered placeholders in protected messages stand for fixed source text, such as links, markup or code. Keep each in its original position relative to the other markers and preserve runtime placeholders.",
   "areas": {
     "navigation": "Links, loading announcements and the keyboard shortcut to the main content.",
     "common": "Reusable controls.",
@@ -52,10 +52,11 @@
     "theMemes.card.metric": "For unavailable floor price, highest offer and market cap, keep the same label and indicate missing data. A missing value does not mean zero.",
     "e2ee.backup.setup.done.body": "Use the exact Devices & security and Restore messages control names in this instruction. A recovery code restores a backup.",
     "theMemes.mint.transaction.success": "Keep the SEIZED! success label unchanged.",
-    "desktopPage.guide.linux": "The numbered placeholders in protected messages stand for fixed source text, such as links, markup or code. Keep each in its original position relative to the other markers and preserve runtime placeholders.",
     "identityPage.scale.less": "The first fixed placeholder contains the less-than sign and the value is the displayed number.",
     "identityPage.scale.more": "The first fixed placeholder contains the greater-than sign and the value is the displayed number.",
-    "browserConnector.network.wave": "Only the group allowed to post new chat messages changes. Current access, future group membership, saved lists and NFT ownership checks have different meanings. A refused request returns no signature."
+    "browserConnector.network.wave": "Only the group allowed to post new chat messages changes. Current access, future group membership, saved lists and NFT ownership checks have different meanings. A refused request returns no signature.",
+    "desktopPage.guide.update": "Use the exact action names shown in the update notice and About 6529 Desktop. Keep every control between its original markers.",
+    "desktopPage.knownIssues.body": "Quote the displayed browser continuation and update actions. Retain the historical release names and their instructions."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
