@@ -1,12 +1,12 @@
 {
   "description": "Public interface text for 6529. The first part of each ID identifies the screen or feature. Existing app translations take precedence. Missing entries use US English.",
-  "usage": "Keep count forms, action labels, warnings, names, numbers, line breaks and every named argument intact. Translate controls and announcements only. Never translate user content.",
+  "usage": "Translate all interface text, including headings, controls, descriptions and announcements. Never translate user content. Preserve count forms, action labels, warnings, names, numbers, line breaks and named arguments. Keep the product name Safe{Wallet} literal.",
   "areas": {
     "navigation": "Links, loading announcements and the keyboard shortcut to the main content.",
     "common": "Reusable controls.",
     "waves": "Conversations and their controls. Keep Wave and Drop as product nouns.",
     "drop": "Post controls including moving between parts of a post.",
     "profile": "Profile views and controls.",
-    "transactions": "Wallet activity. Keep amounts, units, consequences and timing exact."
+    "transactions": "Wallet activity. Keep amounts, units, consequences and timing exact. In history, combine requested and failed states with the requested action (.ask), and performed actions with .did. A pause affects results while voting continues."
   }
 }
