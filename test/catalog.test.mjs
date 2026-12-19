@@ -297,3 +297,26 @@ test("sitewide control notes point to a message or a message group", () => {
     assert.ok(Object.hasOwn(source, id) || keys.some((key) => key.startsWith(id + ".")), id);
   }
 });
+
+test("Wave controls can place the visible label after the object and keep it while saving", () => {
+  const source = {
+    "common.save": "Save",
+    "waves.streamControls.rep.saveAccessibleLabel": "Save Wave REP",
+    "waves.streamControls.rep.savingAccessibleLabel": "Save Wave REP: saving",
+  };
+  const check = (name) => checkStrings(source, "de-DE", {
+    "common.save": "Speichern",
+    "waves.streamControls.rep.saveAccessibleLabel": "Wave REP speichern",
+    "waves.streamControls.rep.savingAccessibleLabel": name,
+  }, false, "sitewide");
+  check("Wave REP speichern, Vorgang läuft");
+  assert.throws(() => check("Wave REP wird gespeichert"), /Missing visible label/);
+});
+
+test("the winning position example remains valid picker input", () => {
+  const key = "waves.creationSettings.winners.winningPositionsLabel";
+  const check = (value) => checkStrings({ [key]: "Winning Positions (e.g. 1-3, 5, 7-9)" },
+    "ja-JP", { [key]: value }, false, "sitewide");
+  check("入賞順位（例：1-3, 5, 7-9）");
+  assert.throws(() => check("入賞順位（例：1～3、5、7～9）"), /Invalid position example/);
+});

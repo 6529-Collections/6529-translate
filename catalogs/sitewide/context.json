@@ -29,6 +29,14 @@
     "waves.loadingWaves": "Visible Wave picker and preview loading text. Keep the three dots in English. The waves.loadingStatus key names the loading region for assistive technology.",
     "waves.unableToLoad": "The viewer’s list of Waves could not load.",
     "waves.waveDetails": "Identify the Wave preview using its title, {name}.",
-    "waves.openDrop": "Open drop opens a single post. Keep Drop as a product noun in translation."
+    "waves.openDrop": "Open drop opens a single post. Keep Drop as a product noun in translation.",
+    "waves.artSubmission": "Artwork submission, resubmission and upload controls. Distinguish the Drop post from dragging a file.",
+    "waves.discoveryScore": "Wave discovery score explanations and calculator. Preserve the meaning of each score component, penalty and fallback.",
+    "waves.creationSettings": "Settings for creating a Wave. Keep participation, approval, nomination and winning conditions distinct. Keep the example 1-3, 5, 7-9 exactly as written. The field accepts ASCII commas and hyphens.",
+    "waves.streamControls": "Wave feed navigation and actions. Use concise accessible names for buttons and menus.",
+    "waves.composition": "Writing and submitting a Drop. Keep submission status and disabled-state explanations precise.",
+    "waves.dropControls": "Actions on a Drop. Name the action and distinguish its active and inactive states. Brain is a product name. Minted Memes are works issued as NFTs.",
+    "waves.resultsPanel": "Wave results, approvals, credit thresholds and winners. Preserve timing, limits and eligibility conditions.",
+    "waves.linkPreview": "Link previews and embedded media controls. Preserve platform and product names. Art Blocks renders artwork in real time. Include the visible action in the accessible name on the same control."
   }
 }
