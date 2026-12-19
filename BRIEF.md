@@ -36,6 +36,18 @@ ratios. Check both Copy buttons against their accessible names. Listen to the
 image preparation, ready and error messages. Verify that save failures still
 explain what to try next.
 
+For page sharing, check that the QR labels distinguish public links from
+private device setup. Preserve both safety instructions. Users must own the
+device and the code works only once. Keep the minimum version and the option
+to use later versions. Make sure users can tell which option includes both
+post signing and direct message encryption. Read the retry instruction
+alongside the button it names. Use fictional names and versions only.
+
+Keep the same voice across sharing screens. In Turkish (tr-TR), use informal
+*sen* and sentence case. In Korean (ko-KR), use 해요체 for messages and
+questions. In Simplified Chinese (zh-Hans), address the reader as 你.
+Give the dialog close button and its backdrop distinct accessible names.
+
 ## Review
 
 Return a flat JSON object of message IDs and translated strings. For a review,
