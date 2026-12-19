@@ -73,6 +73,39 @@ function checkSitewide(source, value, where) {
   assert.doesNotMatch(value, /https?:|javascript:|www\.|\]\(|\x60|[\u200b\u200e\u200f\u2060\ufeff]/iu, where);
 }
 
+function checkWaveControls(source, entries, locale) {
+  const names = {
+    "waves.linkPreview.tiktok.openOnTikTok": ["waves.linkPreview.tiktok.openOnTikTokLabel"],
+    "waves.linkPreview.artBlocks.openOnArtBlocks": ["waves.linkPreview.artBlocks.openTokenLabel"],
+    "waves.linkPreview.artBlocks.viewLive": ["waves.linkPreview.artBlocks.viewLiveRenderLabel"],
+    "waves.artSubmission.upload.change": ["waves.artSubmission.upload.changeFileLabel"],
+    "waves.composition.curatedSubmission.submitToCuration": ["waves.composition.curatedSubmission.submittingToCuration"],
+    "common.save": ["waves.streamControls.rep.saveAccessibleLabel", "waves.streamControls.rep.savingAccessibleLabel"],
+    "common.copy": ["waves.discoveryScore.results.copyMarkdownAccessibleLabel"],
+    "waves.discoveryScore.results.screenshotButton": ["waves.discoveryScore.results.downloadScreenshotAccessibleLabel"],
+    "waves.resultsPanel.leaderboard.filters": ["waves.resultsPanel.leaderboard.toggleFilters"],
+    "waves.resultsPanel.leaderboard.minPlaceholder": ["waves.resultsPanel.leaderboard.minimumEthLabel"],
+    "waves.resultsPanel.leaderboard.maxPlaceholder": ["waves.resultsPanel.leaderboard.maximumEthLabel"],
+    "waves.dropControls.dropActions.boost": ["waves.dropControls.dropActions.boostLabel"],
+    "waves.dropControls.dropActions.removeBoost": ["waves.dropControls.dropActions.removeBoostLabel"],
+  };
+  const text = (key) => (entries[key] ?? source[key]).normalize("NFC").toLocaleLowerCase(locale);
+  for (const [label, controls] of Object.entries(names)) {
+    if (!Object.hasOwn(source, label)) continue;
+    for (const control of controls) {
+      if (!Object.hasOwn(source, control)) continue;
+      assert.ok(text(control).includes(text(label)), "Missing visible label for " + locale + " " + control);
+    }
+  }
+
+  // The manual position picker parses comma-separated ranges using ASCII punctuation.
+  const positions = "waves.creationSettings.winners.winningPositionsLabel";
+  const example = "1-3, 5, 7-9";
+  if (source[positions]?.includes(example)) {
+    assert.ok((entries[positions] ?? source[positions]).includes(example), "Invalid position example for " + locale);
+  }
+}
+
 export function checkStrings(source, locale, entries, inherit = false, catalog = "header-search") {
   assert.ok(catalogs.includes(catalog), "Unknown catalog " + catalog);
   assert.ok(entries && typeof entries === "object" && !Array.isArray(entries), locale);
@@ -97,6 +130,7 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     assert.deepEqual(tokens(value), tokens(source[id]), "Placeholder mismatch " + where);
   }
   if (catalog === "sitewide") {
+    checkWaveControls(source, entries, locale);
     const instructions = {
       "browserConnector.network.grantOff": ["chainIdentity.session.heading", "chainIdentity.session.disable"],
       "collect.blend.intro": ["collect.strategy.buy"],
