@@ -392,3 +392,14 @@ test("sitewide completeness permits inheritance only for UK English", () => {
   assert.throws(() => checkSitewideCoverage(source, "fr-FR", uk, partial), /Only UK English/);
   assert.throws(() => checkSitewideCoverage(source, "de-DE", {}, partial), /Missing sitewide translation de-DE common.back/);
 });
+
+test("German media labels use German spelling in controls and announcements", () => {
+  const { current } = makeBrief("de-DE", "sitewide");
+  assert.ok(current["media.video.seek"]);
+  assert.doesNotMatch(current["media.video.seek"], /Videoposition andern/u);
+  for (const [key, text] of Object.entries(current)) {
+    if (/^(?:displayTimeZone|drop\.media|qrScanner|media|shareImage)\./u.test(key)) {
+      assert.doesNotMatch(text, /Geraet|oeffnen|verfuegbar|unterstuetzt|gueltig|Schliessen|Zurueck|auswaehlen/iu, key);
+    }
+  }
+});
