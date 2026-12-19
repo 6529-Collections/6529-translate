@@ -1,0 +1,21 @@
+{
+  "purpose": "Search on 6529.io, including its accessible dialog, result categories, recent searches and live status. The same controls can be embedded in other apps.",
+  "prefix": "headerSearch.",
+  "notes": {
+    "headerSearch.clear": "Accessible name for the visible short Clear button. Include the exact visible wording, allowing differences in capitalization.",
+    "headerSearch.inputLabel": "Programmatic label for the search field.",
+    "headerSearch.results.status.other": "A single screen reader announcement after results arrive.",
+    "headerSearch.results.queryPrefix": "Legacy visible prefix before the quoted user query. Prefer the complete status sentence for announcements.",
+    "headerSearch.category.waves": "The product term Waves stays unchanged."
+  },
+  "parameters": {
+    "author": "display name from the community",
+    "serial": "Wave identifier",
+    "category": "localized label of one selected result type",
+    "categories": "localized list of result types",
+    "minLength": "minimum character count",
+    "count": "formatted result or character count",
+    "query": "search text exactly as entered"
+  },
+  "pluralPolicy": "The web pilot uses paired .one and .other keys. Verify locale-specific forms before promoting additional languages, especially Russian. Do not concatenate translated sentences."
+}

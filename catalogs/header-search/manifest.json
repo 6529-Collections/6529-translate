@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "source": "en-US",
+  "sourceRevision": "15e44ee2405748eff2e0bfb5c7020f9c418bd6d14ea3a99df9003cb2fe5eb482",
+  "license": "Apache-2.0",
+  "locales": {
+    "en-US": {
+      "status": "source"
+    },
+    "en-GB": {
+      "status": "inherited"
+    },
+    "es-ES": {
+      "status": "draft"
+    },
+    "pt-BR": {
+      "status": "draft"
+    },
+    "ja-JP": {
+      "status": "draft"
+    },
+    "zh-Hans": {
+      "status": "draft"
+    },
+    "zh-Hant": {
+      "status": "draft"
+    },
+    "ko-KR": {
+      "status": "draft"
+    },
+    "fr-FR": {
+      "status": "draft"
+    },
+    "de-DE": {
+      "status": "draft"
+    },
+    "tr-TR": {
+      "status": "draft"
+    },
+    "ru-RU": {
+      "status": "draft"
+    }
+  }
+}
