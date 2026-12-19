@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "1e1abce0af04842b1b9051f73dcef0f93c7373f480f4e1d5235c042a7177e6a9",
+  "sourceRevision": "d1eec67dc955b54a137f86c5d9a45309294f35118ea682a38a5984f19a72b841",
   "license": "Apache-2.0",
   "locales": {
     "en-US": {
@@ -11,34 +11,49 @@
       "status": "inherited"
     },
     "es-ES": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "7b9cf52eed60754f586e567cc53b3cea8d2c63f1e2dd76bb8af7279d1461f0b8"
     },
     "pt-BR": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "aa58a113440b83ea78c850212fab6ccd369d4945199caa751f94c0073881c780"
     },
     "ja-JP": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "225b312e23c50f1fa546b612c345e67b274c20651779049fcfe78d307a68cf20"
     },
     "zh-Hans": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "58ca7fd97e193c43e3669a3511db2d99e53feef402cfc9f1f8ec4fb3055ffd53"
     },
     "zh-Hant": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "0e82a481ad6c7f3a3267d08925fce600b1c1746fb67fb19472326a97067e41ae"
     },
     "ko-KR": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "ca0d5f4e736feb1c37269ae62890095dd803883b5d6cd2f833f9d0f9eda68650"
     },
     "fr-FR": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "8b84ac157b43813bf5ae9f384b3bd6231ca396577e08276159acc4f285aedf0c"
     },
     "de-DE": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "63711c5d82fc6ec7426360fea057df3f6e761f1bc312184ebcddd8bf221f8141"
     },
     "tr-TR": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "14280fe51533f2eabe49960cb0bfb9a8fe9b5e63cec9f2e77cf1954cf69177d1"
     },
     "ru-RU": {
-      "status": "draft"
+      "status": "ai-reviewed",
+      "reviewRevision": "02b40953eaf3d6b264c9ffda7b58bcf23f4210c668cd2feac62f9b960f222da9"
     }
+  },
+  "reviewProcess": {
+    "translation": "DeepSeek V4.1 Flash",
+    "review": "DeepSeek V4.1 Flash and Codex",
+    "scope": "AI review of search controls, feedback and parameters. Community corrections welcome."
   }
 }

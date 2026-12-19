@@ -7,13 +7,15 @@
 
 ## Review
 
-Machine drafts must be labeled. A fluent reviewer should check the meaning,
-grammar, plurals, truncation and spoken form in context. The feature owner
-checks behavior in the app. Only maintainers should change a locale from
-draft to reviewed after linking the review and verifying that the source
-revision is current. Reset review when the wording or context changes.
-For money, signing, recovery or irreversible actions, require an additional
-review from the feature owner before publication.
+We use [project context](BRIEF.md), DeepSeek and Codex to translate and
+review the first version. We check placeholders, accessible names, plurals
+and how the copy fits in the app. We can publish after these checks.
+Speakers can improve the wording at any time through a pull request.
+
+For a correction, edit just the language file. The catalog check reports
+when a change falls outside the last AI review. Maintainers record a new
+review revision after checking the updated text. Keep the source, names
+and meaning intact, especially for money, signing and recovery.
 
 Submit only work you have the right to contribute. Code and the search
 catalog, including translated text, are submitted under [Apache-2.0](LICENSE).

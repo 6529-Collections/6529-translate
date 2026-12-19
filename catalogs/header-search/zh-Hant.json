@@ -31,7 +31,7 @@
   "headerSearch.mode.site": "全站",
   "headerSearch.mode.wave": "此 Wave 內",
   "headerSearch.noResults": "找不到結果",
-  "headerSearch.noResultsFor": "{category}中找不到「{query}」的相符結果",
+  "headerSearch.noResultsFor": "{category}中找不到與「{query}」相符的結果",
   "headerSearch.noResultsHint": "檢查拼字、減少字詞，或選擇其他結果類型。",
   "headerSearch.placeholder.site": "搜尋 6529.io",
   "headerSearch.placeholder.wave": "搜尋訊息",
@@ -39,13 +39,13 @@
   "headerSearch.results.count.one": "{count} 個結果",
   "headerSearch.results.count.other": "{count} 個結果",
   "headerSearch.results.queryPrefix": "搜尋",
-  "headerSearch.results.panelLabel": "{category}結果",
+  "headerSearch.results.panelLabel": "{category}的結果",
   "headerSearch.results.status.one": "「{query}」有 {count} 個結果",
   "headerSearch.results.status.other": "「{query}」有 {count} 個結果",
   "headerSearch.recent.description": "從上次離開的地方繼續。",
-  "headerSearch.recent.title": "最近搜尋",
+  "headerSearch.recent.title": "最近搜尋記錄",
   "headerSearch.scopeLabel": "結果類型",
   "headerSearch.scope.allResults": "所有結果",
   "headerSearch.viewAllCategory": "查看所有{category}",
-  "headerSearch.profile.stats": "TDH: {tdh} - 等級: {level}"
+  "headerSearch.profile.stats": "TDH：{tdh} - 等級：{level}"
 }

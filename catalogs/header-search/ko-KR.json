@@ -1,5 +1,5 @@
 {
-  "headerSearch.wave.byAuthor": "{author} 작성",
+  "headerSearch.wave.byAuthor": "작성자: {author}",
   "headerSearch.wave.serial": "Wave #{serial}",
   "headerSearch.wave.label": "Wave",
   "headerSearch.category.all": "전체",
@@ -40,12 +40,12 @@
   "headerSearch.results.count.other": "결과 {count}개",
   "headerSearch.results.queryPrefix": "검색어",
   "headerSearch.results.panelLabel": "{category} 결과",
-  "headerSearch.results.status.one": "\"{query}\"에 대한 결과 {count}개",
-  "headerSearch.results.status.other": "\"{query}\"에 대한 결과 {count}개",
+  "headerSearch.results.status.one": "\"{query}\" 검색 결과 {count}개",
+  "headerSearch.results.status.other": "\"{query}\" 검색 결과 {count}개",
   "headerSearch.recent.description": "이전에 보던 곳에서 이어서 시작하세요.",
   "headerSearch.recent.title": "최근 검색",
   "headerSearch.scopeLabel": "결과 유형",
-  "headerSearch.scope.allResults": "모든 결과",
+  "headerSearch.scope.allResults": "전체 결과",
   "headerSearch.viewAllCategory": "{category} 모두 보기",
   "headerSearch.profile.stats": "TDH: {tdh} - 레벨: {level}"
 }

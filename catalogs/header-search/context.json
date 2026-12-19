@@ -7,7 +7,10 @@
     "headerSearch.results.status.other": "A single screen reader announcement after results arrive.",
     "headerSearch.results.queryPrefix": "Legacy visible prefix before the quoted user query. Prefer the complete status sentence for announcements.",
     "headerSearch.category.waves": "The product term Waves stays unchanged.",
-    "headerSearch.profile.stats": "Secondary line on a profile result. Keep TDH unchanged. The level is the profile rank."
+    "headerSearch.profile.stats": "Secondary line on a profile result. Keep TDH unchanged. The level is the profile rank.",
+    "headerSearch.category.loading": "Use with a single translated category label. The All tab uses the generic loading message.",
+    "headerSearch.results.panelLabel": "Accessible region name. Test with the translated labels for All, Pages, Waves, Profiles, NFTs and Messages.",
+    "headerSearch.viewAllCategory": "A shortcut above the list of result groups. It must name its destination."
   },
   "parameters": {
     "author": "display name from the community",
@@ -20,5 +23,14 @@
     "tdh": "formatted whole TDH amount, rounded down",
     "level": "formatted profile level"
   },
-  "pluralPolicy": "The web pilot uses paired .one and .other keys. Verify locale-specific forms before promoting additional languages, especially Russian. Do not concatenate translated sentences."
+  "pluralPolicy": "The search UI uses one for the singular category and other for all other categories. Use count-neutral phrasing where a single inflected noun would be wrong. Russian search feedback puts the count after the label. Check 0, 1, 2, 5, 11, 21 and 22. Do not join sentence fragments.",
+  "examples": {
+    "query": "blue birds",
+    "minLength": 3,
+    "count": 2,
+    "author": "example",
+    "serial": 29,
+    "tdh": 12345,
+    "level": 12
+  }
 }

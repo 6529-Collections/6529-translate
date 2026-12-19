@@ -24,16 +24,20 @@ a JSON value in GitHub. No app checkout is needed.
 | Turkish | [Türkiye](catalogs/header-search/tr-TR.json) |
 | Russian | [Russia](catalogs/header-search/ru-RU.json) |
 
-**Scope.** This first catalog has 49 source messages. New translations are
-machine-assisted drafts for review. The [manifest](catalogs/header-search/manifest.json)
-records the status of each locale. A file here does not establish language
-support for an app. Some languages need additional plural forms before use.
+**Scope.** The search catalog contains 49 messages. DeepSeek drafted the
+translations and checked them against the screen context. Codex reviewed
+the proposed changes. Apps can use the checked translations now. If wording
+sounds awkward, [send a correction](CONTRIBUTING.md). A contributor can
+improve a single sentence without taking on the rest of a language.
+
+The [manifest](catalogs/header-search/manifest.json) records which revision
+the AI review covered. Each app chooses when to update its copy.
 
 ## Use the catalog in an app
 
 Pin a reviewed Git commit and copy the required JSON files into the application
 at build time. Keep the source, context and translations on the same revision.
-Use drafts only for a deliberate preview. No connection to GitHub is needed
+No connection to GitHub is needed
 when using the app. Keep native menus and accessibility behavior in each app.
 
 - Read strings by stable ID. Fall back to US English for missing UK entries.
@@ -47,6 +51,10 @@ when using the app. Keep native menus and accessibility behavior in each app.
 ## Check your work
 
 With Node.js 22 or later, run `node tools/catalog.mjs` and `node --test`.
+For a translation or review, run `node tools/brief.mjs pt-BR` with the
+target language tag. The command prints the [project brief](BRIEF.md),
+glossary, screen context, source messages and current translations as JSON.
+It makes no network requests.
 There are no dependencies to install. When English or its context changes,
 compute the new source revision with `revision([source, context])` from
 `tools/catalog.mjs`, reset affected reviews and submit the changes together.

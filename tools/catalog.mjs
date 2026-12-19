@@ -34,6 +34,13 @@ export function checkStrings(source, locale, entries, inherit = false) {
     "Visible Clear label missing from accessible name in " + locale);
 }
 
+export function reviewStatus(entry, sourceRevision, data) {
+  if (entry.status !== "ai-reviewed") return entry.status;
+  return entry.reviewRevision === revision([sourceRevision, data])
+    ? "ai-reviewed"
+    : "changed since review";
+}
+
 export function checkCatalog() {
   const context = parse("context.json");
   const meta = parse("manifest.json");
@@ -51,9 +58,10 @@ export function checkCatalog() {
   assert.equal(meta.locales["en-US"].status, "source");
   assert.equal(meta.sourceRevision, revision([source, context]), "Source or context changed. Refresh the translation review.");
   assert.deepEqual(readdirSync(root).sort(), ["context.json", "manifest.json", ...Object.keys(meta.locales).map(loc => loc + ".json")].sort());
+  const reviews = {};
   for (const [locale, entry] of Object.entries(meta.locales)) {
     assert.equal(Intl.getCanonicalLocales(locale)[0], locale);
-    assert.ok(["source","inherited","draft","reviewed"].includes(entry.status), locale);
+    assert.ok(["source","inherited","draft","ai-reviewed","reviewed"].includes(entry.status), locale);
     if (entry.status === "source") assert.equal(locale, meta.source);
     if (entry.status === "inherited") assert.equal(locale, "en-GB");
     const file = locale + ".json";
@@ -61,12 +69,16 @@ export function checkCatalog() {
     // Canonical formatting makes duplicate keys and ambiguous escapes visible.
     assert.equal(read(file), JSON.stringify(data, null, 2) + "\n", "Use one entry per line with two spaces and no duplicate keys in " + file);
     checkStrings(source, locale, data, entry.status === "inherited");
+    if (entry.status === "ai-reviewed") {
+      assert.match(entry.reviewRevision, /^[a-f0-9]{64}$/u);
+    }
+    reviews[locale] = reviewStatus(entry, meta.sourceRevision, data);
     if (entry.status === "reviewed") {
       assert.match(entry.review, /^https:\/\/github\.com\/6529-Collections\/6529-translate\/pull\/\d+$/);
       assert.equal(entry.reviewRevision, revision([meta.sourceRevision, data]));
     }
   }
-  return { messages: Object.keys(source).length, locales: Object.keys(meta.locales).length };
+  return { messages: Object.keys(source).length, locales: Object.keys(meta.locales).length, reviews };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
