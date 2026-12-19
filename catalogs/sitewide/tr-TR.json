@@ -4488,7 +4488,7 @@
   "dateControls.calendar.previousMonth": "Önceki ay",
   "dateControls.datePicker.invalidBlockRangeError": "Geçerli bir başlangıç bloğu ve bitiş bloğu gir.",
   "dateControls.datePicker.startBeforeEndError": "Başlangıç tarihi bitiş tarihinden önce olmalıdır.",
-  "dateControls.datePicker.startBlockBeforeEndError": "Başlangıç bloku bitiş blokundan önce olmalıdır.",
+  "dateControls.datePicker.startBlockBeforeEndError": "Başlangıç bloğu bitiş bloğundan önce olmalı.",
   "dateControls.range.closeDatePicker": "Tarih seçiciyi kapat",
   "dateControls.range.endBlockPlaceholder": "Bitiş bloğu",
   "dateControls.range.endDatePlaceholder": "Bitiş tarihi",

@@ -24,7 +24,7 @@
     },
     "de-DE": {
       "status": "ai-reviewed",
-      "reviewRevision": "d08dd0a39cbf3e65207278052c153c989bdb66c302f349605707948fd36c5970"
+      "reviewRevision": "18de47b193b9b16e533ab6de2d8c2c15ccce806b32dfe70f8eb8d197c2c07257"
     },
     "ja-JP": {
       "status": "ai-reviewed",
@@ -32,11 +32,11 @@
     },
     "ko-KR": {
       "status": "ai-reviewed",
-      "reviewRevision": "3be052013d88e966493cabdcf818b928851870604d258d0d31d00b31ac8389c7"
+      "reviewRevision": "6957fa3ab31819f9ffecceaaa45562f1d3a7edbaee549d16ecc1f5bec6d8e519"
     },
     "zh-Hans": {
       "status": "ai-reviewed",
-      "reviewRevision": "abfc8e062617f61937ba3ce22010dc63c3541da15730aa5c9307f3fa9c952e0d"
+      "reviewRevision": "ec1058fc21d58214104e690fa1891c435fc20fb5e1cd06b3ad230b1f347e8157"
     },
     "zh-Hant": {
       "status": "ai-reviewed",
@@ -44,7 +44,7 @@
     },
     "tr-TR": {
       "status": "ai-reviewed",
-      "reviewRevision": "cced423b100d1c1e24125e61b27e71f9006acd6ec05f00e2dd56938a354e7a83"
+      "reviewRevision": "69a7872d7de2f407e4b65a7d498f3c66d83d722121c8fc3263b73504da48ae93"
     },
     "ru-RU": {
       "status": "ai-reviewed",

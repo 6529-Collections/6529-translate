@@ -18069,7 +18069,7 @@
   "waves.composition.quorumProposal.risksTradeoffs.placeholder": "기술, UX, 거버넌스 또는 우선순위 관련 위험",
   "waves.composition.quorumProposal.scopeBoundaries.label": "포함되지 않는 사항",
   "waves.composition.quorumProposal.scopeBoundaries.placeholder": "범위의 경계",
-  "waves.composition.quorumProposal.step.path.description": "구현 방법과 우선순위를 판단할 근거를 알려 주세요.",
+  "waves.composition.quorumProposal.step.path.description": "구현 경로와 우선순위 신호를 알려 주세요.",
   "waves.composition.quorumProposal.step.path.title": "경로 및 우선순위",
   "waves.composition.quorumProposal.step.problem.description": "필요성과 제안한 변경 사항을 쉽게 비교할 수 있게 적어 주세요.",
   "waves.composition.quorumProposal.step.problem.title": "문제 및 솔루션",

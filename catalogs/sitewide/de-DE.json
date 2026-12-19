@@ -18069,7 +18069,7 @@
   "waves.composition.quorumProposal.risksTradeoffs.placeholder": "Technische, UX-, Governance- oder Prioritätsrisiken.",
   "waves.composition.quorumProposal.scopeBoundaries.label": "Was NICHT enthalten ist",
   "waves.composition.quorumProposal.scopeBoundaries.placeholder": "Abgrenzung des Umfangs.",
-  "waves.composition.quorumProposal.step.path.description": "Gib den Umsetzungsweg und die Priorität an.",
+  "waves.composition.quorumProposal.step.path.description": "Gib den Umsetzungspfad und das Prioritätssignal an.",
   "waves.composition.quorumProposal.step.path.title": "Pfad & Priorität",
   "waves.composition.quorumProposal.step.problem.description": "Stelle den Bedarf und die vorgeschlagene Änderung übersichtlich gegenüber.",
   "waves.composition.quorumProposal.step.problem.title": "Problem & Lösung",
