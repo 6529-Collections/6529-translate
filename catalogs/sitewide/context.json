@@ -37,6 +37,14 @@
     "waves.composition": "Writing and submitting a Drop. Keep submission status and disabled-state explanations precise.",
     "waves.dropControls": "Actions on a Drop. Name the action and distinguish its active and inactive states. Brain is a product name. Minted Memes are works issued as NFTs.",
     "waves.resultsPanel": "Wave results, approvals, credit thresholds and winners. Preserve timing, limits and eligibility conditions.",
-    "waves.linkPreview": "Link previews and embedded media controls. Preserve platform and product names. Art Blocks renders artwork in real time. Include the visible action in the accessible name on the same control."
+    "waves.linkPreview": "Link previews and embedded media controls. Preserve platform and product names. Art Blocks renders artwork in real time. Include the visible action in the accessible name on the same control.",
+    "artBrowse": "Card details, editions and trading volume. Keep Gradient as a collection name. The edition size excludes burnt editions. TDH Rate measures how fast TDH accrues while holding a token.",
+    "dateControls": "Date and time controls for finding blocks. Block includes identifies the digits in matching block numbers. Count is the number of matching blocks.",
+    "dropMedia": "Media previews and controls on a Drop. Use the same verbs for attachment preview tooltips and accessible names. Distinguish enabling and disabling 3D controls.",
+    "groupCriteria": "Membership criteria for groups. Preserve who gives each rating and the minimum required. A NIC limit on the 6529 Network counts everyone.",
+    "networkBrowse": "Network members and leaderboard columns. Name the direction of horizontal table scrolling. Last Seen is the member’s most recent activity.",
+    "nextgenGallery": "NextGen artwork rendering, rarity, traits and slideshows. Keep rendering options distinct from thumbnail use.",
+    "profileDisplay": "Profile identity, Network Identity Check (NIC) and reputation (REP). Distinguish ratings given from ratings received.",
+    "tokenPicker": "NFT collection and token selection. Floor means the lowest price. Supply is the total number of tokens in the collection. Repeat the translated Select All and Deselect All labels exactly in instructions and accessible names. Keep {count} in the button with the token count."
   }
 }
