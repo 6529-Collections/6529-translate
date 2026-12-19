@@ -4480,7 +4480,7 @@
   "contentModeration.unblock.error": "無法解除封鎖此個人檔案。",
   "contentModeration.unhide.error": "無法取消隱藏此貼文。",
   "customSnapshot.addWallets.batchLimit": "單一批次最多可新增 {limit} 個錢包。",
-  "customSnapshot.addWallets.capacity": "每個自訂快照最多可包含 {limit} 個錢包。較長的清單會自動分批處理。",
+  "customSnapshot.addWallets.capacity": "每個自訂快照最多可包含 {limit} 個錢包。較長的清單會自動拆分成多個快照。",
   "customSnapshot.addWallets.summary": "已新增錢包：{wallets} 個。要建立的自訂快照：{snapshots} 個。",
   "customSnapshot.addWallets.title": "新增錢包",
   "customSnapshot.addWallets.warning": "超出批次上限。每批最多只能新增 {limit} 個錢包。",
