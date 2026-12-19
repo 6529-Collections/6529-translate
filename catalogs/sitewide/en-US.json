@@ -6574,7 +6574,7 @@
   "groups.nftOwnership.matchMode.any": "Own any",
   "groups.nftOwnership.requirementLabel": "{collection} requirement",
   "groups.nftOwnership.tokenRequirementLabel": "{collection} token requirement",
-  "groups.ratings.updateFailedTitle": "Couldn't update group ratings.",
+  "groups.ratings.updateFailedTitle": "Couldn't update group members' ratings.",
   "header.menu.close": "Close menu",
   "header.menu.open": "Open menu",
   "header.navigation.loading": "Loading navigation…",
