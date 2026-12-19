@@ -12,7 +12,13 @@ review the first version. We check placeholders, accessible names, plurals
 and how the copy fits in the app. We can publish after these checks.
 Speakers can improve the wording at any time through a pull request.
 
-For a correction, edit just the language file. The catalog check reports
+For most corrections, edit just the language file. UK English search entries
+override individual US messages. For artwork sharing, keep every key in
+`en-GB.json`. While its status is `inherited`, all messages must match US
+English. To introduce UK-specific wording, also change the `en-GB` status to
+`draft` in [the artwork sharing manifest](catalogs/artwork-share/manifest.json).
+
+The catalog check reports
 when a change falls outside the last AI review. Maintainers record a new
 review revision after checking the updated text. Keep the source, names
 and meaning intact, especially for money, signing and recovery.

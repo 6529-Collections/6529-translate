@@ -22,7 +22,11 @@ function tokens(value) {
 export function checkStrings(source, locale, entries, inherit = false, catalog = "header-search") {
   assert.ok(catalogs.includes(catalog), "Unknown catalog " + catalog);
   assert.ok(entries && typeof entries === "object" && !Array.isArray(entries), locale);
-  if (inherit && catalog === "artwork-share") assert.deepEqual(entries, source, locale);
+  if (inherit && catalog === "artwork-share") {
+    assert.deepEqual(entries, source,
+      "Inherited en-GB artwork-share messages must match en-US. " +
+      "For UK-specific wording, change the en-GB status to draft in manifest.json.");
+  }
   if (!inherit) assert.deepEqual(Object.keys(entries).sort(), Object.keys(source).sort(), locale);
   for (const [id, value] of Object.entries(entries)) {
     const where = locale + " " + id;
@@ -57,15 +61,17 @@ function checkArtwork(merged, locale, lower) {
   assert.equal(lines[0], "{title}", locale);
   assert.match(lines[1], /^[^\n]*\{artist\}.* · \{collection\}$/u, locale);
   assert.equal(lines[2], "{url}", locale);
-  assert.equal(get("imageDetails"), "PNG · {width} × {height}", locale);
+  assert.equal(get("imageDetails"), "PNG · {width} × {height}",
+    locale + " artworkShare.imageDetails must match the exact PNG dimensions template");
   assert.equal(get("facebook"), "Facebook", locale);
   assert.equal(get("farcaster"), "Farcaster", locale);
   assert.match(get("x"), /\bX\b/u, locale);
   assert.match(get("instagramHelp"), /\bInstagram\b/u, locale);
-  const ratios = { portrait: "4:5", square: "1:1", story: "9:16", landscape: "1.91:1" };
+  const landscape = new Intl.NumberFormat(locale, { numberingSystem: "latn" }).format(1.91) + ":1";
+  const ratios = { portrait: "4:5", square: "1:1", story: "9:16", landscape };
   for (const [key, ratio] of Object.entries(ratios)) {
     const format = get("format." + key);
-    assert.ok(format.replace(",", ".").endsWith(" · " + ratio), locale + " " + key);
+    assert.ok(format.endsWith(" · " + ratio), locale + " " + key + " must end with · " + ratio);
   }
 }
 

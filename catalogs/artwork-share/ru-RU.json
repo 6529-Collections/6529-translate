@@ -32,7 +32,7 @@
   "artworkShare.format.portrait": "Лента · 4:5",
   "artworkShare.format.square": "Квадрат · 1:1",
   "artworkShare.format.story": "История · 9:16",
-  "artworkShare.format.landscape": "Альбомный · 1.91:1",
+  "artworkShare.format.landscape": "Альбомный · 1,91:1",
   "artworkShare.ready": "Изображение готово к отправке.",
   "saveToDevice.savedToGallery": "Сохранено в вашей галерее.",
   "saveToDevice.savedToDownloads": "Сохранено в папку «Загрузки».",

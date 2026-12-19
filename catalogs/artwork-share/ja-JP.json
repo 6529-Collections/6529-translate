@@ -36,6 +36,6 @@
   "artworkShare.ready": "画像を共有する準備ができました。",
   "saveToDevice.savedToGallery": "ギャラリーに保存しました。",
   "saveToDevice.savedToDownloads": "ダウンロードに保存しました。",
-  "saveToDevice.failed": "スマートフォンに保存できませんでした。もう一度お試しください。または共有をご利用ください。",
+  "saveToDevice.failed": "スマートフォンに保存できませんでした。もう一度お試しいただくか、共有をご利用ください。",
   "saveToDevice.denied": "ストレージへのアクセスがないため保存できませんでした。スマートフォンの設定でアクセスを許可してから、もう一度お試しください。"
 }

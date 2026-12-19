@@ -16,7 +16,7 @@ test("all declared translations match the source contract", () => {
   assert.deepEqual(Object.keys(artwork.reviews).sort(), Object.keys(search.reviews).sort());
   assert.equal(artwork.messages, 39);
   const brief = makeBrief("en-GB", "artwork-share");
-  assert.deepEqual(brief.current, brief.source);
+  assert.equal(Object.keys(brief.current).length, artwork.messages);
   assert.equal(brief.context.prefix, "artworkShare.");
   assert.deepEqual(Object.keys(brief.source).filter(key => key.startsWith("saveToDevice.")).sort(), [
     "saveToDevice.denied", "saveToDevice.failed", "saveToDevice.savedToDownloads", "saveToDevice.savedToGallery",
@@ -68,10 +68,25 @@ function check(patch) {
   assert.throws(() => checkStrings(artwork, "en-US", { ...artwork, ...patch }, false, "artwork-share"));
 }
 
-test("artwork strings allow decimal commas and distinguish complete UK copies from search overrides", () => {
-  const entries = { ...artwork, "artworkShare.format.landscape": "Paysage · 1,91:1" };
-  checkStrings(artwork, "fr-FR", entries, false, "artwork-share");
+test("UK artwork wording can diverge from inherited English as a complete draft", () => {
+  const entries = { ...artwork, "artworkShare.title": "Share this artwork" };
   assert.throws(() => checkStrings(artwork, "en-GB", {}, true, "artwork-share"));
+  assert.throws(() => checkStrings(artwork, "en-GB", entries, true, "artwork-share"),
+    /change the en-GB status to draft/);
+  checkStrings(artwork, "en-GB", entries, false, "artwork-share");
+  delete entries["artworkShare.title"];
+  assert.throws(() => checkStrings(artwork, "en-GB", entries, false, "artwork-share"));
+});
+
+test("landscape ratios use the locale decimal separator and preserve commas in labels", () => {
+  const ratioCheck = (locale, landscape) => {
+    const entries = { ...artwork, "artworkShare.format.landscape": landscape };
+    return () => checkStrings(artwork, locale, entries, false, "artwork-share");
+  };
+  assert.doesNotThrow(ratioCheck("de-DE", "Querformat, Web · 1,91:1"));
+  assert.throws(ratioCheck("de-DE", "Querformat · 1.91:1"));
+  assert.throws(ratioCheck("en-US", "Landscape · 1,91:1"));
+  assert.doesNotThrow(ratioCheck("en-US", "Landscape · 1.91:1"));
 });
 
 test("artwork strings reject line breaks, lost placeholders and bad controls", () => {

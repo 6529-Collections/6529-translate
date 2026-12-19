@@ -41,7 +41,8 @@ at build time. Keep the source, context and translations on the same revision.
 No connection to GitHub is needed
 when using the app. Keep native menus and accessibility behavior in each app.
 
-- Read strings by stable ID. Fall back to US English for missing UK entries.
+- Read strings by stable ID. For search, fall back to US English for missing
+  UK entries. Artwork sharing supplies a full UK file.
 - Substitute named parameters as text. The first catalog uses simple named
   arguments and paired plural keys. Use locale-aware formatting in the app.
 - Keep visible labels and accessible names together. Check keyboard use,
