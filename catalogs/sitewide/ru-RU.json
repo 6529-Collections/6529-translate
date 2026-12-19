@@ -10920,7 +10920,7 @@
   "preferences.tabs.security": "Устройства и безопасность",
   "preferences.tabs.timeZone": "Часовой пояс",
   "preferences.title": "Настройки",
-  "profile.avatar.fileSizeError": "Размер файла должен быть меньше 2MB",
+  "profile.avatar.fileSizeError": "Размер файла не должен превышать {limit}",
   "profile.follow.error.authenticate": "Не удалось подтвердить вход.",
   "profile.follow.error.follow": "Не удалось подписаться на этот профиль.",
   "profile.follow.error.retry": "Пожалуйста, попробуйте снова.",

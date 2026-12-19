@@ -10920,7 +10920,7 @@
   "preferences.tabs.security": "デバイスとセキュリティ",
   "preferences.tabs.timeZone": "タイムゾーン",
   "preferences.title": "設定",
-  "profile.avatar.fileSizeError": "ファイルサイズは2MB未満である必要があります",
+  "profile.avatar.fileSizeError": "ファイルサイズは{limit}以下にしてください",
   "profile.follow.error.authenticate": "サインインを確認できませんでした。",
   "profile.follow.error.follow": "このプロフィールをフォローできませんでした。",
   "profile.follow.error.retry": "もう一度お試しください。",

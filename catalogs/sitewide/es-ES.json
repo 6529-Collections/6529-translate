@@ -10920,7 +10920,7 @@
   "preferences.tabs.security": "Dispositivos y seguridad",
   "preferences.tabs.timeZone": "Zona horaria",
   "preferences.title": "Preferencias",
-  "profile.avatar.fileSizeError": "El tamaño del archivo debe ser inferior a 2MB",
+  "profile.avatar.fileSizeError": "El tamaño del archivo debe ser de {limit} o menos",
   "profile.follow.error.authenticate": "No se ha podido verificar tu inicio de sesión.",
   "profile.follow.error.follow": "No se ha podido seguir a este perfil.",
   "profile.follow.error.retry": "Inténtalo de nuevo.",

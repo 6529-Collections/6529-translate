@@ -10920,7 +10920,7 @@
   "preferences.tabs.security": "设备与安全",
   "preferences.tabs.timeZone": "时区",
   "preferences.title": "偏好设置",
-  "profile.avatar.fileSizeError": "文件大小必须小于 2MB",
+  "profile.avatar.fileSizeError": "文件大小不能超过 {limit}",
   "profile.follow.error.authenticate": "无法验证你的登录状态。",
   "profile.follow.error.follow": "无法关注此个人资料。",
   "profile.follow.error.retry": "请重试。",

@@ -10920,7 +10920,7 @@
   "preferences.tabs.security": "Devices & security",
   "preferences.tabs.timeZone": "Time Zone",
   "preferences.title": "Preferences",
-  "profile.avatar.fileSizeError": "File size must be less than 2MB",
+  "profile.avatar.fileSizeError": "File size must be {limit} or less",
   "profile.follow.error.authenticate": "Couldn't verify your sign-in.",
   "profile.follow.error.follow": "Couldn't follow this profile.",
   "profile.follow.error.retry": "Please try again.",
