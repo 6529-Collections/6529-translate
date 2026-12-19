@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "source": "en-US",
+  "sourceRevision": "225019dc9289713457f65f8be1a8c40a6847f48a4c905a3f4801b36e5b2b6f4f",
+  "license": "Apache-2.0",
+  "locales": {
+    "en-US": {
+      "status": "source"
+    },
+    "en-GB": {
+      "status": "inherited"
+    },
+    "es-ES": {
+      "status": "ai-reviewed",
+      "reviewRevision": "b84629cb2f1148c9a98cf24ec2132c809b71d03716cb11fe0b0fe4e021af7e01"
+    },
+    "pt-BR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "928e301ab72a89061459df0b6ddd96e9fcfc46903098bccb5b9a52fcaea1ad96"
+    },
+    "ja-JP": {
+      "status": "ai-reviewed",
+      "reviewRevision": "4ff44dad51eb51ef6ae8142f879b33ba0ee4c196a4fd0fe54c2a09bd7909c244"
+    },
+    "zh-Hans": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ab1612987df2a7b5713026ad231b886151c0e4daa3fd0ce8bc114e5cf29207b5"
+    },
+    "zh-Hant": {
+      "status": "ai-reviewed",
+      "reviewRevision": "8fadb09081f4570bc2cd211ecdbe02a0269c0eab54ff05226aa775404b5b794a"
+    },
+    "ko-KR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "c552e51da40e85c79e8d3fa9e57a7f9d431e3386e899d407732439ac156ce7b5"
+    },
+    "fr-FR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "f722811d352a7a5dd87f8666bb62cd6457bcae582749c8c39eb8cd45e61ccd92"
+    },
+    "de-DE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "51f42d1f770c74832358e5db9ac1396269c128ef3d6ae6153fd8253798dc5094"
+    },
+    "tr-TR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "4ff5962b1c4aaa5aaf140608332557e1695cfcd7d080ed9413028c6ad8fbdc3e"
+    },
+    "ru-RU": {
+      "status": "ai-reviewed",
+      "reviewRevision": "312cc05d957d80713a9956222d6d98eb183ebfdfb5ac537d48640cdc508521ab"
+    }
+  },
+  "reviewProcess": {
+    "translation": "Existing frontend messages and DeepSeek V4.1 Flash",
+    "review": "DeepSeek V4.1 Flash and Codex",
+    "scope": "AI review of artwork sharing and native save notifications. Community corrections welcome."
+  }
+}

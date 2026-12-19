@@ -1,37 +1,38 @@
 # 6529 Translate
 
 One place to translate controls, instructions and screen reader text for 6529.
-We are starting with [search on 6529.io](catalogs/header-search/). Other apps
-can reuse these messages when the controls have the same meaning.
+The [search](catalogs/header-search/) and [artwork sharing](catalogs/artwork-share/)
+catalogs cover the same 12 locales. Apps can reuse these messages when the
+controls have the same meaning.
 
 ## Try a translation
 
-Open the [US English source](catalogs/header-search/en-US.json) and the
-[notes for translators](catalogs/header-search/context.json). Compare them
-with a language you speak. [Suggest a change](CONTRIBUTING.md) by editing
-a JSON value in GitHub. No app checkout is needed.
+Read the [search notes](catalogs/header-search/context.json) or the
+[artwork sharing notes](catalogs/artwork-share/context.json). Compare the US
+English source with a language you speak. [Suggest a change](CONTRIBUTING.md)
+by editing a JSON value in GitHub. No app checkout is needed.
 
-| Target | Initial search catalog |
-| --- | --- |
-| English | [US source](catalogs/header-search/en-US.json) and [UK overrides](catalogs/header-search/en-GB.json) |
-| Spanish | [Spain](catalogs/header-search/es-ES.json) |
-| Portuguese | [Brazil](catalogs/header-search/pt-BR.json) |
-| Japanese | [Japan](catalogs/header-search/ja-JP.json) |
-| Chinese | [Simplified](catalogs/header-search/zh-Hans.json) and [Traditional](catalogs/header-search/zh-Hant.json) |
-| Korean | [South Korea](catalogs/header-search/ko-KR.json) |
-| French | [France](catalogs/header-search/fr-FR.json) |
-| German | [Germany](catalogs/header-search/de-DE.json) |
-| Turkish | [Türkiye](catalogs/header-search/tr-TR.json) |
-| Russian | [Russia](catalogs/header-search/ru-RU.json) |
+| Target | Search catalog | Artwork sharing |
+| --- | --- | --- |
+| English | [US source](catalogs/header-search/en-US.json) and [UK overrides](catalogs/header-search/en-GB.json) | [US source](catalogs/artwork-share/en-US.json) and [UK copy](catalogs/artwork-share/en-GB.json) |
+| Spanish | [Spain](catalogs/header-search/es-ES.json) | [Spain](catalogs/artwork-share/es-ES.json) |
+| Portuguese | [Brazil](catalogs/header-search/pt-BR.json) | [Brazil](catalogs/artwork-share/pt-BR.json) |
+| Japanese | [Japan](catalogs/header-search/ja-JP.json) | [Japan](catalogs/artwork-share/ja-JP.json) |
+| Chinese | [Simplified](catalogs/header-search/zh-Hans.json) and [Traditional](catalogs/header-search/zh-Hant.json) | [Simplified](catalogs/artwork-share/zh-Hans.json) and [Traditional](catalogs/artwork-share/zh-Hant.json) |
+| Korean | [South Korea](catalogs/header-search/ko-KR.json) | [South Korea](catalogs/artwork-share/ko-KR.json) |
+| French | [France](catalogs/header-search/fr-FR.json) | [France](catalogs/artwork-share/fr-FR.json) |
+| German | [Germany](catalogs/header-search/de-DE.json) | [Germany](catalogs/artwork-share/de-DE.json) |
+| Turkish | [Türkiye](catalogs/header-search/tr-TR.json) | [Türkiye](catalogs/artwork-share/tr-TR.json) |
+| Russian | [Russia](catalogs/header-search/ru-RU.json) | [Russia](catalogs/artwork-share/ru-RU.json) |
 
-**Scope.** The search catalog contains 50 messages. DeepSeek drafted the
-translations and checked them against the screen context. Codex reviewed
-the proposed changes. Apps can use the checked translations now. If wording
-sounds awkward, [send a correction](CONTRIBUTING.md). A contributor can
-improve a single sentence without taking on the rest of a language.
+Search has 50 messages. Artwork sharing has 35 dialog messages and four
+native save notifications. UK English includes all 39 entries for this surface.
+DeepSeek drafted new translations and checked the wording. Codex reviewed
+the proposed changes. Community corrections are welcome.
 
-The [manifest](catalogs/header-search/manifest.json) records which revision
-the AI review covered. Each app chooses when to update its copy.
+The [search manifest](catalogs/header-search/manifest.json) and the
+[artwork-share manifest](catalogs/artwork-share/manifest.json) record which
+revision each review covered. Each app chooses when to update its copy.
 
 ## Use the catalog in an app
 
@@ -51,8 +52,9 @@ when using the app. Keep native menus and accessibility behavior in each app.
 ## Check your work
 
 With Node.js 22 or later, run `node tools/catalog.mjs` and `node --test`.
-For a translation or review, run `node tools/brief.mjs pt-BR` with the
-target language tag. The command prints the [project brief](BRIEF.md),
+For a translation or review, run `node tools/brief.mjs pt-BR artwork-share`.
+Replace `pt-BR` with the target language tag. Omitting the catalog selects
+`header-search`. The command prints the [project brief](BRIEF.md),
 glossary, screen context, source messages and current translations as JSON.
 It makes no network requests.
 There are no dependencies to install. When English or its context changes,
@@ -61,6 +63,6 @@ compute the new source revision with `revision([source, context])` from
 
 ## Reuse
 
-Code and the header search catalog use [Apache-2.0](LICENSE).
+Code and both catalogs use [Apache-2.0](LICENSE).
 [NOTICE](NOTICE) records the source and changes. The original
 [glossary definitions](glossary/README.md) use CC0 1.0.

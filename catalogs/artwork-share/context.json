@@ -1,0 +1,60 @@
+{
+  "purpose": "Artwork sharing on 6529, including the image preview, generated caption, link and native save notifications.",
+  "prefix": "artworkShare.",
+  "notes": {
+    "artworkShare.captionWithArtist": "Preserve the three-line caption structure exactly: title on line 1, attribution on line 2, URL on line 3. Do not translate {title}, {artist}, {collection}, or {url}, and do not alter or insert extra separators.",
+    "artworkShare.captionWithoutArtist": "Preserve the three-line caption structure exactly: title on line 1, collection on line 2, URL on line 3.",
+    "artworkShare.previewAlt": "Write concise alternative text for the generated share image. Treat {title} as an opaque user-provided artwork title and do not translate it.",
+    "artworkShare.imageDetails": "Keep PNG unchanged. Keep the multiplication sign × and the exact pixel dimensions. Localize only the surrounding text if needed.",
+    "artworkShare.exportError": "Explain that image generation failed while preserving the fallback actions: sharing the link and copying the caption.",
+    "artworkShare.saveOrShare": "A button to save or share the generated image.",
+    "artworkShare.shareError": "State that native image sharing is unavailable and instruct the user to download and upload the image manually.",
+    "artworkShare.linkHeading": "This is a heading for the link-sharing section.",
+    "artworkShare.x": "Keep the platform name X unchanged.",
+    "artworkShare.facebook": "Keep the platform name Facebook unchanged.",
+    "artworkShare.farcaster": "Keep the platform name Farcaster unchanged.",
+    "artworkShare.more": "Opens additional sharing destinations.",
+    "artworkShare.instagramHelp": "Keep Instagram unchanged. The instruction is to save or share the image first and then paste the caption.",
+    "artworkShare.format.portrait": "Keep the exact 4:5 ratio.",
+    "artworkShare.format.square": "Keep the exact 1:1 ratio.",
+    "artworkShare.format.story": "Keep the exact 9:16 ratio.",
+    "artworkShare.format.landscape": "Keep the ratio 1.91:1. A decimal comma is also valid.",
+    "artworkShare.ready": "Announce that the image is ready for sharing. This does not mean it has been shared.",
+    "artworkShare.copied": "This is a brief confirmation for a live status announcement.",
+    "artworkShare.copy": "Keep this visible label in both accessible names, copyCaption and copyLink. Capitalization can change. Each name must identify what will be copied.",
+    "artworkShare.copyError": "Explain the copying failure and the manual fallback: select the text and copy it manually.",
+    "artworkShare.download": "This is an action label for downloading the generated image.",
+    "artworkShare.downloadError": "Explain that the image download failed and invite another attempt.",
+    "artworkShare.nativeShareError": "Explain that sharing the image failed and invite another attempt.",
+    "artworkShare.linkShareError": "Explain that sharing is unavailable and offer copying the link or caption instead.",
+    "artworkShare.captionLabel": "This labels the combined caption and link text region.",
+    "artworkShare.artworkLink": "This labels the link to the artwork.",
+    "artworkShare.title": "Screen or section title for sharing an artwork.",
+    "artworkShare.close": "Accessible close control for the artwork-sharing interface.",
+    "saveToDevice.failed": "The phone could not save the file. Offer both retrying and using Share.",
+    "saveToDevice.denied": "Explain how to grant storage access in phone settings before retrying."
+  },
+  "parameters": {
+    "title": "The artwork's title. Keep unchanged.",
+    "artist": "The artist's name. Keep unchanged.",
+    "collection": "The collection name. Keep unchanged.",
+    "url": "The artwork URL. Keep unchanged.",
+    "width": "The generated image width in pixels.",
+    "height": "The generated image height in pixels."
+  },
+  "pluralPolicy": "No plural forms are needed. Width and height are pixel dimensions.",
+  "examples": {
+    "title": "Sunrise Study",
+    "artist": "Ada Artist",
+    "collection": "Decade Diaries",
+    "url": "fictional-artwork-link",
+    "width": "1080",
+    "height": "1350"
+  },
+  "additionalKeys": [
+    "saveToDevice.savedToGallery",
+    "saveToDevice.savedToDownloads",
+    "saveToDevice.failed",
+    "saveToDevice.denied"
+  ]
+}
