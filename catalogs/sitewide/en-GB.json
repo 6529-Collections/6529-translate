@@ -525,7 +525,6 @@
   "network.tdhConsolidation.why.table.signers": "Existing wallets that must sign",
   "network.tdhConsolidation.why.table.transactions": "Transactions to add it",
   "network.tdhConsolidation.why.title": "Why every pair: the alternatives we tested",
-  "networkBrowse.metrics.networkTdhUtilizationLabel": "TDH Utilisation %",
   "newVersionToast.eyebrow": "Yes, again!",
   "newVersionToast.refreshAction": "Refresh page",
   "newVersionToast.title": "A new version is available",
