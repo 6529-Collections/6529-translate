@@ -10,7 +10,8 @@
     "headerSearch.profile.stats": "Secondary line on a profile result. Keep TDH unchanged. The level is the profile rank.",
     "headerSearch.category.loading": "Use with a single translated category label. The All tab uses the generic loading message.",
     "headerSearch.results.panelLabel": "Accessible region name. Test with the translated labels for All, Pages, Waves, Profiles, NFTs and Messages.",
-    "headerSearch.viewAllCategory": "A shortcut above the list of result groups. It must name its destination."
+    "headerSearch.viewAllCategory": "A shortcut above the list of result groups. It must name its destination.",
+    "headerSearch.viewAllResults": "Accessible name of the group of View all shortcuts above the results. Differentiate from the result type tabs."
   },
   "parameters": {
     "author": "display name from the community",

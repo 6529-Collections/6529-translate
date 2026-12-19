@@ -24,7 +24,7 @@ a JSON value in GitHub. No app checkout is needed.
 | Turkish | [Türkiye](catalogs/header-search/tr-TR.json) |
 | Russian | [Russia](catalogs/header-search/ru-RU.json) |
 
-**Scope.** The search catalog contains 49 messages. DeepSeek drafted the
+**Scope.** The search catalog contains 50 messages. DeepSeek drafted the
 translations and checked them against the screen context. Codex reviewed
 the proposed changes. Apps can use the checked translations now. If wording
 sounds awkward, [send a correction](CONTRIBUTING.md). A contributor can
