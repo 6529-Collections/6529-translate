@@ -34,8 +34,8 @@
     "waves.discoveryScore": "Wave discovery score explanations and calculator. Preserve the meaning of each score component, penalty and fallback.",
     "waves.creationSettings": "Settings for creating a Wave. Keep participation, approval, nomination and winning conditions distinct. Keep the example 1-3, 5, 7-9 exactly as written. The field accepts ASCII commas and hyphens.",
     "waves.streamControls": "Wave feed navigation and actions. Use concise accessible names for buttons and menus.",
-    "waves.composition": "Writing and submitting a Drop. Keep submission status and disabled-state explanations precise.",
-    "waves.dropControls": "Actions on a Drop. Name the action and distinguish its active and inactive states. Brain is a product name. Minted Memes are works issued as NFTs.",
+    "waves.composition": "Writing and submitting a Drop. Keep submission status and disabled-state explanations precise. Post and Quote are actions. A busy control retains the exact visible localized {action} while announcing that submission is in progress.",
+    "waves.dropControls": "Actions on a Drop. Name the action and distinguish its active and inactive states. Brain is a product name. Minted Memes are works issued as NFTs. Open a compact artwork detail to read untruncated metadata or a trait. Preserve {label} and {value} as supplied.",
     "waves.resultsPanel": "Wave results, approvals, credit thresholds and winners. Preserve timing, limits and eligibility conditions.",
     "waves.linkPreview": "Link previews and embedded media controls. Preserve platform and product names. Art Blocks renders artwork in real time. Include the visible action in the accessible name on the same control.",
     "artBrowse": "Card details, editions and trading volume. Keep Gradient as a collection name. The edition size excludes burnt editions. TDH Rate measures how fast TDH accrues while holding a token.",
@@ -66,7 +66,16 @@
     "nextgenGallery.token": "Blackbox opens the artwork on a black background. Lightbox shows the same viewer on a light gray background. Distinguish them by background color. Use the same token term as nearby controls. Tooltips and accessible names share a meaning. The visible loading text uses an ellipsis.",
     "customSnapshot.addWallets": "Count the wallets already in the list and the custom snapshots that will be created. {wallets} and {snapshots} are formatted counts. A snapshot capacity and the maximum batch size are different limits.",
     "waves.artSubmission.upload.maxSize": "The upload limit includes its localized unit. This file control uses decimal megabytes.",
-    "waves.linkPreview.farcaster": "Use the author's name for an image from a cast. A channel can have its own icon and a profile can have a separate avatar. Keep display names unchanged."
+    "waves.linkPreview.farcaster": "Use the author's name for an image from a cast. A channel can have its own icon and a profile can have a separate avatar. Keep display names unchanged.",
+    "identityFilter": "Identity filters accept handles, ENS names and wallet addresses. The clearSearch action removes all selected wallet filters from search. Filter actions never change accounts, wallets or connections. Preserve the complete identity in the remove action.",
+    "network.actions.active": "Append an active indication to the exact localized visible action. Preserve {label}.",
+    "profile": "Names and handles are opaque display values. Preserve the @ prefix before {handle}. An image described as a profile picture belongs to the named profile.",
+    "waves.streamControls.dragCurationTab": "Accessible name for dragging a tab within a Wave. The existing curation label is {label}.",
+    "waves.creationSettings.addMemeCard": "The Memes is the collection name. Preserve the full {card} placeholder including its visible number and original artwork name. Do not add an extra number sign.",
+    "waves.creationSettings.memeCard.validation": "Choose a subset of Meme cards used to determine voting credit. Selecting all has the same effect as normal TDH. Keep Meme and TDH intact. Only the type of card is restricted, and no signing or account action is implied.",
+    "waves.linkPreview.google": "Buttons and image alternatives for Google documents, sheets and slides. {action} is already localized visible button text. {product} is the app name. {title} is the original document title. Preserve these placeholders exactly. The PDF link opens a new tab. Restricted files may require permission.",
+    "drop.upload.fileLabel": "The icon's accessible name must retain both the file type and the complete original filename.",
+    "waves.namedImage": "Wave is a 6529 community or conversation. Retain the product name and preserve the entire Wave name as supplied."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
