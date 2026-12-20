@@ -370,6 +370,36 @@ test("zone examples, delegation host and consolidation details survive translati
   }
 });
 
+test("wallet prompts remain recognizable in submission and bot guidance", () => {
+  const { source, current } = makeBrief("pt-BR", "sitewide");
+  for (const [id, literal] of [
+    ["memes.submission.signing.review", "Submit a Meme Card to The Memes"],
+    ["memes.submission.signing.rabbyDescription", "Unknown Signature Type"],
+    ["memes.submission.signing.metamask", "MetaMask"],
+    ["memes.submission.signing.rabby", "Rabby"],
+    ["tools.botGrant.walletDevice", "this device"],
+    ["tools.botGrant.walletDevice", "your posts"],
+    ["tools.botGrant.walletShows", "6529 Device Grant"],
+  ]) {
+    const check = (text) => checkStrings({ [id]: source[id] }, "pt-BR", { [id]: text }, false, "sitewide");
+    assert.ok(source[id].includes(literal));
+    check(current[id]);
+    assert.throws(() => check(current[id].replace(literal, literal.replace(/[a-zA-Z]/u, "x"))), /Changed/);
+    assert.throws(() => check(current[id] + " " + literal), /Changed|Number mismatch/);
+  }
+});
+
+test("instructions to leave an identity name the localized control", () => {
+  const message = "chainIdentity.error.REMOVE_NOT_SELF";
+  const action = "chainIdentity.wallets.leave";
+  const { source, current } = makeBrief("ja-JP", "sitewide");
+  const sample = { [message]: source[message], [action]: source[action] };
+  const check = (label) => checkStrings(sample, "ja-JP",
+    { [message]: current[message], [action]: label }, false, "sitewide");
+  check(current[action]);
+  assert.throws(() => check("別のボタン"), /must include/);
+});
+
 test("unavailable metrics retain their own visible labels", () => {
   const base = "theMemes.card.metric.floorPrice";
   const unavailable = base + "Unavailable";
