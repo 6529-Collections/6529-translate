@@ -138,7 +138,10 @@
     "collectionControls.rememes": "Submission and verification of ReMemes. Keep ReMeme and OpenSea Shared Storefront Contract intact. The spoken link name should include the visible View action in the same language.",
     "dropForge.feedback.previewPhoto": "Open the photo preview. The name is the filename shown beside the action.",
     "reviewbotAdmin": "6529bot review dashboard. A requestor asks for a review and the author owns the pull request. Top means highest spend. Latest Head is the abbreviated Git commit ID. Stale claims are expired job leases. Keep 6529bot, HTTP and SES intact.",
-    "waveStreamControls.remaining.selectedCards": "The picker uses .one for the one plural category and .other for every other category. Use count-neutral wording in .other when few or many require a different form."
+    "waveStreamControls.remaining.selectedCards": "The picker uses .one for the one plural category and .other for every other category. Use count-neutral wording in .other when few or many require a different form.",
+    "nextgenGallery.token.listedFor": "Short prefix before a token’s current asking price in ETH. This is the card copy, distinct from the Listed Price sort option.",
+    "nextgenGallery.token.maxSale": "Short label before the token’s highest historical sale amount in ETH and the sale date. This is not the current asking price.",
+    "nextgenGallery.token.lastSale": "Short label before the most recent sale amount in ETH and its date. Keep the English card label in sentence case."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
