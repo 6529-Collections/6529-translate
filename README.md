@@ -13,6 +13,12 @@ what their wallet is asking them to sign.
 
 ## Choose your language
 
+To check a translation on [6529.io](https://6529.io), open **Language** at
+the top of the left sidebar. On a phone, open the menu in the website header
+first. Choose a language by its native name. The browser usually remembers
+your choice. Select **Automatic (browser language)** to follow your browser
+preferences again.
+
 Select a language for sitewide messages or go straight to search or sharing.
 **Search** is a small file you can edit on GitHub.
 
@@ -51,6 +57,10 @@ One clearer line is enough for a [pull request](CONTRIBUTING.md). Read these
    intact. Try a fictional query with zero, one and several results.
 3. Sign off your own commit and open a pull request. Name the language and
    screen, explain the change and say what you checked.
+
+For a button or link, check that its spoken name includes the words people
+see on screen. For a count, try the sentence with actual numbers. Add the
+message ID to your pull request so another contributor can find the line.
 
 [See the JSON](CONTRIBUTING.md#example-from-search) ·
 [Edit on GitHub](CONTRIBUTING.md#propose-a-correction) ·
