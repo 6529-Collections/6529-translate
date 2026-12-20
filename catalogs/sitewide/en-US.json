@@ -11305,6 +11305,7 @@
   "join6529.visual.memeFallback": "Meme",
   "join6529.visual.wave": "Wave",
   "languageSelector.automatic": "Automatic (browser language)",
+  "languageSelector.betaBadge": "Beta",
   "languageSelector.label": "Language",
   "latestDrop.dropPhaseTimerHint": "The timer displays the current time remaining for a specific phase of the drop. Please refer to the distribution plan to check if you are in the allowlist.",
   "latestDrop.latestDrop": "Latest Drop",
