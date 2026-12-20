@@ -27,6 +27,6 @@ wrapper is missing, run the verified file with `python -I` and the same
 arguments from a trusted directory.
 
 Expected SHA-256 for the raw file, with LF line endings, is
-`f039dfd9f2ffc31f172c61463f3c8a06275301f2010cdf3c16176b52529a86e8`.
+`11254b59c5a83e323899fa8cfd2f1c14595ea4d5d240c708013b500e7162aa27`.
 
-[merge-helper]: https://raw.githubusercontent.com/6529-Collections/6529seize-frontend/9c5898787e625fa22c343b9a619dbab7499a515f/ops/scripts/maintainer-merge/merge_6529.py
+[merge-helper]: https://raw.githubusercontent.com/6529-Collections/6529seize-frontend/47d79816ce2d0432742039b8bc5b680ebfa60b2a/ops/scripts/maintainer-merge/merge_6529.py
