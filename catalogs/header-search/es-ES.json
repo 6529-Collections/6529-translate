@@ -1,5 +1,5 @@
 {
-  "headerSearch.wave.byAuthor": "por {author} {verificationOnly}",
+  "headerSearch.wave.byAuthor": "por {author}",
   "headerSearch.wave.serial": "Wave n.º {serial}",
   "headerSearch.wave.label": "Wave",
   "headerSearch.category.all": "Todos",
