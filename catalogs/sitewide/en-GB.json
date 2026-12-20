@@ -1973,6 +1973,8 @@
   "home.mintAllowlist.pill.allowlist": "{phase} · {allowlist}x Allowlist",
   "home.mintAllowlist.pill.mixed": "{phase} · {airdrop}x Airdrop · {allowlist}x Allowlist",
   "home.mintAllowlist.unavailable": "Temporarily unavailable.",
+  "interface.feedback.canceled": "Request cancelled in your wallet.",
+  "interface.feedback.unauthorized": "Your session is no longer authorised.",
   "leaderboard.downloadAllPages": "Download All Pages",
   "leaderboard.downloadPage": "Download Page",
   "leaderboard.saveOrShareAllPages": "Save or share all pages",

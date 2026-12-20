@@ -91,7 +91,15 @@
     "distributionPlanActions": "Snapshot and distribution controls. The labels describe actions on a plan. Generated addresses and instruction values stay unchanged.",
     "delegationForms": "Delegation and consolidation form labels. Be precise about the granting and receiving wallets.",
     "dropForge.feedback": "Status and validation messages for submitting art. Keep the action separate from the saved result.",
-    "artBrowse.transferCopies": "Count of artwork copies. The one, few, many and other variants follow the display language's plural rules."
+    "artBrowse.transferCopies": "Count of artwork copies. The one, few, many and other variants follow the display language's plural rules.",
+    "validatorGuide.reading": "Validator setup and troubleshooting. Preserve the meaning of cautions. Commands, paths, software versions, links and code stay literal in the reader. Named slots stand for fixed text or styled words.",
+    "waveDiscoveryScore.labels": "Wave score transparency. Keep ratios, multipliers, scoring terms and ordering consistent with the table.",
+    "waveFeedback.approvalStatus": "Approval status and remaining time. Keep required quantities, total approvals, rules and timing distinct.",
+    "interface.feedback": "Short status and error messages. Preserve the distinction between retry, rejection, unavailable access and a cancelled request.",
+    "legal.eula": "A reference translation of the license. The English agreement governs. Keep clause numbers, amounts and legal scope intact.",
+    "validatorFiles.history": "Archived Validator builds. Distinguish an unsafe build from a missing one and keep version and checksum values intact.",
+    "profileCms.builder.issue": "Validation errors in the website editor. Preserve the reported value exactly.",
+    "waves.resultsPanel.leaderboard": "Wave result list controls. Keep current, projected and immediate vote totals distinct."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
