@@ -24,7 +24,7 @@
     },
     "de-DE": {
       "status": "ai-reviewed",
-      "reviewRevision": "a1e17e91d0a51d7fdc604f02a3434ee14e081ee8397778ffb8ed259322991e8f"
+      "reviewRevision": "ae7ba8476f8ca773b709bb274eb7ef8eac2b718ef2312a270e8d77ce15365d3b"
     },
     "ja-JP": {
       "status": "ai-reviewed",
@@ -48,7 +48,7 @@
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "68d70586e6806c06993b24dea38cbee0f69ad10deedb8f6f870109c81c35182b"
+      "reviewRevision": "32f4259fe2fd437d1dec95e0c3a0a83249dbb1de865921e1e67a918962013155"
     }
   },
   "license": "Apache-2.0"
