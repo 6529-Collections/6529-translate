@@ -20,8 +20,9 @@ for (const [catalog, { counts, messages, reviews }] of reports) {
     readFileSync(new URL(`../catalogs/${catalog}/manifest.json`, import.meta.url), "utf8"),
   );
   for (const [locale, count] of Object.entries(counts)) {
+    const { inherits, status } = manifest.locales[locale];
     const fallback =
-      manifest.locales[locale].inherits === "en-US" ? messages - count : 0;
+      inherits === "en-US" || status === "inherited" ? messages - count : 0;
     lines.push(
       `| ${catalog} | ${locale} | ${count} | ${messages} | ${fallback} | ${reviews[locale]} |`,
     );

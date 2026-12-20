@@ -12,6 +12,9 @@ without installing the app.
    [product terms](glossary/terms.json).
 2. Find that ID in your language file. Use GitHub’s pencil to edit the value
    on the right. Keep the ID, surrounding quotes, commas and indentation.
+   If an ID is missing from the UK file, add it with the UK wording. That
+   entry replaces the inherited US wording for this message. A maintainer
+   can update the catalog’s review status with you.
    GitHub may ask you to create a fork. If a large file will not open in
    the editor, use the [local workflow](#work-locally).
 3. Read the revised text as it will appear. Try short and long examples,
