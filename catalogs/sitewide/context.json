@@ -119,7 +119,10 @@
     "waves.artSubmission.agreement.confirmation": "First-person confirmation. The artist has read and understood the text and intends to certify it by signing with a wallet. Do not imply it has been signed.",
     "waves.artSubmission.airdrop": "The artist allocates a fixed total of editions across recipients. Distinguish shares remaining from shares over the limit.",
     "networkBrowse.mintMetrics.recent": "Chart heading for the latest mint events. A mint issues an artwork. The page uses .one when the count has the one category. It uses the same language’s .other for every other category, including few and many. Use quantity-neutral wording for those languages.",
-    "nextgenGallery.collection.allTraitTypes": "A localized list of trait names replaces {traits}. All types of those traits are included in the set."
+    "nextgenGallery.collection.allTraitTypes": "A localized list of trait names replaces {traits}. All types of those traits are included in the set.",
+    "nextgenGallery.token.listedFor": "Short prefix before a token’s current asking price in ETH. This is the card copy, distinct from the Listed Price sort option.",
+    "nextgenGallery.token.maxSale": "Short label before the token’s highest historical sale amount in ETH and the sale date. This is not the current asking price.",
+    "nextgenGallery.token.lastSale": "Short label before the most recent sale amount in ETH and its date. Keep the English card label in sentence case."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
