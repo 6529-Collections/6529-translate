@@ -1,4 +1,7 @@
 {
+  "about.faq.coldWalletsDetails": "Cold wallets are hardware or paper-based wallets that store your private keys completely offline. Because they are never connected to the internet, they are far more secure against hacking. They are best suited for storing large amounts of digital assets long-term. The trade-off is that they cost money to purchase and are less convenient for everyday use.",
+  "about.faq.nextGenCoreContract": "NextGen uses a core smart contract (with supporting contracts) to host multiple artist collections. The generative script and seed are stored fully on-chain, and traits are randomised at mint.",
+  "about.faq.walletPrivateKeys": "Your wallet doesn't actually store your crypto; the crypto lives on the blockchain. What your wallet stores are your private keys, which are secret codes that prove you own your assets and allow you to authorise transactions. Your wallet also has a public address (like an email address) that others can use to send you crypto.",
   "attachment.safety.ariaLabel": "Scanned and validated attachment",
   "attachment.safety.badge": "Scanned and validated",
   "attachment.safety.heading": "Attachment safety",
@@ -923,6 +926,7 @@
   "profileCms.builder.tab.editor": "Editor",
   "profileCms.builder.tab.json": "JSON",
   "profileCms.builder.tab.preview": "Preview",
+  "profileCms.builder.templateName.organization": "Organisation",
   "profileCms.builder.templates.gallery": "Gallery",
   "profileCms.builder.templates.homepage": "Basic homepage",
   "profileCms.builder.templates.room": "3D room",
