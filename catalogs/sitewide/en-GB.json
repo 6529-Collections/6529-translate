@@ -2085,6 +2085,8 @@
   "memes.waveFooter.uncastPower.visibleValue": "{power} {votingLabel}",
   "memes.waveFooter.uncastPower.votes": "Votes",
   "memes.waveFooter.uncastPower.votesVisible": "votes",
+  "museum.squiggle.kept.instructions": "Click a Squiggle to start or stop its animation. On some touchscreens, the colours stay still.",
+  "museum.squiggle.live.instructions": "Click the Squiggle to start or stop the animation. On some touchscreens, the colours stay still.",
   "navigation.primary.loading.collections": "Loading collections",
   "navigation.primary.loading.discovery": "Loading discovery",
   "navigation.primary.loading.home": "Loading home",
