@@ -99,7 +99,8 @@
     "legal.eula": "A reference translation of the license. The English agreement governs. Keep clause numbers, amounts and legal scope intact.",
     "validatorFiles.history": "Archived Validator builds. Distinguish an unsafe build from a missing one and keep version and checksum values intact.",
     "profileCms.builder.issue": "Validation errors in the website editor. Preserve the reported value exactly.",
-    "waves.resultsPanel.leaderboard": "Wave result list controls. Keep current, projected and immediate vote totals distinct."
+    "waves.resultsPanel.leaderboard": "Wave result list controls. Keep current, projected and immediate vote totals distinct.",
+    "interface.feedback.actionFailed": "Insert a localized action label in {action}, never an English-only operation name. Keep the command recognizable when quoting the action."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
