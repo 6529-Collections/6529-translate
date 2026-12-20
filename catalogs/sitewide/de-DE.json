@@ -25435,7 +25435,7 @@
   "waveComposition.curation.unsupportedUrl": "Die URL muss einem der unterstützten Linkformate für die Kuration entsprechen.",
   "waveComposition.curation.urlHint": "Gib nur eine unterstützte HTTPS-URL ohne weiteren Text ein.",
   "waveComposition.curation.urlOnly": "Gib nur die URL ohne weiteren Text ein.",
-  "waveComposition.curation.urlPlaceholder": "Unterstützte Curation-URL eingeben",
+  "waveComposition.curation.urlPlaceholder": "Unterstützte Kurations-URL eingeben",
   "waveComposition.selectedIdentityForDrop": "Ausgewählte Identität für diesen Drop.",
   "waveComposition.submissionIdentityUndetermined": "Wir konnten deine Identität für diese Einreichung nicht bestimmen.",
   "waveComposition.submissionPreviewLabel": "Wird gesendet als:",
