@@ -12,6 +12,7 @@
   "attachment.safety.sha256": "SHA-256",
   "attachment.safety.size": "Size {size}",
   "attachment.safety.viewDetails": "View safety details",
+  "auth.signIn.walletCanceled": "Authentication was cancelled in your wallet.",
   "common.close": "Close",
   "common.pagination.currentOfTotal": "{current} of {total}",
   "common.pagination.goToLastPage": "Go to last page",
