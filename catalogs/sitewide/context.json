@@ -100,7 +100,25 @@
     "validatorFiles.history": "Archived Validator builds. Distinguish an unsafe build from a missing one and keep version and checksum values intact.",
     "profileCms.builder.issue": "Validation errors in the website editor. Preserve the reported value exactly.",
     "waves.resultsPanel.leaderboard": "Wave result list controls. Keep current, projected and immediate vote totals distinct.",
-    "interface.feedback.actionFailed": "Insert a localized action label in {action}, never an English-only operation name. Keep the command recognizable when quoting the action."
+    "interface.feedback.actionFailed": "Insert a localized action label in {action}, never an English-only operation name. Keep the command recognizable when quoting the action.",
+    "waveStreamControls.actions": "Wave permission, approval and payment controls. A hold requires the score to stay at or above the threshold for the entire interval.",
+    "waveStreamControls.poll": "Vote controls and counts on public and encrypted polls. A count is a number of votes, and the percentage field contains the spoken number without its unit. The time includes a relative direction such as in two hours or five minutes ago.",
+    "profileDisplay.settings": "Profile settings, proxy access and notifications. The signed change in a rating is a difference. Keep the actor and poll choice intact.",
+    "nextgenGallery.collection.aboutMission": "The four audience sizes are formatted by the website. Keep the original progression from smallest to largest.",
+    "nextgenGallery.collection.noneBalloon": "Image description. The joke is that ETH stops someone from reaching the Ultimate Pebbles Set.",
+    "nextgenGallery.collection.allSeized": "Seized means collected by the owner, not confiscated.",
+    "nextgenGallery.collection.notSeized": "Seized means collected by the owner, not confiscated.",
+    "nextgenGallery.collection.liveHint": "The faster alternative is the smaller 2K download preset. {resolution} is its fixed visible label, 2K.",
+    "nextgenGallery.collection.largePebbles": "The warning is for a large 8K or 16K file. {resolution} is the visible preset label.",
+    "home.nowMinting.stats.balance.seized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "home.nowMinting.stats.balance.unseized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "user.collected.filters.seized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "user.collected.stats.seasons.unseized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "subscriptions.upcoming": "Subscription quantities are the number of artwork editions requested. The title and token number identify the artwork. Preserve the # before a token and x before the quantity.",
+    "waves.artSubmission.agreement.confirmation": "First-person confirmation. The artist has read and understood the text and intends to certify it by signing with a wallet. Do not imply it has been signed.",
+    "waves.artSubmission.airdrop": "The artist allocates a fixed total of editions across recipients. Distinguish shares remaining from shares over the limit.",
+    "networkBrowse.mintMetrics.recent": "Chart heading for the latest mint events. A mint issues an artwork. The page uses .one when the count has the one category. It uses the same language’s .other for every other category, including few and many. Use quantity-neutral wording for those languages.",
+    "nextgenGallery.collection.allTraitTypes": "A localized list of trait names replaces {traits}. All types of those traits are included in the set."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
