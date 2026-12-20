@@ -32,23 +32,23 @@
     },
     "ko-KR": {
       "status": "ai-reviewed",
-      "reviewRevision": "4024f8b06bae908a1e5f7141d0636dd8c3e1a315d22cfd811ccb7073750741ea"
+      "reviewRevision": "4d7e870bd74e2b5829de579c2c12847c9357db162314acab8a9bb4acdb98ce4c"
     },
     "zh-Hans": {
       "status": "ai-reviewed",
-      "reviewRevision": "fc7cd8374574ee6fb8fa1f6d1cfceb3917460a26ef55770b1366a4026c808ab8"
+      "reviewRevision": "f719f23873f50dc524193b20e9ef31afe97ea9af194378123db7ab0e2003410b"
     },
     "zh-Hant": {
       "status": "ai-reviewed",
-      "reviewRevision": "f8e67f913b888cd21f957ddfef3df57a517f119833467a6d5a94902e7ba3c637"
+      "reviewRevision": "b35d49e370a1223d7eba0f05de45dba2fd9532820442921cc927e3aee012064e"
     },
     "tr-TR": {
       "status": "ai-reviewed",
-      "reviewRevision": "fdf8e868518811037daf0f59d985809bb9c997ed43fd2c35dd90b4faab47082e"
+      "reviewRevision": "1b104797b3d75a45e5dd790c267dc09fde7db696cb85bf42ddadd2a510545adf"
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "0765bf5b3e023da198b04c06590c703b8f8ffdf2aef928780e1df18204eef2ed"
+      "reviewRevision": "9d47052acd91289ca234c1c502bebeae02b12100c6fa6b34deb10d67e6df0d1a"
     }
   },
   "license": "Apache-2.0"
