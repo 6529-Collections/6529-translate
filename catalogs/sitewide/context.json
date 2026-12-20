@@ -154,7 +154,6 @@
     "interface.notificationsTitle": "Browser title for notifications. Its unread variant includes a formatted count. Keep the domain in both titles.",
     "waves.artSubmission.card": "Fallback text for missing artwork metadata. Preserve The Memes as the collection name. Never replace the artist’s title or description.",
     "waves.artSubmission.resubmission": "Explain why the artist cannot resubmit. The submission window may be closed, the current profile may be ineligible or the action may be temporarily unavailable.",
-    "artBrowse.rememes.verified": "The contract, token IDs and references passed validation. This step precedes signing and submission. Keep OpenSea Shared Storefront as the product name.",
     "artBrowse.mint": "Browser title for minting a card. Its artwork name, token identifier and collection name are supplied by the website.",
     "networkBrowse.collectionReportTitle": "Combine the localized report heading with the collection name in the browser title.",
     "home.comingUp": "The leading artwork is currently first by votes. Results are still pending. Other ranks use an ordinal in English and a formatted number in the other languages.",
@@ -166,7 +165,18 @@
     "user.collected.stats.walletActivity.forAmount": "Wallet activity shows the transaction price. The amount includes the currency symbol. Place the entire value where it reads naturally.",
     "waves.streamControls.peer.clockMismatch": "The verification time differs from the device clock. Refer to the exact localized name of the Check again button.",
     "waves.streamControls.peer.verificationStopped": "The chat could not verify access. Use the localized labels of Check again and Join on this device. The second action is conditional and the wallet may request approval.",
-    "waves.streamControls.peer.accessDenied": "The current sign-in could not verify access. Keep the instruction to use the reader’s own profile. The direct wallet sign-in instruction applies to the web."
+    "waves.streamControls.peer.accessDenied": "The current sign-in could not verify access. Keep the instruction to use the reader’s own profile. The direct wallet sign-in instruction applies to the web.",
+    "waves.dropControls.artistProfile": "Artist gallery headings use the supplied name. The View button can refer to submissions, minted Memes or both. Inflect each count and noun independently as the object of that action. The artwork count beneath the title stands alone.",
+    "waves.dropControls.waveActivity.showing": "Count only the Waves visible in the creator preview. More Waves may be available.",
+    "profileDisplay.curations.sourcePosts": "The number of posts in the source Wave can differ from the number the profile has curated.",
+    "profileDisplay.curations": "Distinguish a profile with no curations from a specific curation with no posts. Only the owner sees the instructions to create a curation or add a post. Preserve the supplied title.",
+    "user.collected.stats.walletActivity.action": "Transaction descriptions. Seized means minted. Keep minting, purchases, sales, airdrops, transfers and burns distinct. The sender and recipient include their own connecting words. The optional price includes its connecting words and currency symbol.",
+    "user.collected.stats.walletActivity.toAddress": "The linked address receives the item. Keep the supplied name or address unchanged.",
+    "user.collected.stats.walletActivity.fromAddress": "The linked address sends the item. Keep the supplied name or address unchanged.",
+    "user.collected.stats.walletActivity.nullAddress": "The null address has a known role in the transaction history. The unknown label is a fallback when no matching wallet is available.",
+    "interface.nextDropValue": "The supplied value is a formatted calendar date or time for the next Drop. Avoid language that implies a countdown.",
+    "user.profile.rep.contributors": "Raters gave REP to the profile in this category. Receivers got REP from it. Each View label opens the corresponding list. Use the few form where the language requires it and keep the formatted count.",
+    "home.nowMinting.stats.soldOut": "Short mint status in the homepage statistics grid when the drop is complete and no editions remain. No placeholders."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
