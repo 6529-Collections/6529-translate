@@ -21386,7 +21386,7 @@
   "waves.streamControls.peer.retry": "Tekrar kontrol et",
   "waves.streamControls.peer.send": "Gönder",
   "waves.streamControls.peer.sending": "Gönderiliyor…",
-  "waves.streamControls.peer.sessionEnded": "Bağlantı kapandı. Hesabınızı doğrulamak için yeniden giriş yapın.",
+  "waves.streamControls.peer.sessionEnded": "Bağlantı kapandı. Hesabınızı doğrulamak için yeniden oturum açın.",
   "waves.streamControls.peer.signIn": "P2P için oturum aç",
   "waves.streamControls.peer.timeline": "Herkese açık mesajlar",
   "waves.streamControls.peer.title": "Eşler arası sohbet",

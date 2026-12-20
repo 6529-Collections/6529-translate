@@ -21386,7 +21386,7 @@
   "waves.streamControls.peer.retry": "Verificar novamente",
   "waves.streamControls.peer.send": "Enviar",
   "waves.streamControls.peer.sending": "Enviando…",
-  "waves.streamControls.peer.sessionEnded": "A conexão foi encerrada. Entre novamente para verificar sua conta.",
+  "waves.streamControls.peer.sessionEnded": "A conexão foi encerrada. Faça login novamente para verificar sua conta.",
   "waves.streamControls.peer.signIn": "Fazer login para usar P2P",
   "waves.streamControls.peer.timeline": "Mensagens públicas",
   "waves.streamControls.peer.title": "Chat entre pares",
