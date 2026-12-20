@@ -28,7 +28,7 @@
     },
     "ja-JP": {
       "status": "ai-reviewed",
-      "reviewRevision": "1a00cd32b1817393c339ca790740d5af8639059a5fe8b2aa7e3a144828ecb509"
+      "reviewRevision": "249b8ba23e5b682968a8f670b609378a64eb84435f2e7a7b8ea33c8936c3e30b"
     },
     "ko-KR": {
       "status": "ai-reviewed",
@@ -40,7 +40,7 @@
     },
     "zh-Hant": {
       "status": "ai-reviewed",
-      "reviewRevision": "784bc0fd9b19cdc5cc8723e7e66caaf66b17c2b41c1cf80c6107d0e0827fb053"
+      "reviewRevision": "8b063f5221dd82501991cec70aaff5b05ea70e11e7708de0936be83db404f008"
     },
     "tr-TR": {
       "status": "ai-reviewed",
