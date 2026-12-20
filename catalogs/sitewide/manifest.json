@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "c8b1ca802372175c761c40922fda8176e2d8593a99410761ae387f2af9c5b46c",
+  "sourceRevision": "3b351f4cc67d2d9a50803fa38bcc74c20749d383a2e5f27768aa44e31e95ed9b",
   "locales": {
     "en-US": {
       "status": "source"
@@ -12,43 +12,43 @@
     },
     "pt-BR": {
       "status": "ai-reviewed",
-      "reviewRevision": "527ffe7de64af722642c8f31a2e63ca1da2bfb369ddc84bb45cf689150ffb7fd"
+      "reviewRevision": "62b8272952b022138c9b346b5ce2687477a2bca3220190b545e8830be5e2da47"
     },
     "es-ES": {
       "status": "ai-reviewed",
-      "reviewRevision": "f457434d641228e580cd71cfe25dfe9d2df12ee8fd7cf98944c4409270a66ebf"
+      "reviewRevision": "66d057c82b34a41ea3c3e816bf6287533517ec1a5f3a24771e2ed70435d9d3c0"
     },
     "fr-FR": {
       "status": "ai-reviewed",
-      "reviewRevision": "c1ebc60eaf9e5f02c7a3ef49609600805e9b568f9c347f7485ecdad5a828b0da"
+      "reviewRevision": "14f0ae250f61ed14d1c3cb6a7e276c0a1538fe030e092d599065cff0bc5a4611"
     },
     "de-DE": {
       "status": "ai-reviewed",
-      "reviewRevision": "6beb92d9e925f60c6dc51fe5a6dc7b539b8eca5d3e6164fde97ac34903b257b4"
+      "reviewRevision": "4d9533a58591316dd71c8f8fc224bf456fb00cf98ad5a62008006c6e49430672"
     },
     "ja-JP": {
       "status": "ai-reviewed",
-      "reviewRevision": "d5af409b072d3f7285fcd814615755b90bb47315c85be96e8c83961281ff5339"
+      "reviewRevision": "6ec63cfc1c55fb3dde4fdc8467beaec582bf99139f290ff81545a3593105f7c2"
     },
     "ko-KR": {
       "status": "ai-reviewed",
-      "reviewRevision": "33226785c5e0952e5b97b9904ea55ae2f8a89704641184c5e8e7468aafa2477f"
+      "reviewRevision": "cbb9804b2ceabf91b3ed5d3e0d10077f9e4c1837422eb6b18cd02e2c8c19d274"
     },
     "zh-Hans": {
       "status": "ai-reviewed",
-      "reviewRevision": "5d69156c890a73bac0a5a66c9eec31af53bc36d9803406b37bf42084773963df"
+      "reviewRevision": "4712d52314bc468c4706f542a624d0c4ed74e6049725bbcf1c5aa8eafd8698c5"
     },
     "zh-Hant": {
       "status": "ai-reviewed",
-      "reviewRevision": "6ebd61d3b9d38883146c2a99e6d78575e419f430bb80832b91674a43805188d9"
+      "reviewRevision": "b14709ff719827b8511f319672ec5917cb70cd36993807e63ca67fa8a33c96c3"
     },
     "tr-TR": {
       "status": "ai-reviewed",
-      "reviewRevision": "b63d6896f30aab703c5ea4f1ade87b8d3d8ad45086e4500008b9de080eb2113a"
+      "reviewRevision": "15151199adbc045069c13b6a814fb9038c06fe4fbfbcbcf99e41b569c0dc6a01"
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "3938e38b5e36583be527ee6abbd197b1699472d3c154f240e8bf7dc9fe7b2b6d"
+      "reviewRevision": "fda82fb1e0e796296665588f42f2d9aeedc943d6adfa8899b20b2f752c729c8d"
     }
   },
   "license": "Apache-2.0"
