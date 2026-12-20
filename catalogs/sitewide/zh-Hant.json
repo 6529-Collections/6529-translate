@@ -253,7 +253,7 @@
   "about.faq.gettingStartedIntro": "開始很簡單：",
   "about.faq.goToLink": "前往 {link1}",
   "about.faq.gradientHolderBenefits": "Gradient 持有者可獲得 2% 的 TDH 加成。身為去中心化使命的早期支持者，他們也會被列入 The Memes 的允許名單。我們很重視他們參與這個網路。",
-  "about.faq.gradientsCollectionOverview": "6529 Gradients 是一個 NFT 系列，於 2021 年十月推出，收錄了 6529 標誌的 101 種灰階變化版本。這個系列已永久停止新增 NFT。",
+  "about.faq.gradientsCollectionOverview": "6529 Gradients 是一個 NFT 系列，於 {releaseDate}推出，收錄了 6529 標誌的 101 種灰階變化版本。這個系列已永久停止新增 NFT。",
   "about.faq.gradientsNotRelatedToMemes": "該系列與 The Memes 沒有直接關係。它早於 The Memes，最初是作為一個純概念性項目而創作。",
   "about.faq.gradientsSecondaryMarketLink": "該系列的二級市場可於此處找到：{link1}",
   "about.faq.helpCurateContent": "協助策展內容。",

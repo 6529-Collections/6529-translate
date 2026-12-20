@@ -253,7 +253,7 @@
   "about.faq.gettingStartedIntro": "Der Einstieg ist einfach:",
   "about.faq.goToLink": "Gehe zu {link1}",
   "about.faq.gradientHolderBenefits": "Gradient-Halter erhalten einen TDH-Boost von 2 %. Sie sind außerdem als frühe Unterstützer der Dezentralisierungsmission in den Allowlists von The Memes enthalten, und wir schätzen ihre Beteiligung am Netzwerk.",
-  "about.faq.gradientsCollectionOverview": "6529 Gradients ist eine NFT-Kollektion mit 101 Graustufenvarianten des 6529-Logos. Sie erschien im Oktober 2021. Die Kollektion ist endgültig abgeschlossen. Es kommen keine weiteren NFTs hinzu.",
+  "about.faq.gradientsCollectionOverview": "6529 Gradients ist eine NFT-Kollektion mit 101 Graustufenvarianten des 6529-Logos. Sie erschien im {releaseDate}. Die Kollektion ist endgültig abgeschlossen. Es kommen keine weiteren NFTs hinzu.",
   "about.faq.gradientsNotRelatedToMemes": "Die Kollektion steht in keinem direkten Zusammenhang mit The Memes. Sie entstand vor The Memes und war als rein konzeptionelles Projekt gedacht.",
   "about.faq.gradientsSecondaryMarketLink": "Der Sekundärmarkt für die Kollektion ist hier zu finden: {link1}",
   "about.faq.helpCurateContent": "Bei der Kuratierung von Inhalten helfen.",
