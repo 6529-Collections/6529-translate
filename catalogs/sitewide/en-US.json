@@ -17737,7 +17737,7 @@
   "subscriptions.upcoming.more": "More",
   "subscriptions.upcoming.notSubscribed": "Not subscribed",
   "subscriptions.upcoming.quantity": "Subscription quantity for {title} #{token}",
-  "subscriptions.upcoming.selectQuantity": "Select subscription quantity for {title}",
+  "subscriptions.upcoming.selectQuantity": "Select subscription quantity for {title} #{token}",
   "subscriptions.upcoming.showLess": "Show Less",
   "subscriptions.upcoming.showMore": "Show More",
   "subscriptions.upcoming.subscribeSuccess": "Subscribed.",

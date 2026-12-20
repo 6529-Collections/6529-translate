@@ -17737,7 +17737,7 @@
   "subscriptions.upcoming.more": "Mehr",
   "subscriptions.upcoming.notSubscribed": "Nicht abonniert",
   "subscriptions.upcoming.quantity": "Subscription-Menge für {title} #{token}",
-  "subscriptions.upcoming.selectQuantity": "Anzahl der Exemplare im Abo für {title} auswählen",
+  "subscriptions.upcoming.selectQuantity": "Anzahl der Exemplare im Abo für {title} #{token} auswählen",
   "subscriptions.upcoming.showLess": "Weniger anzeigen",
   "subscriptions.upcoming.showMore": "Mehr anzeigen",
   "subscriptions.upcoming.subscribeSuccess": "Abonniert.",
