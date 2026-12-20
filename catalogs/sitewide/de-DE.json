@@ -17729,7 +17729,7 @@
   "subscriptions.topUp.validation.selectOption": "Wähle eine Aufladeoption",
   "subscriptions.topUp.validation.wallet": "Du musst eine aktive Wallet-Verbindung haben, um aufzuladen",
   "subscriptions.upcoming.changeError": "Token-Abonnement konnte nicht geändert werden.",
-  "subscriptions.upcoming.countError": "Abonnementanzahl konnte nicht aktualisiert werden.",
+  "subscriptions.upcoming.countError": "Die Anzahl der Exemplare im Abo konnte nicht aktualisiert werden.",
   "subscriptions.upcoming.countLabel": "Anzahl im Abo: x{count}",
   "subscriptions.upcoming.countUpdatedDetail": "{title} #{token}: {count}.",
   "subscriptions.upcoming.empty": "Keine bevorstehenden Drops gefunden",
