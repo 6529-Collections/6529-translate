@@ -131,6 +131,31 @@ inherited copies together. Record `revision([sourceRevision, data])` for
 a locale only after reviewing that exact version. A `reviewed` entry also
 requires a review PR link. Refreshing a hash alone does not review the words.
 
+## Sign your work
+
+Each contributor signs off their own commits. The signoff certifies that
+you have the right to submit the work under the
+[Developer Certificate of Origin](https://developercertificate.org/).
+Read the [contribution terms](#contribution-terms) before signing.
+
+In the GitHub editor, use the signoff option when you commit. If you work
+locally, check that Git uses your name and an email address you want to
+include in public commits. You can use your GitHub no-reply address.
+
+```sh
+git config user.name
+git config user.email
+git commit -s -m "Clarify the Spanish search announcement"
+```
+
+The `-s` option adds a `Signed-off-by` line with your Git identity. Never
+sign on someone else’s behalf. The `DCO` check verifies signoffs and the
+`catalog` check runs the tests and validates the translations. Both must
+pass before a pull request can merge into `main`. If a check fails, open
+its details in the pull request for instructions.
+
+For sensitive reports, follow the [security policy](SECURITY.md).
+
 ## Contribution terms
 
 Submit only work you have the right to contribute. Software and catalog
