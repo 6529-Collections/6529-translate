@@ -30,6 +30,8 @@
     "waves.unableToLoad": "The viewer’s list of Waves could not load.",
     "waves.waveDetails": "Identify the Wave preview using its title, {name}.",
     "waves.openDrop": "Open drop opens a single post. Keep Drop as a product noun in translation.",
+    "waves.streamControls.peer.membershipInactive": "Recovery instructions when the previous P2P connection on this device is inactive. Match the translated button labels Leave, Check again and Join on this device in that order. Joining is optional and the last button may not appear.",
+    "waves.streamControls.peer.backgrounded": "Status after this page went into the background and the P2P connection closed. Match the translated Check again button. It verifies access without automatically rejoining.",
     "waves.artSubmission": "Artwork submission, resubmission and upload controls. Distinguish the Drop post from dragging a file.",
     "waves.discoveryScore": "Wave discovery score explanations and calculator. Preserve the meaning of each score component, penalty and fallback.",
     "waves.creationSettings": "Settings for creating a Wave. Keep participation, approval, nomination and winning conditions distinct. Keep the example 1-3, 5, 7-9 exactly as written. The field accepts ASCII commas and hyphens.",
