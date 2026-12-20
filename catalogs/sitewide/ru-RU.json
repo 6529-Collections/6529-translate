@@ -23004,7 +23004,7 @@
   "waves.creationSettings.memeCard.searchPlaceholder": "Поиск по названию или ID Meme-карты",
   "waves.creationSettings.memeCard.selected": "Выбрано",
   "waves.creationSettings.memeCard.selectionDescription": "Выберите конкретные Meme-карты. Выбор всех Meme-карт соответствует обычному TDH.",
-  "waves.creationSettings.memeCard.tdhLabel": "Meme Card TDH",
+  "waves.creationSettings.memeCard.tdhLabel": "TDH карт Meme",
   "waves.creationSettings.memeCard.validation.contract": "Для TDH карт Meme можно использовать только карты Meme.",
   "waves.creationSettings.memeCard.validation.full": "Выбор всех карт Meme равнозначен обычному TDH. Выберите меньший набор.",
   "waves.creationSettings.memeCard.validation.invalid": "Можно добавлять только существующие идентификаторы карт Meme.",

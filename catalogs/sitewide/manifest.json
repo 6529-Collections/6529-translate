@@ -16,15 +16,15 @@
     },
     "es-ES": {
       "status": "ai-reviewed",
-      "reviewRevision": "667ce57503f125586776a5051b4cdb680088cec66f2801d4914c6ac39f7fa62b"
+      "reviewRevision": "68d83269e03c1943e1deef4978372c910fd966826dd0a2a9f068716712bc86ca"
     },
     "fr-FR": {
       "status": "ai-reviewed",
-      "reviewRevision": "50fed41a9a2e540b51baf784b8c51e46c58403f3f3eb9af7d67d75a49ca8c3e1"
+      "reviewRevision": "753d4fafb9e6d3e55537bf9148fddfd8833d8c1bfb0bdf795438d844522e85f1"
     },
     "de-DE": {
       "status": "ai-reviewed",
-      "reviewRevision": "6d6b79107718e8fd7f34ff6bb6e9b0ad6b13091363f15253b03710c2ad023786"
+      "reviewRevision": "c01a6036d8712e6679ef87b6196d57c8e638edeba312102053b7dbd38b215b83"
     },
     "ja-JP": {
       "status": "ai-reviewed",
@@ -48,7 +48,7 @@
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "5f928c818de641b53e634896df22be28ddb270db3dc42a92197490fd12a2b9d3"
+      "reviewRevision": "07c96d29575c84af7b1ddf0dd52cba589483460594db5de532e89a0ef61c2096"
     }
   },
   "license": "Apache-2.0"
