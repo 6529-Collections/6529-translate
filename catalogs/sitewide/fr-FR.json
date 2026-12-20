@@ -7373,6 +7373,8 @@
   "join6529.visual.memeCardFallbackAria": "{label} Meme Card",
   "join6529.visual.memeFallback": "Meme",
   "join6529.visual.wave": "Wave",
+  "languageSelector.automatic": "Automatique (langue du navigateur)",
+  "languageSelector.label": "Langue",
   "leaderboard.downloadAllPages": "Télécharger toutes les pages",
   "leaderboard.downloadPage": "Télécharger la page",
   "leaderboard.saveOrShareAllPages": "Enregistrer ou partager toutes les pages",
