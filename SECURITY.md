@@ -3,8 +3,8 @@
 ## Report a vulnerability
 
 Use [GitHub’s private reporting form](https://github.com/6529-Collections/6529-translate/security/advisories/new)
-to reach the maintainers. If the form is unavailable, send the owner a
-private message on [6529.io](https://6529.io).
+to reach the maintainers. If the form is unavailable, send a private message
+to [the owner on 6529.io](https://6529.io/punk6529).
 
 Please keep security reports out of public issues, pull requests and Waves.
 Include the affected catalog or tool, the commit you checked, what happened
