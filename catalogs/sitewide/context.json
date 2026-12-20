@@ -118,7 +118,27 @@
     "waves.artSubmission.agreement.confirmation": "First-person confirmation. The artist has read and understood the text and intends to certify it by signing with a wallet. Do not imply it has been signed.",
     "waves.artSubmission.airdrop": "The artist allocates a fixed total of editions across recipients. Distinguish shares remaining from shares over the limit.",
     "networkBrowse.mintMetrics.recent": "Chart heading for the latest mint events. A mint issues an artwork. The page uses .one when the count has the one category. It uses the same language’s .other for every other category, including few and many. Use quantity-neutral wording for those languages.",
-    "nextgenGallery.collection.allTraitTypes": "A localized list of trait names replaces {traits}. All types of those traits are included in the set."
+    "nextgenGallery.collection.allTraitTypes": "A localized list of trait names replaces {traits}. All types of those traits are included in the set.",
+    "validatorGuide.reading.prose": "Validator setup, safety and troubleshooting. Keep limits, dates, exceptions and warnings precise. Numbered code, label and link slots insert fixed text and controls. Keep each slot paired with its instruction. Translate link captions separately. Localise decimal marks in measurements and US dollar amounts. Keep software versions and network addresses literal. Check the punctuation in the original label before adding a sentence break.",
+    "waveStreamControls.remaining": "Wave creation, outcomes, card selection and artwork previews. The keyboard hints name the Escape and Enter keys. The app supplies the action. Keep IPFS, Arweave, CID and HTML intact. A preview requires an approved gateway and the final artwork runs in a sandboxed iframe.",
+    "waveStreamControls.nomineeRep": "Metric heading. Keep the exact category name MemesNominee and the unit REP.",
+    "waveDropControls.curation": "Distinguish a Wave without curations from one whose curations the viewer cannot manage.",
+    "waveDropControls.reactions": "One emoji on a Drop. The tooltip names the people who reacted. The button in {more} includes the conjunction and a count of additional people. Keep it separate from the profile links in {profiles}.",
+    "waveResultsPanel": "Wave results and loading states. A count may describe all winners, additional winners or winners hidden because Drop data is missing. Preserve Rep and NIC as award units. The approval time is in UTC.",
+    "waveDiscoveryScore.labels.tdhSources": "Posters are people who post in the Wave. The score includes their TDH and the creator’s TDH.",
+    "networkBrowse.tools": "Both mapping tools read wallet addresses from a CSV file and return addresses from the NFTDelegation contract. Consolidation also takes balances. The nearest block is a prediction.",
+    "networkBrowse.techReport": "Navigation within a Tech report. Each repository groups its original reports. Keep the back link consistent with the Tech page title.",
+    "ratingDisplay.contributors": "A rater gives a REP rating and a receiver gets it. The dialog can show everyone or a single category. Match the terms on the REP category screen.",
+    "nextgenGallery.remaining": "Height uses either the screen size or an exact number of pixels. The supplied height has no unit.",
+    "nextgenGallery.phase": "Short badges for the dates of the allowlist and public mint phases. A live phase does not guarantee an available mint.",
+    "nextgenGallery.customRender": "Animated and static describe motion. OG selects the original artwork script and Final selects its last version.",
+    "nextgenGallery.displayOptions": "A thumbnail is a small preview. Preserve both the resolution label and the file size with its unit.",
+    "artBrowse.collectionSwitcherLabel": "Accessible name of the collection switcher. The collection name also appears in the title or logo.",
+    "interface.headerCollectionToken": "Compact artwork heading. Keep the collection name, number sign and token identifier. The ReMeme heading includes a shortened contract address.",
+    "collectionControls.rememes": "Submission and verification of ReMemes. Keep ReMeme and OpenSea Shared Storefront Contract intact. The spoken link name should include the visible View action in the same language.",
+    "dropForge.feedback.previewPhoto": "Open the photo preview. The name is the filename shown beside the action.",
+    "reviewbotAdmin": "6529bot review dashboard. A requestor asks for a review and the author owns the pull request. Top means highest spend. Latest Head is the abbreviated Git commit ID. Stale claims are expired job leases. Keep 6529bot, HTTP and SES intact.",
+    "waveStreamControls.remaining.selectedCards": "The picker uses .one for the one plural category and .other for every other category. Use count-neutral wording in .other when few or many require a different form."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
