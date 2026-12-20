@@ -82,7 +82,17 @@
     "profileDisplay.waveCounts": "Wave picker summary. {posts} is the localized post count and {joined} is the number of people who joined. Neither is a date.",
     "dropForge.openLabelItem": "Accessible name for a storage link. {label} is a media label and {label2} is its storage location, such as on IPFS.",
     "dropForge": "Avatar and thumbnail text identifies the claim or media. Open labels name a link and tell the reader if it opens a new tab. Keep labels consistent with the visible buttons.",
-    "waveFeedback.outcomeCount": "Number of configured outcomes for a Wave. Zero has a separate empty state."
+    "waveFeedback.outcomeCount": "Number of configured outcomes for a Wave. Zero has a separate empty state.",
+    "waves.linkPreview.artBlocks": "Text, accessibility labels and image descriptions for Art Blocks previews in Waves. Keep artist names, token IDs and collection names as supplied.",
+    "waves.linkPreview.marketplace": "Artwork listing previews. Leave token symbols, currencies, marketplace brands and addresses unchanged.",
+    "waves.linkPreview.wikimedia": "Attribution and source links. The article itself stays in the language of the linked source.",
+    "tokenPicker.ranges.selected": "Number of selected tokens. The one, few, many and other variants follow the display language's plural rules.",
+    "collectionControls.rememes.requirements": "ReMemes form eligibility. Preserve the TDH threshold, the greater-than sign and the contract deployer condition.",
+    "nextgenActions.admin.form": "NextGen collection management. Translate input labels and feedback, preserving every action, quantity, identifier and unit.",
+    "distributionPlanActions": "Snapshot and distribution controls. The labels describe actions on a plan. Generated addresses and instruction values stay unchanged.",
+    "delegationForms": "Delegation and consolidation form labels. Be precise about the granting and receiving wallets.",
+    "dropForge.feedback": "Status and validation messages for submitting art. Keep the action separate from the saved result.",
+    "artBrowse.transferCopies": "Count of artwork copies. The one, few, many and other variants follow the display language's plural rules."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
