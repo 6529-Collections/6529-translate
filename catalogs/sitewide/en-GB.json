@@ -1292,6 +1292,8 @@
   "profileDisplay.activity.classification.organization": "Organisation",
   "profilePreferences.notifications.ALL.label": "All",
   "profilePreferences.notifications.heading": "Notifications",
+  "provenance.governance.calls.authorizePublisher": "Authorise publisher key {publisher}",
+  "provenance.governance.calls.registerCanonicalization": "Register canonicalisation {literal}",
   "qrScanner.error.fallbackGuidance": "Make sure you're using the latest version of the 6529 Mobile app and that camera access is enabled in your device settings.",
   "qrScanner.error.scanFailed": "Scan failed.",
   "qrScanner.iconAlt": "QR Scanner",
