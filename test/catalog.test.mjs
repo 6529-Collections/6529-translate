@@ -398,6 +398,9 @@ test("instructions to leave an identity name the localized control", () => {
     { [message]: current[message], [action]: label }, false, "sitewide");
   check(current[action]);
   assert.throws(() => check("別のボタン"), /must include/);
+  const ru = makeBrief("ru-RU", "sitewide").current;
+  assert.equal(ru[action], "Выйти из этой идентичности");
+  assert.ok(ru[message].includes(ru[action]));
 });
 
 test("unavailable metrics retain their own visible labels", () => {
