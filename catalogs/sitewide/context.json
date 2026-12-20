@@ -101,7 +101,10 @@
     "validatorFiles.history": "Archived Validator builds. Distinguish an unsafe build from a missing one and keep version and checksum values intact.",
     "profileCms.builder.issue": "Validation errors in the website editor. Preserve the reported value exactly.",
     "waves.resultsPanel.leaderboard": "Wave result list controls. Keep current, projected and immediate vote totals distinct.",
-    "interface.feedback.actionFailed": "Insert a localized action label in {action}, never an English-only operation name. Keep the command recognizable when quoting the action."
+    "interface.feedback.actionFailed": "Insert a localized action label in {action}, never an English-only operation name. Keep the command recognizable when quoting the action.",
+    "readingControls.profile": "Profile settings, proxy access and notifications. The signed change in a rating is a difference. Keep the actor and poll choice intact.",
+    "readingControls.nextGen": "Artwork controls and trait sets. Seized means collected. Keep artwork and artist names unchanged. The balloon is a visual joke about ETH and an Ultimate Pebbles Set. The four audience sizes are already formatted and must keep their original order.",
+    "readingControls.waves": "Poll options and Wave approval thresholds. The votes placeholder contains the complete count and unit. The percentage placeholder contains only the number. A hold requires the score to remain at or above the threshold for the whole interval."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
