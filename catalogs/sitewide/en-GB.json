@@ -1927,8 +1927,6 @@
   "validator.authorize.version.implausible": "Authorisation #{version} is far above the number a validator drafts, which is one above the account's last authorisation. A later authorisation needs a larger number still. Don't sign unless you expected this number.",
   "validator.authorize.version.label": "Authorisation",
   "validator.guide.notarized": "notarised by Apple",
-  "validatorGuide.reading.heading.authorize": "4. Authorise with your wallet",
-  "validatorGuide.reading.pages.authorize": "Authorise with your wallet",
   "validatorGuide.reading.prose.authorize.canDraftAuthorizationNeedsAnotherValidator": "It can't draft the authorisation: it needs another validator to answer first. At home, wait until the first screen shows {label1} as {label2}. If no validator answers after 10 minutes, see {link3}.",
   "validatorGuide.reading.prose.authorize.tdhRootsSentenceMeansEachDaySTdh": "\"TDH roots\" in the sentence means each day's TDH result, and \"this account\" means your identity, or the wallet alone if it is in no identity. The sentence names daily TDH only. The network accepts the same authorisation, so the same keys also make and vote on its blocks. Neither use lets the keys move your NFTs or funds.",
   "validatorGuide.reading.prose.authorize.walletSigningScreenAlsoNamesSite": "Your wallet's signing screen also names the site that asks. It must be {code1} and a number (your own validator), your validator's home-network address if you opened the step on another device with {label2}, or {code3} (the phone page). Reject anything else, and never sign an authorisation that someone sent you.",
