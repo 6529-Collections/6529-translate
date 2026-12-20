@@ -21464,7 +21464,7 @@
   "waveFeedback.approvalStatus.rulesTitle": "Правила одобрения",
   "waveFeedback.approvalStatus.statusError": "Не удалось проверить статус одобрения. Голосование и создание приостановлены до успешной проверки.",
   "waveFeedback.approvalStatus.threshold": "{threshold} {credit}",
-  "waveFeedback.approvalStatus.underMinute": "Меньше 1 мин",
+  "waveFeedback.approvalStatus.underMinute": "меньше минуты",
   "waveFeedback.approvalStatus.weightedHoldRule": "Эта Wave использует {creditNoun}. Drop получает одобрение, когда его оценка с учётом времени достигает порога в {threshold} (единица расчёта — {creditNoun}) и не опускается ниже него в течение {duration}.",
   "waveFeedback.approvalStatus.weightedRule": "Эта Wave использует {creditNoun}. Drop получает одобрение, когда его оценка с учётом времени достигает порога в {threshold} (единица расчёта — {creditNoun}).",
   "waveFeedback.approvalStatus.weightedScoring": "Для одобрения берётся среднее за {duration}. Новые голоса набирают вес постепенно, поэтому текущая сумма голосов может превышать оценку для одобрения.",

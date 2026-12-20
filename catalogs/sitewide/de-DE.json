@@ -21464,7 +21464,7 @@
   "waveFeedback.approvalStatus.rulesTitle": "Genehmigungsregeln",
   "waveFeedback.approvalStatus.statusError": "Der Genehmigungsstatus konnte nicht geprüft werden. Abstimmen und Erstellen sind bis zur erfolgreichen Prüfung deaktiviert.",
   "waveFeedback.approvalStatus.threshold": "{threshold} {credit}",
-  "waveFeedback.approvalStatus.underMinute": "Unter 1 Min.",
+  "waveFeedback.approvalStatus.underMinute": "unter einer Minute",
   "waveFeedback.approvalStatus.weightedHoldRule": "Diese Wave verwendet {creditNoun}. Ein Drop wird genehmigt, wenn sein zeitgewichteter Wert {threshold} {creditNoun} erreicht und mindestens {duration} lang auf oder über dieser Schwelle bleibt.",
   "waveFeedback.approvalStatus.weightedRule": "Diese Wave verwendet {creditNoun}. Ein Drop wird genehmigt, wenn sein zeitgewichteter Wert {threshold} {creditNoun} erreicht.",
   "waveFeedback.approvalStatus.weightedScoring": "Für die Genehmigung zählt der Durchschnitt über {duration}. Neue Stimmen gewinnen allmählich an Gewicht. Daher kann die aktuelle Stimmenzahl den Genehmigungswert übersteigen.",

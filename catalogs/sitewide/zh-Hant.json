@@ -21464,7 +21464,7 @@
   "waveFeedback.approvalStatus.rulesTitle": "核准規則",
   "waveFeedback.approvalStatus.statusError": "無法確認核准狀態。確認成功前，投票和建立功能將暫停使用。",
   "waveFeedback.approvalStatus.threshold": "{threshold} {credit}",
-  "waveFeedback.approvalStatus.underMinute": "不到 1 分鐘",
+  "waveFeedback.approvalStatus.underMinute": "不到一分鐘",
   "waveFeedback.approvalStatus.weightedHoldRule": "此 Wave 使用{creditNoun}。當 Drop 的時間加權分數達到 {threshold} {creditNoun}，並在 {duration} 內持續不低於該值時，Drop 即可獲得核准。",
   "waveFeedback.approvalStatus.weightedRule": "此 Wave 使用{creditNoun}。當 Drop 的時間加權分數達到 {threshold} {creditNoun} 時，Drop 即可獲得核准。",
   "waveFeedback.approvalStatus.weightedScoring": "核准採用 {duration} 內的平均值。新投票的影響力會逐漸增加，因此目前的投票總數可能高於核准分數。",

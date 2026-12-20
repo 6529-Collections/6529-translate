@@ -21464,7 +21464,7 @@
   "waveFeedback.approvalStatus.rulesTitle": "Onay kuralları",
   "waveFeedback.approvalStatus.statusError": "Onay durumu kontrol edilemedi. Kontrol başarılı olana kadar oy verme ve oluşturma işlemleri duraklatıldı.",
   "waveFeedback.approvalStatus.threshold": "{threshold} {credit}",
-  "waveFeedback.approvalStatus.underMinute": "1 dakikadan az",
+  "waveFeedback.approvalStatus.underMinute": "bir dakikadan az",
   "waveFeedback.approvalStatus.weightedHoldRule": "Bu Wave için kullanılan kredi türü: {creditNoun}. Bir Drop, zamana göre ağırlıklı puanı {threshold} {creditNoun} eşiğine ulaşıp {duration} boyunca bu eşiğin altına düşmediğinde onaylanır.",
   "waveFeedback.approvalStatus.weightedRule": "Bu Wave için kullanılan kredi türü: {creditNoun}. Bir Drop, zamana göre ağırlıklı puanı {threshold} {creditNoun} eşiğine ulaştığında onaylanır.",
   "waveFeedback.approvalStatus.weightedScoring": "Onay için {duration} ortalaması kullanılır. Yeni oyların etkisi zamanla artar. Bu nedenle mevcut oy toplamı onay puanından yüksek olabilir.",

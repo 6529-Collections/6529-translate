@@ -21464,7 +21464,7 @@
   "waveFeedback.approvalStatus.rulesTitle": "Reglas de aprobación",
   "waveFeedback.approvalStatus.statusError": "No se ha podido comprobar el estado de aprobación. Los controles de votación y creación quedan en pausa hasta que la comprobación se complete correctamente.",
   "waveFeedback.approvalStatus.threshold": "{threshold} {credit}",
-  "waveFeedback.approvalStatus.underMinute": "Menos de 1 min",
+  "waveFeedback.approvalStatus.underMinute": "menos de un minuto",
   "waveFeedback.approvalStatus.weightedHoldRule": "Esta Wave usa {creditNoun}. Un Drop se aprueba cuando su puntuación ponderada en el tiempo alcanza el umbral de {threshold} en {creditNoun} y se mantiene al menos en ese nivel durante {duration}.",
   "waveFeedback.approvalStatus.weightedRule": "Esta Wave usa {creditNoun}. Un Drop se aprueba cuando su puntuación ponderada en el tiempo alcanza el umbral de {threshold} en {creditNoun}.",
   "waveFeedback.approvalStatus.weightedScoring": "La aprobación se basa en la media de {duration}. Los votos nuevos ganan peso poco a poco, por lo que los votos actuales pueden superar la puntuación de aprobación.",

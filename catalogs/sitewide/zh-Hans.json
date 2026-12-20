@@ -21464,7 +21464,7 @@
   "waveFeedback.approvalStatus.rulesTitle": "审批规则",
   "waveFeedback.approvalStatus.statusError": "无法检查审批状态。检查成功前，投票和创建功能将暂停使用。",
   "waveFeedback.approvalStatus.threshold": "{threshold} {credit}",
-  "waveFeedback.approvalStatus.underMinute": "不足 1 分钟",
+  "waveFeedback.approvalStatus.underMinute": "不足一分钟",
   "waveFeedback.approvalStatus.weightedHoldRule": "此 Wave 使用{creditNoun}。当 Drop 的时间加权得分达到 {threshold} {creditNoun}，并且在 {duration} 内持续不低于该值时，Drop 即可获批。",
   "waveFeedback.approvalStatus.weightedRule": "此 Wave 使用{creditNoun}。当 Drop 的时间加权得分达到 {threshold} {creditNoun} 时，Drop 即可获批。",
   "waveFeedback.approvalStatus.weightedScoring": "审批采用 {duration} 内的平均值。新投票的影响力会逐渐增加，因此当前的投票总数可能高于审批得分。",

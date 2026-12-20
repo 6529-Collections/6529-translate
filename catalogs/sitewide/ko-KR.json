@@ -21464,7 +21464,7 @@
   "waveFeedback.approvalStatus.rulesTitle": "승인 규칙",
   "waveFeedback.approvalStatus.statusError": "승인 상태를 확인할 수 없어요. 확인이 완료될 때까지 투표와 만들기 기능이 일시 중지돼요.",
   "waveFeedback.approvalStatus.threshold": "{threshold} {credit}",
-  "waveFeedback.approvalStatus.underMinute": "1분 미만",
+  "waveFeedback.approvalStatus.underMinute": "일 분 미만",
   "waveFeedback.approvalStatus.weightedHoldRule": "이 Wave의 투표 단위는 {creditNoun}이에요. Drop의 시간 가중 점수가 {creditNoun} 기준으로 {threshold}에 도달하고 {duration} 동안 그 이상을 유지하면 승인돼요.",
   "waveFeedback.approvalStatus.weightedRule": "이 Wave의 투표 단위는 {creditNoun}이에요. Drop의 시간 가중 점수가 {creditNoun} 기준으로 {threshold}에 도달하면 승인돼요.",
   "waveFeedback.approvalStatus.weightedScoring": "승인에는 {duration} 동안의 평균을 사용해요. 새 투표의 영향력은 서서히 커지므로 현재 투표 합계가 승인 점수보다 높을 수 있어요.",
