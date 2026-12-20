@@ -110,7 +110,11 @@
     "nextgenGallery.collection.allSeized": "Seized means collected by the owner, not confiscated.",
     "nextgenGallery.collection.notSeized": "Seized means collected by the owner, not confiscated.",
     "nextgenGallery.collection.liveHint": "The faster alternative is the smaller 2K download preset. {resolution} is its fixed visible label, 2K.",
-    "nextgenGallery.collection.largePebbles": "The warning is for a large 8K or 16K file. {resolution} is the visible preset label."
+    "nextgenGallery.collection.largePebbles": "The warning is for a large 8K or 16K file. {resolution} is the visible preset label.",
+    "home.nowMinting.stats.balance.seized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "home.nowMinting.stats.balance.unseized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "user.collected.filters.seized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "user.collected.stats.seasons.unseized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
