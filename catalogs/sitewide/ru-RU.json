@@ -27394,6 +27394,7 @@
   "waves.linkPreview.ens.wrapped": "Обёрнуто",
   "waves.linkPreview.farcaster.avatar": "Аватар Farcaster",
   "waves.linkPreview.farcaster.castImage": "Изображение из публикации {author} в Farcaster",
+  "waves.linkPreview.farcaster.channel": "канал",
   "waves.linkPreview.farcaster.channelIcon": "Значок канала",
   "waves.linkPreview.farcaster.channelIconNamed": "Значок канала {name}",
   "waves.linkPreview.farcaster.framePreviewAlt": "Предпросмотр фрейма",

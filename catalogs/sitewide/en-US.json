@@ -27394,6 +27394,7 @@
   "waves.linkPreview.ens.wrapped": "Wrapped",
   "waves.linkPreview.farcaster.avatar": "Farcaster avatar",
   "waves.linkPreview.farcaster.castImage": "Image from {author}'s cast",
+  "waves.linkPreview.farcaster.channel": "channel",
   "waves.linkPreview.farcaster.channelIcon": "Channel icon",
   "waves.linkPreview.farcaster.channelIconNamed": "{name} channel icon",
   "waves.linkPreview.farcaster.framePreviewAlt": "Frame preview",

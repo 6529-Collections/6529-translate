@@ -27394,6 +27394,7 @@
   "waves.linkPreview.ens.wrapped": "ラップ済み",
   "waves.linkPreview.farcaster.avatar": "Farcasterのアバター",
   "waves.linkPreview.farcaster.castImage": "{author}のキャストの画像",
+  "waves.linkPreview.farcaster.channel": "チャンネル",
   "waves.linkPreview.farcaster.channelIcon": "チャンネルアイコン",
   "waves.linkPreview.farcaster.channelIconNamed": "{name}チャンネルのアイコン",
   "waves.linkPreview.farcaster.framePreviewAlt": "フレームプレビュー",

@@ -27394,6 +27394,7 @@
   "waves.linkPreview.ens.wrapped": "Sarmalanmış",
   "waves.linkPreview.farcaster.avatar": "Farcaster avatarı",
   "waves.linkPreview.farcaster.castImage": "{author} tarafından paylaşılan gönderiden görsel",
+  "waves.linkPreview.farcaster.channel": "kanal",
   "waves.linkPreview.farcaster.channelIcon": "Kanal simgesi",
   "waves.linkPreview.farcaster.channelIconNamed": "{name} kanal simgesi",
   "waves.linkPreview.farcaster.framePreviewAlt": "Frame önizlemesi",

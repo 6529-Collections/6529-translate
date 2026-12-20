@@ -304,7 +304,8 @@
     "waves.artSubmission.upload.artworkPending": "Submission was sent. Inclusion in a block is pending. Preserve 6529 Network and advice to check before resending.",
     "waves.artSubmission.upload.editPending": "Edit was sent. Inclusion in a block is pending. Preserve 6529 Network and advice to check before editing again.",
     "validatorGuide.reading.prose.shared.releaseLabelsNotice": "Short caution shown in the new-computer, several-computers and ethereum-node guide. The author did not test the instructions. The cited interface labels come from release 0.31.0 source code. Preserve 0.31.0 exactly and keep both facts. This does not claim verification of the app or its labels.",
-    "waves.composition.dropComposer.dropUnavailable": "Error when a person in Wave chat tries to switch the composer to a participation Drop but does not meet the Wave eligibility requirements. Do not imply chat is unavailable, that a transaction failed, or that a Drop was submitted. Preserve product terms Drop and Wave."
+    "waves.composition.dropComposer.dropUnavailable": "Error when a person in Wave chat tries to switch the composer to a participation Drop but does not meet the Wave eligibility requirements. Do not imply chat is unavailable, that a transaction failed, or that a Drop was submitted. Preserve product terms Drop and Wave.",
+    "waves.linkPreview.farcaster.channel": "Generic placeholder shown only if a Farcaster channel preview has no name or ID. The component adds the leading slash. Provide the word alone. Never translate a supplied channel ID or name."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
