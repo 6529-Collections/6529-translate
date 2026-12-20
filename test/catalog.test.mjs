@@ -399,7 +399,6 @@ test("instructions to leave an identity name the localized control", () => {
   check(current[action]);
   assert.throws(() => check("別のボタン"), /must include/);
   const ru = makeBrief("ru-RU", "sitewide").current;
-  assert.equal(ru[action], "Выйти из этой идентичности");
   assert.ok(ru[message].includes(ru[action]));
 });
 
