@@ -16,7 +16,7 @@
     },
     "es-ES": {
       "status": "ai-reviewed",
-      "reviewRevision": "390f3a2f92f175c9d330977e25f792a8022a0b00e6471c2f7bf0b3485c6da06e"
+      "reviewRevision": "43fb52c761e9b0adb9212fe5201332e8a1df7ea1da1ad0f911a4894aba1dc9a2"
     },
     "fr-FR": {
       "status": "ai-reviewed",
@@ -24,19 +24,19 @@
     },
     "de-DE": {
       "status": "ai-reviewed",
-      "reviewRevision": "7321bc6d338988bd3b7aac6919a20e5fa3d0d2945f0687b616797de47dee6ea1"
+      "reviewRevision": "aead55d49063cd60ab0bcc73303819d7221004e496a8d25630ed7841d4432f4b"
     },
     "ja-JP": {
       "status": "ai-reviewed",
-      "reviewRevision": "45c9af74e8afc51c4cbf7f24951aa05e1fc5acc213e965cc36bb212f9473da0c"
+      "reviewRevision": "e038bc917d4c05ac75f2adeede8350d59baed70799e370f93b23367a116ffb35"
     },
     "ko-KR": {
       "status": "ai-reviewed",
-      "reviewRevision": "7fc913f426e0c146a2d94ffe3eb9374f0890223d858c8edbe483f14a0beb9d38"
+      "reviewRevision": "9bd0689da8391727270749558540aac0a333c8cdb39a213d608e781496e8eec1"
     },
     "zh-Hans": {
       "status": "ai-reviewed",
-      "reviewRevision": "d31d176a35607e999eeb48dca36167fbbd71338c431b9d09362768233ca8e884"
+      "reviewRevision": "1abdc670070f248a35a634d97b7759164d18ba4f2308e4623bc431fa4d555327"
     },
     "zh-Hant": {
       "status": "ai-reviewed",
@@ -48,7 +48,7 @@
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "317478301533940617dc950d7fc3b0200bc75a2708a97a940f3226c77521bcae"
+      "reviewRevision": "019830b55b4d0ab03c73dc0866db6f8a9173b8a67361c3cb2bd3b3a1054007e4"
     }
   },
   "license": "Apache-2.0"
