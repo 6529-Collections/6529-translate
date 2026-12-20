@@ -74,7 +74,14 @@
     "waves.creationSettings.memeCard.validation": "Choose a subset of Meme cards used to determine voting credit. Selecting all has the same effect as normal TDH. Keep Meme and TDH intact. Only the type of card is restricted, and no signing or account action is implied.",
     "waves.linkPreview.google": "Buttons and image alternatives for Google documents, sheets and slides. {action} is already localized visible button text. {product} is the app name. {title} is the original document title. Preserve these placeholders exactly. The PDF link opens a new tab. Restricted files may require permission.",
     "drop.upload.fileLabel": "The icon's accessible name must retain both the file type and the complete original filename.",
-    "waves.namedImage": "Wave is a 6529 community or conversation. Retain the product name and preserve the entire Wave name as supplied."
+    "waves.namedImage": "Wave is a 6529 community or conversation. Retain the product name and preserve the entire Wave name as supplied.",
+    "dateControls.range": "Field labels and headings for a date or blockchain block range. Start and end name the two inputs.",
+    "nextgenActions.mintFor": "Label for the connected address or the address a delegate represents. This is a different control from mintTo, the receiving address.",
+    "nextgenActions.mintTo": "Label for the destination of the minted tokens. In a burn to mint, the burning address receives them.",
+    "profileDisplay.waveCounts": "Wave picker summary. {posts} is the localized post count and {joined} is the number of people who joined. Neither is a date.",
+    "dropForge.openLabelItem": "Accessible name for a storage link. {label} is a media label and {label2} is its storage location, such as on IPFS.",
+    "dropForge": "Avatar and thumbnail text identifies the claim or media. Open labels name a link and tell the reader if it opens a new tab. Keep labels consistent with the visible buttons.",
+    "waveFeedback.outcomeCount": "Number of configured outcomes for a Wave. Zero has a separate empty state."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {

@@ -1,103 +1,111 @@
 # 6529 Translate
 
-One place to translate controls, instructions and screen reader text for 6529.
-The [search](catalogs/header-search/), [artwork sharing](catalogs/artwork-share/)
-and [page sharing](catalogs/page-share/)
-catalogs cover the same 12 locales. Apps can reuse these messages when the
-controls have the same meaning.
+6529 Translate is the shared source of interface text for [6529.io](https://6529.io)
+and future 6529 apps. Help someone find an artist, join a Wave or understand
+what their wallet is asking them to sign.
 
-The [sitewide catalog](catalogs/sitewide/) adds navigation, common actions,
-accessibility announcements, Waves, profiles and other app screens. It
-pairs [US English](catalogs/sitewide/en-US.json) with complete dictionaries
-for the ten non-English locales below. [UK English](catalogs/sitewide/en-GB.json)
-provides explicit overrides and inherits all other IDs from US English.
-See the [screen notes](catalogs/sitewide/context.json) and
-[review manifest](catalogs/sitewide/manifest.json).
+**[Choose your language](#choose-your-language)** ·
+[Make your first edit](#make-your-first-edit) ·
+[Translation brief](BRIEF.md) ·
+[Glossary](glossary/terms.json) ·
+[Review status](#coverage-and-review) ·
+[Use the catalogs](#use-the-messages-in-an-app)
 
-## Try a translation
+## Choose your language
 
-Read the [search notes](catalogs/header-search/context.json),
-[artwork sharing notes](catalogs/artwork-share/context.json) or
-[page sharing notes](catalogs/page-share/context.json). Compare the US
-English source with a language you speak. [Suggest a change](CONTRIBUTING.md)
-by editing a JSON value in GitHub. No app checkout is needed.
+Select a language for sitewide messages or go straight to search or sharing.
+**Search** is a small file you can edit on GitHub.
 
-| Target | Search catalog | Artwork sharing | Page sharing |
+| Sitewide | Search | Share artwork | Share a page |
 | --- | --- | --- | --- |
-| English | [US source](catalogs/header-search/en-US.json) and [UK overrides](catalogs/header-search/en-GB.json) | [US source](catalogs/artwork-share/en-US.json) and [UK copy](catalogs/artwork-share/en-GB.json) | [US source](catalogs/page-share/en-US.json) and [UK copy](catalogs/page-share/en-GB.json) |
-| Spanish | [Spain](catalogs/header-search/es-ES.json) | [Spain](catalogs/artwork-share/es-ES.json) | [Spain](catalogs/page-share/es-ES.json) |
-| Portuguese | [Brazil](catalogs/header-search/pt-BR.json) | [Brazil](catalogs/artwork-share/pt-BR.json) | [Brazil](catalogs/page-share/pt-BR.json) |
-| Japanese | [Japan](catalogs/header-search/ja-JP.json) | [Japan](catalogs/artwork-share/ja-JP.json) | [Japan](catalogs/page-share/ja-JP.json) |
-| Chinese | [Simplified](catalogs/header-search/zh-Hans.json) and [Traditional](catalogs/header-search/zh-Hant.json) | [Simplified](catalogs/artwork-share/zh-Hans.json) and [Traditional](catalogs/artwork-share/zh-Hant.json) | [Simplified](catalogs/page-share/zh-Hans.json) and [Traditional](catalogs/page-share/zh-Hant.json) |
-| Korean | [South Korea](catalogs/header-search/ko-KR.json) | [South Korea](catalogs/artwork-share/ko-KR.json) | [South Korea](catalogs/page-share/ko-KR.json) |
-| French | [France](catalogs/header-search/fr-FR.json) | [France](catalogs/artwork-share/fr-FR.json) | [France](catalogs/page-share/fr-FR.json) |
-| German | [Germany](catalogs/header-search/de-DE.json) | [Germany](catalogs/artwork-share/de-DE.json) | [Germany](catalogs/page-share/de-DE.json) |
-| Turkish | [Türkiye](catalogs/header-search/tr-TR.json) | [Türkiye](catalogs/artwork-share/tr-TR.json) | [Türkiye](catalogs/page-share/tr-TR.json) |
-| Russian | [Russia](catalogs/header-search/ru-RU.json) | [Russia](catalogs/artwork-share/ru-RU.json) | [Russia](catalogs/page-share/ru-RU.json) |
+| [English (US)](catalogs/sitewide/en-US.json) `en-US` | [Search](catalogs/header-search/en-US.json) | [Artwork](catalogs/artwork-share/en-US.json) | [Page](catalogs/page-share/en-US.json) |
+| [English (UK)](catalogs/sitewide/en-GB.json) `en-GB` | [Search](catalogs/header-search/en-GB.json) | [Artwork](catalogs/artwork-share/en-GB.json) | [Page](catalogs/page-share/en-GB.json) |
+| [Português (Brasil)](catalogs/sitewide/pt-BR.json) `pt-BR` | [Search](catalogs/header-search/pt-BR.json) | [Artwork](catalogs/artwork-share/pt-BR.json) | [Page](catalogs/page-share/pt-BR.json) |
+| [Español (España)](catalogs/sitewide/es-ES.json) `es-ES` | [Search](catalogs/header-search/es-ES.json) | [Artwork](catalogs/artwork-share/es-ES.json) | [Page](catalogs/page-share/es-ES.json) |
+| [Français (France)](catalogs/sitewide/fr-FR.json) `fr-FR` | [Search](catalogs/header-search/fr-FR.json) | [Artwork](catalogs/artwork-share/fr-FR.json) | [Page](catalogs/page-share/fr-FR.json) |
+| [Deutsch (Deutschland)](catalogs/sitewide/de-DE.json) `de-DE` | [Search](catalogs/header-search/de-DE.json) | [Artwork](catalogs/artwork-share/de-DE.json) | [Page](catalogs/page-share/de-DE.json) |
+| [Türkçe (Türkiye)](catalogs/sitewide/tr-TR.json) `tr-TR` | [Search](catalogs/header-search/tr-TR.json) | [Artwork](catalogs/artwork-share/tr-TR.json) | [Page](catalogs/page-share/tr-TR.json) |
+| [Русский (Россия)](catalogs/sitewide/ru-RU.json) `ru-RU` | [Search](catalogs/header-search/ru-RU.json) | [Artwork](catalogs/artwork-share/ru-RU.json) | [Page](catalogs/page-share/ru-RU.json) |
+| [日本語](catalogs/sitewide/ja-JP.json) `ja-JP` | [Search](catalogs/header-search/ja-JP.json) | [Artwork](catalogs/artwork-share/ja-JP.json) | [Page](catalogs/page-share/ja-JP.json) |
+| [한국어](catalogs/sitewide/ko-KR.json) `ko-KR` | [Search](catalogs/header-search/ko-KR.json) | [Artwork](catalogs/artwork-share/ko-KR.json) | [Page](catalogs/page-share/ko-KR.json) |
+| [简体中文](catalogs/sitewide/zh-Hans.json) `zh-Hans` | [Search](catalogs/header-search/zh-Hans.json) | [Artwork](catalogs/artwork-share/zh-Hans.json) | [Page](catalogs/page-share/zh-Hans.json) |
+| [繁體中文](catalogs/sitewide/zh-Hant.json) `zh-Hant` | [Search](catalogs/header-search/zh-Hant.json) | [Artwork](catalogs/artwork-share/zh-Hant.json) | [Page](catalogs/page-share/zh-Hant.json) |
 
-Search has 50 messages. Artwork sharing has 35 dialog messages and four
-native save notifications. Page sharing has 62 messages for links, QR codes
-and device connections. Both sharing catalogs include all UK English entries.
-DeepSeek drafted new translations and checked the wording. Codex reviewed
-the proposed changes. Community corrections are welcome.
+US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
+can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and
+Traditional Chinese.
 
-The [search manifest](catalogs/header-search/manifest.json),
-[artwork-share manifest](catalogs/artwork-share/manifest.json) and
-[page-share manifest](catalogs/page-share/manifest.json) record which
-revision each review covered. Each app chooses when to update its copy.
-The sitewide dictionaries also include existing app wording. Coverage counts
-say which IDs are present. Run the catalog check to see whether each review
-still applies to the current text.
+## Make your first edit
 
-## Where to edit messages
+One clearer line is enough for a [pull request](CONTRIBUTING.md). Read these
+[Spanish search announcements](catalogs/header-search/es-ES.json) aloud.
 
-Use this repository as the source of truth for shared and product-specific
-interface messages, including US English and UK English. Submit wording
-changes here. An app can ship a pinned copy so it works offline. Update the
-pin and regenerate the copy when adopting corrections. Keep formatting,
-language selection and the placement of controls in the app.
+| Message ID | What a screen reader announces |
+| --- | --- |
+| `headerSearch.results.status.one` | 1 resultado para "luna" |
+| `headerSearch.results.status.other` | 2 resultados para "luna" |
 
-## Use the catalog in an app
+1. Find the ID in [US English](catalogs/header-search/en-US.json) and
+   [check the context](catalogs/header-search/context.json).
+2. Edit that ID’s value in your language. Keep `{count}` and `{query}`
+   intact. Try a fictional query with zero, one and several results.
+3. Sign off your own commit and open a pull request. Name the language and
+   screen, explain the change and say what you checked.
 
-Pin a reviewed Git commit and copy the required JSON files into the application
-at build time. Keep the source, context and translations on the same revision.
-No connection to GitHub is needed
-when using the app. Keep native menus and accessibility behavior in each app.
+[See the JSON](CONTRIBUTING.md#example-from-search) ·
+[Edit on GitHub](CONTRIBUTING.md#propose-a-correction) ·
+[Work locally](CONTRIBUTING.md#work-locally)
 
-- Read strings by stable ID. For search, fall back to US English for missing
-  UK entries. Both sharing catalogs supply a full UK file.
-- Load only the selected locale. Use each dedicated catalog for its own
-  IDs. For other IDs, first compare the sitewide US source with the app text.
-  Only use exact matches. When an app still has local overrides, keep their
-  priority and omit duplicate entries from the build. Review differences
-  before retiring an override. Preserve explicit UK entries, even when their
-  text matches US English. Missing UK IDs use US English. Keep interpolation
-  values separate and render them as text.
-- Preserve the full product name `Safe{Wallet}` as literal text. Its braces do
-  not enclose a parameter. Substitute named parameters such as `{nonce}` as text.
-  The first catalog uses simple named arguments and paired plural keys. Use
-  locale-aware formatting in the app.
-- Keep visible labels and accessible names together. Check keyboard use,
-  announcements and text wrapping in context.
-- New features can have separate catalogs. Keep different meanings separate
-  even when the English wording matches. See the [glossary](glossary/terms.json).
+## Find the right message
 
-## Check your work
+| Catalog | What to look for | Context | Review record |
+| --- | --- | --- | --- |
+| [Sitewide](catalogs/sitewide/) | Navigation, profiles, Waves, wallet actions and other screens | [Screen notes](catalogs/sitewide/context.json) | [Manifest](catalogs/sitewide/manifest.json) |
+| [Header search](catalogs/header-search/) | Search controls, result categories and spoken result counts | [Screen notes](catalogs/header-search/context.json) | [Manifest](catalogs/header-search/manifest.json) |
+| [Artwork sharing](catalogs/artwork-share/) | Image preparation, captions, credits and saving to a device | [Screen notes](catalogs/artwork-share/context.json) | [Manifest](catalogs/artwork-share/manifest.json) |
+| [Page sharing](catalogs/page-share/) | Links, QR codes and private device setup | [Screen notes](catalogs/page-share/context.json) | [Manifest](catalogs/page-share/manifest.json) |
 
-With Node.js 22 or later, run `node tools/catalog.mjs` and `node --test`.
-For a translation or review, run `node tools/brief.mjs pt-BR artwork-share`.
-Use `page-share` for page sharing. For sitewide copy, use `node tools/brief.mjs ja-JP sitewide`. The resulting
-JSON includes the entire catalog. Filter it locally to the feature you need.
-Replace the language tag with the target locale. Omitting the catalog selects
-`header-search`. The command prints the [project brief](BRIEF.md),
-glossary, screen context, source messages and current translations as JSON.
-It makes no network requests.
-There are no dependencies to install. When English or its context changes,
-compute the new source revision with `revision([source, context])` from
-`tools/catalog.mjs`, reset affected reviews and submit the changes together.
+## Coverage and review
 
-## Reuse
+- **Coverage** counts entries against the catalog’s US English source.
+- **Review** records which revision was checked and how.
+- **Release** happens separately. Each app chooses which revision to ship.
+  The live website can show older wording or its own overrides.
 
-Code and all catalogs use [Apache-2.0](LICENSE).
-[NOTICE](NOTICE) records the source and changes. The original
-[glossary definitions](glossary/README.md) use CC0 1.0.
+The catalogs combine existing app text, AI-assisted translations and
+community contributions. DeepSeek and Codex helped draft and check copy.
+Corrections are welcome even for [reviewed messages](CONTRIBUTING.md#how-review-works).
+
+With Node.js 22 or later, run these commands from the repository root.
+There are no dependencies to install.
+
+```sh
+node tools/status.mjs
+node --test
+```
+
+The [report](tools/status.mjs) validates all catalogs and shows entry counts,
+US fallback counts and review status. [CI](.github/workflows/catalog.yml)
+runs the tests and `node tools/catalog.mjs` on pushes and pull requests.
+
+## Use the messages in an app
+
+1. Pin a reviewed commit. Bundle the source, context and translations from
+   that revision at build time for offline use.
+2. Look up each ID in its own catalog. Apply the declared UK fallback and
+   keep explicit UK entries even when they match US English.
+3. Import sitewide messages where the English source matches the app.
+   Keep app overrides until you resolve wording differences.
+4. Format values and choose plural forms in the app. Insert values as text,
+   preserve protected slots and treat `Safe{Wallet}` as a literal name.
+   Test keyboard navigation, accessible names, announcements and wrapping.
+
+Submit wording changes here, then update the app’s pin and regenerate its copy.
+
+## License and attribution
+
+The software and all message catalogs, including translations, use
+[Apache-2.0](LICENSE). See [NOTICE](NOTICE) for source credits and adaptations.
+The [glossary](glossary/README.md) dedicates eligible original definitions
+and editorial guidance under CC0 1.0. Trademarks and third-party rights
+remain with their owners.
