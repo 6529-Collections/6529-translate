@@ -23668,6 +23668,7 @@
   "waves.linkPreview.ens.wrapped": "래핑됨",
   "waves.linkPreview.farcaster.avatar": "Farcaster 아바타",
   "waves.linkPreview.farcaster.castImage": "{author}의 캐스트 이미지",
+  "waves.linkPreview.farcaster.channel": "채널",
   "waves.linkPreview.farcaster.channelIcon": "채널 아이콘",
   "waves.linkPreview.farcaster.channelIconNamed": "{name} 채널 아이콘",
   "waves.linkPreview.farcaster.framePreviewAlt": "프레임 미리보기",

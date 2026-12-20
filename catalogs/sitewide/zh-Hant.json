@@ -23668,6 +23668,7 @@
   "waves.linkPreview.ens.wrapped": "已包裝",
   "waves.linkPreview.farcaster.avatar": "Farcaster 頭像",
   "waves.linkPreview.farcaster.castImage": "圖片來自 {author} 的 Farcaster 貼文",
+  "waves.linkPreview.farcaster.channel": "頻道",
   "waves.linkPreview.farcaster.channelIcon": "頻道圖示",
   "waves.linkPreview.farcaster.channelIconNamed": "{name} 頻道圖示",
   "waves.linkPreview.farcaster.framePreviewAlt": "Frame 預覽",
