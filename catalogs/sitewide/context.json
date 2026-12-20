@@ -114,7 +114,12 @@
     "home.nowMinting.stats.balance.seized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
     "home.nowMinting.stats.balance.unseized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
     "user.collected.filters.seized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
-    "user.collected.stats.seasons.unseized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation."
+    "user.collected.stats.seasons.unseized": "Seized means collected or held by the owner. Unseized means the owner does not hold the work. Avoid words for confiscation.",
+    "subscriptions.upcoming": "Subscription quantities are the number of artwork editions requested. The title and token number identify the artwork. Preserve the # before a token and x before the quantity.",
+    "waves.artSubmission.agreement.confirmation": "First-person confirmation. The artist has read and understood the text and intends to certify it by signing with a wallet. Do not imply it has been signed.",
+    "waves.artSubmission.airdrop": "The artist allocates a fixed total of editions across recipients. Distinguish shares remaining from shares over the limit.",
+    "networkBrowse.mintMetrics.recent": "Chart heading for the latest mint events. A mint issues an artwork. The page uses .one when the count has the one category. It uses the same language’s .other for every other category, including few and many. Use quantity-neutral wording for those languages.",
+    "nextgenGallery.collection.allTraitTypes": "A localized list of trait names replaces {traits}. All types of those traits are included in the set."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
