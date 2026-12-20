@@ -17,18 +17,18 @@ kind of message appears. You can suggest a change to a single line on GitHub.
 
 | Language | Locale | Across the app | Search | Share artwork | Share a page |
 | --- | --- | --- | --- | --- | --- |
-| 🇺🇸 English (US) | `en-US` | [App](catalogs/sitewide/en-US.json) | [Search](catalogs/header-search/en-US.json) | [Artwork](catalogs/artwork-share/en-US.json) | [Page](catalogs/page-share/en-US.json) |
-| 🇬🇧 English (UK) | `en-GB` | [App](catalogs/sitewide/en-GB.json) | [Search](catalogs/header-search/en-GB.json) | [Artwork](catalogs/artwork-share/en-GB.json) | [Page](catalogs/page-share/en-GB.json) |
-| 🇧🇷 Português (Brasil) | `pt-BR` | [App](catalogs/sitewide/pt-BR.json) | [Search](catalogs/header-search/pt-BR.json) | [Artwork](catalogs/artwork-share/pt-BR.json) | [Page](catalogs/page-share/pt-BR.json) |
-| 🇪🇸 Español (España) | `es-ES` | [App](catalogs/sitewide/es-ES.json) | [Search](catalogs/header-search/es-ES.json) | [Artwork](catalogs/artwork-share/es-ES.json) | [Page](catalogs/page-share/es-ES.json) |
-| 🇫🇷 Français (France) | `fr-FR` | [App](catalogs/sitewide/fr-FR.json) | [Search](catalogs/header-search/fr-FR.json) | [Artwork](catalogs/artwork-share/fr-FR.json) | [Page](catalogs/page-share/fr-FR.json) |
-| 🇩🇪 Deutsch (Deutschland) | `de-DE` | [App](catalogs/sitewide/de-DE.json) | [Search](catalogs/header-search/de-DE.json) | [Artwork](catalogs/artwork-share/de-DE.json) | [Page](catalogs/page-share/de-DE.json) |
-| 🇹🇷 Türkçe (Türkiye) | `tr-TR` | [App](catalogs/sitewide/tr-TR.json) | [Search](catalogs/header-search/tr-TR.json) | [Artwork](catalogs/artwork-share/tr-TR.json) | [Page](catalogs/page-share/tr-TR.json) |
-| 🇷🇺 Русский (Россия) | `ru-RU` | [App](catalogs/sitewide/ru-RU.json) | [Search](catalogs/header-search/ru-RU.json) | [Artwork](catalogs/artwork-share/ru-RU.json) | [Page](catalogs/page-share/ru-RU.json) |
-| 🇯🇵 日本語 | `ja-JP` | [App](catalogs/sitewide/ja-JP.json) | [Search](catalogs/header-search/ja-JP.json) | [Artwork](catalogs/artwork-share/ja-JP.json) | [Page](catalogs/page-share/ja-JP.json) |
-| 🇰🇷 한국어 | `ko-KR` | [App](catalogs/sitewide/ko-KR.json) | [Search](catalogs/header-search/ko-KR.json) | [Artwork](catalogs/artwork-share/ko-KR.json) | [Page](catalogs/page-share/ko-KR.json) |
-| 🇨🇳 简体中文 | `zh-Hans` | [App](catalogs/sitewide/zh-Hans.json) | [Search](catalogs/header-search/zh-Hans.json) | [Artwork](catalogs/artwork-share/zh-Hans.json) | [Page](catalogs/page-share/zh-Hans.json) |
-| 🇹🇼 繁體中文 | `zh-Hant` | [App](catalogs/sitewide/zh-Hant.json) | [Search](catalogs/header-search/zh-Hant.json) | [Artwork](catalogs/artwork-share/zh-Hant.json) | [Page](catalogs/page-share/zh-Hant.json) |
+| English (US) | `en-US` | [App](catalogs/sitewide/en-US.json) | [Search](catalogs/header-search/en-US.json) | [Artwork](catalogs/artwork-share/en-US.json) | [Page](catalogs/page-share/en-US.json) |
+| English (UK) | `en-GB` | [App](catalogs/sitewide/en-GB.json) | [Search](catalogs/header-search/en-GB.json) | [Artwork](catalogs/artwork-share/en-GB.json) | [Page](catalogs/page-share/en-GB.json) |
+| Português (Brasil) | `pt-BR` | [App](catalogs/sitewide/pt-BR.json) | [Search](catalogs/header-search/pt-BR.json) | [Artwork](catalogs/artwork-share/pt-BR.json) | [Page](catalogs/page-share/pt-BR.json) |
+| Español (España) | `es-ES` | [App](catalogs/sitewide/es-ES.json) | [Search](catalogs/header-search/es-ES.json) | [Artwork](catalogs/artwork-share/es-ES.json) | [Page](catalogs/page-share/es-ES.json) |
+| Français (France) | `fr-FR` | [App](catalogs/sitewide/fr-FR.json) | [Search](catalogs/header-search/fr-FR.json) | [Artwork](catalogs/artwork-share/fr-FR.json) | [Page](catalogs/page-share/fr-FR.json) |
+| Deutsch (Deutschland) | `de-DE` | [App](catalogs/sitewide/de-DE.json) | [Search](catalogs/header-search/de-DE.json) | [Artwork](catalogs/artwork-share/de-DE.json) | [Page](catalogs/page-share/de-DE.json) |
+| Türkçe (Türkiye) | `tr-TR` | [App](catalogs/sitewide/tr-TR.json) | [Search](catalogs/header-search/tr-TR.json) | [Artwork](catalogs/artwork-share/tr-TR.json) | [Page](catalogs/page-share/tr-TR.json) |
+| Русский (Россия) | `ru-RU` | [App](catalogs/sitewide/ru-RU.json) | [Search](catalogs/header-search/ru-RU.json) | [Artwork](catalogs/artwork-share/ru-RU.json) | [Page](catalogs/page-share/ru-RU.json) |
+| 日本語 | `ja-JP` | [App](catalogs/sitewide/ja-JP.json) | [Search](catalogs/header-search/ja-JP.json) | [Artwork](catalogs/artwork-share/ja-JP.json) | [Page](catalogs/page-share/ja-JP.json) |
+| 한국어 | `ko-KR` | [App](catalogs/sitewide/ko-KR.json) | [Search](catalogs/header-search/ko-KR.json) | [Artwork](catalogs/artwork-share/ko-KR.json) | [Page](catalogs/page-share/ko-KR.json) |
+| 简体中文 | `zh-Hans` | [App](catalogs/sitewide/zh-Hans.json) | [Search](catalogs/header-search/zh-Hans.json) | [Artwork](catalogs/artwork-share/zh-Hans.json) | [Page](catalogs/page-share/zh-Hans.json) |
+| 繁體中文 | `zh-Hant` | [App](catalogs/sitewide/zh-Hant.json) | [Search](catalogs/header-search/zh-Hant.json) | [Artwork](catalogs/artwork-share/zh-Hant.json) | [Page](catalogs/page-share/zh-Hant.json) |
 
 The locale code identifies the file. The Chinese codes distinguish scripts.
 US English supplies the source text. UK English can inherit US wording

@@ -1,4 +1,4 @@
-import { readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { checkCatalog } from "./catalog.mjs";
 
 const catalogs = readdirSync(new URL("../catalogs/", import.meta.url), {
@@ -16,10 +16,12 @@ const lines = [
 ];
 
 for (const [catalog, { counts, messages, reviews }] of reports) {
+  const manifest = JSON.parse(
+    readFileSync(new URL(`../catalogs/${catalog}/manifest.json`, import.meta.url), "utf8"),
+  );
   for (const [locale, count] of Object.entries(counts)) {
-    // Only missing UK entries fall back. Full UK copies can be marked
-    // inherited while still containing every message explicitly.
-    const fallback = locale === "en-GB" ? messages - count : 0;
+    const fallback =
+      manifest.locales[locale].inherits === "en-US" ? messages - count : 0;
     lines.push(
       `| ${catalog} | ${locale} | ${count} | ${messages} | ${fallback} | ${reviews[locale]} |`,
     );
