@@ -28,11 +28,11 @@
     },
     "ja-JP": {
       "status": "ai-reviewed",
-      "reviewRevision": "7a4dea88b0842a018fb11cf3b206932aaf4b68d8594639a2c12487c3d6aa5dca"
+      "reviewRevision": "cf4c02ae34f802b3e124dd3e8a999ec2fe0e2c2565a4c2df9aad1df75c7ee8d4"
     },
     "ko-KR": {
       "status": "ai-reviewed",
-      "reviewRevision": "b52a8856a6fc303b588bf77fc04ac762056b42f2ae30e94589a6a4b697384056"
+      "reviewRevision": "ee9f1c83a7c5f278c76df4624d063f1f213040349b122910835e84c48d35511e"
     },
     "zh-Hans": {
       "status": "ai-reviewed",
@@ -48,7 +48,7 @@
     },
     "ru-RU": {
       "status": "ai-reviewed",
-      "reviewRevision": "7288bfe666c06f9a19777f90ce6d0945563debd81345b0c2f4aaaac66ff6e043"
+      "reviewRevision": "2a0b7b0175a94ac39bded17428cd728cb5acf6e3a7357f66823bb679f3edd4fc"
     }
   },
   "license": "Apache-2.0"
