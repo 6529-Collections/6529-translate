@@ -178,7 +178,25 @@
     "user.profile.rep.contributors": "Raters gave REP to the profile in this category. Receivers got REP from it. Each View label opens the corresponding list. Use the few form where the language requires it and keep the formatted count.",
     "home.nowMinting.stats.soldOut": "Short mint status in the homepage statistics grid when the drop is complete and no editions remain. No placeholders.",
     "home.nowMinting.countdown": "The heading precedes a live timer. Keep {phase} as the supplied mint phase name. Starts In counts down to the beginning of an upcoming phase. Ends In counts down to the end of the active phase.",
-    "dateCountdown": "Time remaining in days, hours, minutes and seconds. Each unit uses a formatted {count}. Use full words for the one, few, many and other forms. Follow the locale’s plural rules. For unused categories, repeat the other form to preserve key parity."
+    "dateCountdown": "Time remaining in days, hours, minutes and seconds. Each unit uses a formatted {count}. Use full words for the one, few, many and other forms. Follow the locale’s plural rules. For unused categories, repeat the other form to preserve key parity.",
+    "waves.myVotes": "Reset applies to the selected votes. The title asks for confirmation. For these and other cardinal counts, Russian uses the few form for integers ending in 2, 3 or 4 except those ending in 12, 13 or 14. In languages without this form, repeat the corresponding plural wording.",
+    "waves.rep.details.summary.contributors": "Count the people who contributed REP, not the amount of REP.",
+    "recipientSelector.search.charactersRemaining": "Tell the user how many more characters to type before the search can run.",
+    "home.boostedDrop.boostCount": "The number of boosts on this Drop.",
+    "home.mintSubscriptions.tooltip.manage": "The number of copies in the current subscription for this Drop.",
+    "theMemes.mint.phaseEligibility.allowlist": "The value of {allowlist} is the number of eligible spots in this phase.",
+    "streamSepolia.span": "Use the appropriate cardinal form for the number of hours or minutes. Keep {hours} and {minutes} in their respective messages.",
+    "identityPage.ring": "The runner label names the wallet that runs the validators. Keep {wallet} unchanged and use the validator count for the plural form.",
+    "identityPage.control": "Distinguish devices acting for the profile from the subset with automatic approval. The device count with automatic approval is {count} out of {total}.",
+    "identityPage.wallets.recoveryContacts": "Count the recovery contacts in a recovery set.",
+    "subscriptions.topUp.coversDrops": "The count refers to the intended Drops. The Memes #{token} identifies the last card covered.",
+    "subscriptions.coverage.summary.partialDeadline": "Keep the top-up deadline, the remaining number of editions and the card number for The Memes separate.",
+    "waves.drops.searchModal.results": "Announce the number of matching Drops. Keep the original search text in {query} when present.",
+    "waves.voteDetails.trigger": "The button opens a voter list and vote log. Count voters, not votes.",
+    "waves.stormComposer": "Count the parts of a single storm.",
+    "tools.timeZones.table": "The result count covers listed time zones. The unsupported count covers zones missing from the browser database and omitted from the list.",
+    "drops.reactions.rateLimit.retryAfter": "The waiting time before another reaction is measured in seconds or minutes. Preserve the unit in each message.",
+    "profileDisplay.nic": "NIC rating controls. Proxy for is a label next to the profile the current user represents. The available value is the current user’s NIC credit. The symmetric positive and negative rating limit applies to the profile named by {profile}, whose handle must be preserved."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
