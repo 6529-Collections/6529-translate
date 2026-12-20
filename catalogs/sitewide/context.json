@@ -178,7 +178,7 @@
     "user.profile.rep.contributors": "Raters gave REP to the profile in this category. Receivers got REP from it. Each View label opens the corresponding list. Use the few form where the language requires it and keep the formatted count.",
     "home.nowMinting.stats.soldOut": "Short mint status in the homepage statistics grid when the drop is complete and no editions remain. No placeholders.",
     "home.nowMinting.countdown": "The heading precedes a live timer. Keep {phase} as the supplied mint phase name. Starts In counts down to the beginning of an upcoming phase. Ends In counts down to the end of the active phase.",
-    "dateCountdown": "Time remaining, expressed in days, hours, minutes and seconds. Each unit has its own formatted integer {count}. Use the few form where the locale requires it."
+    "dateCountdown": "Time remaining in days, hours, minutes and seconds. Each unit uses a formatted {count}. Use full words for the one, few, many and other forms. Follow the locale’s plural rules. For unused categories, repeat the other form to preserve key parity."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
