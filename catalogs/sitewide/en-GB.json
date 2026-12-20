@@ -3494,8 +3494,6 @@
   "validator.authorize.version.implausible": "Authorisation #{version} is far above the number a validator drafts, which is one above the account's last authorisation. A later authorisation needs a larger number still. Don't sign unless you expected this number.",
   "validator.authorize.version.label": "Authorisation",
   "validator.guide.notarized": "notarised by Apple",
-  "validatorGuide.reading.heading.authorize": "4. Authorise with your wallet",
-  "validatorGuide.reading.pages.authorize": "Authorise with your wallet",
   "validatorGuide.reading.prose.check.gray": "Grey",
   "validatorGuide.reading.prose.homeBox.writeSystemCardComputerInstallRaspberry": "Write the system to the card. On your computer, install Raspberry Pi Imager from {link1}. Choose {label2}, then, under {label3}, {label4}, then your microSD card of 32 GB or more. When Imager offers to customise the system, keep the hostname {code5}, set a user name and password, add your Wi-Fi if you don't use a cable, and turn on SSH.",
   "validatorGuide.reading.prose.keysAndPrivacy.macAppSignedCollectionLlcNotarized": "The Mac app is signed by 6529 Collection LLC and notarised by Apple. The Windows installer is signed by 6529 Collection LLC. Your validator installs an update only if the release is in 6529's signed list of releases and the file's size and SHA-256 match the list.",
