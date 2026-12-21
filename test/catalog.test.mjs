@@ -228,6 +228,17 @@ test("drag-and-drop instructions distinguish the verb from the post type", () =>
   assert.throws(() => check({ "drop.title": "Voir le message" }), /Missing Drop/);
 });
 
+test("Brazilian Portuguese names a Drop post as a postagem", () => {
+  const source = { "drop.title": "View Drop", "drops.title": "Drops", "drop.pair": "Drop or Drop" };
+  const check = (locale, entries) => checkStrings(source, locale, entries, false, "sitewide");
+  check("pt-BR", { "drop.title": "Ver postagem", "drops.title": "Postagens", "drop.pair": "Drop ou postagem" });
+  assert.throws(() => check("pt-BR", { "drop.title": "Ver publicação" }), /Missing Drop/);
+  assert.throws(() => check("pt-BR", { "drop.pair": "Drop ou publicação" }), /Missing Drop/);
+  assert.throws(() => check("es-ES", { "drop.title": "Ver postagem" }), /Missing Drop/);
+  const more = { "forge.title": "Drop Forge", "reply.placeholder": "Drop a reply" };
+  checkStrings(more, "pt-BR", { "forge.title": "Drop Forge", "reply.placeholder": "Postar uma resposta" }, false, "sitewide");
+});
+
 test("browser signing instructions use the displayed heading and turn-off action", () => {
   const source = {
     "browserConnector.network.grantOff": "Choose Turn off under Sign on this browser.",

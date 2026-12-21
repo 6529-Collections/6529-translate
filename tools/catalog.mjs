@@ -40,7 +40,19 @@ function assetAmounts(text) {
   return pairs.sort();
 }
 
-function checkSitewide(source, value, where) {
+// Some locales name a product term in their own words. Brazilian Portuguese
+// calls a post a postagem, to drop is postar, and Drop stays for the release
+// of a Meme Card.
+const localizedProductNames = {
+  "pt-BR": { Drop: /(?<![A-Za-z])(?:Drops?|[Pp]ostage(?:m|ns)|[Pp]ostar)(?![A-Za-z])/gu },
+};
+
+function productTermCount(value, term, locale) {
+  const localized = localizedProductNames[locale]?.[term];
+  return localized ? (value.match(localized) ?? []).length : value.split(term).length - 1;
+}
+
+function checkSitewide(source, value, where, locale) {
   const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
   assert.deepEqual(numbers(value), numbers(source), "Number mismatch " + where);
   // ETH must not be satisfied by the last three characters of WETH.
@@ -65,7 +77,7 @@ function checkSitewide(source, value, where) {
   // In file pickers "Drop" is a verb, not the name of a post.
   const text = source.replace(/^Drop (?=files here$|a CSV file here, or choose a file$)/u, "");
   for (const term of new Set(text.match(productNames))) {
-    assert.ok(value.split(term).length >= source.split(term).length, "Missing " + term + " in " + where);
+    assert.ok(productTermCount(value, term, locale) >= source.split(term).length - 1, "Missing " + term + " in " + where);
   }
   assert.equal(value.replaceAll("％", "%").split("%").length, source.split("%").length, "Percent mismatch " + where);
   assert.equal(value.split("Safe{Wallet}").length, source.split("Safe{Wallet}").length, "Safe{Wallet} mismatch " + where);
@@ -163,7 +175,7 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     assert.ok(value.trim() && value.trim() === value, "Empty or padded " + where);
     const caption = catalog === "artwork-share" &&
       ["artworkShare.captionWithArtist", "artworkShare.captionWithoutArtist"].includes(id);
-    if (catalog === "sitewide") checkSitewide(source[id], value, where);
+    if (catalog === "sitewide") checkSitewide(source[id], value, where, locale);
     assert.doesNotMatch(caption || catalog === "sitewide" ? value.replaceAll("\n", "") : value,
       /[<>\u0000-\u001f\u007f-\u009f\u2028-\u202e\u2066-\u2069]/u, where);
     assert.doesNotMatch(parameterText(value).replaceAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g, ""), /[{}]/, where);
