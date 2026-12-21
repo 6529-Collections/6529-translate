@@ -26985,6 +26985,8 @@
   "waves.subwaves.accessWarning.continue": "Continuar de todos modos",
   "waves.subwaves.accessWarning.message": "Algunos miembros de este grupo no tienen acceso a la wave principal, por lo que no podrán abrir esta subwave. Puedes usar este grupo de todos modos.",
   "waves.subwaves.accessWarning.title": "Se aplican las restricciones de la wave principal",
+  "waves.tabs.scrollLeft": "Desplazar las secciones de la wave hacia la izquierda",
+  "waves.tabs.scrollRight": "Desplazar las secciones de la wave hacia la derecha",
   "waves.threadLoadError": "No se ha podido cargar este hilo.",
   "waves.unableToLoad": "No se pueden cargar tus Waves",
   "waves.vote.choosePositive": "Elegir votos positivos",

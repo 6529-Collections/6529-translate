@@ -26985,6 +26985,8 @@
   "waves.subwaves.accessWarning.continue": "Continuer quand même",
   "waves.subwaves.accessWarning.message": "Certains membres de ce groupe n’ont pas accès à la wave parente et ne pourront donc pas ouvrir cette sous-wave. Vous pouvez quand même utiliser ce groupe.",
   "waves.subwaves.accessWarning.title": "Les restrictions de la wave parente s’appliquent",
+  "waves.tabs.scrollLeft": "Faire défiler les sections de la wave vers la gauche",
+  "waves.tabs.scrollRight": "Faire défiler les sections de la wave vers la droite",
   "waves.threadLoadError": "Ce fil de discussion n’a pas pu être chargé.",
   "waves.unableToLoad": "Impossible de charger vos Waves",
   "waves.vote.choosePositive": "Choisir des votes positifs",
