@@ -391,7 +391,7 @@ export function checkCatalog(catalog = "header-search") {
   assert.equal(meta.sourceRevision, revision([source, context]), "Source or context changed. Refresh the translation review.");
   assert.deepEqual(readdirSync(root).sort(), ["context.json", "manifest.json", ...Object.keys(meta.locales).map(loc => loc + ".json")].sort());
   if (catalog === "sitewide") {
-    assert.deepEqual(Object.keys(meta.locales).sort(), ["de-DE", "en-GB", "en-US", "es-ES", "fr-FR", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "tr-TR", "zh-Hans", "zh-Hant"]);
+    assert.deepEqual(Object.keys(meta.locales).sort(), ["af-ZA", "az-Latn-AZ", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "en-GB", "en-US", "es-ES", "fr-FR", "gl-ES", "hi-IN", "ja-JP", "ka-GE", "kk-Cyrl-KZ", "ko-KR", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "or-IN", "pa-Guru-IN", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "te-IN", "tr-TR", "uz-Latn-UZ", "zh-Hans", "zh-Hant"]);
   }
   const reviews = {};
   const counts = {};
