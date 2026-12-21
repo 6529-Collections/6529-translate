@@ -2880,8 +2880,6 @@
   "quickDm.openButtonUnreadAriaLabel": "Open quick direct messages, {count} unread messages",
   "quickDm.openConversation": "Open conversation",
   "quickDm.openConversationAriaLabel": "Open conversation with {name}",
-  "quickDm.placeholderBody": "Choose a direct message conversation from the sidebar to view messages and continue the discussion.",
-  "quickDm.placeholderTitle": "Select a Conversation",
   "quickDm.regionAriaLabel": "Quick direct messages",
   "quickDm.showAll": "Show all",
   "quickDm.unreadCountAriaLabel": "{count} unread messages",
