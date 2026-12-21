@@ -424,7 +424,11 @@
     "provenance.governance.calls.transferOwnership": "Propose transfer to {newOwner}. This step initiates the transfer.",
     "provenance.governance.calls.cancelOwnership": "Cancel an existing proposed transfer. The current owner remains in place.",
     "provenance.governance.calls.freeze": "Permanently freeze the registry. Preserve all four restrictions. Other owner actions may remain possible.",
-    "provenance.governance.calls.declareSuccessor": "Designate the successor registry at {successor} and freeze the current registry."
+    "provenance.governance.calls.declareSuccessor": "Designate the successor registry at {successor} and freeze the current registry.",
+    "desktop.update.checkFailedRetry": "Retry instruction below a Desktop update check error. {action} is the visible Check now button label.",
+    "desktop.update.checking": "Button label while the Desktop app checks for a newer release.",
+    "desktop.update.lastAttempt": "Time shown after a manual Desktop update check fails. {time} is the local date and time when the attempt ended.",
+    "desktop.update.updating": "Button label while the Desktop app downloads an update."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
