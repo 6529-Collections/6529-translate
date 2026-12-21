@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "56ee3d7e6ebf9ae58fd6f13893729d203597eb5344ce9904553f557500a40722",
+  "sourceRevision": "88221b35331402ee225922307a72390420a92e4a92b9f32dc20eee35119397b4",
   "locales": {
     "en-US": {
       "status": "source"
@@ -11,44 +11,34 @@
       "inherits": "en-US"
     },
     "pt-BR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "bd8f725e3df6909c9dc11ece903a13e8a886fac8cf5350e572705bfe5e46e6dd"
+      "status": "draft"
     },
     "es-ES": {
-      "status": "ai-reviewed",
-      "reviewRevision": "af2d1bfb7a8d2f6d981d233efd8de3aae556cc6ea74970c574d2f9761244aa46"
+      "status": "draft"
     },
     "fr-FR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "c776935f24048317525883808cdc0df53872dee499eb6adbd1690ff1f2df6854"
+      "status": "draft"
     },
     "de-DE": {
-      "status": "ai-reviewed",
-      "reviewRevision": "9a27686ab59f6088a87a316d104c2e63e513ac36700bddd4b2b30e24b4f7516a"
+      "status": "draft"
     },
     "ja-JP": {
-      "status": "ai-reviewed",
-      "reviewRevision": "2543bc48b66660867fe713e095ac670660e6cda76c40300e75cf530e81577bae"
+      "status": "draft"
     },
     "ko-KR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "a399d5cf30ba936d8a50b63c33538253a8884fba95318a6f8f0bb81f36478dd5"
+      "status": "draft"
     },
     "zh-Hans": {
-      "status": "ai-reviewed",
-      "reviewRevision": "19d70d509416fb7cd4e297eeb151a1b5a7eb09cec022848b25a940d22ce009a2"
+      "status": "draft"
     },
     "zh-Hant": {
-      "status": "ai-reviewed",
-      "reviewRevision": "34591fbe021b9384fa056b9cbf2748f52d625cfe629eb7be3a28d2de970a3a93"
+      "status": "draft"
     },
     "tr-TR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "aecb75a4e75edc1ee4844b746d50414303d87dc19a6babcf008fe8103e4ab7d7"
+      "status": "draft"
     },
     "ru-RU": {
-      "status": "ai-reviewed",
-      "reviewRevision": "6efd4ee1c18ed66c41fa89290958aec1648297e5b0445489bcba5d25d0371a89"
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"

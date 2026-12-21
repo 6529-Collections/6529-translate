@@ -8000,6 +8000,7 @@
   "identityPage.own.signsWith": "Signs with {wallet}",
   "identityPage.own.slow": "The 6529 Network is slow to answer. Still trying…",
   "identityPage.ratings.finalized": "Some ratings only include changes through the last final block.",
+  "identityPage.ratings.recentChanges": "Recent Rep and NIC changes may not appear yet.",
   "identityPage.ring.captionLevel": "Level {level}",
   "identityPage.ring.level": "Level",
   "identityPage.ring.runner.one": "{wallet} runs {count} validator",
