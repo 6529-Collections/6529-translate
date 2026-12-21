@@ -13,7 +13,7 @@
   "headerShare.connectModal.only": "Σύνδεση μόνο",
   "headerShare.connectModal.secure": "Σύνδεση με Post Signing & DM Encryption",
   "headerShare.connectModal.as": "Σύνδεση ως {name}",
-  "headerShare.connectModal.asSecure": "Σύνδεση ως {name} με Εξουσιοδότηση δημοσίευσης και κρυπτογράφηση DM",
+  "headerShare.connectModal.asSecure": "Σύνδεση ως {name} με υπογραφή δημοσιεύσεων και κρυπτογράφηση DM",
   "headerShare.connectModal.desktopMinimumVersion": "Απαιτεί 6529 Desktop Classic {version} ή νεότερη.",
   "headerShare.connectModal.back": "Πίσω",
   "headerShare.connectModal.oneTime": "Χρησιμοποιήστε μόνο σε συσκευή που σας ανήκει. Αυτός ο κωδικός ισχύει μία φορά.",
