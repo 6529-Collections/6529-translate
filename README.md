@@ -37,7 +37,7 @@ We hope 6529 Translate will become a useful resource for developers, artists, co
 
 ## Initial beta
 
-We are launching with 12 language and regional variants.
+The beta includes 36 language and regional variants.
 
 | Language | Native name |
 |---|---|
@@ -53,6 +53,30 @@ We are launching with 12 language and regional variants.
 | Korean | 한국어 |
 | Simplified Chinese | 简体中文 |
 | Traditional Chinese | 繁體中文 |
+| Afrikaans | Afrikaans |
+| Azerbaijani | Azərbaycanca |
+| Bengali | বাংলা |
+| Bosnian | Bosanski |
+| Catalan | Català |
+| Czech | Čeština |
+| Danish | Dansk |
+| Galician | Galego |
+| Georgian | ქართული |
+| Greek | Ελληνικά |
+| Hindi | हिन्दी |
+| Kazakh | Қазақша |
+| Latvian | Latviešu |
+| Macedonian | Македонски |
+| Malay | Bahasa Melayu |
+| Malayalam | മലയാളം |
+| Marathi | मराठी |
+| Odia | ଓଡ଼ିଆ |
+| Punjabi | ਪੰਜਾਬੀ |
+| Romanian | Română |
+| Sinhala | සිංහල |
+| Slovak | Slovenčina |
+| Telugu | తెలుగు |
+| Uzbek | Oʻzbekcha |
 
 **This initial selection is in no way intended to be exclusive.** We expect to add languages rapidly, including additional regional variants of existing languages.
 
@@ -124,6 +148,30 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [한국어](catalogs/sitewide/ko-KR.json) `ko-KR` | [Search](catalogs/header-search/ko-KR.json) | [Artwork](catalogs/artwork-share/ko-KR.json) | [Page](catalogs/page-share/ko-KR.json) |
 | [简体中文](catalogs/sitewide/zh-Hans.json) `zh-Hans` | [Search](catalogs/header-search/zh-Hans.json) | [Artwork](catalogs/artwork-share/zh-Hans.json) | [Page](catalogs/page-share/zh-Hans.json) |
 | [繁體中文](catalogs/sitewide/zh-Hant.json) `zh-Hant` | [Search](catalogs/header-search/zh-Hant.json) | [Artwork](catalogs/artwork-share/zh-Hant.json) | [Page](catalogs/page-share/zh-Hant.json) |
+| [Afrikaans](catalogs/sitewide/af-ZA.json) `af-ZA` | [Search](catalogs/header-search/af-ZA.json) | [Artwork](catalogs/artwork-share/af-ZA.json) | [Page](catalogs/page-share/af-ZA.json) |
+| [Azərbaycanca](catalogs/sitewide/az-Latn-AZ.json) `az-Latn-AZ` | [Search](catalogs/header-search/az-Latn-AZ.json) | [Artwork](catalogs/artwork-share/az-Latn-AZ.json) | [Page](catalogs/page-share/az-Latn-AZ.json) |
+| [বাংলা](catalogs/sitewide/bn-BD.json) `bn-BD` | [Search](catalogs/header-search/bn-BD.json) | [Artwork](catalogs/artwork-share/bn-BD.json) | [Page](catalogs/page-share/bn-BD.json) |
+| [Bosanski](catalogs/sitewide/bs-Latn-BA.json) `bs-Latn-BA` | [Search](catalogs/header-search/bs-Latn-BA.json) | [Artwork](catalogs/artwork-share/bs-Latn-BA.json) | [Page](catalogs/page-share/bs-Latn-BA.json) |
+| [Català](catalogs/sitewide/ca-ES.json) `ca-ES` | [Search](catalogs/header-search/ca-ES.json) | [Artwork](catalogs/artwork-share/ca-ES.json) | [Page](catalogs/page-share/ca-ES.json) |
+| [Čeština](catalogs/sitewide/cs-CZ.json) `cs-CZ` | [Search](catalogs/header-search/cs-CZ.json) | [Artwork](catalogs/artwork-share/cs-CZ.json) | [Page](catalogs/page-share/cs-CZ.json) |
+| [Dansk](catalogs/sitewide/da-DK.json) `da-DK` | [Search](catalogs/header-search/da-DK.json) | [Artwork](catalogs/artwork-share/da-DK.json) | [Page](catalogs/page-share/da-DK.json) |
+| [Ελληνικά](catalogs/sitewide/el-GR.json) `el-GR` | [Search](catalogs/header-search/el-GR.json) | [Artwork](catalogs/artwork-share/el-GR.json) | [Page](catalogs/page-share/el-GR.json) |
+| [Galego](catalogs/sitewide/gl-ES.json) `gl-ES` | [Search](catalogs/header-search/gl-ES.json) | [Artwork](catalogs/artwork-share/gl-ES.json) | [Page](catalogs/page-share/gl-ES.json) |
+| [हिन्दी](catalogs/sitewide/hi-IN.json) `hi-IN` | [Search](catalogs/header-search/hi-IN.json) | [Artwork](catalogs/artwork-share/hi-IN.json) | [Page](catalogs/page-share/hi-IN.json) |
+| [ქართული](catalogs/sitewide/ka-GE.json) `ka-GE` | [Search](catalogs/header-search/ka-GE.json) | [Artwork](catalogs/artwork-share/ka-GE.json) | [Page](catalogs/page-share/ka-GE.json) |
+| [Қазақша](catalogs/sitewide/kk-Cyrl-KZ.json) `kk-Cyrl-KZ` | [Search](catalogs/header-search/kk-Cyrl-KZ.json) | [Artwork](catalogs/artwork-share/kk-Cyrl-KZ.json) | [Page](catalogs/page-share/kk-Cyrl-KZ.json) |
+| [Latviešu](catalogs/sitewide/lv-LV.json) `lv-LV` | [Search](catalogs/header-search/lv-LV.json) | [Artwork](catalogs/artwork-share/lv-LV.json) | [Page](catalogs/page-share/lv-LV.json) |
+| [Македонски](catalogs/sitewide/mk-MK.json) `mk-MK` | [Search](catalogs/header-search/mk-MK.json) | [Artwork](catalogs/artwork-share/mk-MK.json) | [Page](catalogs/page-share/mk-MK.json) |
+| [മലയാളം](catalogs/sitewide/ml-IN.json) `ml-IN` | [Search](catalogs/header-search/ml-IN.json) | [Artwork](catalogs/artwork-share/ml-IN.json) | [Page](catalogs/page-share/ml-IN.json) |
+| [मराठी](catalogs/sitewide/mr-IN.json) `mr-IN` | [Search](catalogs/header-search/mr-IN.json) | [Artwork](catalogs/artwork-share/mr-IN.json) | [Page](catalogs/page-share/mr-IN.json) |
+| [Bahasa Melayu](catalogs/sitewide/ms-MY.json) `ms-MY` | [Search](catalogs/header-search/ms-MY.json) | [Artwork](catalogs/artwork-share/ms-MY.json) | [Page](catalogs/page-share/ms-MY.json) |
+| [ଓଡ଼ିଆ](catalogs/sitewide/or-IN.json) `or-IN` | [Search](catalogs/header-search/or-IN.json) | [Artwork](catalogs/artwork-share/or-IN.json) | [Page](catalogs/page-share/or-IN.json) |
+| [ਪੰਜਾਬੀ](catalogs/sitewide/pa-Guru-IN.json) `pa-Guru-IN` | [Search](catalogs/header-search/pa-Guru-IN.json) | [Artwork](catalogs/artwork-share/pa-Guru-IN.json) | [Page](catalogs/page-share/pa-Guru-IN.json) |
+| [Română](catalogs/sitewide/ro-RO.json) `ro-RO` | [Search](catalogs/header-search/ro-RO.json) | [Artwork](catalogs/artwork-share/ro-RO.json) | [Page](catalogs/page-share/ro-RO.json) |
+| [සිංහල](catalogs/sitewide/si-LK.json) `si-LK` | [Search](catalogs/header-search/si-LK.json) | [Artwork](catalogs/artwork-share/si-LK.json) | [Page](catalogs/page-share/si-LK.json) |
+| [Slovenčina](catalogs/sitewide/sk-SK.json) `sk-SK` | [Search](catalogs/header-search/sk-SK.json) | [Artwork](catalogs/artwork-share/sk-SK.json) | [Page](catalogs/page-share/sk-SK.json) |
+| [తెలుగు](catalogs/sitewide/te-IN.json) `te-IN` | [Search](catalogs/header-search/te-IN.json) | [Artwork](catalogs/artwork-share/te-IN.json) | [Page](catalogs/page-share/te-IN.json) |
+| [Oʻzbekcha](catalogs/sitewide/uz-Latn-UZ.json) `uz-Latn-UZ` | [Search](catalogs/header-search/uz-Latn-UZ.json) | [Artwork](catalogs/artwork-share/uz-Latn-UZ.json) | [Page](catalogs/page-share/uz-Latn-UZ.json) |
 
 US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
 can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and

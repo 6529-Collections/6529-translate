@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "4bfb3b25e9e6c3e99d6eb344b220ac172f3562c0c2a9a55f3bb403bcdb70f5fe",
+  "sourceRevision": "1694869c5984406753c46f2050ba03def068c04145368c502ac83fbb45d6c843",
   "locales": {
     "en-US": {
       "status": "source"
@@ -38,6 +38,78 @@
       "status": "draft"
     },
     "ru-RU": {
+      "status": "draft"
+    },
+    "af-ZA": {
+      "status": "draft"
+    },
+    "az-Latn-AZ": {
+      "status": "draft"
+    },
+    "bn-BD": {
+      "status": "draft"
+    },
+    "bs-Latn-BA": {
+      "status": "draft"
+    },
+    "ca-ES": {
+      "status": "draft"
+    },
+    "cs-CZ": {
+      "status": "draft"
+    },
+    "da-DK": {
+      "status": "draft"
+    },
+    "el-GR": {
+      "status": "draft"
+    },
+    "gl-ES": {
+      "status": "draft"
+    },
+    "hi-IN": {
+      "status": "draft"
+    },
+    "ka-GE": {
+      "status": "draft"
+    },
+    "kk-Cyrl-KZ": {
+      "status": "draft"
+    },
+    "lv-LV": {
+      "status": "draft"
+    },
+    "mk-MK": {
+      "status": "draft"
+    },
+    "ml-IN": {
+      "status": "draft"
+    },
+    "mr-IN": {
+      "status": "draft"
+    },
+    "ms-MY": {
+      "status": "draft"
+    },
+    "or-IN": {
+      "status": "draft"
+    },
+    "pa-Guru-IN": {
+      "status": "draft"
+    },
+    "ro-RO": {
+      "status": "draft"
+    },
+    "si-LK": {
+      "status": "draft"
+    },
+    "sk-SK": {
+      "status": "draft"
+    },
+    "te-IN": {
+      "status": "draft"
+    },
+    "uz-Latn-UZ": {
       "status": "draft"
     }
   },
