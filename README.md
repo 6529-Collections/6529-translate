@@ -1,8 +1,95 @@
 # 6529 Translate
 
-6529 Translate is the shared source of interface text for [6529.io](https://6529.io)
-and future 6529 apps. Help someone find an artist, join a Wave or understand
-what their wallet is asking them to sign.
+**The 6529 Protocol should be accessible to everyone, in their own language.**
+
+Art, culture, ownership and collective decision-making are global. Participation in the 6529 Protocol should not require fluency in English.
+
+6529 Translate is an open-source, collaborative effort to make the entire 6529 ecosystem available in every language.
+
+From discovering digital art and participating in Waves to voting, submitting proposals, managing assets and running a Validator, everyone should be able to understand what they are doing and what they are agreeing to.
+
+## A shared resource for the ecosystem
+
+[6529.io](https://6529.io) has begun using 6529 Translate for its translations. Other 6529 applications will follow.
+
+**Anyone building an application for the 6529 ecosystem can use 6529 Translate today.**
+
+The repository is public, open source and available for anyone to use, contribute to and build upon.
+
+We expect that, over time, the scope of this project will extend well beyond terminology specific to the 6529 Protocol. Building comprehensive translations for the ecosystem will require us to translate a substantial vocabulary across several fields:
+
+- **Art and culture** — artworks, collections, exhibitions, editions, provenance and curation.
+- **Crypto and blockchain** — wallets, signatures, transactions, tokens, smart contracts and consensus.
+- **Governance and coordination** — proposals, voting, delegation, reputation and collective decision-making.
+- **The 6529 Protocol** — its concepts, features, applications and emerging terminology.
+
+Many of these concepts are relatively new, and their terminology is still evolving across languages.
+
+We hope 6529 Translate will become a useful resource for developers, artists, collectors and communities throughout the broader digital art and crypto ecosystems.
+
+## Our approach
+
+- **Open source.** Anyone can inspect, use, correct and improve the translations.
+- **AI-assisted.** AI makes comprehensive translation across a large and growing number of languages economically feasible.
+- **Community-reviewed.** Native speakers bring cultural context, nuance and judgment that AI alone cannot reliably provide.
+- **Consistent terminology.** A shared vocabulary helps people understand the same concepts across different applications.
+- **Continuously updated.** Translations evolve alongside the Protocol, its applications and the communities that use them.
+
+## Initial beta
+
+We are launching with 12 language and regional variants.
+
+| Language | Native name |
+|---|---|
+| English (US) | English (US) |
+| English (UK) | English (UK) |
+| Portuguese (Brazil) | Português (Brasil) |
+| Spanish (Spain) | Español (España) |
+| French | Français |
+| German | Deutsch |
+| Turkish | Türkçe |
+| Russian | Русский |
+| Japanese | 日本語 |
+| Korean | 한국어 |
+| Simplified Chinese | 简体中文 |
+| Traditional Chinese | 繁體中文 |
+
+**This initial selection is in no way intended to be exclusive.** We expect to add languages rapidly, including additional regional variants of existing languages.
+
+Our ambition is to support every language in which people want to participate in the 6529 ecosystem.
+
+This is an initial beta. There will be mistakes, awkward translations, missing context and terminology that native speakers would express differently. Some parts of the applications will still appear in English.
+
+We would like your help fixing all of these.
+
+## Help bring 6529 to your language
+
+**If your language is already available:**
+
+- Switch to your language on [6529.io](https://6529.io).
+- Explore the site and try the features you normally use.
+- Tell us what sounds unnatural, confusing or incorrect.
+- Suggest better translations, particularly for specialized art, crypto and Protocol terminology.
+- Help us review existing translations.
+
+**If your language is missing:**
+
+- Propose adding it.
+- Help us establish the right terminology for your language.
+- Volunteer to review the initial translations.
+- Invite other native speakers to participate.
+
+**If you are building an application:**
+
+- Use our existing translation catalogs.
+- Contribute improvements and additional terminology.
+- Help expand the shared vocabulary for everyone building in the ecosystem.
+
+You do not need to be a developer to contribute. You do not need to translate an entire application. Improving a single word, sentence or explanation is a useful contribution.
+
+Every improvement can benefit every application that uses 6529 Translate.
+
+**[Explore the translations](catalogs/) · [Suggest an improvement or a new language](https://github.com/6529-Collections/6529-translate/issues) · [Contribute directly](CONTRIBUTING.md) · [Use the translations in your app](#use-the-messages-in-an-app)**
 
 **[Choose your language](#choose-your-language)** ·
 [Make your first edit](#make-your-first-edit) ·
@@ -12,6 +99,13 @@ what their wallet is asking them to sign.
 [Use the catalogs](#use-the-messages-in-an-app)
 
 ## Choose your language
+
+To check a translation on [6529.io](https://6529.io), open **Language** near
+the bottom of the left sidebar, just above your profile or **Connect Wallet**.
+Look for the flag with **Beta** underneath. On a phone, open the menu in the website header
+first. Choose a language by its native name. The browser usually remembers
+your choice. Select **Automatic (browser language)** to follow your browser
+preferences again.
 
 Select a language for sitewide messages or go straight to search or sharing.
 **Search** is a small file you can edit on GitHub.
@@ -51,6 +145,10 @@ One clearer line is enough for a [pull request](CONTRIBUTING.md). Read these
    intact. Try a fictional query with zero, one and several results.
 3. Sign off your own commit and open a pull request. Name the language and
    screen, explain the change and say what you checked.
+
+For a button or link, check that its spoken name includes the words people
+see on screen. For a count, try the sentence with actual numbers. Add the
+message ID to your pull request so another contributor can find the line.
 
 [See the JSON](CONTRIBUTING.md#example-from-search) ·
 [Edit on GitHub](CONTRIBUTING.md#propose-a-correction) ·
