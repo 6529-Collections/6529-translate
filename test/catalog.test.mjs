@@ -188,6 +188,22 @@ test("sitewide source and translations agree with their manifest", () => {
   assert.ok(makeBrief("ko-KR", "sitewide").current["navigation.skipToMain"]);
 });
 
+test("delegated minting distinguishes the represented address from the recipient", () => {
+  const catalog = checkCatalog("sitewide");
+  const source = makeBrief("en-US", "sitewide").current;
+  for (const locale of Object.keys(catalog.counts)) {
+    const { current } = makeBrief(locale, "sitewide");
+    const get = key => current[key] ?? source[key];
+    for (const [left, right] of [
+      ["nextgenActions.mintFor", "nextgenActions.mintTo"],
+      ["nextgenActions.mintForHint", "nextgenActions.recipientHint"],
+    ]) {
+      assert.notEqual(get(left).normalize().toLocaleLowerCase(locale),
+        get(right).normalize().toLocaleLowerCase(locale), locale + " " + left);
+    }
+  }
+});
+
 test("EMMA export names start with the visible label", () => {
   const source = { "emma.review.share": "Share", "emma.review.shareAsset": "Share {asset} CSV" };
   const checkExport = (name) => checkStrings(source, "de-DE",
