@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "bbf8c5671ef61938a6878ae458fdedc7de63951a231dc501626265ec4b94a309",
+  "sourceRevision": "ea1007c6ca1c746fb3530a2fbd6d33a7f0f76d4d028b40224102294663564070",
   "locales": {
     "en-US": {
       "status": "source"
@@ -11,140 +11,106 @@
       "inherits": "en-US"
     },
     "pt-BR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "9ec4f3cf01a69217707c71021cdde94a0f5acb517998f236cd0286094ec22a77"
+      "status": "draft"
     },
     "es-ES": {
-      "status": "ai-reviewed",
-      "reviewRevision": "84656c0c1c93f5142dec468ad107baf4dbff98f901a3e0dc5e769cf096271a26"
+      "status": "draft"
     },
     "fr-FR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "ca18acf61ad19d43b3e883d44cfcdb059ca9f6c3b5aecdfe8f5b61554d8b4f3f"
+      "status": "draft"
     },
     "de-DE": {
-      "status": "ai-reviewed",
-      "reviewRevision": "f85607e69ed1025d261c8384b1841310596bab4ee44d4deb09d449699b688dee"
+      "status": "draft"
     },
     "ja-JP": {
-      "status": "ai-reviewed",
-      "reviewRevision": "acb85882d1e7f5e95e416a01d2c33862beb7362593250fb95a1b19cfc62301b1"
+      "status": "draft"
     },
     "ko-KR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "72cc7490486234442052ed102e1e9768dd842d0c84df9aa46b39632e98d637b0"
+      "status": "draft"
     },
     "zh-Hans": {
-      "status": "ai-reviewed",
-      "reviewRevision": "c869884e933647afb20c555a043109aa37cc2db6fba9ba30643f302ef5ba5be4"
+      "status": "draft"
     },
     "zh-Hant": {
-      "status": "ai-reviewed",
-      "reviewRevision": "a6f7271411d610cd5812a2aa28658c9720c0282352cc0c40d8072762e6a0d67b"
+      "status": "draft"
     },
     "tr-TR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "3181746f1e14bb3462f3d0afea1ac5b958756edcec0c047da18491dce3b7a1d4"
+      "status": "draft"
     },
     "ru-RU": {
-      "status": "ai-reviewed",
-      "reviewRevision": "728489fa741efed0507ba9eb13240dfe6ff279ddc7c5f5ea0679bb2a4a2c1641"
+      "status": "draft"
     },
     "af-ZA": {
-      "status": "ai-reviewed",
-      "reviewRevision": "81cbc68d7b0a4bb87dabdfbe7d6f5959f9dd8f696a6c9cb522de9708f0c8ca72"
+      "status": "draft"
     },
     "az-Latn-AZ": {
-      "status": "ai-reviewed",
-      "reviewRevision": "ca9044c2c36d9990cd27f82071957d282d318bf3d301f3ab7b37fa4fff2db3cc"
+      "status": "draft"
     },
     "bn-BD": {
-      "status": "ai-reviewed",
-      "reviewRevision": "01b4f8d27362669ed1c328bd44b17384ec51f71fa151ab54c5a260b26cb5f1de"
+      "status": "draft"
     },
     "bs-Latn-BA": {
-      "status": "ai-reviewed",
-      "reviewRevision": "1bdce0363d59870da3d3a60552f84402ac54eb4df54248f80b46afac2ef293db"
+      "status": "draft"
     },
     "ca-ES": {
-      "status": "ai-reviewed",
-      "reviewRevision": "3c3f7663ccfc22ed6d4b140eea13a462bba9db5fd4acba41a4df92497d425480"
+      "status": "draft"
     },
     "cs-CZ": {
-      "status": "ai-reviewed",
-      "reviewRevision": "feae1991a83489d23189d9a5c8c99ff2a9e03205adf2a40b2861495f2c969591"
+      "status": "draft"
     },
     "da-DK": {
-      "status": "ai-reviewed",
-      "reviewRevision": "f8cee5cd52ead62c9c7bb239879ad05056e42908c79851ef2cb9b4eb0f531131"
+      "status": "draft"
     },
     "el-GR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "2167dcd679a4a60758973f9833e294a8a957a3e977468aa28bb021ee8956a697"
+      "status": "draft"
     },
     "gl-ES": {
-      "status": "ai-reviewed",
-      "reviewRevision": "2c9a0b23d292ec13c629976e530baf8d277ad285c8d2a8f98d56cfc13e7aa680"
+      "status": "draft"
     },
     "hi-IN": {
-      "status": "ai-reviewed",
-      "reviewRevision": "217b397f9364352d16ad3acccb1def9841842281d1d42085b60226f3b4d775e1"
+      "status": "draft"
     },
     "ka-GE": {
-      "status": "ai-reviewed",
-      "reviewRevision": "213b35724822cdcc325a7b367dca6b28984ac982fc6ec75d026bb299f1cb74a6"
+      "status": "draft"
     },
     "kk-Cyrl-KZ": {
-      "status": "ai-reviewed",
-      "reviewRevision": "114f604542ff013cc37fdc66d0391eee19a85f2a447a785e914902d4359435a2"
+      "status": "draft"
     },
     "lv-LV": {
-      "status": "ai-reviewed",
-      "reviewRevision": "2a11971204507797354ca41cfd685d3ba18ada9de5a77f82c082899d5a1f314c"
+      "status": "draft"
     },
     "mk-MK": {
-      "status": "ai-reviewed",
-      "reviewRevision": "237bf2842d3ac82822c2fd9a3799cf9797a52bd4cd16019e4c6e8a0c11677291"
+      "status": "draft"
     },
     "ml-IN": {
-      "status": "ai-reviewed",
-      "reviewRevision": "b7fcae3c42c70ccc5f9083a121acee7f265369d64ddc5de5f68a1091ed275ff3"
+      "status": "draft"
     },
     "mr-IN": {
-      "status": "ai-reviewed",
-      "reviewRevision": "3f6b782d4f0f1d63f4cf494149c6c3c21cfa52cf6b92209921d1b9bcc210c647"
+      "status": "draft"
     },
     "ms-MY": {
-      "status": "ai-reviewed",
-      "reviewRevision": "5c213d3eef55a3a263d6d6fcdf1ebdff120d4ba5a27ae15bce14c8e99be395fd"
+      "status": "draft"
     },
     "or-IN": {
-      "status": "ai-reviewed",
-      "reviewRevision": "733e17264732e7c876d098ec788ae38686578bdb48c2b4c7c0ced28711e732ef"
+      "status": "draft"
     },
     "pa-Guru-IN": {
-      "status": "ai-reviewed",
-      "reviewRevision": "6d931a55d6defbaaf5e1cea5d9509a16d72762fbf4a931f94e2b58f6a634eb5b"
+      "status": "draft"
     },
     "ro-RO": {
-      "status": "ai-reviewed",
-      "reviewRevision": "224de5e918add27f6e9c75c5c4c2480cd0ec6333e7eb60aa578bfbbd40491d08"
+      "status": "draft"
     },
     "si-LK": {
-      "status": "ai-reviewed",
-      "reviewRevision": "1f3f5668e31e96fbdea24f8e8bb2ba606c9041d64ad9657eebe90e25ebc079c2"
+      "status": "draft"
     },
     "sk-SK": {
-      "status": "ai-reviewed",
-      "reviewRevision": "cc62fe31e336e182888581767cf6233bf0dbc1bf74227e8ac86788e2038a9228"
+      "status": "draft"
     },
     "te-IN": {
-      "status": "ai-reviewed",
-      "reviewRevision": "9488b6f43a4e90e4e06b184465cab0babc4824d78f60d3d92b9400f0be3ca2f8"
+      "status": "draft"
     },
     "uz-Latn-UZ": {
-      "status": "ai-reviewed",
-      "reviewRevision": "60e0cb08eac1b6eac352e90656529dd512a78b2e6e9d5e81938e9b4755ab646a"
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"
