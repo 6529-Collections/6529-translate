@@ -18127,7 +18127,7 @@
   "subscriptions.upcoming.title": "Bevorstehende Drops",
   "subscriptions.upcoming.tokenTitle": "{title} #{token}",
   "subscriptions.upcoming.unsubscribeSuccess": "Abonnement beendet.",
-  "subscriptions.upcoming.visitorRequestAboveEstimate": "Auf Grundlage des aktuellen Bestands werden per Airdrop voraussichtlich {count} von insgesamt {requested} zugeteilt.",
+  "subscriptions.upcoming.visitorRequestAboveEstimate": "Auf Grundlage des aktuellen Bestands werden bei der angefragten Menge von {requested} voraussichtlich {count} per Airdrop zugeteilt.",
   "theMemes.card.linkAriaLabel": "{name}, Karte #{tokenId} ansehen",
   "theMemes.card.metric.collectors": "Sammler: {value}",
   "theMemes.card.metric.editionSize": "Editionsgröße: {value}",
