@@ -5691,7 +5691,7 @@
   "desktop.update.tryAgain": "Réessayer",
   "desktop.update.updateNotStarted": "6529 Desktop n’a pas démarré la mise à jour. Réessayez dans un instant.",
   "desktop.update.updateNow": "Mettre à jour maintenant",
-  "desktop.update.updating": "Mise à jour",
+  "desktop.update.updating": "Mise à jour en cours",
   "desktopConnect.browserWallet": "Utiliser un portefeuille de navigateur",
   "desktopConnect.browserWalletDescription": "MetaMask, Rabby et autres extensions de navigateur. Ouvre votre navigateur web.",
   "desktopConnect.cancel": "Annuler",

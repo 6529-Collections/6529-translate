@@ -5672,7 +5672,7 @@
   "desktop.titleStrip.refresh": "Actualizar",
   "desktop.update.checkFailedRetry": "Selecciona «{action}» para volver a intentarlo.",
   "desktop.update.checkNow": "Comprobar ahora",
-  "desktop.update.checking": "Buscando",
+  "desktop.update.checking": "Comprobando",
   "desktop.update.downloadPage": "Página de descarga en 6529.io",
   "desktop.update.heading": "Actualizaciones",
   "desktop.update.lastAttempt": "Último intento: {time}.",
