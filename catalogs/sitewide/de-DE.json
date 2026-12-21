@@ -24779,6 +24779,8 @@
   "waves.subwaves.accessWarning.continue": "Trotzdem fortfahren",
   "waves.subwaves.accessWarning.message": "Einige Mitglieder dieser Gruppe haben keinen Zugriff auf die übergeordnete Wave und können diese Subwave daher nicht öffnen. Du kannst diese Gruppe trotzdem verwenden.",
   "waves.subwaves.accessWarning.title": "Die Einschränkungen der übergeordneten Wave gelten",
+  "waves.tabs.scrollLeft": "Wave-Bereiche nach links scrollen",
+  "waves.tabs.scrollRight": "Wave-Bereiche nach rechts scrollen",
   "waves.threadLoadError": "Dieser Thread konnte nicht geladen werden.",
   "waves.unableToLoad": "Deine Waves konnten nicht geladen werden",
   "waves.vote.choosePositive": "Positive Stimmen auswählen",
