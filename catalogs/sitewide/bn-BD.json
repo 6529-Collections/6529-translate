@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "{count}টি অপঠিত বার্তা",
   "e2ee.list.unread.other": "{count}টি অপঠিত বার্তা",
   "e2ee.list.viewAll": "সব এনক্রিপ্টেড চ্যাট",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "এই ডিভাইসে এনক্রিপ্টেড চ্যাট সিঙ্ক হওয়ার অপেক্ষায়…",
   "e2ee.loading": "এনক্রিপ্টেড বার্তা লোড হচ্ছে…",
   "e2ee.message.actionFailed": "ওটা সম্পন্ন করা যায়নি। আবার চেষ্টা করুন।",
   "e2ee.message.actions": "বার্তার কাজ",

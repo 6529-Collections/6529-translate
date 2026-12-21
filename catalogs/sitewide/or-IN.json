@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "{count} ଅପଠିତ ସନ୍ଦେଶ",
   "e2ee.list.unread.other": "{count} ଅପଠିତ ସନ୍ଦେଶ",
   "e2ee.list.viewAll": "ସମସ୍ତ ଏନକ୍ରିପ୍ଟେଡ୍ ଚାଟ୍",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "ଏହି ଡିଭାଇସ୍‌କୁ ଏନକ୍ରିପ୍ଟେଡ୍ ଚାଟ୍‌ଗୁଡ଼ିକ ସିଙ୍କ୍ ହେବାକୁ ଅପେକ୍ଷା କରାଯାଉଛି…",
   "e2ee.loading": "ଏନକ୍ରିପ୍ଟେଡ୍ ସନ୍ଦେଶଗୁଡ଼ିକ ଲୋଡ୍ ହେଉଛି…",
   "e2ee.message.actionFailed": "ଏହା ସମ୍ପୂର୍ଣ୍ଣ କରିହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
   "e2ee.message.actions": "ସନ୍ଦେଶ କାର୍ଯ୍ୟଗୁଡ଼ିକ",

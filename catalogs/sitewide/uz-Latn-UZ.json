@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "{count} ta o‘qilmagan xabar",
   "e2ee.list.unread.other": "{count} ta o‘qilmagan xabar",
   "e2ee.list.viewAll": "Barcha shifrlangan chatlar",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "Shifrlangan chatlar bu qurilmaga sinxronlanishi kutilmoqda…",
   "e2ee.loading": "Shifrlangan xabarlar yuklanmoqda…",
   "e2ee.message.actionFailed": "Buni bajarib bo‘lmadi. Qayta urinib ko‘ring.",
   "e2ee.message.actions": "Xabar amallari",

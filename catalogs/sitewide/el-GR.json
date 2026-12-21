@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "{count} μη αναγνωσμένο μήνυμα",
   "e2ee.list.unread.other": "{count} μη αναγνωσμένα μηνύματα",
   "e2ee.list.viewAll": "Όλες οι κρυπτογραφημένες συνομιλίες",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "Αναμονή για συγχρονισμό των κρυπτογραφημένων συνομιλιών σε αυτή τη συσκευή…",
   "e2ee.loading": "Φόρτωση κρυπτογραφημένων μηνυμάτων…",
   "e2ee.message.actionFailed": "Δεν ήταν δυνατή η ολοκλήρωση. Δοκιμάστε ξανά.",
   "e2ee.message.actions": "Ενέργειες μηνύματος",

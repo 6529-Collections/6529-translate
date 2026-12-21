@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "{count} വായിക്കാത്ത സന്ദേശം",
   "e2ee.list.unread.other": "{count} വായിക്കാത്ത സന്ദേശങ്ങൾ",
   "e2ee.list.viewAll": "എല്ലാ എൻഡ്-ടു-എൻഡ് എൻക്രിപ്റ്റ് ചെയ്ത ചാറ്റുകളും",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "എൻഡ്-ടു-എൻഡ് എൻക്രിപ്റ്റ് ചെയ്ത ചാറ്റുകൾ ഈ ഉപകരണത്തിലേക്ക് സിങ്ക് ചെയ്യാൻ കാത്തിരിക്കുന്നു…",
   "e2ee.loading": "എൻഡ്-ടു-എൻഡ് എൻക്രിപ്റ്റ് ചെയ്ത സന്ദേശങ്ങൾ ലോഡ് ചെയ്യുന്നു…",
   "e2ee.message.actionFailed": "അത് പൂർത്തിയാക്കാനായില്ല. ദയവായി വീണ്ടും ശ്രമിക്കുക.",
   "e2ee.message.actions": "സന്ദേശ പ്രവർത്തനങ്ങൾ",

@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "නොකියවූ පණිවිඩ {count}ක්",
   "e2ee.list.unread.other": "නොකියවූ පණිවිඩ {count}ක්",
   "e2ee.list.viewAll": "සියලුම සංකේතනය කළ කතාබහ",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "සංකේතනය කළ කතාබහ මෙම උපාංගයට සමමුහුර්ත වන තෙක් බලා සිටිමින්…",
   "e2ee.loading": "සංකේතනය කළ පණිවිඩ පූරණය වෙමින්…",
   "e2ee.message.actionFailed": "එය සම්පූර්ණ කළ නොහැකි විය. නැවත උත්සාහ කරන්න.",
   "e2ee.message.actions": "පණිවිඩ ක්‍රියා",

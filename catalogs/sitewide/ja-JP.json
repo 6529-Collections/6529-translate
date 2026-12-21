@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "未読メッセージ {count} 件",
   "e2ee.list.unread.other": "未読メッセージ {count} 件",
   "e2ee.list.viewAll": "すべての暗号化チャット",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "暗号化チャットのこのデバイスへの同期を待っています…",
   "e2ee.loading": "暗号化メッセージを読み込んでいます…",
   "e2ee.message.actionFailed": "完了できませんでした。もう一度お試しください。",
   "e2ee.message.actions": "メッセージの操作",

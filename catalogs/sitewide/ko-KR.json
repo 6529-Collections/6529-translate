@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "읽지 않은 메시지 {count}개",
   "e2ee.list.unread.other": "읽지 않은 메시지 {count}개",
   "e2ee.list.viewAll": "모든 암호화된 채팅",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "암호화된 채팅이 이 기기와 동기화되기를 기다리는 중…",
   "e2ee.loading": "암호화된 메시지를 불러오는 중…",
   "e2ee.message.actionFailed": "완료하지 못했어요. 다시 시도하세요.",
   "e2ee.message.actions": "메시지 작업",

@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "{count} ongeleesde boodskap",
   "e2ee.list.unread.other": "{count} ongeleesde boodskappe",
   "e2ee.list.viewAll": "Alle geënkripteerde kletse",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "Wag dat geënkripteerde kletse na hierdie toestel sinkroniseer…",
   "e2ee.loading": "Laai geënkripteerde boodskappe…",
   "e2ee.message.actionFailed": "Kon dit nie voltooi nie. Probeer weer.",
   "e2ee.message.actions": "Boodskapaksies",

@@ -7579,7 +7579,7 @@
   "e2ee.list.unread.one": "{count} చదవని సందేశం",
   "e2ee.list.unread.other": "{count} చదవని సందేశాలు",
   "e2ee.list.viewAll": "అన్ని ఎన్‌క్రిప్టెడ్ చాట్‌లు",
-  "e2ee.list.waiting": "Waiting for encrypted chats to sync to this device…",
+  "e2ee.list.waiting": "ఎన్‌క్రిప్టెడ్ చాట్‌లు ఈ పరికరానికి సింక్ అయ్యే వరకు వేచి ఉన్నాం…",
   "e2ee.loading": "ఎన్‌క్రిప్టెడ్ సందేశాలు లోడ్ అవుతున్నాయి…",
   "e2ee.message.actionFailed": "దాన్ని పూర్తి చేయలేకపోయాం. మళ్లీ ప్రయత్నించండి.",
   "e2ee.message.actions": "సందేశ చర్యలు",
