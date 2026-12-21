@@ -84,7 +84,10 @@
     "profileDisplay.waveCounts": "Wave picker summary. {posts} is the localized post count and {joined} is the number of people who joined. Neither is a date.",
     "dropForge.openLabelItem": "Accessible name for a storage link. {label} is a media label and {label2} is its storage location, such as on IPFS.",
     "dropForge": "Avatar and thumbnail text identifies the claim or media. Open labels name a link and tell the reader if it opens a new tab. Keep labels consistent with the visible buttons.",
-    "waveFeedback.outcomeCount": "Number of configured outcomes for a Wave. Zero has a separate empty state."
+    "waveFeedback.outcomeCount": "Number of configured outcomes for a Wave. Zero has a separate empty state.",
+    "desktop.update.checking": "Button label while the Desktop app checks for a newer release.",
+    "desktop.update.checkFailedRetry": "Retry instruction below a Desktop update check error. {action} is the visible Check now button label.",
+    "desktop.update.updating": "Button label while the Desktop app downloads an update."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
