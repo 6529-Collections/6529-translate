@@ -87,7 +87,8 @@
     "waveFeedback.outcomeCount": "Number of configured outcomes for a Wave. Zero has a separate empty state.",
     "desktop.update.checking": "Button label while the Desktop app checks for a newer release.",
     "desktop.update.checkFailedRetry": "Retry instruction below a Desktop update check error. {action} is the visible Check now button label.",
-    "desktop.update.updating": "Button label while the Desktop app downloads an update."
+    "desktop.update.updating": "Button label while the Desktop app downloads an update.",
+    "desktop.update.lastAttempt": "Time shown after a manual Desktop update check fails. {time} is the local date and time when the attempt ended."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {

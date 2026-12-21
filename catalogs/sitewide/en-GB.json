@@ -141,6 +141,7 @@
   "desktop.home.stopArtwork": "Stop artwork",
   "desktop.update.checkFailedRetry": "Select “{action}” to retry.",
   "desktop.update.checking": "Checking",
+  "desktop.update.lastAttempt": "Last attempt {time}.",
   "desktop.update.updating": "Updating",
   "drop.media.alt": "Drop media",
   "drop.media.loadFailed": "Couldn’t load image.",

@@ -5675,6 +5675,7 @@
   "desktop.update.checking": "Vérification",
   "desktop.update.downloadPage": "Page de téléchargement sur 6529.io",
   "desktop.update.heading": "Mises à jour",
+  "desktop.update.lastAttempt": "Dernière tentative {time}.",
   "desktop.update.lastChecked": "Dernière vérification {time}.",
   "desktop.update.notNow": "Pas maintenant",
   "desktop.update.notesHeading": "Contenu de {version}",
