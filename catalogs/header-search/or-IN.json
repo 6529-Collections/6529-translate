@@ -43,7 +43,7 @@
   "headerSearch.results.status.one": "\"{query}\" ପାଇଁ {count} ଟି ଫଳାଫଳ",
   "headerSearch.results.status.other": "\"{query}\" ପାଇଁ {count} ଟି ଫଳାଫଳ",
   "headerSearch.recent.description": "ଯେଉଁଠାରେ ଛାଡ଼ିଥିଲେ ସେଠାରୁ ଆରମ୍ଭ କରନ୍ତୁ।",
-  "headerSearch.recent.title": "ପ୍ରାୟ ସନ୍ଧାନଗୁଡ଼ିକ",
+  "headerSearch.recent.title": "ସାମ୍ପ୍ରତିକ ସନ୍ଧାନଗୁଡ଼ିକ",
   "headerSearch.scopeLabel": "ଫଳାଫଳ ପ୍ରକାର",
   "headerSearch.scope.allResults": "ସମସ୍ତ ଫଳାଫଳ",
   "headerSearch.viewAllCategory": "ସମସ୍ତ {category} ଦେଖନ୍ତୁ",
