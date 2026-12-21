@@ -188,6 +188,7 @@ test("sitewide source and translations agree with their manifest", () => {
   assert.ok(makeBrief("ko-KR", "sitewide").current["navigation.skipToMain"]);
 });
 
+// This guards against identical labels. Review the meaning of each address separately.
 test("delegated minting distinguishes the represented address from the recipient", () => {
   const catalog = checkCatalog("sitewide");
   const source = makeBrief("en-US", "sitewide").current;
