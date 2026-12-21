@@ -30,6 +30,15 @@ more forms than the app supports, try a natural phrase with the count after
 the label. Flag any case that needs a format change. Check the text at narrow
 widths, with larger text and when read aloud.
 
+When an artist submits a card to The Memes, their wallet shows the action
+`Submit a Meme Card to The Memes`. Rabby may show `Unknown Signature Type`.
+Keep those exact words in the translated instructions so the artist can match
+them to the prompt. Keep the names MetaMask and Rabby unchanged.
+
+For bot setup, keep `6529 Device Grant`, `this device` and `your posts` as
+shown in the wallet. When instructions point to a button on 6529.io, use its
+label in the selected language.
+
 For artwork sharing, try captions with and without an artist. Keep the title,
 credit and link on separate lines. Preserve platform names, PNG and aspect
 ratios. Check both Copy buttons against their accessible names. Listen to the
