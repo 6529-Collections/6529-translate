@@ -10,7 +10,7 @@
   "headerShare.connectModal.newDesktopTitle": "Savienot 6529 Desktop",
   "headerShare.connectModal.desktopTitle": "Savienot 6529 Desktop Classic",
   "headerShare.connectModal.chooseApp": "Kuru lietotni jūs savienojat?",
-  "headerShare.connectModal.only": "Savienot tikai ar",
+  "headerShare.connectModal.only": "Tikai savienot",
   "headerShare.connectModal.secure": "Savienojiet ar ieraksta parakstīšanu un DM šifrēšanu",
   "headerShare.connectModal.as": "Savienot kā {name}",
   "headerShare.connectModal.asSecure": "Savienot kā {name} ar ieraksta parakstīšanu un DM šifrēšanu",
