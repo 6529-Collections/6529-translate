@@ -424,7 +424,12 @@
     "provenance.governance.calls.transferOwnership": "Propose transfer to {newOwner}. This step initiates the transfer.",
     "provenance.governance.calls.cancelOwnership": "Cancel an existing proposed transfer. The current owner remains in place.",
     "provenance.governance.calls.freeze": "Permanently freeze the registry. Preserve all four restrictions. Other owner actions may remain possible.",
-    "provenance.governance.calls.declareSuccessor": "Designate the successor registry at {successor} and freeze the current registry."
+    "provenance.governance.calls.declareSuccessor": "Designate the successor registry at {successor} and freeze the current registry.",
+    "dropForge.airdrop.dismiss": "The operator confirms they closed the wallet request without signing or submitting the airdrop.",
+    "dropForge.airdrop.refresh": "Refresh means reload the Drop Forge claim page to fetch the latest reservation state.",
+    "dropForge.airdrop.release": "Release only the batch reservation, and only if the wallet request was closed before signing. This does not cancel an on-chain transaction.",
+    "dropForge.inline.reserved": "The batch is reserved while waiting for the operator to act in their wallet.",
+    "dropForge.saveMuseumCompletion": "Record a Network Museum airdrop that has already been verified. This action does not send another copy."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
