@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "46e0ed3bc79665acf2151d2475b9d531807810472e0478aa281c16c7a8dc5e23",
+  "sourceRevision": "93553451982698d862df8645a63ecc4dec97b2677ca1f42783b5da599bf06e80",
   "locales": {
     "en-US": {
       "status": "source"
@@ -11,44 +11,34 @@
       "inherits": "en-US"
     },
     "pt-BR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "4d8c827ac98a78fd0e85cb2d4e3978c6d8e179bcc503eec2b9bf83f892663654"
+      "status": "draft"
     },
     "es-ES": {
-      "status": "ai-reviewed",
-      "reviewRevision": "30a0c25c900baea7886aac7763f86df332e0810edd6bf91a6a744a1f8f2165e3"
+      "status": "draft"
     },
     "fr-FR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "c6d5169c704bb3feaf4693785041da7f8cd617580092162c5b2cb18decaab7e0"
+      "status": "draft"
     },
     "de-DE": {
-      "status": "ai-reviewed",
-      "reviewRevision": "7cc25d6ea815e92c89ab2758075437bbbd08097627b42a8f1ec76d3bb35034a3"
+      "status": "draft"
     },
     "ja-JP": {
-      "status": "ai-reviewed",
-      "reviewRevision": "e19e94681fd8f349c9f66a3b6b80878f3f003db927930bc56a21f33e2b79f136"
+      "status": "draft"
     },
     "ko-KR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "c2e6447d44e6282c965ae8fe7facab54f2a0430687941510e494c9523d1445cd"
+      "status": "draft"
     },
     "zh-Hans": {
-      "status": "ai-reviewed",
-      "reviewRevision": "07314dfd477c5669f0f8275443930004bd4ba3b6631c934c48f1742aa0e7df9f"
+      "status": "draft"
     },
     "zh-Hant": {
-      "status": "ai-reviewed",
-      "reviewRevision": "9cb612393722502d5a9af7c9cd71e4be2e14fe4d75f42bab488f5c09b1450efe"
+      "status": "draft"
     },
     "tr-TR": {
-      "status": "ai-reviewed",
-      "reviewRevision": "37d492bcffa6f91097f6125b4e5b937d4e7f532f74b2f15d64bd793230c8d302"
+      "status": "draft"
     },
     "ru-RU": {
-      "status": "ai-reviewed",
-      "reviewRevision": "27f6759273e80d73879b862e711bc68198712b10cf440cc4b1c5e3433d054ad9"
+      "status": "draft"
     },
     "af-ZA": {
       "status": "draft"
