@@ -12,7 +12,7 @@ const source = {
 test("all declared translations match the source contract", () => {
   const search = checkCatalog();
   const artwork = checkCatalog("artwork-share");
-  assert.equal(search.locales, 12);
+  assert.equal(search.locales, 36);
   assert.deepEqual(Object.keys(artwork.reviews).sort(), Object.keys(search.reviews).sort());
   assert.equal(artwork.messages, 39);
   const brief = makeBrief("en-GB", "artwork-share");
@@ -178,7 +178,7 @@ test("sitewide translation excerpts keep the original formatting and meaning cue
 
 test("sitewide source and translations agree with their manifest", () => {
   const catalog = checkCatalog("sitewide");
-  assert.equal(catalog.locales, 12);
+  assert.equal(catalog.locales, 36);
   assert.equal(catalog.reviews["en-US"], "source");
   assert.equal(catalog.counts["en-US"], catalog.messages);
   for (const [locale, count] of Object.entries(catalog.counts)) {
@@ -186,6 +186,23 @@ test("sitewide source and translations agree with their manifest", () => {
     else assert.equal(count, catalog.messages, locale);
   }
   assert.ok(makeBrief("ko-KR", "sitewide").current["navigation.skipToMain"]);
+});
+
+// This guards against identical labels. Review the meaning of each address separately.
+test("delegated minting distinguishes the represented address from the recipient", () => {
+  const catalog = checkCatalog("sitewide");
+  const source = makeBrief("en-US", "sitewide").current;
+  for (const locale of Object.keys(catalog.counts)) {
+    const { current } = makeBrief(locale, "sitewide");
+    const get = key => current[key] ?? source[key];
+    for (const [left, right] of [
+      ["nextgenActions.mintFor", "nextgenActions.mintTo"],
+      ["nextgenActions.mintForHint", "nextgenActions.recipientHint"],
+    ]) {
+      assert.notEqual(get(left).normalize().toLocaleLowerCase(locale),
+        get(right).normalize().toLocaleLowerCase(locale), locale + " " + left);
+    }
+  }
 });
 
 test("EMMA export names start with the visible label", () => {
@@ -488,7 +505,7 @@ test("Desktop instructions follow the active controls even if the source changes
 });
 
 test("localized market metrics retain the label and distinguish missing values from zero", () => {
-  for (const locale of ["de-DE", "es-ES", "fr-FR", "ja-JP", "ko-KR", "pt-BR", "ru-RU", "tr-TR", "zh-Hans", "zh-Hant"]) {
+  for (const locale of ["af-ZA", "az-Latn-AZ", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "fr-FR", "gl-ES", "hi-IN", "ja-JP", "ka-GE", "kk-Cyrl-KZ", "ko-KR", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "or-IN", "pa-Guru-IN", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "te-IN", "tr-TR", "uz-Latn-UZ", "zh-Hans", "zh-Hant"]) {
     const { current } = makeBrief(locale, "sitewide");
     const missing = current["theMemes.detail.live.market.unavailable"];
     assert.ok(missing && !/^(?:N\/[AD]|Н\/Д|n\. v\.|-|0)$/iu.test(missing), locale);
@@ -507,9 +524,10 @@ test("localized market metrics retain the label and distinguish missing values f
 });
 
 test("Squiggle spectrum explanations use the locale's decimal separator", () => {
-  for (const locale of ["de-DE", "es-ES", "fr-FR", "pt-BR", "ru-RU", "tr-TR"]) {
+  for (const locale of ["af-ZA", "az-Latn-AZ", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "fr-FR", "gl-ES", "hi-IN", "ka-GE", "kk-Cyrl-KZ", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "or-IN", "pa-Guru-IN", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "te-IN", "tr-TR", "uz-Latn-UZ"]) {
     const { current } = makeBrief(locale, "sitewide");
-    const format = new Intl.NumberFormat(locale);
+    // Static numeric examples keep the source digits, as in the artwork ratios.
+    const format = new Intl.NumberFormat(locale, { numberingSystem: "latn" });
     const samples = { "spectrum.HyperRainbow": 0.5, spectrumsIntro: 0.5, spectrumsLabels: 0.5, spectrumsVonMises: 2.6 };
     for (const [name, value] of Object.entries(samples)) {
       assert.ok(current["museum.squiggle.types." + name].includes(format.format(value)), locale + " " + name);

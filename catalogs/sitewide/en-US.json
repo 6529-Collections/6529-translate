@@ -24806,6 +24806,8 @@
   "waves.subwaves.accessWarning.continue": "Continue anyway",
   "waves.subwaves.accessWarning.message": "Some members of this group cannot access the parent wave, so they will not be able to open this subwave. You can still use this group.",
   "waves.subwaves.accessWarning.title": "Parent wave restrictions apply",
+  "waves.tabs.scrollLeft": "Scroll wave sections left",
+  "waves.tabs.scrollRight": "Scroll wave sections right",
   "waves.threadLoadError": "This thread could not be loaded.",
   "waves.unableToLoad": "Unable to load your waves",
   "waves.vote.choosePositive": "Choose positive votes",
