@@ -5,7 +5,7 @@
   },
   "Drop": {
     "meaning": "A post shared in a Wave.",
-    "guidance": "Keep Drop as the product noun. Translate the action of posting in context."
+    "guidance": "Keep Drop as the product noun. Translate the action of posting in context. In Brazilian Portuguese (pt-BR), a post in a Wave is a postagem and to drop is postar; keep Drop for the release of a Meme Card or another NFT collection, and in the name Drop Forge."
   },
   "TDH": {
     "meaning": "A measure of collecting over time on 6529.",
@@ -14,5 +14,21 @@
   "NFT": {
     "meaning": "A non-fungible token.",
     "guidance": "Keep the acronym. Use the target language's conventions for plurals."
+  },
+  "Mint": {
+    "meaning": "To create an NFT or token on-chain, or the event in which a collection's editions are created and sold.",
+    "guidance": "Use the target language's term for issuing a token, not a transliteration of mint. Use the same word for the verb and the event, and keep it distinct from creating an artwork. In Brazilian Portuguese, use emitir and emissão."
+  },
+  "Meme Card": {
+    "meaning": "An NFT in The Memes collection.",
+    "guidance": "Keep Meme Card as the product name and card as its short form. Do not translate it as a playing card or a payment card."
+  },
+  "Supply": {
+    "meaning": "The number of editions or tokens that exist or may exist.",
+    "guidance": "Keep it distinct from an offer on a marketplace. For NFT editions in Brazilian Portuguese, use tiragem."
+  },
+  "Allowlist": {
+    "meaning": "A list of wallets that may mint during an earlier phase.",
+    "guidance": "Translate it consistently as one term. In Brazilian Portuguese, use lista de acesso."
   }
 }
