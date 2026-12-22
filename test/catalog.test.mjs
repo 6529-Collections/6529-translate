@@ -198,6 +198,7 @@ test("delegated minting distinguishes the represented address from the recipient
     for (const [left, right] of [
       ["nextgenActions.mintFor", "nextgenActions.mintTo"],
       ["nextgenActions.mintForHint", "nextgenActions.recipientHint"],
+      ["transactions.records.forIdentity", "transactions.fields.recipient"],
     ]) {
       assert.notEqual(get(left).normalize().toLocaleLowerCase(locale),
         get(right).normalize().toLocaleLowerCase(locale), locale + " " + left);
