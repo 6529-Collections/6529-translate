@@ -111,6 +111,62 @@
     },
     "uz-Latn-UZ": {
       "status": "draft"
+    },
+    "it-IT": {
+      "status": "ai-reviewed",
+      "reviewRevision": "3e66585a3a6b1e0fa6bc1bdf8ea4a9e8d9f40882f563140f215be8ff716a55a0"
+    },
+    "pl-PL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "91083c6746fe497358348f31e62e69412a7bec7256d0f7f41c3153abaf21af4e"
+    },
+    "th-TH": {
+      "status": "ai-reviewed",
+      "reviewRevision": "84c4dcf258cee8408f5d884028e3b8479fa95513403ff323a1876339b67b26c9"
+    },
+    "fi-FI": {
+      "status": "ai-reviewed",
+      "reviewRevision": "d4d0b4aad0a9d299b70ad910ff2a7bc70d9e75e01fa0fb90f8d5798728a0eb62"
+    },
+    "sw-KE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "e34cd1d790237a616bc5e95328d2f2532386cf831c84f682129f3ffe335ba580"
+    },
+    "vi-VN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ee3a0ce3a525b1c8320cb7e675fdf1408513350d0f0753185ae195c47e584301"
+    },
+    "sv-SE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "329754548ca20d8eee1800d065c667d3f7f254410428272e46eb5777dc5163c6"
+    },
+    "hu-HU": {
+      "status": "ai-reviewed",
+      "reviewRevision": "2fea2facf5ab97152b8898fe379eb3cf0c8badd637cef409e70c33901fe56789"
+    },
+    "bg-BG": {
+      "status": "ai-reviewed",
+      "reviewRevision": "3d292a21389c669c624e93e75d2d8934852c39a8c8f57879aaf3a3f77e4bf974"
+    },
+    "uk-UA": {
+      "status": "ai-reviewed",
+      "reviewRevision": "6191ae4267a197fb9a44503e8a051febb375a33d22c0d5c550a8128ac406fa0d"
+    },
+    "sr-Cyrl-RS": {
+      "status": "ai-reviewed",
+      "reviewRevision": "b7949d57d6b74f2aeb87c4fda9ec1bc5cc386e4fac9cea06e1af4ac14785edbb"
+    },
+    "nl-NL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "bf5d72771325320cf4c491e4dfb9d462e5a6cb6163469ceac1b3c82cee83bfd2"
+    },
+    "id-ID": {
+      "status": "ai-reviewed",
+      "reviewRevision": "9774dc358166cc620526ebf6ce8d86a24a73e59d73915cc07f860a76b1e76c9c"
+    },
+    "hy-AM": {
+      "status": "ai-reviewed",
+      "reviewRevision": "303b83160b2a33d4ac0d62ca0a25e7cdd73cc32128ac0e017db3a65a059d0bdb"
     }
   },
   "license": "Apache-2.0"
