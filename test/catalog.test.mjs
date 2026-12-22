@@ -42,6 +42,43 @@ test("catch missing, extra and inconsistent accessible labels", () => {
   assert.throws(() => checkStrings(source, "de-DE", { ...source, "headerSearch.clearShort": "Löschen" }));
 });
 
+test("rejects text dominated by a different Indic script in each South Asian locale", () => {
+  const sample = { "artworkFeedback.continue": "Continue" };
+  const check = (locale, label) =>
+    checkStrings(sample, locale, { "artworkFeedback.continue": label }, false, "sitewide");
+  for (const [locale, label] of [
+    ["as-IN", "আগবাঢ়ক"], ["bn-BD", "চালিয়ে যান"], ["gu-IN", "ચાલુ રાખો"],
+    ["hi-IN", "जारी रखें"], ["kn-IN", "ಮುಂದುವರಿಸಿ"], ["ml-IN", "തുടരുക"],
+    ["mr-IN", "सुरू ठेवा"], ["ne-NP", "जारी राख्नुहोस्"], ["or-IN", "ଜାରି ରଖନ୍ତୁ"],
+    ["pa-Guru-IN", "ਜਾਰੀ ਰੱਖੋ"], ["si-LK", "ඉදිරියට යන්න"], ["ta-IN", "தொடரவும்"],
+    ["te-IN", "కొనసాగించండి"],
+  ]) {
+    check(locale, label);
+    const wrong = locale === "kn-IN" ? "जारी रखें" : "ಮುಂದುವರಿಸಿ";
+    assert.throws(() => check(locale, wrong),
+      { message: "Unexpected dominant Indic script in " + locale + " artworkFeedback.continue" });
+  }
+  assert.throws(() => check("as-IN", "जारी रखें"), /dominant Indic script/);
+  assert.throws(() => check("as-IN", "পৰৱৰ্তী बटन दबाएँ"), /dominant Indic script/);
+  assert.throws(() => checkStrings(source, "as-IN", { ...source,
+    "headerSearch.a": "Wave {category} के लिए खोजें {query}",
+  }), /dominant Indic script/);
+});
+
+test("keeps language names, source labels and protocol terms out of Indic script counts", () => {
+  const check = (original, value) => checkStrings(
+    { "controls.example": original }, "as-IN", { "controls.example": value }, false, "sitewide");
+  check("Hindi", "हिन्दी");
+  check("Choose Kannada", "ಕನ್ನಡ বাছক");
+  check("Kannada.", "ಕನ್ನಡ।");
+  check("Open “जारी रखें”", "“जारी रखें” খোলক");
+  check("Wave · TDH · Safe{Wallet} · {count}", "Wave · TDH · Safe{Wallet} · {count}");
+  check("Continue", "আগবাঢ়ক।");
+  check("Select Continue", "“जारी रखें” বাছনি কৰক");
+  check("OK", "ठीक");
+  assert.throws(() => check("Wave · Continue", "Wave · जारी रखें"), /dominant Indic script/);
+});
+
 test("a context change invalidates a previous review", () => {
   assert.notEqual(revision([source, "status"]), revision([source, "tooltip"]));
 });
