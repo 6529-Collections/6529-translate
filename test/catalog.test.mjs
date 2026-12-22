@@ -545,3 +545,10 @@ test("file kind labels stay distinct after localization and fallback", () => {
   assert.throws(() => check("pt-BR", { [archive]: "Arquivo", [unknown]: "Arquivo" }), /Duplicate file kind/);
   assert.throws(() => check("en-GB", { [archive]: "File" }), /Duplicate file kind/);
 });
+
+test("an internal message ID cannot be its own translation", () => {
+  const source = { "timeline.links.uri": "URI" };
+  const check = value => checkStrings(source, "vi-VN", { "timeline.links.uri": value }, false, "sitewide");
+  assert.throws(() => check("timeline.links.uri"), /Message ID shown/);
+  check("URI");
+});

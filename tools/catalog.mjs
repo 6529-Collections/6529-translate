@@ -160,6 +160,7 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     const where = locale + " " + id;
     assert.ok(Object.hasOwn(source, id), "Unknown key " + where);
     assert.equal(typeof value, "string", where);
+    assert.notEqual(value.trim(), id, "Message ID shown in " + where);
     assert.ok(value.trim() && value.trim() === value, "Empty or padded " + where);
     const caption = catalog === "artwork-share" &&
       ["artworkShare.captionWithArtist", "artworkShare.captionWithoutArtist"].includes(id);
