@@ -233,6 +233,9 @@
     "zu-ZA": {
       "status": "ai-reviewed",
       "reviewRevision": "11a36af928b5eab639e1bc1fc617e97a52a6f56432611bfa34293523aa3a18c8"
+    },
+    "fa-IR": {
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"

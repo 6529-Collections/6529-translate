@@ -12,7 +12,7 @@ const source = {
 test("all declared translations match the source contract", () => {
   const search = checkCatalog();
   const artwork = checkCatalog("artwork-share");
-  assert.equal(search.locales, 70);
+  assert.equal(search.locales, 71);
   assert.deepEqual(Object.keys(artwork.reviews).sort(), Object.keys(search.reviews).sort());
   assert.equal(artwork.messages, 39);
   const brief = makeBrief("en-GB", "artwork-share");
@@ -215,7 +215,7 @@ test("sitewide translation excerpts keep the original formatting and meaning cue
 
 test("sitewide source and translations agree with their manifest", () => {
   const catalog = checkCatalog("sitewide");
-  assert.equal(catalog.locales, 70);
+  assert.equal(catalog.locales, 71);
   assert.equal(catalog.reviews["en-US"], "source");
   assert.equal(catalog.counts["en-US"], catalog.messages);
   for (const [locale, count] of Object.entries(catalog.counts)) {
