@@ -145,6 +145,142 @@
     "uz-Latn-UZ": {
       "status": "ai-reviewed",
       "reviewRevision": "79a1cfcb57b6c99aafa80949ba366d4e11b7f50200ae2bcf169275265a45b87e"
+    },
+    "it-IT": {
+      "status": "ai-reviewed",
+      "reviewRevision": "59947a316bc7a129d697192fa84ef4b03003190ee9cd939b230c8e255044268c"
+    },
+    "pl-PL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ec40b89f23dc1656eb79be94e2f879ba4f3d0df1ea4ca0649fe701ad25840508"
+    },
+    "th-TH": {
+      "status": "ai-reviewed",
+      "reviewRevision": "08a441212abaec02ce7262c88a81d4f9914fa9179cf3a716b973a14cc5bd8928"
+    },
+    "fi-FI": {
+      "status": "ai-reviewed",
+      "reviewRevision": "89a6d78ffcf657dcadfb07cd06143e5c76b9ee9b3918e0932911b447ccb34f3c"
+    },
+    "sw-KE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "433726ee959edcac272a35b335378e200ca8776c319c6160c0b98b0402ea9f54"
+    },
+    "vi-VN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "f228944155948bf2c697d550c373300ff791330f82370e6cf2ec4da7430947ff"
+    },
+    "sv-SE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "524ff0b08411d81f544ba06971f0b74bb11d16467a5c0bb962fff7c1de31ab7e"
+    },
+    "hu-HU": {
+      "status": "ai-reviewed",
+      "reviewRevision": "0f8dd7e690c5795990124e1fbca09bf290a356d0782cdc5039c541b9b7142e08"
+    },
+    "bg-BG": {
+      "status": "ai-reviewed",
+      "reviewRevision": "8745ab137b86f2457a99d746f5912af0a53fffefbf457f46946648ced3795d5a"
+    },
+    "uk-UA": {
+      "status": "ai-reviewed",
+      "reviewRevision": "127259deffead24ebcd6e18614a989b70a4dc410fd3e4086d408cc9564d0c9c3"
+    },
+    "sr-Cyrl-RS": {
+      "status": "ai-reviewed",
+      "reviewRevision": "922695f43fed0c8845dcfe0860a1780b6765218639e58ff34af0077b86472c01"
+    },
+    "nl-NL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "c2f4b8d1103c858251dc4a910d30e8f1c4b66094f6e80bd1dd6cc335f7e92429"
+    },
+    "id-ID": {
+      "status": "ai-reviewed",
+      "reviewRevision": "5f7f2c9432b1f09573cd4ca2c702b0bd2b463b2ad8bb1f052116fba8c7327ff2"
+    },
+    "hy-AM": {
+      "status": "ai-reviewed",
+      "reviewRevision": "e18064b0ad96685edba561d2b0b8c4f2c561c45ff0446493f95dcc3aab6c3aee"
+    },
+    "sq-AL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "d0d7c524e5aba43d33180d14de907fc7993978f85a96af2c6f7a4804903c28b2"
+    },
+    "as-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "4905b2a5c5866d8c434789fb85b4ff0434dac9bed1a32aa2ed447cc8d4b059e7"
+    },
+    "my-MM": {
+      "status": "ai-reviewed",
+      "reviewRevision": "bf9dd3affd8f6f71f92860f7a7bd70393c88575cf63c0c3329366128ff7ba749"
+    },
+    "hr-HR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "c69bf6fbe840f354ee7e9be9ac2825be6e0abe2cffbbbf395d34f5cabdb0cd87"
+    },
+    "et-EE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "2ae3f97488d37f9d39f07090709c237f564c738ad9539b7430bfb4da1b58acbc"
+    },
+    "fil-PH": {
+      "status": "ai-reviewed",
+      "reviewRevision": "b75557fe30f8b908d4c9ffbc0cc7be451f671754a363dc9eb24fce919a2776d7"
+    },
+    "gu-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "c3057890aba4cd9479c2f26884c5e9d835505a33f6ad3bcdf320747dbdc77b58"
+    },
+    "is-IS": {
+      "status": "ai-reviewed",
+      "reviewRevision": "9f77160b843958b5cee78d4cea027423c22c1a73c13469e666a53775cddf4af2"
+    },
+    "jv-ID": {
+      "status": "ai-reviewed",
+      "reviewRevision": "b755e62fb2ce5e0d177eada2152c5750ad64e79d931312ee7c8a724c671b8e1c"
+    },
+    "kn-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "bdca0019ee2f8b02da1db255a01e6053354403f4018403d4db996ee4c89baf1b"
+    },
+    "ky-KG": {
+      "status": "ai-reviewed",
+      "reviewRevision": "cc348e5c5fa02034c7c56738ef90ec7777dee086d5f914f2801f42032ef67e6f"
+    },
+    "lo-LA": {
+      "status": "ai-reviewed",
+      "reviewRevision": "bea4bfbc786650f83df09cb1cc125a80ce6c7093f33c2eff6e5aea36b71477a0"
+    },
+    "mt-MT": {
+      "status": "ai-reviewed",
+      "reviewRevision": "862372be737bcc98984ddc7422740dad852fe05af54fb3d017751804f97553c2"
+    },
+    "mn-Cyrl-MN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "59dcc7718433f8e3a62de499af5722f741b7c56e9607a8539e7c95fda85ef02c"
+    },
+    "ne-NP": {
+      "status": "ai-reviewed",
+      "reviewRevision": "5d4aaedad39f1f440cc0ca56ef509ce549ab392497259a4ad27c64f2bbfff4c7"
+    },
+    "nb-NO": {
+      "status": "ai-reviewed",
+      "reviewRevision": "a54ce90fad9d478db3e31fb4c74e0efd92582a7dc911921c87e3b8967b2987f1"
+    },
+    "sl-SI": {
+      "status": "ai-reviewed",
+      "reviewRevision": "18518d9770a6c0d08f12c84f45333d96f232b12881a1b2654e16ad2966825125"
+    },
+    "ta-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "8209df98d65af38584aeca7c31ada9d874bbee077115bcfeefac41bed7576995"
+    },
+    "cy-GB": {
+      "status": "ai-reviewed",
+      "reviewRevision": "08df45b69ad41573610c0e43a66dadc306bf16cdf60bb3cb128ceb3b3b61d57b"
+    },
+    "zu-ZA": {
+      "status": "ai-reviewed",
+      "reviewRevision": "7acd0d52be4c8abfd1c3a946d7f61d78282b99686832cb62671ca982fafa238b"
     }
   },
   "reviewProcess": {
