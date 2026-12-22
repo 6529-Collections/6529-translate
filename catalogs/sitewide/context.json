@@ -1203,15 +1203,6 @@
           5
         ]
       ]
-    },
-    "network.tdhHistoric.details.categoryA.additionalSetMaximum": {
-      "sha256": "39e56d365f1095bf53bd1c8b8972afa7b93d296f0c7c289987575cb5e4423ae8",
-      "ranges": [
-        [
-          0,
-          1
-        ]
-      ]
     }
   }
 }
