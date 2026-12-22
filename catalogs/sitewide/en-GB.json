@@ -3038,6 +3038,8 @@
   "provenance.explorer.summary.blockLatest": "{network} · Newest block {block}. The finalised block was unavailable, so a reorganisation can still change what this page shows.",
   "provenance.explorer.summary.finalized": "{network} · Finalised block {block}",
   "provenance.explorer.summary.open": "Open. The owner and the publisher keys it authorises can publish.",
+  "provenance.governance.calls.authorizePublisher": "Authorise publisher key {publisher}",
+  "provenance.governance.calls.registerCanonicalization": "Register canonicalisation {literal}",
   "provenance.governance.form.authorize": "Authorise",
   "provenance.governance.form.canonicalization": "Document canonicalisation",
   "provenance.governance.kind.registerCanonicalization": "Register a canonicalisation",
