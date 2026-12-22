@@ -37,14 +37,14 @@ We hope 6529 Translate will become a useful resource for developers, artists, co
 
 ## Initial beta
 
-The beta includes 50 language and regional variants.
+The beta includes 70 language and regional variants.
 
 | Language | Native name |
 |---|---|
 | English (US) | English (US) |
 | English (UK) | English (UK) |
 | Portuguese (Brazil) | Português (Brasil) |
-| Spanish (Spain) | Español (España) |
+| Spanish (Spain) | Español |
 | French | Français |
 | German | Deutsch |
 | Turkish | Türkçe |
@@ -91,6 +91,26 @@ The beta includes 50 language and regional variants.
 | Thai | ไทย |
 | Ukrainian | Українська |
 | Vietnamese | Tiếng Việt |
+| Albanian | Shqip |
+| Assamese | অসমীয়া |
+| Burmese | မြန်မာ |
+| Croatian | Hrvatski |
+| Estonian | Eesti |
+| Filipino | Filipino |
+| Gujarati | ગુજરાતી |
+| Icelandic | Íslenska |
+| Javanese | Basa Jawa |
+| Kannada | ಕನ್ನಡ |
+| Kyrgyz | Кыргызча |
+| Lao | ລາວ |
+| Maltese | Malti |
+| Mongolian (Cyrillic) | Монгол |
+| Nepali | नेपाली |
+| Norwegian Bokmål | Norsk bokmål |
+| Slovenian | Slovenščina |
+| Tamil | தமிழ் |
+| Welsh | Cymraeg |
+| Zulu | isiZulu |
 
 **This initial selection is in no way intended to be exclusive.** We expect to add languages rapidly, including additional regional variants of existing languages.
 
@@ -153,11 +173,11 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [English (US)](catalogs/sitewide/en-US.json) `en-US` | [Search](catalogs/header-search/en-US.json) | [Artwork](catalogs/artwork-share/en-US.json) | [Page](catalogs/page-share/en-US.json) |
 | [English (UK)](catalogs/sitewide/en-GB.json) `en-GB` | [Search](catalogs/header-search/en-GB.json) | [Artwork](catalogs/artwork-share/en-GB.json) | [Page](catalogs/page-share/en-GB.json) |
 | [Português (Brasil)](catalogs/sitewide/pt-BR.json) `pt-BR` | [Search](catalogs/header-search/pt-BR.json) | [Artwork](catalogs/artwork-share/pt-BR.json) | [Page](catalogs/page-share/pt-BR.json) |
-| [Español (España)](catalogs/sitewide/es-ES.json) `es-ES` | [Search](catalogs/header-search/es-ES.json) | [Artwork](catalogs/artwork-share/es-ES.json) | [Page](catalogs/page-share/es-ES.json) |
-| [Français (France)](catalogs/sitewide/fr-FR.json) `fr-FR` | [Search](catalogs/header-search/fr-FR.json) | [Artwork](catalogs/artwork-share/fr-FR.json) | [Page](catalogs/page-share/fr-FR.json) |
-| [Deutsch (Deutschland)](catalogs/sitewide/de-DE.json) `de-DE` | [Search](catalogs/header-search/de-DE.json) | [Artwork](catalogs/artwork-share/de-DE.json) | [Page](catalogs/page-share/de-DE.json) |
-| [Türkçe (Türkiye)](catalogs/sitewide/tr-TR.json) `tr-TR` | [Search](catalogs/header-search/tr-TR.json) | [Artwork](catalogs/artwork-share/tr-TR.json) | [Page](catalogs/page-share/tr-TR.json) |
-| [Русский (Россия)](catalogs/sitewide/ru-RU.json) `ru-RU` | [Search](catalogs/header-search/ru-RU.json) | [Artwork](catalogs/artwork-share/ru-RU.json) | [Page](catalogs/page-share/ru-RU.json) |
+| [Español](catalogs/sitewide/es-ES.json) `es-ES` | [Search](catalogs/header-search/es-ES.json) | [Artwork](catalogs/artwork-share/es-ES.json) | [Page](catalogs/page-share/es-ES.json) |
+| [Français](catalogs/sitewide/fr-FR.json) `fr-FR` | [Search](catalogs/header-search/fr-FR.json) | [Artwork](catalogs/artwork-share/fr-FR.json) | [Page](catalogs/page-share/fr-FR.json) |
+| [Deutsch](catalogs/sitewide/de-DE.json) `de-DE` | [Search](catalogs/header-search/de-DE.json) | [Artwork](catalogs/artwork-share/de-DE.json) | [Page](catalogs/page-share/de-DE.json) |
+| [Türkçe](catalogs/sitewide/tr-TR.json) `tr-TR` | [Search](catalogs/header-search/tr-TR.json) | [Artwork](catalogs/artwork-share/tr-TR.json) | [Page](catalogs/page-share/tr-TR.json) |
+| [Русский](catalogs/sitewide/ru-RU.json) `ru-RU` | [Search](catalogs/header-search/ru-RU.json) | [Artwork](catalogs/artwork-share/ru-RU.json) | [Page](catalogs/page-share/ru-RU.json) |
 | [日本語](catalogs/sitewide/ja-JP.json) `ja-JP` | [Search](catalogs/header-search/ja-JP.json) | [Artwork](catalogs/artwork-share/ja-JP.json) | [Page](catalogs/page-share/ja-JP.json) |
 | [한국어](catalogs/sitewide/ko-KR.json) `ko-KR` | [Search](catalogs/header-search/ko-KR.json) | [Artwork](catalogs/artwork-share/ko-KR.json) | [Page](catalogs/page-share/ko-KR.json) |
 | [简体中文](catalogs/sitewide/zh-Hans.json) `zh-Hans` | [Search](catalogs/header-search/zh-Hans.json) | [Artwork](catalogs/artwork-share/zh-Hans.json) | [Page](catalogs/page-share/zh-Hans.json) |
@@ -200,6 +220,26 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [ไทย](catalogs/sitewide/th-TH.json) `th-TH` | [Search](catalogs/header-search/th-TH.json) | [Artwork](catalogs/artwork-share/th-TH.json) | [Page](catalogs/page-share/th-TH.json) |
 | [Українська](catalogs/sitewide/uk-UA.json) `uk-UA` | [Search](catalogs/header-search/uk-UA.json) | [Artwork](catalogs/artwork-share/uk-UA.json) | [Page](catalogs/page-share/uk-UA.json) |
 | [Tiếng Việt](catalogs/sitewide/vi-VN.json) `vi-VN` | [Search](catalogs/header-search/vi-VN.json) | [Artwork](catalogs/artwork-share/vi-VN.json) | [Page](catalogs/page-share/vi-VN.json) |
+| [Shqip](catalogs/sitewide/sq-AL.json) `sq-AL` | [Search](catalogs/header-search/sq-AL.json) | [Artwork](catalogs/artwork-share/sq-AL.json) | [Page](catalogs/page-share/sq-AL.json) |
+| [অসমীয়া](catalogs/sitewide/as-IN.json) `as-IN` | [Search](catalogs/header-search/as-IN.json) | [Artwork](catalogs/artwork-share/as-IN.json) | [Page](catalogs/page-share/as-IN.json) |
+| [မြန်မာ](catalogs/sitewide/my-MM.json) `my-MM` | [Search](catalogs/header-search/my-MM.json) | [Artwork](catalogs/artwork-share/my-MM.json) | [Page](catalogs/page-share/my-MM.json) |
+| [Hrvatski](catalogs/sitewide/hr-HR.json) `hr-HR` | [Search](catalogs/header-search/hr-HR.json) | [Artwork](catalogs/artwork-share/hr-HR.json) | [Page](catalogs/page-share/hr-HR.json) |
+| [Eesti](catalogs/sitewide/et-EE.json) `et-EE` | [Search](catalogs/header-search/et-EE.json) | [Artwork](catalogs/artwork-share/et-EE.json) | [Page](catalogs/page-share/et-EE.json) |
+| [Filipino](catalogs/sitewide/fil-PH.json) `fil-PH` | [Search](catalogs/header-search/fil-PH.json) | [Artwork](catalogs/artwork-share/fil-PH.json) | [Page](catalogs/page-share/fil-PH.json) |
+| [ગુજરાતી](catalogs/sitewide/gu-IN.json) `gu-IN` | [Search](catalogs/header-search/gu-IN.json) | [Artwork](catalogs/artwork-share/gu-IN.json) | [Page](catalogs/page-share/gu-IN.json) |
+| [Íslenska](catalogs/sitewide/is-IS.json) `is-IS` | [Search](catalogs/header-search/is-IS.json) | [Artwork](catalogs/artwork-share/is-IS.json) | [Page](catalogs/page-share/is-IS.json) |
+| [Basa Jawa](catalogs/sitewide/jv-ID.json) `jv-ID` | [Search](catalogs/header-search/jv-ID.json) | [Artwork](catalogs/artwork-share/jv-ID.json) | [Page](catalogs/page-share/jv-ID.json) |
+| [ಕನ್ನಡ](catalogs/sitewide/kn-IN.json) `kn-IN` | [Search](catalogs/header-search/kn-IN.json) | [Artwork](catalogs/artwork-share/kn-IN.json) | [Page](catalogs/page-share/kn-IN.json) |
+| [Кыргызча](catalogs/sitewide/ky-KG.json) `ky-KG` | [Search](catalogs/header-search/ky-KG.json) | [Artwork](catalogs/artwork-share/ky-KG.json) | [Page](catalogs/page-share/ky-KG.json) |
+| [ລາວ](catalogs/sitewide/lo-LA.json) `lo-LA` | [Search](catalogs/header-search/lo-LA.json) | [Artwork](catalogs/artwork-share/lo-LA.json) | [Page](catalogs/page-share/lo-LA.json) |
+| [Malti](catalogs/sitewide/mt-MT.json) `mt-MT` | [Search](catalogs/header-search/mt-MT.json) | [Artwork](catalogs/artwork-share/mt-MT.json) | [Page](catalogs/page-share/mt-MT.json) |
+| [Монгол](catalogs/sitewide/mn-Cyrl-MN.json) `mn-Cyrl-MN` | [Search](catalogs/header-search/mn-Cyrl-MN.json) | [Artwork](catalogs/artwork-share/mn-Cyrl-MN.json) | [Page](catalogs/page-share/mn-Cyrl-MN.json) |
+| [नेपाली](catalogs/sitewide/ne-NP.json) `ne-NP` | [Search](catalogs/header-search/ne-NP.json) | [Artwork](catalogs/artwork-share/ne-NP.json) | [Page](catalogs/page-share/ne-NP.json) |
+| [Norsk bokmål](catalogs/sitewide/nb-NO.json) `nb-NO` | [Search](catalogs/header-search/nb-NO.json) | [Artwork](catalogs/artwork-share/nb-NO.json) | [Page](catalogs/page-share/nb-NO.json) |
+| [Slovenščina](catalogs/sitewide/sl-SI.json) `sl-SI` | [Search](catalogs/header-search/sl-SI.json) | [Artwork](catalogs/artwork-share/sl-SI.json) | [Page](catalogs/page-share/sl-SI.json) |
+| [தமிழ்](catalogs/sitewide/ta-IN.json) `ta-IN` | [Search](catalogs/header-search/ta-IN.json) | [Artwork](catalogs/artwork-share/ta-IN.json) | [Page](catalogs/page-share/ta-IN.json) |
+| [Cymraeg](catalogs/sitewide/cy-GB.json) `cy-GB` | [Search](catalogs/header-search/cy-GB.json) | [Artwork](catalogs/artwork-share/cy-GB.json) | [Page](catalogs/page-share/cy-GB.json) |
+| [isiZulu](catalogs/sitewide/zu-ZA.json) `zu-ZA` | [Search](catalogs/header-search/zu-ZA.json) | [Artwork](catalogs/artwork-share/zu-ZA.json) | [Page](catalogs/page-share/zu-ZA.json) |
 
 US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
 can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and

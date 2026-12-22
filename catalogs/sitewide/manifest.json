@@ -153,6 +153,86 @@
     },
     "hy-AM": {
       "status": "draft"
+    },
+    "sq-AL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "f5af227bf58b81f34b7f6078790beba6e3de224f441fd9dc40aa74eb5c325872"
+    },
+    "as-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "564047d06c8ad20d72c93d29667795b451a3a4c3495fedc086497b6e8a8e5240"
+    },
+    "my-MM": {
+      "status": "ai-reviewed",
+      "reviewRevision": "0b2a0e2669ef5dc6bd279149e8f958e4fd1c818a1a89a8b7b8fa4495ad548900"
+    },
+    "hr-HR": {
+      "status": "ai-reviewed",
+      "reviewRevision": "4d7dfc9d5e540bc21aa53c2ef923d71e5a93779af476275fa106219fae2c1543"
+    },
+    "et-EE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "df57ecb664be371b24737b26f57a3988cc86adaac01287d101a5bf6886e0cc77"
+    },
+    "fil-PH": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ecbdc64f3942e5fec388365ea778623e5256853a96a64ef488903c5e369660e2"
+    },
+    "gu-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ac5561b886a9f5e5984b5b5ea8dea83470caeacbac37e8bc31608e0ebd040e96"
+    },
+    "is-IS": {
+      "status": "ai-reviewed",
+      "reviewRevision": "2bb1a966dbd3ab2e600747e4c8c44eaa92b1de7e372dc98b970252572ac5951f"
+    },
+    "jv-ID": {
+      "status": "ai-reviewed",
+      "reviewRevision": "decc270a684ee21ba51466b0f23402fcdbed94b01e21f192b30c2930f648ec84"
+    },
+    "kn-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "c9ca17c7fde085918000066a0c5ea682eb230a7e205515d3d3afc04ff9401328"
+    },
+    "ky-KG": {
+      "status": "ai-reviewed",
+      "reviewRevision": "7b42c1b72dfebfbf89b7345256d21058f2f827fbda55e4b09a535c34fa4575e5"
+    },
+    "lo-LA": {
+      "status": "ai-reviewed",
+      "reviewRevision": "e17afbbbc8255af434524c88a9aa7c0c2ab2a04dc4a63d20a25d49114f793a33"
+    },
+    "mt-MT": {
+      "status": "ai-reviewed",
+      "reviewRevision": "b7e987a2c84763fcbff3c27805f8b19e96904f91464143238cef8beac39c5db3"
+    },
+    "mn-Cyrl-MN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "7f3e050349520c3b9920da09b94fdbafd653eb2e3a9afc12c5b7954da2a9f508"
+    },
+    "ne-NP": {
+      "status": "ai-reviewed",
+      "reviewRevision": "0b1ba114da5e1a6d5a850a16de104ca47f82de8ec0d58351bbe6dc5c95b5bbeb"
+    },
+    "nb-NO": {
+      "status": "ai-reviewed",
+      "reviewRevision": "4895318398dd64b462e808c2626731de62827ca0b707ec80be72352bade38758"
+    },
+    "sl-SI": {
+      "status": "ai-reviewed",
+      "reviewRevision": "4abbe6e7a360a237b2b3ef94d1231331d09b946c21bfcdce23287f86f4383036"
+    },
+    "ta-IN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "96f4f241be2d3906bc14ea33c3e909f662d807b7f5270942c88ea553ec4a66b0"
+    },
+    "cy-GB": {
+      "status": "ai-reviewed",
+      "reviewRevision": "35929d7e0ddc720a7760473b48b9f0eba17130eee43148aeb70f6bb6f209e55b"
+    },
+    "zu-ZA": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ee6c03c79ce6067c56f1c8c5a3d67e2cb3c4175e73ab26d783b417d77e0ef539"
     }
   },
   "license": "Apache-2.0"
