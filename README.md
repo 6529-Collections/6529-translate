@@ -37,7 +37,7 @@ We hope 6529 Translate will become a useful resource for developers, artists, co
 
 ## Initial beta
 
-The beta includes 36 language and regional variants.
+The beta includes 50 language and regional variants.
 
 | Language | Native name |
 |---|---|
@@ -77,6 +77,20 @@ The beta includes 36 language and regional variants.
 | Slovak | Slovenčina |
 | Telugu | తెలుగు |
 | Uzbek | Oʻzbekcha |
+| Armenian | Հայերեն |
+| Bulgarian | Български |
+| Dutch | Nederlands |
+| Finnish | Suomi |
+| Hungarian | Magyar |
+| Indonesian | Bahasa Indonesia |
+| Italian | Italiano |
+| Polish | Polski |
+| Serbian (Cyrillic) | Српски |
+| Swahili | Kiswahili |
+| Swedish | Svenska |
+| Thai | ไทย |
+| Ukrainian | Українська |
+| Vietnamese | Tiếng Việt |
 
 **This initial selection is in no way intended to be exclusive.** We expect to add languages rapidly, including additional regional variants of existing languages.
 
@@ -172,6 +186,20 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [Slovenčina](catalogs/sitewide/sk-SK.json) `sk-SK` | [Search](catalogs/header-search/sk-SK.json) | [Artwork](catalogs/artwork-share/sk-SK.json) | [Page](catalogs/page-share/sk-SK.json) |
 | [తెలుగు](catalogs/sitewide/te-IN.json) `te-IN` | [Search](catalogs/header-search/te-IN.json) | [Artwork](catalogs/artwork-share/te-IN.json) | [Page](catalogs/page-share/te-IN.json) |
 | [Oʻzbekcha](catalogs/sitewide/uz-Latn-UZ.json) `uz-Latn-UZ` | [Search](catalogs/header-search/uz-Latn-UZ.json) | [Artwork](catalogs/artwork-share/uz-Latn-UZ.json) | [Page](catalogs/page-share/uz-Latn-UZ.json) |
+| [Հայերեն](catalogs/sitewide/hy-AM.json) `hy-AM` | [Search](catalogs/header-search/hy-AM.json) | [Artwork](catalogs/artwork-share/hy-AM.json) | [Page](catalogs/page-share/hy-AM.json) |
+| [Български](catalogs/sitewide/bg-BG.json) `bg-BG` | [Search](catalogs/header-search/bg-BG.json) | [Artwork](catalogs/artwork-share/bg-BG.json) | [Page](catalogs/page-share/bg-BG.json) |
+| [Nederlands](catalogs/sitewide/nl-NL.json) `nl-NL` | [Search](catalogs/header-search/nl-NL.json) | [Artwork](catalogs/artwork-share/nl-NL.json) | [Page](catalogs/page-share/nl-NL.json) |
+| [Suomi](catalogs/sitewide/fi-FI.json) `fi-FI` | [Search](catalogs/header-search/fi-FI.json) | [Artwork](catalogs/artwork-share/fi-FI.json) | [Page](catalogs/page-share/fi-FI.json) |
+| [Magyar](catalogs/sitewide/hu-HU.json) `hu-HU` | [Search](catalogs/header-search/hu-HU.json) | [Artwork](catalogs/artwork-share/hu-HU.json) | [Page](catalogs/page-share/hu-HU.json) |
+| [Bahasa Indonesia](catalogs/sitewide/id-ID.json) `id-ID` | [Search](catalogs/header-search/id-ID.json) | [Artwork](catalogs/artwork-share/id-ID.json) | [Page](catalogs/page-share/id-ID.json) |
+| [Italiano](catalogs/sitewide/it-IT.json) `it-IT` | [Search](catalogs/header-search/it-IT.json) | [Artwork](catalogs/artwork-share/it-IT.json) | [Page](catalogs/page-share/it-IT.json) |
+| [Polski](catalogs/sitewide/pl-PL.json) `pl-PL` | [Search](catalogs/header-search/pl-PL.json) | [Artwork](catalogs/artwork-share/pl-PL.json) | [Page](catalogs/page-share/pl-PL.json) |
+| [Српски](catalogs/sitewide/sr-Cyrl-RS.json) `sr-Cyrl-RS` | [Search](catalogs/header-search/sr-Cyrl-RS.json) | [Artwork](catalogs/artwork-share/sr-Cyrl-RS.json) | [Page](catalogs/page-share/sr-Cyrl-RS.json) |
+| [Kiswahili](catalogs/sitewide/sw-KE.json) `sw-KE` | [Search](catalogs/header-search/sw-KE.json) | [Artwork](catalogs/artwork-share/sw-KE.json) | [Page](catalogs/page-share/sw-KE.json) |
+| [Svenska](catalogs/sitewide/sv-SE.json) `sv-SE` | [Search](catalogs/header-search/sv-SE.json) | [Artwork](catalogs/artwork-share/sv-SE.json) | [Page](catalogs/page-share/sv-SE.json) |
+| [ไทย](catalogs/sitewide/th-TH.json) `th-TH` | [Search](catalogs/header-search/th-TH.json) | [Artwork](catalogs/artwork-share/th-TH.json) | [Page](catalogs/page-share/th-TH.json) |
+| [Українська](catalogs/sitewide/uk-UA.json) `uk-UA` | [Search](catalogs/header-search/uk-UA.json) | [Artwork](catalogs/artwork-share/uk-UA.json) | [Page](catalogs/page-share/uk-UA.json) |
+| [Tiếng Việt](catalogs/sitewide/vi-VN.json) `vi-VN` | [Search](catalogs/header-search/vi-VN.json) | [Artwork](catalogs/artwork-share/vi-VN.json) | [Page](catalogs/page-share/vi-VN.json) |
 
 US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
 can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and

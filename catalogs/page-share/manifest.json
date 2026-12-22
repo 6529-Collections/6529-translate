@@ -145,6 +145,62 @@
     "uz-Latn-UZ": {
       "status": "ai-reviewed",
       "reviewRevision": "79a1cfcb57b6c99aafa80949ba366d4e11b7f50200ae2bcf169275265a45b87e"
+    },
+    "it-IT": {
+      "status": "ai-reviewed",
+      "reviewRevision": "59947a316bc7a129d697192fa84ef4b03003190ee9cd939b230c8e255044268c"
+    },
+    "pl-PL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "ec40b89f23dc1656eb79be94e2f879ba4f3d0df1ea4ca0649fe701ad25840508"
+    },
+    "th-TH": {
+      "status": "ai-reviewed",
+      "reviewRevision": "08a441212abaec02ce7262c88a81d4f9914fa9179cf3a716b973a14cc5bd8928"
+    },
+    "fi-FI": {
+      "status": "ai-reviewed",
+      "reviewRevision": "89a6d78ffcf657dcadfb07cd06143e5c76b9ee9b3918e0932911b447ccb34f3c"
+    },
+    "sw-KE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "433726ee959edcac272a35b335378e200ca8776c319c6160c0b98b0402ea9f54"
+    },
+    "vi-VN": {
+      "status": "ai-reviewed",
+      "reviewRevision": "f228944155948bf2c697d550c373300ff791330f82370e6cf2ec4da7430947ff"
+    },
+    "sv-SE": {
+      "status": "ai-reviewed",
+      "reviewRevision": "524ff0b08411d81f544ba06971f0b74bb11d16467a5c0bb962fff7c1de31ab7e"
+    },
+    "hu-HU": {
+      "status": "ai-reviewed",
+      "reviewRevision": "0f8dd7e690c5795990124e1fbca09bf290a356d0782cdc5039c541b9b7142e08"
+    },
+    "bg-BG": {
+      "status": "ai-reviewed",
+      "reviewRevision": "8745ab137b86f2457a99d746f5912af0a53fffefbf457f46946648ced3795d5a"
+    },
+    "uk-UA": {
+      "status": "ai-reviewed",
+      "reviewRevision": "127259deffead24ebcd6e18614a989b70a4dc410fd3e4086d408cc9564d0c9c3"
+    },
+    "sr-Cyrl-RS": {
+      "status": "ai-reviewed",
+      "reviewRevision": "922695f43fed0c8845dcfe0860a1780b6765218639e58ff34af0077b86472c01"
+    },
+    "nl-NL": {
+      "status": "ai-reviewed",
+      "reviewRevision": "c2f4b8d1103c858251dc4a910d30e8f1c4b66094f6e80bd1dd6cc335f7e92429"
+    },
+    "id-ID": {
+      "status": "ai-reviewed",
+      "reviewRevision": "5f7f2c9432b1f09573cd4ca2c702b0bd2b463b2ad8bb1f052116fba8c7327ff2"
+    },
+    "hy-AM": {
+      "status": "ai-reviewed",
+      "reviewRevision": "e18064b0ad96685edba561d2b0b8c4f2c561c45ff0446493f95dcc3aab6c3aee"
     }
   },
   "reviewProcess": {

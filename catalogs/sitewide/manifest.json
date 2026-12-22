@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "ea1007c6ca1c746fb3530a2fbd6d33a7f0f76d4d028b40224102294663564070",
+  "sourceRevision": "d16f9310503ded4b60afcee52ab50d2a09067a41f071fd78b360e6a8ed993b85",
   "locales": {
     "en-US": {
       "status": "source"
@@ -110,6 +110,48 @@
       "status": "draft"
     },
     "uz-Latn-UZ": {
+      "status": "draft"
+    },
+    "it-IT": {
+      "status": "draft"
+    },
+    "pl-PL": {
+      "status": "draft"
+    },
+    "th-TH": {
+      "status": "draft"
+    },
+    "fi-FI": {
+      "status": "draft"
+    },
+    "sw-KE": {
+      "status": "draft"
+    },
+    "vi-VN": {
+      "status": "draft"
+    },
+    "sv-SE": {
+      "status": "draft"
+    },
+    "hu-HU": {
+      "status": "draft"
+    },
+    "bg-BG": {
+      "status": "draft"
+    },
+    "uk-UA": {
+      "status": "draft"
+    },
+    "sr-Cyrl-RS": {
+      "status": "draft"
+    },
+    "nl-NL": {
+      "status": "draft"
+    },
+    "id-ID": {
+      "status": "draft"
+    },
+    "hy-AM": {
       "status": "draft"
     }
   },

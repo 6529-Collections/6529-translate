@@ -156,6 +156,22 @@ its details in the pull request for instructions.
 
 For sensitive reports, follow the [security policy](SECURITY.md).
 
+### Wallet and browser signing instructions
+
+In the sitewide catalog, check the following messages together on a profile.
+Keep the words and punctuation of the corresponding full paragraph on the
+network identity page.
+
+- For `chainIdentity.wallets`, read `addWarningLead` in place of
+  `{warning}` in `addWarning`. Pair `addWarningLeadUnderRules` with
+  `addWarningUnderRules` the same way. The lead appears in bold. Keep any
+  space after the lead in the message with the placeholder. Check punctuation
+  and capitalization where the two parts meet, including in languages that
+  use a full stop instead of a colon.
+- For `chainIdentity.session`, read `offLead` with `offRest` and `onLead`
+  with `onRest`. Each lead is the first sentence of `offBody` or `onBody`.
+  Preserve the number of days or the expiry date in that sentence.
+
 ## Contribution terms
 
 Submit only work you have the right to contribute. Software and catalog
