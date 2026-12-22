@@ -63,6 +63,10 @@ for a generative seed and frase de recuperação for a wallet seed. Keep
 Meme Card and card for the NFT; a model card is a ficha do modelo. Use
 assinatura for a subscription and assinante for a subscriber; for a wallet
 signature on the same screen, say assinatura na carteira.
+A post in a Wave is a postagem and to post or drop is postar; Signed Posts
+are postagens assinadas. Keep Drop for the release of a Meme Card or another
+NFT collection, and in the name Drop Forge. Keep publicar for publishing
+releases, records and sites, and for posts on other social networks.
 Give the dialog close button and its backdrop distinct accessible names.
 
 ## Review
