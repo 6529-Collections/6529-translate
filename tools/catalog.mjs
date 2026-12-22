@@ -77,6 +77,12 @@ function checkSitewideExamples(source, entries, locale) {
   const literals = {
     "displayTimeZone.search.empty": ["Europe/Lisbon"],
     "identityMove.nftDelegation.arrived": ["nftdelegation.com"],
+    "memes.submission.signing.metamask": ["MetaMask"],
+    "memes.submission.signing.rabby": ["Rabby"],
+    "memes.submission.signing.rabbyDescription": ["Unknown Signature Type"],
+    "memes.submission.signing.review": ["Submit a Meme Card to The Memes"],
+    "tools.botGrant.walletDevice": ["this device", "your posts"],
+    "tools.botGrant.walletShows": ["6529 Device Grant"],
     "network.tdhConsolidation.rules.effects.body": ["Genesis/Nakamoto", "Gradient", "CIC", "00:00 UTC"],
   };
   for (const [key, terms] of Object.entries(literals)) {
@@ -169,6 +175,7 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
     checkSitewideExamples(source, entries, locale);
     const instructions = {
       "browserConnector.network.grantOff": ["chainIdentity.session.heading", "chainIdentity.session.disable"],
+      "chainIdentity.error.REMOVE_NOT_SELF": ["chainIdentity.wallets.leave"],
       "collect.blend.intro": ["collect.strategy.buy"],
     };
     for (const [message, labels] of Object.entries(instructions)) {

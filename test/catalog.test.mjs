@@ -188,6 +188,23 @@ test("sitewide source and translations agree with their manifest", () => {
   assert.ok(makeBrief("ko-KR", "sitewide").current["navigation.skipToMain"]);
 });
 
+// This guards against identical labels. Review the meaning of each address separately.
+test("delegated minting distinguishes the represented address from the recipient", () => {
+  const catalog = checkCatalog("sitewide");
+  const source = makeBrief("en-US", "sitewide").current;
+  for (const locale of Object.keys(catalog.counts)) {
+    const { current } = makeBrief(locale, "sitewide");
+    const get = key => current[key] ?? source[key];
+    for (const [left, right] of [
+      ["nextgenActions.mintFor", "nextgenActions.mintTo"],
+      ["nextgenActions.mintForHint", "nextgenActions.recipientHint"],
+    ]) {
+      assert.notEqual(get(left).normalize().toLocaleLowerCase(locale),
+        get(right).normalize().toLocaleLowerCase(locale), locale + " " + left);
+    }
+  }
+});
+
 test("EMMA export names start with the visible label", () => {
   const source = { "emma.review.share": "Share", "emma.review.shareAsset": "Share {asset} CSV" };
   const checkExport = (name) => checkStrings(source, "de-DE",
@@ -368,6 +385,38 @@ test("zone examples, delegation host and consolidation details survive translati
     check(current[key]);
     assert.throws(() => check(current[key].replace(term, term.replace(/[A-Za-z]/u, "x"))), /Changed/);
   }
+});
+
+test("wallet prompts remain recognizable in submission and bot guidance", () => {
+  const { source, current } = makeBrief("pt-BR", "sitewide");
+  for (const [id, literal] of [
+    ["memes.submission.signing.review", "Submit a Meme Card to The Memes"],
+    ["memes.submission.signing.rabbyDescription", "Unknown Signature Type"],
+    ["memes.submission.signing.metamask", "MetaMask"],
+    ["memes.submission.signing.rabby", "Rabby"],
+    ["tools.botGrant.walletDevice", "this device"],
+    ["tools.botGrant.walletDevice", "your posts"],
+    ["tools.botGrant.walletShows", "6529 Device Grant"],
+  ]) {
+    const check = (text) => checkStrings({ [id]: source[id] }, "pt-BR", { [id]: text }, false, "sitewide");
+    assert.ok(source[id].includes(literal));
+    check(current[id]);
+    assert.throws(() => check(current[id].replace(literal, literal.replace(/[a-zA-Z]/u, "x"))), /Changed/);
+    assert.throws(() => check(current[id] + " " + literal), /Changed|Number mismatch/);
+  }
+});
+
+test("instructions to leave an identity name the localized control", () => {
+  const message = "chainIdentity.error.REMOVE_NOT_SELF";
+  const action = "chainIdentity.wallets.leave";
+  const { source, current } = makeBrief("ja-JP", "sitewide");
+  const sample = { [message]: source[message], [action]: source[action] };
+  const check = (label) => checkStrings(sample, "ja-JP",
+    { [message]: current[message], [action]: label }, false, "sitewide");
+  check(current[action]);
+  assert.throws(() => check("別のボタン"), /must include/);
+  const ru = makeBrief("ru-RU", "sitewide").current;
+  assert.ok(ru[message].includes(ru[action]));
 });
 
 test("unavailable metrics retain their own visible labels", () => {
