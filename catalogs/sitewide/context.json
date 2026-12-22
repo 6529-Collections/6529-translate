@@ -94,7 +94,6 @@
     "delegationForms": "Delegation and consolidation form labels. Be precise about the granting and receiving wallets.",
     "dropForge.feedback": "Status and validation messages for submitting art. Keep the action separate from the saved result.",
     "artBrowse.transferCopies": "Count of artwork copies. The one, few, many and other variants follow the display language's plural rules.",
-    "network.tdhConsolidation.rules.effects.body": "Profile merging is permanent. Preserve acquisition times for transfers between these wallets, the CIC and TDH order, and the distinction between the first update and the full 00:00 UTC snapshot.",
     "validatorGuide.reading": "Validator setup and troubleshooting. Preserve the meaning of cautions. Commands, paths, software versions, links and code stay literal in the reader. Named slots stand for fixed text or styled words.",
     "waveDiscoveryScore.labels": "Wave score transparency. Keep ratios, multipliers, scoring terms and ordering consistent with the table.",
     "waveFeedback.approvalStatus": "Approval status and remaining time. Keep required quantities, total approvals, rules and timing distinct.",

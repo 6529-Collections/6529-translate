@@ -22090,7 +22090,7 @@
   "timeline.fields.value": "Giá trị",
   "timeline.links.txn": "TXN",
   "timeline.links.txnAriaLabel": "Mở giao dịch trên Etherscan",
-  "timeline.links.uri": "timeline.links.uri",
+  "timeline.links.uri": "URI",
   "timeline.links.uriAriaLabel": "Mở URI siêu dữ liệu",
   "timeline.media.defaultLabel": "Phương tiện dòng thời gian",
   "timeline.media.htmlTitle": "Xem trước tương tác {label}",
