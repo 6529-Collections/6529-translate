@@ -122,7 +122,7 @@
     },
     "th-TH": {
       "status": "ai-reviewed",
-      "reviewRevision": "84c4dcf258cee8408f5d884028e3b8479fa95513403ff323a1876339b67b26c9"
+      "reviewRevision": "116b8533bbebd049a58ec3bdcf8086f28b449f72b04833c275193a5ea8584e94"
     },
     "fi-FI": {
       "status": "ai-reviewed",
@@ -150,7 +150,7 @@
     },
     "uk-UA": {
       "status": "ai-reviewed",
-      "reviewRevision": "6191ae4267a197fb9a44503e8a051febb375a33d22c0d5c550a8128ac406fa0d"
+      "reviewRevision": "06e8a88f1422bc709bd3589e0acf80b5f25347a27f27c7c9f43bbdf2e6d26f50"
     },
     "sr-Cyrl-RS": {
       "status": "ai-reviewed",
@@ -162,11 +162,11 @@
     },
     "id-ID": {
       "status": "ai-reviewed",
-      "reviewRevision": "9774dc358166cc620526ebf6ce8d86a24a73e59d73915cc07f860a76b1e76c9c"
+      "reviewRevision": "1a54d20cc316329ba28384c466257611d68f585b8da6a92ffd7737c3be7f3d81"
     },
     "hy-AM": {
       "status": "ai-reviewed",
-      "reviewRevision": "303b83160b2a33d4ac0d62ca0a25e7cdd73cc32128ac0e017db3a65a059d0bdb"
+      "reviewRevision": "f9d0ec4078d3ddbc610e6d9d2470acbca1b3690049c91be18862822684261c4b"
     }
   },
   "license": "Apache-2.0"
