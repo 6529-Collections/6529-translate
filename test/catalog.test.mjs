@@ -12,7 +12,7 @@ const source = {
 test("all declared translations match the source contract", () => {
   const search = checkCatalog();
   const artwork = checkCatalog("artwork-share");
-  assert.equal(search.locales, 36);
+  assert.equal(search.locales, 50);
   assert.deepEqual(Object.keys(artwork.reviews).sort(), Object.keys(search.reviews).sort());
   assert.equal(artwork.messages, 39);
   const brief = makeBrief("en-GB", "artwork-share");
@@ -178,7 +178,7 @@ test("sitewide translation excerpts keep the original formatting and meaning cue
 
 test("sitewide source and translations agree with their manifest", () => {
   const catalog = checkCatalog("sitewide");
-  assert.equal(catalog.locales, 36);
+  assert.equal(catalog.locales, 50);
   assert.equal(catalog.reviews["en-US"], "source");
   assert.equal(catalog.counts["en-US"], catalog.messages);
   for (const [locale, count] of Object.entries(catalog.counts)) {
@@ -472,7 +472,7 @@ test("Desktop instructions follow the active controls even if the source changes
 });
 
 test("localized market metrics retain the label and distinguish missing values from zero", () => {
-  for (const locale of ["af-ZA", "az-Latn-AZ", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "fr-FR", "gl-ES", "hi-IN", "ja-JP", "ka-GE", "kk-Cyrl-KZ", "ko-KR", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "or-IN", "pa-Guru-IN", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "te-IN", "tr-TR", "uz-Latn-UZ", "zh-Hans", "zh-Hant"]) {
+  for (const locale of ["af-ZA", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "fi-FI", "fr-FR", "gl-ES", "hi-IN", "hu-HU", "hy-AM", "id-ID", "it-IT", "ja-JP", "ka-GE", "kk-Cyrl-KZ", "ko-KR", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sr-Cyrl-RS", "sv-SE", "sw-KE", "te-IN", "th-TH", "tr-TR", "uk-UA", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant"]) {
     const { current } = makeBrief(locale, "sitewide");
     const missing = current["theMemes.detail.live.market.unavailable"];
     assert.ok(missing && !/^(?:N\/[AD]|Н\/Д|n\. v\.|-|0)$/iu.test(missing), locale);

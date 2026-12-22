@@ -111,6 +111,48 @@
     },
     "uz-Latn-UZ": {
       "status": "draft"
+    },
+    "it-IT": {
+      "status": "draft"
+    },
+    "pl-PL": {
+      "status": "draft"
+    },
+    "th-TH": {
+      "status": "draft"
+    },
+    "fi-FI": {
+      "status": "draft"
+    },
+    "sw-KE": {
+      "status": "draft"
+    },
+    "vi-VN": {
+      "status": "draft"
+    },
+    "sv-SE": {
+      "status": "draft"
+    },
+    "hu-HU": {
+      "status": "draft"
+    },
+    "bg-BG": {
+      "status": "draft"
+    },
+    "uk-UA": {
+      "status": "draft"
+    },
+    "sr-Cyrl-RS": {
+      "status": "draft"
+    },
+    "nl-NL": {
+      "status": "draft"
+    },
+    "id-ID": {
+      "status": "draft"
+    },
+    "hy-AM": {
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"
