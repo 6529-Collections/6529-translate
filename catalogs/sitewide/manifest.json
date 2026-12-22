@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "c3ab080a908538632d69519727771b40a8a2dbcbd28b3abf3c4b1577d6025fc7",
+  "sourceRevision": "f1bbeba4a83621b1c78d976882421ff428018002668deb232e8333ff8763b1aa",
   "locales": {
     "en-US": {
       "status": "source"
@@ -113,60 +113,46 @@
       "status": "draft"
     },
     "it-IT": {
-      "status": "ai-reviewed",
-      "reviewRevision": "3e66585a3a6b1e0fa6bc1bdf8ea4a9e8d9f40882f563140f215be8ff716a55a0"
+      "status": "draft"
     },
     "pl-PL": {
-      "status": "ai-reviewed",
-      "reviewRevision": "91083c6746fe497358348f31e62e69412a7bec7256d0f7f41c3153abaf21af4e"
+      "status": "draft"
     },
     "th-TH": {
-      "status": "ai-reviewed",
-      "reviewRevision": "116b8533bbebd049a58ec3bdcf8086f28b449f72b04833c275193a5ea8584e94"
+      "status": "draft"
     },
     "fi-FI": {
-      "status": "ai-reviewed",
-      "reviewRevision": "d4d0b4aad0a9d299b70ad910ff2a7bc70d9e75e01fa0fb90f8d5798728a0eb62"
+      "status": "draft"
     },
     "sw-KE": {
-      "status": "ai-reviewed",
-      "reviewRevision": "e34cd1d790237a616bc5e95328d2f2532386cf831c84f682129f3ffe335ba580"
+      "status": "draft"
     },
     "vi-VN": {
-      "status": "ai-reviewed",
-      "reviewRevision": "ee3a0ce3a525b1c8320cb7e675fdf1408513350d0f0753185ae195c47e584301"
+      "status": "draft"
     },
     "sv-SE": {
-      "status": "ai-reviewed",
-      "reviewRevision": "329754548ca20d8eee1800d065c667d3f7f254410428272e46eb5777dc5163c6"
+      "status": "draft"
     },
     "hu-HU": {
-      "status": "ai-reviewed",
-      "reviewRevision": "2fea2facf5ab97152b8898fe379eb3cf0c8badd637cef409e70c33901fe56789"
+      "status": "draft"
     },
     "bg-BG": {
-      "status": "ai-reviewed",
-      "reviewRevision": "3d292a21389c669c624e93e75d2d8934852c39a8c8f57879aaf3a3f77e4bf974"
+      "status": "draft"
     },
     "uk-UA": {
-      "status": "ai-reviewed",
-      "reviewRevision": "06e8a88f1422bc709bd3589e0acf80b5f25347a27f27c7c9f43bbdf2e6d26f50"
+      "status": "draft"
     },
     "sr-Cyrl-RS": {
-      "status": "ai-reviewed",
-      "reviewRevision": "b7949d57d6b74f2aeb87c4fda9ec1bc5cc386e4fac9cea06e1af4ac14785edbb"
+      "status": "draft"
     },
     "nl-NL": {
-      "status": "ai-reviewed",
-      "reviewRevision": "bf5d72771325320cf4c491e4dfb9d462e5a6cb6163469ceac1b3c82cee83bfd2"
+      "status": "draft"
     },
     "id-ID": {
-      "status": "ai-reviewed",
-      "reviewRevision": "1a54d20cc316329ba28384c466257611d68f585b8da6a92ffd7737c3be7f3d81"
+      "status": "draft"
     },
     "hy-AM": {
-      "status": "ai-reviewed",
-      "reviewRevision": "f9d0ec4078d3ddbc610e6d9d2470acbca1b3690049c91be18862822684261c4b"
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"
