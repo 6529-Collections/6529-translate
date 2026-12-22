@@ -153,6 +153,66 @@
     },
     "hy-AM": {
       "status": "draft"
+    },
+    "mt-MT": {
+      "status": "draft"
+    },
+    "ne-NP": {
+      "status": "draft"
+    },
+    "cy-GB": {
+      "status": "draft"
+    },
+    "nb-NO": {
+      "status": "draft"
+    },
+    "hr-HR": {
+      "status": "draft"
+    },
+    "ta-IN": {
+      "status": "draft"
+    },
+    "et-EE": {
+      "status": "draft"
+    },
+    "is-IS": {
+      "status": "draft"
+    },
+    "ky-KG": {
+      "status": "draft"
+    },
+    "lo-LA": {
+      "status": "draft"
+    },
+    "as-IN": {
+      "status": "draft"
+    },
+    "sq-AL": {
+      "status": "draft"
+    },
+    "fil-PH": {
+      "status": "draft"
+    },
+    "my-MM": {
+      "status": "draft"
+    },
+    "jv-ID": {
+      "status": "draft"
+    },
+    "kn-IN": {
+      "status": "draft"
+    },
+    "mn-Cyrl-MN": {
+      "status": "draft"
+    },
+    "gu-IN": {
+      "status": "draft"
+    },
+    "sl-SI": {
+      "status": "draft"
+    },
+    "zu-ZA": {
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"
