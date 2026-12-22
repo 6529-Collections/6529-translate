@@ -424,7 +424,12 @@
     "provenance.governance.calls.transferOwnership": "Propose transfer to {newOwner}. This step initiates the transfer.",
     "provenance.governance.calls.cancelOwnership": "Cancel an existing proposed transfer. The current owner remains in place.",
     "provenance.governance.calls.freeze": "Permanently freeze the registry. Preserve all four restrictions. Other owner actions may remain possible.",
-    "provenance.governance.calls.declareSuccessor": "Designate the successor registry at {successor} and freeze the current registry."
+    "provenance.governance.calls.declareSuccessor": "Designate the successor registry at {successor} and freeze the current registry.",
+    "memes.quickVote": "Quick vote is an artwork voting mode. A skipped meme is passed over. Failed verification is distinct from a submitted vote.",
+    "waves.interactions": "Identity means the profile being nominated. Post and Quote are composer titles. Negative votes are below zero.",
+    "controlsFeedback": "In a proxy session, the grantor is the profile that delegated authority. A missing allowance differs from an attempt to rate that profile. Keep NIC, Drop, Wave and REP unchanged.",
+    "artworkFeedback": "Preserve token ID examples and exact punctuation. Upload limits are exclusive. CID and IPFS refer to content addressing.",
+    "downloadFeedback": "The status placeholder is a numeric HTTP response code."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
