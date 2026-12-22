@@ -338,7 +338,12 @@
     "chainIdentity.waves.entryEdit.notInGroup": "Group membership required to enter this decision and therefore edit this entry.",
     "chainIdentity.waves.entryEdit.fromEntry": "Open the entry and use its Edit button (common.edit). Neither an upload nor a signature occurred.",
     "chainIdentity.waves.entryEdit.edited": "Short past-tense status on an entry its author has edited. Distinct from the Edit action.",
-    "chainIdentity.waves.entryEdit.editedNote": "The author changed the entry within 15 minutes AFTER submitting it. This is historical, not a countdown."
+    "chainIdentity.waves.entryEdit.editedNote": "The author changed the entry within 15 minutes AFTER submitting it. This is historical, not a countdown.",
+    "memes.quickVote": "Quick vote is an artwork voting mode. A skipped meme is passed over. Failed verification is distinct from a submitted vote.",
+    "waves.interactions": "Identity means the profile being nominated. Post and Quote are composer titles. Negative votes are below zero.",
+    "controlsFeedback": "In a proxy session, the grantor is the profile that delegated authority. A missing allowance differs from an attempt to rate that profile. Keep NIC, Drop, Wave and REP unchanged.",
+    "artworkFeedback": "Preserve token ID examples and exact punctuation. Upload limits are exclusive. CID and IPFS refer to content addressing.",
+    "downloadFeedback": "The status placeholder is a numeric HTTP response code."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
