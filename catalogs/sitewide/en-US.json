@@ -27957,6 +27957,7 @@
   "waves.notificationSettings.trigger.tooltip": "Notification settings",
   "waves.openDrop": "Open drop",
   "waves.openFeatured": "Open featured wave",
+  "waves.openNumberedDrop": "Open Drop #{number}",
   "waves.pageMetadata.ogImageAlt": "{waveName} wave social card",
   "waves.pageMetadata.privateDescription": "Explore this Wave.",
   "waves.pageMetadata.publicDescription": "Explore {waveName}, a public Wave.",
