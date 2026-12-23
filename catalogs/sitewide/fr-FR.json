@@ -10899,7 +10899,7 @@
   "museum.catalogue.home.artistsHeading": "Artistes",
   "museum.catalogue.home.block": "bloc {number}",
   "museum.catalogue.home.checkSignature": "vérifier la signature",
-  "museum.catalogue.home.computed": "Extrait de {records} enregistrements on-chain, au bloc {block}.",
+  "museum.catalogue.home.computed": "Extrait de {records} enregistrements on-chain, au {block}.",
   "museum.catalogue.home.computedNoBlock": "Extrait de {records} enregistrements on-chain.",
   "museum.catalogue.home.count.acquisitions": "Acquisitions",
   "museum.catalogue.home.count.artists": "Artistes",
