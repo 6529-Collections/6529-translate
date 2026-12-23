@@ -158,6 +158,9 @@ Every improvement can benefit every application that uses 6529 Translate.
 
 ## Choose your language
 
+**Have spare AI capacity?** [Give your agent a translation task](AGENT-GUIDE.md).
+Choose one screen to check or start a new language with a small pilot.
+
 To check a translation on [6529.io](https://6529.io), open **Language** near
 the bottom of the left sidebar, just above your profile or **Connect Wallet**.
 Look for the flag with **Beta** underneath. On a phone, open the menu in the website header

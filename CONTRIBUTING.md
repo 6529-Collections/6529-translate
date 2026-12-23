@@ -6,6 +6,9 @@ without installing the app.
 
 ## Propose a correction
 
+If you use an AI agent, [choose a task and copy a prompt](AGENT-GUIDE.md).
+Review every suggested change before you submit it.
+
 1. [Choose a language and catalog](README.md#choose-your-language). Find the
    text in the US English file and copy its message ID. Open the corresponding
    [screen notes](README.md#find-the-right-message) and check the
