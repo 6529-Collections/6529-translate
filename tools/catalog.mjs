@@ -40,7 +40,19 @@ function assetAmounts(text) {
   return pairs.sort();
 }
 
-function checkSitewide(source, value, where) {
+// Some locales name a product term in their own words. Brazilian Portuguese
+// calls a post a postagem, to drop is postar, and Drop stays for the release
+// of a Meme Card.
+const localizedProductNames = {
+  "pt-BR": { Drop: /(?<![A-Za-z])(?:Drops?|[Pp]ostage(?:m|ns)|[Pp]ostar)(?![A-Za-z])/gu },
+};
+
+function productTermCount(value, term, locale) {
+  const localized = localizedProductNames[locale]?.[term];
+  return localized ? (value.match(localized) ?? []).length : value.split(term).length - 1;
+}
+
+function checkSitewide(source, value, where, locale) {
   const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
   assert.deepEqual(numbers(value), numbers(source), "Number mismatch " + where);
   // ETH must not be satisfied by the last three characters of WETH.
@@ -65,7 +77,7 @@ function checkSitewide(source, value, where) {
   // In file pickers "Drop" is a verb, not the name of a post.
   const text = source.replace(/^Drop (?=files here$|a CSV file here, or choose a file$)/u, "");
   for (const term of new Set(text.match(productNames))) {
-    assert.ok(value.split(term).length >= source.split(term).length, "Missing " + term + " in " + where);
+    assert.ok(productTermCount(value, term, locale) >= source.split(term).length - 1, "Missing " + term + " in " + where);
   }
   assert.equal(value.replaceAll("％", "%").split("%").length, source.split("%").length, "Percent mismatch " + where);
   assert.equal(value.split("Safe{Wallet}").length, source.split("Safe{Wallet}").length, "Safe{Wallet} mismatch " + where);
@@ -146,6 +158,33 @@ function checkWaveControls(source, entries, locale) {
   }
 }
 
+// Assamese and Bangla share Beng. Hindi, Marathi and Nepali share Deva.
+// A script check cannot tell languages apart within either group.
+const indicScripts = new Set(["Beng", "Deva", "Gujr", "Guru", "Knda", "Mlym", "Orya", "Sinh", "Taml", "Telu"]);
+const indicWords = /[[\u0900-\u0dff\u200c\u200d]&&[\p{Letter}\p{Mark}\p{Join_Control}]]+/gv;
+const pickerNames = new Set([
+  "অসমীয়া", "বাংলা", "ગુજરાતી", "हिन्दी", "हिंदी", "ಕನ್ನಡ", "മലയാളം",
+  "मराठी", "नेपाली", "ଓଡ଼ିଆ", "ਪੰਜਾਬੀ", "සිංහල", "தமிழ்", "తెలుగు",
+].map(name => name.normalize("NFC")));
+
+function checkIndicScript(source, value, expected, where) {
+  let matching = 0;
+  let other = 0;
+  // Count only letters in the ten South Asian blocks from Devanagari
+  // through Sinhala. Shared punctuation, numbers and Latin product names
+  // must not outweigh the words that a translator wrote.
+  for (const word of value.match(indicWords) ?? []) {
+    if (pickerNames.has(word.normalize("NFC")) || source.includes(word)) continue;
+    for (const char of word) {
+      if (!/\p{Letter}/u.test(char)) continue;
+      if (expected.test(char)) matching++;
+      else other++;
+    }
+  }
+  // Leave isolated initials and very short labels to a human reviewer.
+  assert.ok(other < 3 || other <= matching, "Unexpected dominant Indic script in " + where);
+}
+
 export function checkStrings(source, locale, entries, inherit = false, catalog = "header-search") {
   assert.ok(catalogs.includes(catalog), "Unknown catalog " + catalog);
   assert.ok(entries && typeof entries === "object" && !Array.isArray(entries), locale);
@@ -156,14 +195,18 @@ export function checkStrings(source, locale, entries, inherit = false, catalog =
   }
   if (catalog === "sitewide") assert.ok(Object.keys(entries).length, "Empty " + locale);
   else if (!inherit) assert.deepEqual(Object.keys(entries).sort(), Object.keys(source).sort(), locale);
+  const script = new Intl.Locale(locale).maximize().script;
+  const expected = indicScripts.has(script) ? new RegExp("\\p{Script=" + script + "}", "u") : null;
   for (const [id, value] of Object.entries(entries)) {
     const where = locale + " " + id;
     assert.ok(Object.hasOwn(source, id), "Unknown key " + where);
     assert.equal(typeof value, "string", where);
+    assert.notEqual(value.trim(), id, "Message ID shown in " + where);
     assert.ok(value.trim() && value.trim() === value, "Empty or padded " + where);
     const caption = catalog === "artwork-share" &&
       ["artworkShare.captionWithArtist", "artworkShare.captionWithoutArtist"].includes(id);
-    if (catalog === "sitewide") checkSitewide(source[id], value, where);
+    if (expected) checkIndicScript(source[id], value, expected, where);
+    if (catalog === "sitewide") checkSitewide(source[id], value, where, locale);
     assert.doesNotMatch(caption || catalog === "sitewide" ? value.replaceAll("\n", "") : value,
       /[<>\u0000-\u001f\u007f-\u009f\u2028-\u202e\u2066-\u2069]/u, where);
     assert.doesNotMatch(parameterText(value).replaceAll(/\{[A-Za-z][A-Za-z0-9_]*\}/g, ""), /[{}]/, where);
@@ -391,7 +434,7 @@ export function checkCatalog(catalog = "header-search") {
   assert.equal(meta.sourceRevision, revision([source, context]), "Source or context changed. Refresh the translation review.");
   assert.deepEqual(readdirSync(root).sort(), ["context.json", "manifest.json", ...Object.keys(meta.locales).map(loc => loc + ".json")].sort());
   if (catalog === "sitewide") {
-    assert.deepEqual(Object.keys(meta.locales).sort(), ["af-ZA", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "en-GB", "en-US", "es-ES", "fi-FI", "fr-FR", "gl-ES", "hi-IN", "hu-HU", "hy-AM", "id-ID", "it-IT", "ja-JP", "ka-GE", "kk-Cyrl-KZ", "ko-KR", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sr-Cyrl-RS", "sv-SE", "sw-KE", "te-IN", "th-TH", "tr-TR", "uk-UA", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant"]);
+    assert.deepEqual(Object.keys(meta.locales).sort(), ["af-ZA", "as-IN", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "cy-GB", "da-DK", "de-DE", "el-GR", "en-GB", "en-US", "es-ES", "et-EE", "fi-FI", "fil-PH", "fr-FR", "gl-ES", "gu-IN", "hi-IN", "hr-HR", "hu-HU", "hy-AM", "id-ID", "is-IS", "it-IT", "ja-JP", "jv-ID", "ka-GE", "kk-Cyrl-KZ", "kn-IN", "ko-KR", "ky-KG", "lo-LA", "lv-LV", "mk-MK", "ml-IN", "mn-Cyrl-MN", "mr-IN", "ms-MY", "mt-MT", "my-MM", "nb-NO", "ne-NP", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sl-SI", "sq-AL", "sr-Cyrl-RS", "sv-SE", "sw-KE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant", "zu-ZA"]);
   }
   const reviews = {};
   const counts = {};

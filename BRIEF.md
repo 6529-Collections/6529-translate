@@ -55,6 +55,18 @@ alongside the button it names. Use fictional names and versions only.
 Keep the same voice across sharing screens. In Turkish (tr-TR), use informal
 *sen* and sentence case. In Korean (ko-KR), use 해요체 for messages and
 questions. In Simplified Chinese (zh-Hans), address the reader as 你.
+In Brazilian Portuguese (pt-BR), use emitir and emissão for mint, tiragem
+for the supply of an edition, gás for gas, lista de acesso for allowlist and
+gerenciador for manager. Use detentores for holders, cofre for vault,
+carteira quente for hot wallet, implantar for deploying a contract, semente
+for a generative seed and frase de recuperação for a wallet seed. Keep
+Meme Card and card for the NFT; a model card is a ficha do modelo. Use
+assinatura for a subscription and assinante for a subscriber; for a wallet
+signature on the same screen, say assinatura na carteira.
+A post in a Wave is a postagem and to post or drop is postar; Signed Posts
+are postagens assinadas. Keep Drop for the release of a Meme Card or another
+NFT collection, and in the name Drop Forge. Keep publicar for publishing
+releases, records and sites, and for posts on other social networks.
 Give the dialog close button and its backdrop distinct accessible names.
 
 ## Review

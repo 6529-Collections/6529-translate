@@ -12,7 +12,7 @@ const source = {
 test("all declared translations match the source contract", () => {
   const search = checkCatalog();
   const artwork = checkCatalog("artwork-share");
-  assert.equal(search.locales, 50);
+  assert.equal(search.locales, 70);
   assert.deepEqual(Object.keys(artwork.reviews).sort(), Object.keys(search.reviews).sort());
   assert.equal(artwork.messages, 39);
   const brief = makeBrief("en-GB", "artwork-share");
@@ -40,6 +40,43 @@ test("catch missing, extra and inconsistent accessible labels", () => {
   assert.throws(() => checkStrings(source, "fr-FR", {}));
   assert.throws(() => checkStrings(source, "fr-FR", { ...source, typo: "Extra" }));
   assert.throws(() => checkStrings(source, "de-DE", { ...source, "headerSearch.clearShort": "Löschen" }));
+});
+
+test("rejects text dominated by a different Indic script in each South Asian locale", () => {
+  const sample = { "artworkFeedback.continue": "Continue" };
+  const check = (locale, label) =>
+    checkStrings(sample, locale, { "artworkFeedback.continue": label }, false, "sitewide");
+  for (const [locale, label] of [
+    ["as-IN", "আগবাঢ়ক"], ["bn-BD", "চালিয়ে যান"], ["gu-IN", "ચાલુ રાખો"],
+    ["hi-IN", "जारी रखें"], ["kn-IN", "ಮುಂದುವರಿಸಿ"], ["ml-IN", "തുടരുക"],
+    ["mr-IN", "सुरू ठेवा"], ["ne-NP", "जारी राख्नुहोस्"], ["or-IN", "ଜାରି ରଖନ୍ତୁ"],
+    ["pa-Guru-IN", "ਜਾਰੀ ਰੱਖੋ"], ["si-LK", "ඉදිරියට යන්න"], ["ta-IN", "தொடரவும்"],
+    ["te-IN", "కొనసాగించండి"],
+  ]) {
+    check(locale, label);
+    const wrong = locale === "kn-IN" ? "जारी रखें" : "ಮುಂದುವರಿಸಿ";
+    assert.throws(() => check(locale, wrong),
+      { message: "Unexpected dominant Indic script in " + locale + " artworkFeedback.continue" });
+  }
+  assert.throws(() => check("as-IN", "जारी रखें"), /dominant Indic script/);
+  assert.throws(() => check("as-IN", "পৰৱৰ্তী बटन दबाएँ"), /dominant Indic script/);
+  assert.throws(() => checkStrings(source, "as-IN", { ...source,
+    "headerSearch.a": "Wave {category} के लिए खोजें {query}",
+  }), /dominant Indic script/);
+});
+
+test("keeps language names, source labels and protocol terms out of Indic script counts", () => {
+  const check = (original, value) => checkStrings(
+    { "controls.example": original }, "as-IN", { "controls.example": value }, false, "sitewide");
+  check("Hindi", "हिन्दी");
+  check("Choose Kannada", "ಕನ್ನಡ বাছক");
+  check("Kannada.", "ಕನ್ನಡ।");
+  check("Open “जारी रखें”", "“जारी रखें” খোলক");
+  check("Wave · TDH · Safe{Wallet} · {count}", "Wave · TDH · Safe{Wallet} · {count}");
+  check("Continue", "আগবাঢ়ক।");
+  check("Select Continue", "“जारी रखें” বাছনি কৰক");
+  check("OK", "ठीक");
+  assert.throws(() => check("Wave · Continue", "Wave · जारी रखें"), /dominant Indic script/);
 });
 
 test("a context change invalidates a previous review", () => {
@@ -178,7 +215,7 @@ test("sitewide translation excerpts keep the original formatting and meaning cue
 
 test("sitewide source and translations agree with their manifest", () => {
   const catalog = checkCatalog("sitewide");
-  assert.equal(catalog.locales, 50);
+  assert.equal(catalog.locales, 70);
   assert.equal(catalog.reviews["en-US"], "source");
   assert.equal(catalog.counts["en-US"], catalog.messages);
   for (const [locale, count] of Object.entries(catalog.counts)) {
@@ -198,6 +235,7 @@ test("delegated minting distinguishes the represented address from the recipient
     for (const [left, right] of [
       ["nextgenActions.mintFor", "nextgenActions.mintTo"],
       ["nextgenActions.mintForHint", "nextgenActions.recipientHint"],
+      ["transactions.records.forIdentity", "transactions.fields.recipient"],
     ]) {
       assert.notEqual(get(left).normalize().toLocaleLowerCase(locale),
         get(right).normalize().toLocaleLowerCase(locale), locale + " " + left);
@@ -226,6 +264,17 @@ test("drag-and-drop instructions distinguish the verb from the post type", () =>
   const check = (entries) => checkStrings(source, "fr-FR", entries, false, "sitewide");
   check({ "drop.upload.dropHere": "Déposez les fichiers ici" });
   assert.throws(() => check({ "drop.title": "Voir le message" }), /Missing Drop/);
+});
+
+test("Brazilian Portuguese names a Drop post as a postagem", () => {
+  const source = { "drop.title": "View Drop", "drops.title": "Drops", "drop.pair": "Drop or Drop" };
+  const check = (locale, entries) => checkStrings(source, locale, entries, false, "sitewide");
+  check("pt-BR", { "drop.title": "Ver postagem", "drops.title": "Postagens", "drop.pair": "Drop ou postagem" });
+  assert.throws(() => check("pt-BR", { "drop.title": "Ver publicação" }), /Missing Drop/);
+  assert.throws(() => check("pt-BR", { "drop.pair": "Drop ou publicação" }), /Missing Drop/);
+  assert.throws(() => check("es-ES", { "drop.title": "Ver postagem" }), /Missing Drop/);
+  const more = { "forge.title": "Drop Forge", "reply.placeholder": "Drop a reply" };
+  checkStrings(more, "pt-BR", { "forge.title": "Drop Forge", "reply.placeholder": "Postar uma resposta" }, false, "sitewide");
 });
 
 test("browser signing instructions use the displayed heading and turn-off action", () => {
@@ -505,7 +554,7 @@ test("Desktop instructions follow the active controls even if the source changes
 });
 
 test("localized market metrics retain the label and distinguish missing values from zero", () => {
-  for (const locale of ["af-ZA", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "fi-FI", "fr-FR", "gl-ES", "hi-IN", "hu-HU", "hy-AM", "id-ID", "it-IT", "ja-JP", "ka-GE", "kk-Cyrl-KZ", "ko-KR", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sr-Cyrl-RS", "sv-SE", "sw-KE", "te-IN", "th-TH", "tr-TR", "uk-UA", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant"]) {
+  for (const locale of ["af-ZA", "as-IN", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "cy-GB", "da-DK", "de-DE", "el-GR", "es-ES", "et-EE", "fi-FI", "fil-PH", "fr-FR", "gl-ES", "gu-IN", "hi-IN", "hr-HR", "hu-HU", "hy-AM", "id-ID", "is-IS", "it-IT", "ja-JP", "jv-ID", "ka-GE", "kk-Cyrl-KZ", "kn-IN", "ko-KR", "ky-KG", "lo-LA", "lv-LV", "mk-MK", "ml-IN", "mn-Cyrl-MN", "mr-IN", "ms-MY", "mt-MT", "my-MM", "nb-NO", "ne-NP", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sl-SI", "sq-AL", "sr-Cyrl-RS", "sv-SE", "sw-KE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant", "zu-ZA"]) {
     const { current } = makeBrief(locale, "sitewide");
     const missing = current["theMemes.detail.live.market.unavailable"];
     assert.ok(missing && !/^(?:N\/[AD]|Н\/Д|n\. v\.|-|0)$/iu.test(missing), locale);
@@ -544,4 +593,11 @@ test("file kind labels stay distinct after localization and fallback", () => {
   assert.throws(() => check("es-ES", { [archive]: "Archivo", [unknown]: "archivo" }), /Duplicate file kind/);
   assert.throws(() => check("pt-BR", { [archive]: "Arquivo", [unknown]: "Arquivo" }), /Duplicate file kind/);
   assert.throws(() => check("en-GB", { [archive]: "File" }), /Duplicate file kind/);
+});
+
+test("an internal message ID cannot be its own translation", () => {
+  const source = { "timeline.links.uri": "URI" };
+  const check = value => checkStrings(source, "vi-VN", { "timeline.links.uri": value }, false, "sitewide");
+  assert.throws(() => check("timeline.links.uri"), /Message ID shown/);
+  check("URI");
 });
