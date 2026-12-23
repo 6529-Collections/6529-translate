@@ -113,8 +113,13 @@ app maintainers. Avoid invisible direction overrides in translations.
   including repeats, `@{handle}`, protected `{fixed0}` slots in order,
   links, units, numbers and legal meaning. Follow the
   [UK inheritance rules](CONTRIBUTING.md#uk-english).
-- Try fictional values and counts 0, 1, 2, 5, 11, 21 and 22. Read both
-  success and failure aloud. If available, try the control at 320 pixels,
+- Try fictional values and counts 0, 1, 2, 5, 11, 21, 22 and 100. Include a
+  decimal if the interface accepts one. Check each plural category the
+  locale uses for those values with `Intl.PluralRules`. For Arabic, 100
+  exercises `other`. If the available IDs cannot express the grammar,
+  try [a label followed by the count](CONTRIBUTING.md#example-from-search)
+  or flag the limitation for the app. Never silently invent IDs.
+- Read both success and failure aloud. If available, try the control at 320 pixels,
   with enlarged text and a screen reader. Describe what you actually tested.
   Never sign a wallet request, vote or move funds for a translation check.
 - Only share public catalog text and necessary public context with a
