@@ -164,7 +164,7 @@
     },
     "my-MM": {
       "status": "ai-reviewed",
-      "reviewRevision": "1f13eeef8e91fa813b6ea8177c1f51fc539ff095d4f32e8cfa828ffd08997f8a"
+      "reviewRevision": "fbb0dc49de66f093a7a79bb12cc1dfba7c571f7e354b45fc03872d757f007d9c"
     },
     "hr-HR": {
       "status": "ai-reviewed",
@@ -204,11 +204,11 @@
     },
     "mt-MT": {
       "status": "ai-reviewed",
-      "reviewRevision": "8f021abeb28259c1a92d9e025f2e600859df04f6da20200fbb4b0bc569b3bc30"
+      "reviewRevision": "216a3bda576426977b1516f476b9c8460d05229c5198000a13928de23b3b1dcc"
     },
     "mn-Cyrl-MN": {
       "status": "ai-reviewed",
-      "reviewRevision": "f4f6df683fef83ab79c4250db04f229b689cb2db50c60ea07302ab6e3df08c29"
+      "reviewRevision": "c0f266e98f1039d5154b1d471214e532578c4f757601f4a02da324887ce89151"
     },
     "ne-NP": {
       "status": "ai-reviewed",
@@ -224,7 +224,7 @@
     },
     "ta-IN": {
       "status": "ai-reviewed",
-      "reviewRevision": "b417c6ffb77706fad14490808efa7bef49c6bcda6950e53b533c9c42fabc2331"
+      "reviewRevision": "66cb19c06661953053319c8f1c8c2e7e84b033240d3d5ee5eeb6dc0d6bb8b274"
     },
     "cy-GB": {
       "status": "ai-reviewed",
