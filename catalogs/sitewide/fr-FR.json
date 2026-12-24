@@ -7259,7 +7259,7 @@
   "dropForge.settings.helpPhase0": "Phase 0",
   "dropForge.settings.helpPhase1": "Phase 1",
   "dropForge.settings.helpPhase2": "Phase 2",
-  "dropForge.settings.helpPreparation": "Dans EMMA, confirmez l’ID du jeton et téléversez les allocations de l’artiste et de l’équipe. Choisissez Process and Finalize pour préparer les listes d’abonnés et les allowlists en arrière-plan, ou choisissez Prepare manually et finalisez-les vous-même.",
+  "dropForge.settings.helpPreparation": "Dans EMMA, confirmez l’ID du jeton et téléversez les allocations de l’artiste et de l’équipe. Choisissez « Traiter et finaliser » pour préparer les listes d’abonnés et les allowlists en arrière-plan, ou choisissez « Préparer manuellement » et finalisez-les vous-même.",
   "dropForge.settings.helpPrepareTitle": "Préparer dans EMMA et lancer dans Craft",
   "dropForge.settings.helpPublic": "Public",
   "dropForge.settings.helpPublicLive": "Quand la mise à jour est on-chain",
