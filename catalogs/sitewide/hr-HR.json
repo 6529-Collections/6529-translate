@@ -10406,7 +10406,7 @@
   "memes.submission.preview.description": "Pregled samo za čitanje kako bi vaše slanje moglo izgledati u različitim prikazima.",
   "memes.submission.preview.title": "Pregled prijave",
   "memes.submission.resubmit.loadError": "Spremljenu prijavu nije moguće učitati. Pokušajte ponovno prije uređivanja kako biste sačuvali njezina polja.",
-  "memes.submission.resubmit.loaded": "Spremljeno slanje je učitano.",
+  "memes.submission.resubmit.loaded": "Spremljena prijava je učitana.",
   "memes.submission.resubmit.loading": "Učitava se spremljena prijava…",
   "memes.submission.resubmit.retry": "Pokušajte ponovno učitati prijavu",
   "memes.submission.shell.resubmissionDescription": "Ponovna prijava stvara novu prijavu s ovim podacima, a zatim traži potvrdu brisanja izvorne.",
