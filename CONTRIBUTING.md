@@ -185,9 +185,9 @@ of memory.
 `--catalog`, `--rule` and `--prefix` narrow the list. `--all` adds rules that
 are wrong more often than right. `--help` describes each rule.
 
-Every hit is a question. About one in six is fine as it is, often a synonym
-or a borrowed word, so check the screen and the language before changing
-anything. The tool misses a lost "not", a single dropped word and poor
+Every hit is a question. An AI that read one full run judged about one hit in
+six fine as it is, often a synonym or a borrowed word. No speaker checked
+that, so look at the screen and the language before changing anything. The tool misses a lost "not", a single dropped word and poor
 grammar. An empty list is not a review. If a hit could mislead someone about
 a payment, a signature or a permission, follow [SECURITY.md](SECURITY.md).
 

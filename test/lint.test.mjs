@@ -125,6 +125,23 @@ test("finds English left inside a translation", () => {
   assert.deepEqual(find({ "pl-PL": { [lantern]: text } }, { rules: ["english-words"] }), [["english-words", "pl-PL", lantern]]);
 });
 
+test("finds three English words next to two longer ones", () => {
+  const text = swap("pl-PL", "Water the yellow kettle") + " before breakfast. " + swap("pl-PL", "Now") + " Then call the " + swap("pl-PL", "gardener.");
+  const [hit] = lint(fixture({ "pl-PL": { [kettle]: text } }), { rules: ["english-words"] });
+  assert.equal(hit?.why, "left in English: then call the");
+});
+
+test("learns only from the locales that a catalog has", () => {
+  const catalogs = fixture();
+  const attic = { "attic.lamp": source[lantern], "attic.tins": source["shed.tins"] };
+  catalogs.push({ name: "attic", source: attic, locales: Object.fromEntries(["de-DE", "nl-NL", "pl-PL"].map((locale) =>
+    [locale, Object.fromEntries(Object.entries(attic).map(([id, en]) => [id, swap(locale, en)]))])) });
+  assert.deepEqual(lint(catalogs, { all: true }), []);
+  catalogs[1].locales["pl-PL"]["attic.lamp"] = source[lantern];
+  catalogs[1].locales["nl-NL"]["attic.lamp"] = swap("nl-NL", "Repair the broken lantern before breakfast.") + " Then call the gardener.";
+  assert.deepEqual(lint(catalogs, { rules: ["untranslated"] }).map(({ locale, id }) => [locale, id]), [["pl-PL", "attic.lamp"]]);
+});
+
 test("leaves missing messages to the validator", () => {
   const catalogs = fixture();
   delete catalogs[0].locales["pl-PL"][lantern];
@@ -183,6 +200,19 @@ test("finds a doubled word unless a language doubles it on purpose", () => {
   assert.deepEqual(find({ "hu-HU": { [kettle]: twice(kettle) } }, only), [["repeated-word", "hu-HU", kettle]]);
   const other = "garden.water.ladder.yellow";
   assert.deepEqual(find({ "hu-HU": { [kettle]: twice(kettle), [other]: twice(other) } }, only), []);
+});
+
+test("finds each doubled word in a message", () => {
+  const only = { rules: ["repeated-word"] };
+  const double = (locale, ...items) => items.reduce((text, item) =>
+    text.replace(swap(locale, item), "$& $&"), swap(locale, source[kettle]));
+  // Two languages double the first word. Only one also doubles the last.
+  assert.deepEqual(find({ "hu-HU": { [kettle]: double("hu-HU", "yellow", "gardener") } }, only),
+    [["repeated-word", "hu-HU", kettle], ["repeated-word", "hu-HU", kettle]]);
+  const other = "garden.water.ladder.yellow";
+  const first = swap("hu-HU", source[other]).replace(swap("hu-HU", "yellow"), "$& $&");
+  assert.deepEqual(find({ "hu-HU": { [kettle]: double("hu-HU", "yellow", "gardener"), [other]: first } }, only),
+    [["repeated-word", "hu-HU", kettle]]);
 });
 
 test("rejects an unknown rule", () => {

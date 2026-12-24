@@ -91,6 +91,9 @@ function collect(catalogs) {
   const locales = [...new Set(catalogs.flatMap((catalog) => Object.keys(catalog.locales)))].sort();
   const texts = new Map(locales.map((locale) => [locale, catalogs.flatMap((catalog) =>
     Object.keys(catalog.source).map((id) => catalog.locales[locale]?.[id] ?? catalog.source[id]))]));
+  // A missing message shows the English. It says nothing about the locale.
+  const translated = new Map(locales.map((locale) => [locale, catalogs.flatMap((catalog) =>
+    Object.keys(catalog.source).map((id) => Object.hasOwn(catalog.locales[locale] ?? {}, id)))]));
   const once = (convert) => {
     const done = new Map();
     return (locale) => {
@@ -98,7 +101,7 @@ function collect(catalogs) {
       return done.get(locale);
     };
   };
-  return { messages, locales, texts, plainTexts: once(plain), simplified: once(simplify) };
+  return { messages, locales, texts, translated, plainTexts: once(plain), simplified: once(simplify) };
 }
 
 // Number every word, word beginning and word ending in a locale. Languages
@@ -351,19 +354,28 @@ function wrongLabel({ messages, locales, simplified }, missing, add) {
 
 // An English word may be the accepted loanword in a locale. Count how often
 // each locale keeps the word, and how many locales keep it in this message.
-function untranslated({ messages, locales, texts, plainTexts, simplified }, add) {
+function untranslated({ messages, locales, texts, translated, plainTexts, simplified }, add) {
   const latin = (text) => new Set((text.match(/(?<![\p{L}\p{M}\d@#$./_-])[A-Za-z]{3,}(?![\p{L}\p{M}\d@/_]|[.-][A-Za-z\d])/gu) ?? [])
     .map((item) => item.toLowerCase()));
   const outsideQuotes = (text) => text.replace(/\([^)]*\)|（[^）]*）|"[^"]*"|“[^”]*”|„[^“”]*[“”]|«[^»]*»|‘[^’]*’|「[^」]*」|『[^』]*』|”[^”]*”|»[^«]*«/gu, " ");
   const seen = new Set();
   const first = messages.map(({ en }) => !seen.has(en) && Boolean(seen.add(en)));
   const english = messages.map(({ en }) => latin(plain(en)));
-  const total = new Map();
-  english.forEach((words, at) => {
-    if (first[at]) for (const item of words) total.set(item, (total.get(item) ?? 0) + 1);
-  });
+  const countWords = (includes) => {
+    const total = new Map();
+    english.forEach((words, at) => {
+      if (first[at] && includes(at)) for (const item of words) total.set(item, (total.get(item) ?? 0) + 1);
+    });
+    return total;
+  };
+  const all = countWords(() => true);
+  const totals = new Map(locales.map((locale) => {
+    const own = translated.get(locale);
+    return [locale, own.every(Boolean) ? all : countWords((at) => own[at])];
+  }));
   const source = messages.map(({ en }) => simplify(en));
-  const unchanged = source.map((text, at) => locales.filter((locale) => simplified(locale)[at] === text).length);
+  const unchanged = source.map((text, at) => locales.filter((locale) => translated.get(locale)[at] && simplified(locale)[at] === text).length);
+  const translators = messages.map((_, at) => locales.filter((locale) => translated.get(locale)[at]).length);
   // A name or a title is mostly capitals. A sentence is mostly small words.
   const sentence = messages.map(({ en }) => {
     const words = plain(en).match(/[A-Za-z]+/gu) ?? [];
@@ -376,7 +388,7 @@ function untranslated({ messages, locales, texts, plainTexts, simplified }, add)
   for (const locale of locales) {
     const rate = new Map();
     kept.set(locale, plainTexts(locale).map((text, at) => {
-      if (!/[A-Za-z]{3}/u.test(text)) return [];
+      if (!translated.get(locale)[at] || !/[A-Za-z]{3}/u.test(text)) return [];
       const local = latin(text);
       const same = [...english[at]].filter((item) => local.has(item));
       for (const item of same) {
@@ -388,36 +400,37 @@ function untranslated({ messages, locales, texts, plainTexts, simplified }, add)
     rates.set(locale, rate);
   }
   for (const locale of locales) {
+    const total = totals.get(locale);
     kept.get(locale).forEach((words, at) => {
       if (!words.length) return;
       const local = simplified(locale)[at];
-      if (local === source[at] && sentence[at] && unchanged[at] <= Math.max(1, locales.length * 0.03)) {
+      if (local === source[at] && sentence[at] && unchanged[at] <= Math.max(1, translators[at] * 0.03)) {
         add("untranslated", locale, at, "still English", local.split(" ").length);
         return;
       }
       const rate = (item) => ((rates.get(locale).get(item) ?? 1) - 1) / (total.get(item) - 1);
-      const usual = words.filter((item) => total.get(item) >= 8 && rate(item) <= 0.1 && keptBy[at].get(item) / locales.length <= 0.12);
+      const usual = words.filter((item) => total.get(item) >= 8 && rate(item) <= 0.1 && keptBy[at].get(item) / translators[at] <= 0.12);
       if (!usual.length) return;
       if (source[at] === local) {
         const known = words.filter((item) => !commonWords.has(item) && total.get(item) >= 8);
-        const alone = known.every((item) => rate(item) <= 0.04 && keptBy[at].get(item) / locales.length <= 0.06);
+        const alone = known.every((item) => rate(item) <= 0.04 && keptBy[at].get(item) / translators[at] <= 0.06);
         if (alone && known.length) add("untranslated", locale, at, "still English", local.split(" ").length);
         return;
       }
       const run = englishRun(source[at], simplify(outsideQuotes(texts.get(locale)[at])), new Set(usual));
-      if (run.split(" ").length >= 3) add("english-words", locale, at, "left in English: " + run, run.split(" ").length);
+      if (run.length >= 3) add("english-words", locale, at, "left in English: " + run.join(" "), run.length);
     });
   }
 }
 
 function englishRun(source, text, usual) {
   const words = text.split(" ");
-  let longest = "";
+  let longest = [];
   words.forEach((_, from) => {
     for (let to = from + 1; to <= Math.min(words.length, from + 12); to++) {
       const run = words.slice(from, to);
       if (!/^[a-z]+$/u.test(run.at(-1)) || !(" " + source + " ").includes(" " + run.join(" ") + " ")) break;
-      if (run.some((item) => usual.has(item)) && run.join(" ").length > longest.length) longest = run.join(" ");
+      if (run.some((item) => usual.has(item)) && run.length > longest.length) longest = run;
     }
   });
   return longest;
@@ -523,15 +536,16 @@ function wrongLetters({ messages, locales, plainTexts }, add) {
 // Many languages double a word on purpose. Ignore any pair used twice, and
 // any message that makes several languages double a word.
 function repeatedWord({ messages, locales, texts }, add) {
-  const pair = /(?<![\p{L}\p{M}\p{N}'’-])([\p{L}\p{M}]{4,}) \1(?![\p{L}\p{M}\p{N}'’-])/iu;
+  const pair = /(?<![\p{L}\p{M}\p{N}'’-])([\p{L}\p{M}]{4,}) \1(?![\p{L}\p{M}\p{N}'’-])/giu;
   const found = locales.flatMap((locale) => texts.get(locale).flatMap((text, at) => {
-    const item = text.replace(/\{[^}]*\}/gu, "#").match(pair)?.[1].toLowerCase();
-    return item && !pair.test(messages[at].en) ? [{ locale, at, item }] : [];
+    if (messages[at].en.search(pair) >= 0) return [];
+    return [...text.replace(/\{[^}]*\}/gu, "#").matchAll(pair)].map(([, item]) => ({ locale, at, item: item.toLowerCase() }));
   }));
-  const alone = (name) => new Set([...group(found, name).values()].filter((list) => list.length === 1).flat());
-  const [words, places] = [alone(({ locale, item }) => locale + " " + item), alone(({ at }) => at)];
+  const words = group(found, ({ locale, item }) => locale + " " + item);
+  const places = group(found, ({ at }) => at);
   for (const hit of found) {
-    if (words.has(hit) && places.has(hit)) add("repeated-word", hit.locale, hit.at, JSON.stringify(hit.item) + " twice", 5);
+    const once = words.get(hit.locale + " " + hit.item).length === 1;
+    if (once && places.get(hit.at).every(({ locale }) => locale === hit.locale)) add("repeated-word", hit.locale, hit.at, JSON.stringify(hit.item) + " twice", 5);
   }
 }
 
@@ -558,13 +572,12 @@ export function lint(catalogs, options = {}) {
   for (const name of names) assert.ok(Object.hasOwn({ ...rules, ...noisyRules }, name), "Unknown rule " + name);
   const wants = (...list) => list.some((name) => names.includes(name));
   const data = collect(catalogs);
-  const translations = new Map(catalogs.map((catalog) => [catalog.name, catalog.locales]));
   const hits = [];
   const add = (rule, locale, at, why, score, other) => {
     if (!names.includes(rule)) return;
     const { catalog, id, en } = data.messages[at];
-    // A missing message shows the English. The validator reports those.
-    if (!Object.hasOwn(translations.get(catalog)[locale] ?? {}, id)) return;
+    // The validator reports missing messages.
+    if (!data.translated.get(locale)[at]) return;
     hits.push({ rule, locale, catalog, id, en, current: data.texts.get(locale)[at], why, score: Math.round(score * 10) / 10, other });
   };
   if (wants("missing-words", "odd-wording", "same-text", "shared-text", "wrong-label")) {
