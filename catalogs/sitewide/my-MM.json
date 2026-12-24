@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "ဗီဒီယို အစမ်းကြည့်ရန်",
   "media.video.player": "ဗီဒီယို ဖွင့်စက်",
   "media.video.position": "{current} / {duration}",
-  "media.video.seek": "ဗီဒီယိုတွင် ရှာဖွေရန်",
+  "media.video.seek": "ဗီဒီယိုကို ရှေ့တိုး သို့မဟုတ် နောက်ဆုတ်ရန်",
   "media.video.unmute": "ဗီဒီယို အသံဖွင့်ရန်",
   "media.video.unsupported": "သင့်ဘရောက်ဇာသည် video tag ကို မပံ့ပိုးပါ။",
   "memeCalendar.artwork.checkFailed": "အနုပညာလက်ရာ ရရှိနိုင်မှုကို စစ်ဆေး၍ မရပါ။ နောက်မှ ထပ်စမ်းကြည့်ပါ။",
