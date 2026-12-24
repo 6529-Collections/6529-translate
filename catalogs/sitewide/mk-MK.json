@@ -10408,7 +10408,7 @@
   "memes.submission.resubmit.loadError": "Зачуваното поднесување не можеше да се вчита. Обидете се повторно пред да уредувате за да ги зачувате неговите полиња.",
   "memes.submission.resubmit.loaded": "Зачуваното поднесување е вчитано.",
   "memes.submission.resubmit.loading": "Се вчитува зачуваното поднесување…",
-  "memes.submission.resubmit.retry": "Обиди се повторно да го вчита поднесувањето",
+  "memes.submission.resubmit.retry": "Обиди се повторно да го вчиташ поднесувањето",
   "memes.submission.shell.resubmissionDescription": "Повторното поднесување создава ново поднесување со овие податоци, потоа ве прашува да го потврдите бришењето на оригиналот.",
   "memes.submission.shell.resubmitTitle": "Повторно поднеси дело до The Memes",
   "memes.submission.shell.submitTitle": "Поднеси дело до The Memes",
