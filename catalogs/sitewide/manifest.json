@@ -213,6 +213,9 @@
     },
     "zu-ZA": {
       "status": "draft"
+    },
+    "fa-IR": {
+      "status": "draft"
     }
   },
   "license": "Apache-2.0"

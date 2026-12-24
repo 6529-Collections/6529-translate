@@ -281,6 +281,9 @@
     "zu-ZA": {
       "status": "ai-reviewed",
       "reviewRevision": "7acd0d52be4c8abfd1c3a946d7f61d78282b99686832cb62671ca982fafa238b"
+    },
+    "fa-IR": {
+      "status": "draft"
     }
   },
   "reviewProcess": {
