@@ -19550,7 +19550,7 @@
   "transactions.records.CLASS_ADD.ask": "להוסיף מחלקה ליצירה",
   "transactions.records.CLASS_ADD.did": "הוסיף מחלקה ליצירה",
   "transactions.records.CLASS_ADD.label": "יצירה",
-  "transactions.records.CLASS_ADD.refused.CLASS_RULE": "ליצירה יכולה להיות מקור אחד לכל היותר.",
+  "transactions.records.CLASS_ADD.refused.CLASS_RULE": "ליצירה יכול להיות מקור אחד לכל היותר.",
   "transactions.records.CLASS_ADD.refused.DRAFT_EXPIRED": "הזמן לאישור הטיוטה הזו חלף. היוצר שלה יכול להציע את היצירה שוב.",
   "transactions.records.CLASS_ADD.refused.LIMIT": "ליצירה הזו יש כבר את המספר המרבי של מחלקות.",
   "transactions.records.CLASS_ADD.refused.NOT_AUTHORIZED_FOR_OBJECT": "רק הזהות שהציעה את הטיוטה הזו יכולה להוסיף לה מחלקות.",
