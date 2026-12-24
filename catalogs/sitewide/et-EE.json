@@ -10406,7 +10406,7 @@
   "memes.submission.preview.description": "Kirjutuskaitstud eelvaade sellest, kuidas sinu esitamine võib eri vaadetes välja näha.",
   "memes.submission.preview.title": "Esitamise eelvaade",
   "memes.submission.resubmit.loadError": "Salvestatud esitust ei õnnestunud laadida. Proovi uuesti enne redigeerimist, et selle väljad säiliksid.",
-  "memes.submission.resubmit.loaded": "Salvestatud esitamine on laaditud.",
+  "memes.submission.resubmit.loaded": "Salvestatud esitus on laaditud.",
   "memes.submission.resubmit.loading": "Laadin salvestatud esitust…",
   "memes.submission.resubmit.retry": "Proovi esituse laadimist uuesti",
   "memes.submission.shell.resubmissionDescription": "Uuesti esitamine loob nende andmetega uue esitamise ja seejärel palutakse sul kinnitada algse kustutamine.",
