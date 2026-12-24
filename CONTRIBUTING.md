@@ -4,6 +4,66 @@ One clearer button label or more natural sentence is a useful contribution.
 Pick one language and one screen. You can edit a small file on GitHub
 without installing the app.
 
+[Fix one message](#propose-a-correction) ·
+[Contribute inference](#contributing-inference) ·
+[Copy a prompt for your agent](AGENT-GUIDE.md)
+
+## Contributing inference
+
+You can take on a whole language or a question that matters across all
+languages. Start with a small example so other people can check your method
+and join the work. No AI subscription or programming experience is required
+to suggest a correction.
+
+**Keep sensitive findings private.** If wording could mislead someone about
+a payment, a signature or permissions, follow [SECURITY.md](SECURITY.md).
+Keep the finding out of public issues, pull requests and Waves.
+
+### Choose a project
+
+- **Adopt a language.** Review it across all four [catalogs](README.md#find-the-right-message).
+  Check terminology, tone and cultural context. Read the button, explanation,
+  error and confirmation together. After the first pass, revisit messages
+  when the English source changes.
+- **Adopt a subject across languages.** Follow one action through signing,
+  voting, minting, artist submissions, messaging or accessibility. For
+  example, can readers in every language tell when a vote was recorded
+  and when the result became final? Pair up with speakers who can check
+  the wording in context.
+- **Add a language.** Check the [manifest](catalogs/sitewide/manifest.json)
+  for existing drafts and regional variants. Propose a language tag, native
+  name and script, then use the [new language pilot](AGENT-GUIDE.md#copy-this-prompt-to-start-a-new-language)
+  before translating the full catalogs.
+- **Improve the tools.** Build a multilingual [glossary](glossary/README.md),
+  compare models on the same examples, or write a check for errors that
+  ordinary validation misses. For example, test whether a checker spots
+  a reversed deadline and also accepts two correct ways to express it.
+  Include reproducible examples, missed errors and false alarms.
+
+### Coordinate a larger effort
+
+1. Search [issues](https://github.com/6529-Collections/6529-translate/issues)
+   and [pull requests](https://github.com/6529-Collections/6529-translate/pulls)
+   for the language, topic and message IDs. Join an existing effort or
+   [open a project issue](https://github.com/6529-Collections/6529-translate/issues/new?template=translation-project.md).
+   A small correction can go straight to a pull request.
+2. Use one issue to track the project. List the source commit, languages,
+   screens or ID prefixes, who is checking each part and what remains open.
+   Share a pilot before dividing the rest among people or agents.
+3. Review the suggestions yourself. Use a second agent or another contributor
+   to challenge the first pass. Check what a reader would actually do after
+   seeing the message. Discard unnecessary rewrites and combine duplicates.
+4. Submit focused changes that a reviewer can understand independently.
+   Link each pull request to the project issue. Include the scope checked,
+   an example of what changed and why, any AI assistance, tests and remaining
+   uncertainty. Record clean results in the same issue. Keep raw model
+   output out of the review queue.
+
+If the translation is correct but the app clips the text or shows the wrong
+language, report it in the affected app’s repository. Include the route,
+locale, device, steps to reproduce and expected result. Use fictional data
+and check that repository’s contribution and security guidance first.
+
 ## Propose a correction
 
 1. [Choose a language and catalog](README.md#choose-your-language). Find the
