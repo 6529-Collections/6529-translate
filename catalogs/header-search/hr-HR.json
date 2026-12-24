@@ -31,7 +31,7 @@
   "headerSearch.mode.site": "Cijela web-stranica",
   "headerSearch.mode.wave": "U ovom Waveu",
   "headerSearch.noResults": "Nema pronađenih rezultata",
-  "headerSearch.noResultsFor": "Nema podudaranja u kategoriji {category} za \"{query}\"",
+  "headerSearch.noResultsFor": "Nema podudaranja za \"{query}\" ({category})",
   "headerSearch.noResultsHint": "Provjerite pravopis, pokušajte s manje riječi ili odaberite drugu vrstu rezultata.",
   "headerSearch.placeholder.site": "Pretraži 6529.io",
   "headerSearch.placeholder.wave": "Pretraži poruke",

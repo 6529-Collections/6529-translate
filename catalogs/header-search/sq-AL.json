@@ -22,7 +22,7 @@
   "headerSearch.goBack": "Kthehu",
   "headerSearch.idle": "Filloni të shkruani që të kërkoni në 6529.io",
   "headerSearch.idleWithCountdown.one": "Filloni të shkruani për të kërkuar në 6529.io ({count} karakter tjetër)",
-  "headerSearch.idleWithCountdown.other": "Filloni të shkruani për të kërkuar në 6529.io (Karaktere të mbetura: {count})",
+  "headerSearch.idleWithCountdown.other": "Filloni të shkruani për të kërkuar në 6529.io (karaktere të mbetura: {count})",
   "headerSearch.inputDescription.site": "Shkruani të paktën {minLength} karaktere për të kërkuar në 6529.io.",
   "headerSearch.inputDescription.wave": "Shkruani të paktën {minLength} karaktere për të kërkuar mesazhe në këtë Wave.",
   "headerSearch.inputLabel": "Kërko në 6529",

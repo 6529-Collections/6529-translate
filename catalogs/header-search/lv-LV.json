@@ -46,7 +46,7 @@
   "headerSearch.recent.title": "Nesenie meklējumi",
   "headerSearch.scopeLabel": "Rezultātu veids",
   "headerSearch.scope.allResults": "visi rezultāti",
-  "headerSearch.viewAllCategory": "Skatīt visus {category}",
+  "headerSearch.viewAllCategory": "Skatīt visus rezultātus: {category}",
   "headerSearch.profile.stats": "TDH: {tdh} — Līmenis: {level}",
   "headerSearch.viewAllResults": "Skatīt visus rezultātus"
 }

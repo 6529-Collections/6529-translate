@@ -22,7 +22,7 @@
   "headerSearch.goBack": "Fara til baka",
   "headerSearch.idle": "Byrjaðu að skrifa til að leita á 6529.io",
   "headerSearch.idleWithCountdown.one": "Byrjaðu að skrifa til að leita á 6529.io (stafir eftir: {count})",
-  "headerSearch.idleWithCountdown.other": "Byrjaðu að skrifa til að leita á 6529.io (Stafir eftir: {count})",
+  "headerSearch.idleWithCountdown.other": "Byrjaðu að skrifa til að leita á 6529.io (stafir eftir: {count})",
   "headerSearch.inputDescription.site": "Skrifaðu að minnsta kosti {minLength} stafi til að leita á 6529.io.",
   "headerSearch.inputDescription.wave": "Skrifaðu að minnsta kosti {minLength} stafi til að leita í skilaboðum í þessu Wave.",
   "headerSearch.inputLabel": "Leita á 6529",

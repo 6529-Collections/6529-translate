@@ -40,7 +40,7 @@
   "headerSearch.results.count.other": "Liczba wyników: {count}",
   "headerSearch.results.queryPrefix": "dla",
   "headerSearch.results.panelLabel": "Wyniki: {category}",
-  "headerSearch.results.status.one": "{count} wynik dla \"{query}\"",
+  "headerSearch.results.status.one": "{count} wynik dla „{query}”",
   "headerSearch.results.status.other": "Liczba wyników dla „{query}”: {count}",
   "headerSearch.recent.description": "Wróć do miejsca, w którym skończyłeś.",
   "headerSearch.recent.title": "Ostatnie wyszukiwania",

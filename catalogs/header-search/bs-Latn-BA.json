@@ -40,7 +40,7 @@
   "headerSearch.results.count.other": "Broj rezultata: {count}",
   "headerSearch.results.queryPrefix": "za",
   "headerSearch.results.panelLabel": "Rezultati ({category})",
-  "headerSearch.results.status.one": "{count} rezultat za \"{query}\"",
+  "headerSearch.results.status.one": "{count} rezultat za „{query}“",
   "headerSearch.results.status.other": "Broj rezultata za „{query}“: {count}",
   "headerSearch.recent.description": "Nastavite tamo gdje ste stali.",
   "headerSearch.recent.title": "Nedavne pretrage",

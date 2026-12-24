@@ -3503,7 +3503,7 @@
   "chainIdentity.wallets.addWarningLeadUnderRules": "Añade solo una cartera que controles.",
   "chainIdentity.wallets.addWarningUnderRules": "{warning} Una vez que se haya unido, firma por tu identidad únicamente conforme a lo que permitan tus reglas de firma.",
   "chainIdentity.wallets.body": "Cualquiera de estas carteras puede firmar por tu identidad. Tu identidad siempre conserva al menos una cartera.",
-  "chainIdentity.wallets.bodyControl": "Cada wallet firma por sí sola, pero añadir o eliminar otra wallet requiere tus wallets veteranas. Tu identidad siempre conserva al menos una wallet.",
+  "chainIdentity.wallets.bodyControl": "Cada cartera firma por su cuenta, pero para añadir o quitar otra cartera necesitas tus carteras de larga trayectoria. Tu identidad siempre conserva al menos una cartera.",
   "chainIdentity.wallets.bodyUnderRules": "Tus reglas de firma indican cuáles de estas carteras firman. Tu identidad siempre conserva al menos una cartera.",
   "chainIdentity.wallets.bodyUnread": "Tu identidad siempre conserva al menos una cartera.",
   "chainIdentity.wallets.checking": "Comprobando la cartera.",
