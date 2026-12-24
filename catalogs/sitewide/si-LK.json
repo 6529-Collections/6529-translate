@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "ඔබේ Memes දායකත්ව ශේෂය ඉහළ නංවන්න",
   "browserConnector.tx.tooLate": "මෙම ඉල්ලීම සඳහා විනාඩියකට අඩු කාලයක් ඉතිරිව ඇත. 6529 Desktop වෙතින් නැවත ආරම්භ කරන්න.",
   "browserConnector.tx.transfer.codeCheckFailed": "මෙම ලිපිනය ගිවිසුමක්දැයි පරීක්ෂා කළ නොහැකි විය. ඔබේ NFT නැති විය හැක. මෙම ලිපිනයට ඒවා ලැබිය හැකි බව දන්නේ නම් පමණක් යවන්න.",
-  "browserConnector.tx.transfer.codeChecking": "මෙම ලිපිනය කොන්ත්‍රාත්තුවක් දැයි පරීක්ෂා කරමින් පවතී. ලිපිනයට මෙම NFT ලැබිය හැකි බව දන්නේ නම් පමණක් යවන්න.",
+  "browserConnector.tx.transfer.codeChecking": "මෙම ලිපිනය ගිවිසුමක්දැයි පරීක්ෂා කරමින් පවතී. ලිපිනයට මෙම NFT ලැබිය හැකි බව දන්නේ නම් පමණක් යවන්න.",
   "browserConnector.tx.transfer.codeUnavailable": "මෙම ලිපිනය ගිවිසුමක්දැයි පරීක්ෂා කළ නොහැකි විය.",
   "browserConnector.tx.transfer.confirm": "මෙය නිවැරදි ලබන්නා බව මම පරීක්ෂා කළෙමි. මාරු කිරීම් ආපසු හරවා ගත නොහැක.",
   "browserConnector.tx.transfer.contract": "මෙම ලිපිනය ගිවිසුමකි. එයට NFT හැසිරවිය නොහැකි නම්, ඒවා අහිමි විය හැක. මෙම ගිවිසුම ඒවා පිළිගන්නා බව ඔබ දන්නේ නම් පමණක් යවන්න.",

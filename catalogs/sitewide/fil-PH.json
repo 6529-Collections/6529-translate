@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "Magdagdag ng laman sa balanse ng iyong subscription sa Memes",
   "browserConnector.tx.tooLate": "Wala nang isang minuto ang natitira para sa kahilingang ito. Magsimula ulit mula sa 6529 Desktop.",
   "browserConnector.tx.transfer.codeCheckFailed": "Hindi masuri kung contract ang address na ito. Maaari mong mawala ang mga NFT mo. Ipadala lang ang mga ito kung alam mong matatanggap ng address na ito.",
-  "browserConnector.tx.transfer.codeChecking": "Sinusuri kung kontrata ang address na ito. Ipadala lang ang mga NFT na ito kung alam mong matatanggap ang mga ito ng address.",
+  "browserConnector.tx.transfer.codeChecking": "Sinusuri kung contract ang address na ito. Ipadala lang ang mga NFT na ito kung alam mong matatanggap ang mga ito ng address.",
   "browserConnector.tx.transfer.codeUnavailable": "Hindi masuri kung contract ang address na ito.",
   "browserConnector.tx.transfer.confirm": "Naka-check ko na ito ang tamang tatanggap. Hindi na mababawi ang mga paglilipat.",
   "browserConnector.tx.transfer.contract": "Contract ang address na ito. Kung hindi nito kayang hawakan ang mga NFT, maaari silang mawala. Ipadala lang kung alam mong tinatanggap ng contract na ito ang mga ito.",

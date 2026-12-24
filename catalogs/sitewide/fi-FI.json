@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "Täydennä Memes-tilauksesi saldoa",
   "browserConnector.tx.tooLate": "Tälle pyynnölle on jäljellä alle minuutti. Aloita uudelleen 6529 Desktopista.",
   "browserConnector.tx.transfer.codeCheckFailed": "Ei voitu tarkistaa, onko tämä osoite sopimusosoite. Voit menettää NFT:si. Lähetä ne vain, jos tiedät tämän osoitteen voivan vastaanottaa ne.",
-  "browserConnector.tx.transfer.codeChecking": "Tarkistamme, onko osoite sopimus. Lähetä nämä NFT:t vain, jos tiedät osoitteen voivan vastaanottaa ne.",
+  "browserConnector.tx.transfer.codeChecking": "Tarkistamme, onko osoite sopimusosoite. Lähetä nämä NFT:t vain, jos tiedät osoitteen voivan vastaanottaa ne.",
   "browserConnector.tx.transfer.codeUnavailable": "Ei voitu tarkistaa, onko tämä osoite sopimusosoite.",
   "browserConnector.tx.transfer.confirm": "Tarkistin, että tämä on oikea vastaanottaja. Siirtoja ei voi perua.",
   "browserConnector.tx.transfer.contract": "Tämä osoite on sopimus. Jos se ei pysty käsittelemään NFT:itä, ne voivat kadota. Lähetä vain, jos tiedät, että tämä sopimus hyväksyy ne.",

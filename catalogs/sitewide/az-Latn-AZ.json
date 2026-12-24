@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "Memes abunəlik balansınızı artırın",
   "browserConnector.tx.tooLate": "Bu sorğu üçün bir dəqiqədən az vaxt qalıb. 6529 Desktop-dan yenidən başlayın.",
   "browserConnector.tx.transfer.codeCheckFailed": "Bu ünvanın kontrakt olub-olmadığını yoxlamaq mümkün olmadı. NFT-lərinizi itirə bilərsiniz. Yalnız bu ünvanın onları qəbul edə biləcəyini bilirsinizsə göndərin.",
-  "browserConnector.tx.transfer.codeChecking": "Bu ünvanın müqavilə olub-olmadığı yoxlanılır. Yalnız ünvanın bu NFT-ləri qəbul edə biləcəyini bilirsinizsə göndərin.",
+  "browserConnector.tx.transfer.codeChecking": "Bu ünvanın kontrakt olub-olmadığı yoxlanılır. Yalnız ünvanın bu NFT-ləri qəbul edə biləcəyini bilirsinizsə göndərin.",
   "browserConnector.tx.transfer.codeUnavailable": "Bu ünvanın kontrakt olub-olmadığını yoxlamaq mümkün olmadı.",
   "browserConnector.tx.transfer.confirm": "Bu ünvanın düzgün alıcı olduğunu yoxladım. Köçürmələr geri qaytarıla bilməz.",
   "browserConnector.tx.transfer.contract": "Bu ünvan kontraktdır. Əgər NFT-ləri emal edə bilmirsə, onlar itə bilər. Yalnız bu kontraktın onları qəbul etdiyini bilirsinizsə göndərin.",

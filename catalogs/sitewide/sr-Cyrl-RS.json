@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "Допуни стање претплате на Memes",
   "browserConnector.tx.tooLate": "За овај захтев остало је мање од минута. Почните поново из 6529 Desktop.",
   "browserConnector.tx.transfer.codeCheckFailed": "Није могло да се провери да ли је ова адреса паметни уговор. Можете изгубити своје NFT. Пошаљите их само ако знате да ова адреса може да их прими.",
-  "browserConnector.tx.transfer.codeChecking": "Проверавамо да ли је ова адреса уговор. Пошаљите ове NFT само ако знате да адреса може да их прими.",
+  "browserConnector.tx.transfer.codeChecking": "Проверавамо да ли је ова адреса паметни уговор. Пошаљите ове NFT само ако знате да адреса може да их прими.",
   "browserConnector.tx.transfer.codeUnavailable": "Није могло да се провери да ли је ова адреса паметни уговор.",
   "browserConnector.tx.transfer.confirm": "Проверио сам да је ово прави прималац. Пренос није могуће поништити.",
   "browserConnector.tx.transfer.contract": "Ова адреса је паметни уговор. Ако не може да рукује NFT-овима, они могу бити изгубљени. Пошаљите само ако знате да овај паметни уговор прихвата NFT-ове.",

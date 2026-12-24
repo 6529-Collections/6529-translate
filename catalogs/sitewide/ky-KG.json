@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "Memes жазылууңуздун балансын толуктаңыз",
   "browserConnector.tx.tooLate": "Бул суроо үчүн бир мүнөттөн аз убакыт калды. 6529 Desktop'тон кайра баштаңыз.",
   "browserConnector.tx.transfer.codeCheckFailed": "Бул даректин контракт экенин текшерүү мүмкүн болбоду. NFTлериңизди жоготуп алышыңыз мүмкүн. Аларды бул дарек кабыл ала аларын билсеңиз гана жөнөтүңүз.",
-  "browserConnector.tx.transfer.codeChecking": "Бул дарек келишим экенин текшерип жатабыз. Дарек ушул NFTлерди кабыл ала аларын билсеңиз гана жөнөтүңүз.",
+  "browserConnector.tx.transfer.codeChecking": "Бул дарек контракт экенин текшерип жатабыз. Дарек ушул NFTлерди кабыл ала аларын билсеңиз гана жөнөтүңүз.",
   "browserConnector.tx.transfer.codeUnavailable": "Бул даректин контракт экенин текшерүү мүмкүн болбоду.",
   "browserConnector.tx.transfer.confirm": "Мен бул туура алуучу экенин текшердим. Өткөрүүлөрдү артка кайтаруу мүмкүн эмес.",
   "browserConnector.tx.transfer.contract": "Бул дарек контракт. Эгер ал NFT'лерди иштете албаса, алар жоголуп кетиши мүмкүн. Бул контракт аларды кабыл аларын билсеңиз гана жөнөтүңүз.",

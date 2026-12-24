@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "আপনার Memes সাবস্ক্রিপশন ব্যালেন্স টপ আপ করুন",
   "browserConnector.tx.tooLate": "এই অনুরোধের জন্য এক মিনিটেরও কম সময় বাকি। 6529 Desktop থেকে আবার শুরু করুন।",
   "browserConnector.tx.transfer.codeCheckFailed": "এই ঠিকানাটি একটি কন্ট্র্যাক্ট কি না তা যাচাই করা যায়নি। আপনার NFT হারিয়ে যেতে পারে। এই ঠিকানা সেগুলো গ্রহণ করতে পারে বলে নিশ্চিত হলেই পাঠান।",
-  "browserConnector.tx.transfer.codeChecking": "এই ঠিকানাটি কোনো কন্ট্রাক্ট কি না যাচাই করা হচ্ছে। ঠিকানাটি এই NFT গ্রহণ করতে পারে বলে নিশ্চিত হলেই পাঠান।",
+  "browserConnector.tx.transfer.codeChecking": "এই ঠিকানাটি কোনো কন্ট্র্যাক্ট কি না যাচাই করা হচ্ছে। ঠিকানাটি এই NFT গ্রহণ করতে পারে বলে নিশ্চিত হলেই পাঠান।",
   "browserConnector.tx.transfer.codeUnavailable": "এই ঠিকানাটি একটি কন্ট্র্যাক্ট কি না তা যাচাই করা যায়নি।",
   "browserConnector.tx.transfer.confirm": "আমি যাচাই করেছি যে এটিই সঠিক প্রাপক। স্থানান্তর বাতিল করা যায় না।",
   "browserConnector.tx.transfer.contract": "এই ঠিকানাটি একটি কন্ট্র্যাক্ট। এটি NFT পরিচালনা করতে না পারলে সেগুলো হারিয়ে যেতে পারে। কেবল তখনই পাঠান যদি আপনি জানেন যে এই কন্ট্র্যাক্ট সেগুলো গ্রহণ করে।",

@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "ਆਪਣਾ Memes ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਬੈਲੰਸ ਟੌਪ ਅੱਪ ਕਰੋ",
   "browserConnector.tx.tooLate": "ਇਸ ਬੇਨਤੀ ਲਈ ਇੱਕ ਮਿੰਟ ਤੋਂ ਵੀ ਘੱਟ ਸਮਾਂ ਬਾਕੀ ਹੈ। 6529 Desktop ਤੋਂ ਦੁਬਾਰਾ ਸ਼ੁਰੂ ਕਰੋ।",
   "browserConnector.tx.transfer.codeCheckFailed": "ਇਹ ਜਾਂਚ ਨਹੀਂ ਹੋ ਸਕੀ ਕਿ ਇਹ ਪਤਾ ਕੰਟਰੈਕਟ ਹੈ ਜਾਂ ਨਹੀਂ। ਤੁਸੀਂ ਆਪਣੇ NFT ਗੁਆ ਸਕਦੇ ਹੋ। ਜੇ ਤੁਹਾਨੂੰ ਯਕੀਨ ਹੈ ਕਿ ਇਹ ਪਤਾ ਇਨ੍ਹਾਂ ਨੂੰ ਲੈ ਸਕਦਾ ਹੈ ਤਾਂ ਹੀ ਭੇਜੋ।",
-  "browserConnector.tx.transfer.codeChecking": "ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ ਕਿ ਇਹ ਪਤਾ ਕੋਈ ਕਾਂਟਰੈਕਟ ਹੈ ਜਾਂ ਨਹੀਂ। ਜੇ ਤੁਹਾਨੂੰ ਯਕੀਨ ਹੈ ਕਿ ਇਹ ਪਤਾ ਇਹ NFT ਲੈ ਸਕਦਾ ਹੈ ਤਾਂ ਹੀ ਭੇਜੋ।",
+  "browserConnector.tx.transfer.codeChecking": "ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ ਕਿ ਇਹ ਪਤਾ ਕੋਈ ਕੰਟਰੈਕਟ ਹੈ ਜਾਂ ਨਹੀਂ। ਜੇ ਤੁਹਾਨੂੰ ਯਕੀਨ ਹੈ ਕਿ ਇਹ ਪਤਾ ਇਹ NFT ਲੈ ਸਕਦਾ ਹੈ ਤਾਂ ਹੀ ਭੇਜੋ।",
   "browserConnector.tx.transfer.codeUnavailable": "ਇਹ ਜਾਂਚ ਨਹੀਂ ਹੋ ਸਕੀ ਕਿ ਇਹ ਪਤਾ ਕੰਟਰੈਕਟ ਹੈ ਜਾਂ ਨਹੀਂ।",
   "browserConnector.tx.transfer.confirm": "ਮੈਂ ਜਾਂਚ ਲਿਆ ਹੈ ਕਿ ਇਹ ਸਹੀ ਪ੍ਰਾਪਤਕਰਤਾ ਹੈ। ਟ੍ਰਾਂਸਫਰ ਵਾਪਸ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ।",
   "browserConnector.tx.transfer.contract": "ਇਹ ਪਤਾ ਇੱਕ ਕੰਟਰੈਕਟ ਹੈ। ਜੇ ਇਹ NFT ਸੰਭਾਲ ਨਹੀਂ ਸਕਦਾ, ਤਾਂ ਉਹ ਗੁੰਮ ਹੋ ਸਕਦੇ ਹਨ। ਸਿਰਫ਼ ਤਦ ਭੇਜੋ ਜੇ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ ਕਿ ਇਹ ਕੰਟਰੈਕਟ ਉਹਨਾਂ ਨੂੰ ਸਵੀਕਾਰ ਕਰਦਾ ਹੈ।",

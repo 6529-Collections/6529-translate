@@ -2941,7 +2941,7 @@
   "browserConnector.tx.title.subscriptions.topUp": "Memes obuna balansingizni to‘ldirish",
   "browserConnector.tx.tooLate": "Bu so‘rovga bir daqiqadan kam vaqt qoldi. 6529 Desktop’dan qaytadan boshlang.",
   "browserConnector.tx.transfer.codeCheckFailed": "Ushbu manzil kontrakt ekanini tekshirib bo‘lmadi. NFT’laringizni yo‘qotishingiz mumkin. Bu manzil ularni qabul qila olishini bilsangizgina yuboring.",
-  "browserConnector.tx.transfer.codeChecking": "Bu manzil shartnoma ekanini tekshiryapmiz. Manzil ushbu NFT’larni qabul qila olishini bilsangizgina yuboring.",
+  "browserConnector.tx.transfer.codeChecking": "Bu manzil kontrakt ekanini tekshiryapmiz. Manzil ushbu NFT’larni qabul qila olishini bilsangizgina yuboring.",
   "browserConnector.tx.transfer.codeUnavailable": "Ushbu manzil kontrakt ekanini tekshirib bo‘lmadi.",
   "browserConnector.tx.transfer.confirm": "Men buning to‘g‘ri qabul qiluvchi ekanini tekshirdim. O‘tkazmalarni qaytarib bo‘lmaydi.",
   "browserConnector.tx.transfer.contract": "Ushbu manzil kontrakt. Agar u NFTlarni qabul qila olmasa, ular yo‘qolishi mumkin. Faqat bu kontrakt ularni qabul qilishini bilsangiz yuboring.",
