@@ -3484,7 +3484,7 @@
   "chainIdentity.waiting.what.other": "denne endringen",
   "chainIdentity.waiting.what.remove": "å fjerne {wallet}",
   "chainIdentity.wallets.addAction": "Legg til lommebok",
-  "chainIdentity.wallets.addBody": "Begge lommebøkene signerer. Denne lommeboken signerer først. Logg deretter inn på 6529.io med den nye lommeboken, på denne enheten eller en annen: åpne {link} og signer der. Den nye lommeboken har {time} til å signere. Legg bare til en lommebok du kontrollerer: den signerer for identiteten din på egen hånd, og når den har vært lenge nok, kan den også legge til eller fjerne lommebøker.",
+  "chainIdentity.wallets.addBody": "Begge lommebøkene signerer. Denne lommeboken signerer først. Logg deretter inn på 6529.io med den nye lommeboken, på denne enheten eller en annen, åpne {link} og signer der. Den nye lommeboken har {time} på seg til å signere. Legg bare til en lommebok du kontrollerer: den signerer for identiteten din på egen hånd, og når den har vært med lenge, kan den også legge til eller fjerne lommebøker.",
   "chainIdentity.wallets.addBodyUnderRules": "Signeringsreglene dine avgjør hvilke av lommebøkene dine som godkjenner en ny lommebok, og den nye lommeboken signerer også. Denne lommeboken signerer først. Logg deretter inn på 6529.io med den nye lommeboken, på denne enheten eller en annen, åpne {link} og signer der. Den nye lommeboken har {time} på seg til å signere. Legg bare til en lommebok du kontrollerer. Når den har blitt med, signerer den for identiteten din bare slik signeringsreglene dine tillater.",
   "chainIdentity.wallets.addChecking": "Sjekker hvem som godkjenner endringer i lommebøkene dine…",
   "chainIdentity.wallets.addFirstSignature": "Denne lommeboken signerer først.",
