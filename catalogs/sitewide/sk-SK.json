@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "Prehrať ukážku videa",
   "media.video.player": "Prehrávač videa",
   "media.video.position": "{current} z {duration}",
-  "media.video.seek": "Posunúť video",
+  "media.video.seek": "Posunúť sa vo videu",
   "media.video.unmute": "Zrušiť stlmenie videa",
   "media.video.unsupported": "Váš prehliadač nepodporuje značku video.",
   "memeCalendar.artwork.checkFailed": "Dostupnosť diela sa nepodarilo overiť. Skúste to neskôr.",
