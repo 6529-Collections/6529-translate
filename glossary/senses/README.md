@@ -22,6 +22,10 @@ The first command prints the full sheet. The others print the senses that
 match a word, a sense ID or a listed message ID. Every run validates the
 file first. Message text comes from the current catalogs.
 
+One message can show several senses. `waves.mobile.profileFeed.subtitle` is
+*Featured drops from profile waves*, so it is listed under both Wave and Wave
+Drop. Looking up its ID prints both, in file order.
+
 ## What a first-time reader sees
 
 | Sense | In pt-BR | Likely first reading | What it is | Verdict |
@@ -50,7 +54,7 @@ Each locale has one `<locale>.json` file. A sense has these fields.
 | `sourceForms`, `targetForms` | Words to look up in English and in the target language. |
 | `decision` | `keep` for English forms or `translate` for local ones. |
 | `guidance`, `contrastWith` | How to write it, and the senses it is confused with. |
-| `catalogIds` | Representative messages, written as `catalog/message.id`. |
+| `catalogIds` | Representative messages, written as `catalog/message.id`. Senses may share a message, but each sense lists it once, either here or in one exception. |
 | `example` | An original fictional sentence in both languages. |
 | `exceptions` | Rules for messages that look like this sense but need other wording or care. |
 | `firstTimeReader` | A `control`, its likely `reading`, its `actual` effect and a `recommendation`. |
@@ -59,8 +63,16 @@ To try another language, copy the structure and write that language's own
 decisions. The pt-BR choice of *postagem* does not carry over. Then run the
 tool with the new locale and `node --test`.
 
-The tool checks structure and that each message ID exists in both catalogs.
-It cannot tell whether a message fits its sense. If a listed ID is renamed
+The tool checks structure and that each message ID resolves in both locales.
+It follows the fallback declared in each catalog's `manifest.json`, through
+`inherits` or an `inherited` status. Only UK English uses this today. For
+example, `navigation.waves.discover` has no `en-GB` entry, so a UK sheet shows
+*Discover Waves (inherited from en-US)*. In code, `lookupMessage` returns
+`inheritedFrom`, which is `en-US` here and `null` when the locale has its own
+entry. An ID missing from any other locale, or from the fallback too, is an
+error.
+
+The tool cannot tell whether a message fits its sense. If a listed ID is renamed
 or removed, the check fails until the reference is updated.
 
 ## License

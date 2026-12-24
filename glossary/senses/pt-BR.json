@@ -26,7 +26,8 @@
         "sitewide/navigation.waves.discover",
         "sitewide/join6529.focus.waves.body",
         "sitewide/waves.create.overview.type",
-        "header-search/headerSearch.mode.wave"
+        "header-search/headerSearch.mode.wave",
+        "sitewide/waves.mobile.profileFeed.subtitle"
       ],
       "example": {
         "source": "Lia opened a Wave called Faróis de Papel so her neighbours could plan a zine.",
@@ -66,7 +67,8 @@
         "sitewide/waves.submissionButtonLabel.defaultDrop",
         "sitewide/waveFeedback.access.drop",
         "sitewide/waves.dropControls.dropActions.openDropLabel",
-        "sitewide/profileCuration.quickPost.defaultTitle"
+        "sitewide/profileCuration.quickPost.defaultTitle",
+        "sitewide/waves.mobile.profileFeed.subtitle"
       ],
       "example": {
         "source": "Caio dropped a sketch in the Wave, and his Drop got three replies.",

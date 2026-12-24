@@ -7,10 +7,10 @@ import { catalogRoot } from "./catalog.mjs";
 const read = (file) => readFileSync(new URL("../" + file, import.meta.url), "utf8");
 
 const cache = new Map();
-function messages(catalog, locale) {
-  const key = catalog + "/" + locale;
+function messages(catalog, name) {
+  const key = catalog + "/" + name;
   if (!cache.has(key)) {
-    cache.set(key, JSON.parse(readFileSync(new URL(locale + ".json", catalogRoot(catalog)), "utf8")));
+    cache.set(key, JSON.parse(readFileSync(new URL(name + ".json", catalogRoot(catalog)), "utf8")));
   }
   return cache.get(key);
 }
@@ -36,18 +36,31 @@ function checkList(value, where, allowEmpty = false) {
   assert.equal(new Set(value).size, value.length, where + " has duplicates");
 }
 
+// Find a message in a locale, or in the locale its manifest entry inherits from.
+// These are the two ways a manifest declares UK fallback. Every other locale must
+// contain the message itself. inheritedFrom is null for the locale's own text.
+export function resolveMessage(ref, locale, manifest, entriesFor) {
+  const id = ref.slice(ref.indexOf("/") + 1);
+  const own = entriesFor(locale);
+  if (Object.hasOwn(own, id)) return { text: own[id], inheritedFrom: null };
+  const { inherits, status } = manifest.locales[locale] ?? {};
+  const parent = inherits ?? (status === "inherited" ? manifest.source : null);
+  assert.ok(parent, `${ref} is missing from ${locale}`);
+  const inherited = entriesFor(parent);
+  assert.ok(Object.hasOwn(inherited, id), `${ref} is missing from ${locale} and ${parent}`);
+  return { text: inherited[id], inheritedFrom: parent };
+}
+
 // Resolve "catalog/message.id" to the current text in both locales.
+// inheritedFrom names the locale that supplied the target text by fallback, or is null.
 export function lookupMessage(ref, sourceLocale, locale) {
   const slash = ref.indexOf("/");
   assert.ok(slash > 0, ref + " must look like catalog/message.id");
   const catalog = ref.slice(0, slash);
-  const id = ref.slice(slash + 1);
-  const [source, target] = [sourceLocale, locale].map((name) => {
-    const entries = messages(catalog, name);
-    assert.ok(Object.hasOwn(entries, id), `${ref} is missing from ${name}`);
-    return entries[id];
-  });
-  return { source, target };
+  const manifest = messages(catalog, "manifest");
+  const [source, target] = [sourceLocale, locale]
+    .map((name) => resolveMessage(ref, name, manifest, (from) => messages(catalog, from)));
+  return { source: source.text, target: target.text, inheritedFrom: target.inheritedFrom };
 }
 
 export function checkSenses(data) {
@@ -63,7 +76,7 @@ export function checkSenses(data) {
 
   const terms = JSON.parse(read("glossary/terms.json"));
   const ids = data.senses.map((sense) => sense?.id);
-  const seen = { id: new Set(), label: new Set(), meaning: new Set(), catalogIds: new Set() };
+  const seen = { id: new Set(), label: new Set(), meaning: new Set() };
   const claim = (kind, value) => {
     assert.ok(!seen[kind].has(value), `Two senses share the ${kind} ${value}`);
     seen[kind].add(value);
@@ -94,11 +107,10 @@ export function checkSenses(data) {
       assert.ok(other !== sense.id && ids.includes(other), `${name} contrasts with unknown sense ${other}`);
     }
 
+    // One message can show several senses, so references are only unique within a sense.
     checkList(sense.catalogIds, name + " catalogIds");
-    for (const ref of sense.catalogIds) {
-      claim("catalogIds", ref);
-      lookupMessage(ref, sourceLocale, locale);
-    }
+    for (const ref of sense.catalogIds) lookupMessage(ref, sourceLocale, locale);
+    const exceptionIds = new Set();
     assert.ok(Array.isArray(sense.exceptions), name + " exceptions needs a list");
     for (const exception of sense.exceptions) {
       checkKeys(exception, ["rule", "catalogIds"], name + " exception");
@@ -106,6 +118,8 @@ export function checkSenses(data) {
       checkList(exception.catalogIds, name + " exception catalogIds");
       for (const ref of exception.catalogIds) {
         assert.ok(!sense.catalogIds.includes(ref), `${ref} is both an example and an exception of ${name}`);
+        assert.ok(!exceptionIds.has(ref), `${ref} is in two exceptions of ${name}`);
+        exceptionIds.add(ref);
         lookupMessage(ref, sourceLocale, locale);
       }
     }
@@ -132,6 +146,7 @@ export function loadSenses(locale = "pt-BR") {
 }
 
 // Match a sense ID, a listed message ID, or whole words in an English or target form.
+// Returns every match in file order. A message listed under two senses returns both.
 export function findSenses(data, query) {
   const wanted = query.trim().toLowerCase();
   assert.ok(wanted, "Enter a word, sense ID or message ID");
@@ -151,8 +166,9 @@ export function formatSenses(data, senses = data.senses) {
     `| Message | ${data.sourceLocale} | ${data.locale} |`,
     "| --- | --- | --- |",
     ...refs.map((ref) => {
-      const { source, target } = lookupMessage(ref, data.sourceLocale, data.locale);
-      return `| \`${ref}\` | ${cell(source)} | ${cell(target)} |`;
+      const { source, target, inheritedFrom } = lookupMessage(ref, data.sourceLocale, data.locale);
+      const origin = inheritedFrom ? ` (inherited from ${inheritedFrom})` : "";
+      return `| \`${ref}\` | ${cell(source)} | ${cell(target)}${origin} |`;
     }),
   ];
   const lines = [`# ${data.locale} sense sheet (${data.status})`];

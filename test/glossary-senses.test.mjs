@@ -4,7 +4,9 @@ import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { makeBrief } from "../tools/brief.mjs";
-import { checkSenses, findSenses, loadSenses, lookupMessage } from "../tools/glossary-senses.mjs";
+import {
+  checkSenses, findSenses, formatSenses, loadSenses, lookupMessage, resolveMessage,
+} from "../tools/glossary-senses.mjs";
 
 const root = new URL("../", import.meta.url);
 const read = (file) => readFileSync(new URL(file, root), "utf8");
@@ -60,12 +62,66 @@ test("every referenced message exists in both catalogs", () => {
     copy.senses[1].exceptions[0].catalogIds = ["sitewide/not.a.message"];
   }, /missing from en-US/);
   rejects((copy) => { copy.senses[0].catalogIds.push("unknown/waves"); }, /Unknown catalog/);
-  // UK English may inherit messages, so it shows that the target is checked too.
-  const british = JSON.parse(read("catalogs/sitewide/en-GB.json"));
-  const inherited = Object.keys(JSON.parse(read("catalogs/sitewide/en-US.json")))
-    .find((id) => !Object.hasOwn(british, id));
-  assert.ok(inherited);
-  assert.throws(() => lookupMessage("sitewide/" + inherited, "en-US", "en-GB"), /missing from en-GB/);
+});
+
+test("a message can show several senses", () => {
+  const subtitle = "waves.mobile.profileFeed.subtitle";
+  assert.deepEqual(matches(subtitle), ["wave", "wave-drop"]);
+  assert.deepEqual(matches("sitewide/" + subtitle), ["wave", "wave-drop"]);
+
+  const copy = structuredClone(data);
+  const ref = "sitewide/home.nowMinting.status.finalized";
+  const mint = copy.senses.find((entry) => entry.id === "mint");
+  mint.catalogIds.push(ref);
+  checkSenses(copy);
+  assert.deepEqual(findSenses(copy, ref).map((entry) => entry.id), ["nft-release", "mint"]);
+
+  mint.catalogIds.push(ref);
+  assert.throws(() => checkSenses(copy), /mint catalogIds has duplicates/);
+  rejects((changed) => {
+    const { exceptions } = changed.senses.find((entry) => entry.id === "file-drop");
+    exceptions[1].catalogIds.push(exceptions[0].catalogIds[0]);
+  }, /in two exceptions of file-drop/);
+});
+
+test("UK English shows inherited text and its origin", () => {
+  const uk = (ref) => lookupMessage(ref, "en-US", "en-GB");
+  const discover = "sitewide/navigation.waves.discover";
+  assert.deepEqual(uk(discover), {
+    source: "Discover Waves", target: "Discover Waves", inheritedFrom: "en-US",
+  });
+  // Header search declares the same fallback with an inherited status.
+  assert.equal(uk("header-search/headerSearch.mode.wave").inheritedFrom, "en-US");
+
+  const licence = uk("sitewide/about.contents.descriptions.license");
+  assert.match(licence.source, /^License/);
+  assert.match(licence.target, /^Licence/);
+  assert.equal(licence.inheritedFrom, null);
+  // An explicit entry is not inherited, even when it matches US English.
+  const same = uk("sitewide/waves.mobile.profileFeed.subtitle");
+  assert.equal(same.target, same.source);
+  assert.equal(same.inheritedFrom, null);
+  assert.equal(lookupMessage(discover, "en-US", "pt-BR").inheritedFrom, null);
+
+  // A sense file for UK English passes the check, and its sheet marks inherited text.
+  const copy = structuredClone(data);
+  copy.locale = "en-GB";
+  copy.senses = [{ ...copy.senses[0], contrastWith: [] }];
+  const sheet = formatSenses(checkSenses(copy));
+  assert.ok(sheet.includes(`| \`${discover}\` | Discover Waves | Discover Waves (inherited from en-US) |`));
+});
+
+test("a missing message fails unless the manifest declares a fallback that has it", () => {
+  const catalog = (name) => JSON.parse(read(`catalogs/sitewide/${name}.json`));
+  const id = "navigation.waves.discover";
+  const { [id]: removed, ...incomplete } = catalog("pt-BR");
+  assert.equal(removed, "Descobrir Waves");
+  const entriesFor = (name) => name === "pt-BR" ? incomplete : catalog(name);
+  assert.throws(() => resolveMessage("sitewide/" + id, "pt-BR", catalog("manifest"), entriesFor),
+    /^AssertionError.*sitewide\/navigation\.waves\.discover is missing from pt-BR$/);
+  assert.throws(() => resolveMessage("sitewide/not.a.message", "en-GB", catalog("manifest"), entriesFor),
+    /missing from en-GB and en-US/);
+  assert.throws(() => lookupMessage("sitewide/not.a.message", "en-US", "en-GB"), /missing from en-US/);
 });
 
 test("the six senses stay distinct", () => {
@@ -74,7 +130,7 @@ test("the six senses stay distinct", () => {
   ]);
   rejects((copy) => { copy.senses[1].id = "wave"; }, /share the id/);
   rejects((copy) => { copy.senses[1].meaning = copy.senses[0].meaning; }, /share the meaning/);
-  rejects((copy) => { copy.senses[1].catalogIds.push(copy.senses[0].catalogIds[0]); }, /share the catalogIds/);
+  rejects((copy) => { copy.senses[1].label = copy.senses[0].label; }, /share the label/);
   // No two senses share a target form, so the Portuguese wording tells them apart.
   const forms = data.senses.flatMap((entry) => entry.targetForms);
   assert.equal(new Set(forms).size, forms.length);
