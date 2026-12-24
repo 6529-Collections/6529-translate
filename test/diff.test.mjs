@@ -313,3 +313,92 @@ test("en-GB overrides added or removed with English IDs and context-only unchang
   assert.equal(withNewAndRemoved.changes.find((entry) => entry.id === "demo.keep")?.override, "removed");
   assert.equal(withNewAndRemoved.context.find((entry) => entry.id === "demo.keep")?.messageChanged, false);
 });
+
+const inheritedUk = { source: "en-US", locales: { "en-GB": { status: "inherited" } } };
+const compareUk = (catalog, before, after) => compareSnapshots({
+  catalog,
+  locale: "en-GB",
+  from: { ...base, context: {}, ...before },
+  to: { ...base, context: {}, commit: "b".repeat(40), ...after },
+});
+
+test("inherited artwork and page sharing files are copies, not UK overrides", () => {
+  for (const catalog of ["artwork-share", "page-share"]) {
+    const source = JSON.parse(readFileSync(new URL("../catalogs/" + catalog + "/en-US.json", import.meta.url), "utf8"));
+    const total = Object.keys(source).length;
+    const copy = (text) => ({ source: text, target: { ...text }, manifest: inheritedUk });
+    const same = compareUk(catalog, copy(source), copy(source));
+    assert.equal(same.status, "unchanged", catalog);
+    assert.deepEqual(same.counts.inheritedIds, { from: total, to: total }, catalog);
+
+    const [edited, removed] = Object.keys(source);
+    const next = { ...source, [edited]: source[edited] + " again", fresh: "New", extra: "More" };
+    delete next[removed];
+    const report = compareUk(catalog, copy(source), copy(next));
+    assert.deepEqual(report.counts.inheritedIds, { from: total, to: total + 1 }, catalog);
+    assert.equal(find(report, edited).category, "english-inherited");
+    assert.equal(find(report, "fresh").category, "english-added");
+    assert.deepEqual(find(report, "fresh").translation.after, { origin: "inherited", text: "New" });
+    assert.equal(find(report, removed).category, "english-removed");
+    assert.ok(report.changes.every(({ override }) => override === null), catalog);
+    assert.equal(report.counts.englishInherited, 1);
+    assert.equal(report.counts.englishAndTranslation, 0);
+    assert.equal(report.counts.overridesAdded, 0);
+    assert.equal(report.counts.overridesRemoved, 0);
+    assert.match(formatText(report), /Inherited text changed with English: 1\n/);
+  }
+});
+
+test("sparse UK files keep entries that match US English explicit", () => {
+  const source = { same: "Save", hue: "Color", plain: "Back" };
+  for (const [catalog, manifest] of [["header-search", inheritedUk], ["sitewide", base.manifest]]) {
+    const report = compareUk(catalog,
+      { source, target: { same: "Save", hue: "Colour" }, manifest },
+      { source: { ...source, same: "Save now" }, target: { same: "Save now", hue: "Colour", plain: "Back" }, manifest });
+    assert.deepEqual(report.counts.inheritedIds, { from: 1, to: 0 }, catalog);
+    assert.equal(find(report, "same").category, "english-and-translation");
+    assert.deepEqual(find(report, "same").translation, {
+      before: { origin: "file", text: "Save" }, after: { origin: "file", text: "Save now" },
+    });
+    assert.equal(find(report, "plain").override, "added");
+    assert.equal(report.counts.overridesAdded, 1);
+  }
+});
+
+test("each revision's UK status decides whether its full file is a copy", () => {
+  const source = { copy: "Copy", hue: "Color", tone: "Gray" };
+  const copied = { source, target: source, manifest: inheritedUk };
+  for (const catalog of ["artwork-share", "page-share"]) {
+    for (const status of ["draft", "ai-reviewed", "reviewed"]) {
+      const manifest = { source: "en-US", locales: { "en-GB": { status } } };
+      const edited = { source, target: { ...source, hue: "Colour" }, manifest };
+      const started = compareUk(catalog, copied, edited);
+      assert.deepEqual(started.inherits, { from: true, to: false });
+      assert.deepEqual(started.counts.inheritedIds, { from: 3, to: 0 });
+      assert.deepEqual(started.changes.map(({ id, category }) => [id, category]), [["hue", "translation-only"]]);
+      assert.deepEqual(started.changes[0].translation, {
+        before: { origin: "inherited", text: "Color" }, after: { origin: "file", text: "Colour" },
+      });
+
+      const stopped = compareUk(catalog, edited, copied);
+      assert.deepEqual(stopped.counts.inheritedIds, { from: 0, to: 3 });
+      assert.deepEqual(stopped.changes.map(({ id, category }) => [id, category]), [["hue", "translation-only"]]);
+      assert.deepEqual(stopped.changes[0].translation.after, { origin: "inherited", text: "Color" });
+
+      const statusOnly = compareUk(catalog, copied, { ...copied, manifest });
+      assert.equal(statusOnly.status, "changed");
+      assert.deepEqual(statusOnly.changes, []);
+      assert.deepEqual(statusOnly.counts.inheritedIds, { from: 3, to: 0 });
+    }
+  }
+});
+
+test("an inherited copy that no longer matches US English stays visible", () => {
+  const source = { copy: "Copy", tone: "Gray" };
+  const report = compareUk("artwork-share",
+    { source, target: source, manifest: inheritedUk },
+    { source: { ...source, copy: "Copy image" }, target: source, manifest: inheritedUk });
+  assert.equal(find(report, "copy").category, "review-candidate");
+  assert.deepEqual(find(report, "copy").translation.after, { origin: "file", text: "Copy" });
+  assert.deepEqual(report.counts.inheritedIds, { from: 2, to: 1 });
+});

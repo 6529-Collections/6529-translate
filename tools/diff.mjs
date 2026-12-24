@@ -86,10 +86,19 @@ function inheritsSource(manifest, locale) {
   return entry.status === "inherited" || entry.inherits === "en-US";
 }
 
-// "file" is explicit text, even if it matches English. "inherited" is US
-// fallback. "absent" means the reader has neither.
-function displayed(source, target, inherits, id) {
-  if (Object.hasOwn(target, id)) return { origin: "file", text: target[id] };
+// An inherited search file holds only overrides. The other inherited files are
+// full copies of US English, so their matching entries are not UK wording.
+function copiesSource(manifest, locale, catalog) {
+  return own(manifest.locales ?? {}, locale)?.status === "inherited" && catalog !== "header-search";
+}
+
+// "file" is explicit text, even if it matches English in a sparse file.
+// "inherited" is US text, from fallback or a full copy. "absent" means the
+// reader has neither. Text that differs from US English in a full copy fails
+// validation, so keep it visible as "file" instead of hiding the mismatch.
+function displayed(source, target, inherits, copies, id) {
+  const copied = copies && Object.hasOwn(source, id) && own(target, id) === source[id];
+  if (Object.hasOwn(target, id) && !copied) return { origin: "file", text: target[id] };
   if (inherits && Object.hasOwn(source, id)) return { origin: "inherited", text: source[id] };
   return { origin: "absent", text: null };
 }
@@ -139,6 +148,10 @@ export function compareSnapshots({ catalog, locale, from, to }) {
     from: from.manifest && inheritsSource(from.manifest, locale),
     to: to.manifest && inheritsSource(to.manifest, locale),
   };
+  const copies = {
+    from: from.manifest && copiesSource(from.manifest, locale, catalog),
+    to: to.manifest && copiesSource(to.manifest, locale, catalog),
+  };
 
   const changes = compareEnglish ? [] : null;
   const inheritedIds = { from: 0, to: 0 };
@@ -151,14 +164,17 @@ export function compareSnapshots({ catalog, locale, from, to }) {
       let translation = null;
       if (compareTranslation) {
         translation = {
-          before: displayed(from.source, from.target, inherits.from, id),
-          after: displayed(to.source, to.target, inherits.to, id),
+          before: displayed(from.source, from.target, inherits.from, copies.from, id),
+          after: displayed(to.source, to.target, inherits.to, copies.to, id),
         };
         if (translation.before.origin === "inherited") inheritedIds.from++;
         if (translation.after.origin === "inherited") inheritedIds.to++;
       }
-      if (english.before === english.after &&
-        (!translation || isDeepStrictEqual(translation.before, translation.after))) continue;
+      // A status change alone can turn a copied entry into an explicit one.
+      // The report shows it under inherits, not as a change to every message.
+      const sameEntry = translation && own(from.target, id) === own(to.target, id) &&
+        translation.before.text === translation.after.text;
+      if (english.before === english.after && (!translation || sameEntry)) continue;
       const override = !translation ? null
         : inherits.to && translation.after.origin === "file" && translation.before.origin !== "file" ? "added"
         : inherits.from && translation.before.origin === "file" && translation.after.origin !== "file" ? "removed"
