@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "වීඩියෝ පෙරදසුන වාදනය කරන්න",
   "media.video.player": "වීඩියෝ වාදකය",
   "media.video.position": "{current} / {duration}",
-  "media.video.seek": "වීඩියෝව සොයන්න",
+  "media.video.seek": "වීඩියෝවේ ඉදිරියට හෝ පසුපසට යන්න",
   "media.video.unmute": "වීඩියෝවේ ශබ්දය සක්‍රිය කරන්න",
   "media.video.unsupported": "ඔබේ බ්‍රවුසරය වීඩියෝ ටැගයට සහාය නොදක්වයි.",
   "memeCalendar.artwork.checkFailed": "කලාකෘතියේ ලබාගැනීමේ හැකියාව පරීක්ෂා කළ නොහැකි විය. පසුව නැවත උත්සාහ කරන්න.",
