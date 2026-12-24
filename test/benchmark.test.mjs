@@ -1,12 +1,13 @@
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
-import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, realpathSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import {
-  categories, loadAnswerKey, loadCases, makePacket, mockReply, mockReviewers, passes, scoreReplies,
+  categories, checkAnswerKey, expectedDecision, loadAnswerKey, loadCases, makePacket, mockReply, mockReviewers, passes,
+  scoreReplies,
 } from "../tools/benchmark.mjs";
 
 const cases = loadCases();
@@ -160,6 +161,90 @@ test("reject incomplete, invalid or mismatched replies", () => {
   assert.throws(change((replies) => { delete replies.swapped; }), /another seed, pass or fixture/);
   assert.throws(() => scoreReplies(cases, key, "110", repliesFrom(mockReviewers.perfect)), /another seed/);
   assert.throws(() => scoreReplies(cases.slice(1), key, "109", {}), /Answer key and cases differ/);
+});
+
+const invalidEntries = [
+  ["an uppercase verdict", (entry) => ({ ...entry, expected: "X" }),
+    /case-01: "expected" must be one of x, y, tie\. Found "X"/],
+  ["a missing verdict", ({ expected, ...entry }) => entry, /case-01: "expected" .*Found undefined/],
+  ["a verdict in an array", (entry) => ({ ...entry, expected: ["x"] }), /case-01: "expected" .*Found \["x"\]/],
+  ["an unknown category", (entry) => ({ ...entry, category: "deadlines" }), /case-01: "category" .*Found "deadlines"/],
+  ["a missing category", ({ category, ...entry }) => entry, /case-01: "category" .*Found undefined/],
+  ["a missing explanation", ({ explanation, ...entry }) => entry, /case-01: "explanation" must be a non-blank string/],
+  ["a blank explanation", (entry) => ({ ...entry, explanation: " \n\t" }), /case-01: "explanation" must be/],
+  ["an explanation that is not text", (entry) => ({ ...entry, explanation: 42 }), /case-01: "explanation" must be/],
+  ["a null entry", () => null, /case-01: entry must be an object/],
+  ["an array entry", () => [], /case-01: entry must be an object/],
+];
+const withInvalid = (edit) => ({ ...key, "case-01": edit(key["case-01"]) });
+
+test("reject invalid answer key entries before scoring or mocking", () => {
+  const replies = repliesFrom(mockReviewers.perfect);
+  assert.doesNotThrow(() => checkAnswerKey(cases, key));
+  for (const [name, edit, message] of invalidEntries) {
+    const invalid = withInvalid(edit);
+    assert.throws(() => checkAnswerKey(cases, invalid), message, name);
+    assert.throws(() => scoreReplies(cases, invalid, "109", replies), message, name);
+    assert.throws(() => mockReply(cases, invalid, "109", "original", () => "A"), message, name);
+  }
+  for (const invalid of [null, []]) {
+    assert.throws(() => checkAnswerKey(cases, invalid), /Answer key must be an object/);
+  }
+});
+
+test("an invalid verdict never becomes a decision", () => {
+  const assignment = { id: "case-01", A: "x", B: "y" };
+  const decide = (expected) => expectedDecision(assignment, { "case-01": { expected } });
+  assert.deepEqual(["x", "y", "tie"].map(decide), ["A", "B", "tie"]);
+  for (const expected of ["X", "Y", "TIE", "x ", "A", "", null, undefined]) {
+    assert.throws(() => decide(expected), /case-01: "expected" must be one of/);
+  }
+  assert.throws(() => expectedDecision(assignment, {}), /case-01: "expected" must be one of/);
+});
+
+test("the command line rejects an invalid answer key but still prints prompts", () => {
+  // The script finds its fixtures relative to itself, so a copy can use another key.
+  const directory = realpathSync(mkdtempSync(join(tmpdir(), "blind-meaning-")));
+  try {
+    const fixtures = join(directory, "benchmarks", "blind-meaning");
+    const keyFile = join(fixtures, "answer-key.json");
+    const copy = join(directory, "tools", "benchmark.mjs");
+    mkdirSync(join(directory, "tools"));
+    cpSync(script, copy);
+    cpSync(fileURLToPath(new URL("../benchmarks/blind-meaning/", import.meta.url)), fixtures, { recursive: true });
+    const run = (...args) => spawnSync(process.execPath, [copy, ...args], { encoding: "utf8" });
+    const replies = repliesFrom(mockReviewers.perfect);
+    const files = passes.map((pass) => join(directory, pass + ".json"));
+    passes.forEach((pass, index) => writeFileSync(files[index], JSON.stringify(replies[pass])));
+    const commands = [["score", ...files, "--seed", "109"], ["dry-run"]];
+    for (const command of commands) assert.equal(run(...command).status, 0, command[0]);
+
+    for (const [name, edit, message] of invalidEntries) {
+      writeFileSync(keyFile, JSON.stringify(withInvalid(edit)));
+      for (const command of commands) {
+        const result = run(...command);
+        assert.equal(result.status, 1, command[0] + " with " + name);
+        assert.equal(result.stdout, "", command[0] + " with " + name);
+        assert.match(result.stderr, message, command[0] + " with " + name);
+      }
+    }
+
+    const checkPrompts = () => {
+      for (const pass of passes) {
+        const result = run("prompt", pass, "--seed", "109");
+        assert.equal(result.status, 0, result.stderr);
+        assert.equal(result.stdout, makePacket(cases, "109", pass).prompt + "\n");
+      }
+    };
+    for (const text of [JSON.stringify(withInvalid(() => null)), '{"unrelated":true}', "not JSON"]) {
+      writeFileSync(keyFile, text);
+      checkPrompts();
+    }
+    rmSync(keyFile);
+    checkPrompts();
+  } finally {
+    rmSync(directory, { recursive: true, force: true });
+  }
 });
 
 test("the dry run is reproducible with the network blocked", () => {

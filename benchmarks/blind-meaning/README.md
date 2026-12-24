@@ -87,3 +87,7 @@ always uncertain misses nothing and catches nothing.
 
 To add a pair, give it a neutral ID in both files, keep hints out of the
 context and keep each category balanced. Then run `node --test`.
+
+`score` and `dry-run` stop with an error if any answer key entry has an
+unknown category, an `expected` value other than `x`, `y` or `tie`, or a
+blank explanation. `prompt` never reads the key.

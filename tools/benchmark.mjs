@@ -13,6 +13,7 @@ const sorted = (values) => [...values].sort();
 export const categories = ["deadline", "negation", "singular-plural", "status-transition", "screen-reader-label"];
 export const passes = ["original", "swapped"];
 const decisions = ["A", "B", "tie", "uncertain"];
+const verdicts = ["x", "y", "tie"];
 
 const instructions = `Compare two Spanish (es-ES) translations of each US English message.
 Judge the meaning a reader or listener would take from each version in its context.
@@ -59,8 +60,31 @@ export function makePacket(cases, seed, pass) {
   return { packet, prompt, assignments };
 }
 
-function expectedDecision(assignment, key) {
-  const { expected } = key[assignment.id];
+const isPlainObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+
+function checkExpected(id, expected) {
+  assert.ok(verdicts.includes(expected),
+    `Answer key ${id}: "expected" must be one of ${verdicts.join(", ")}. Found ${JSON.stringify(expected)}`);
+}
+
+// A typo in the key would change the scores without any other sign, so check every value first.
+export function checkAnswerKey(cases, key) {
+  assert.ok(isPlainObject(key), "Answer key must be an object");
+  assert.deepEqual(sorted(Object.keys(key)), sorted(cases.map(({ id }) => id)), "Answer key and cases differ");
+  for (const [id, entry] of Object.entries(key)) {
+    assert.ok(isPlainObject(entry), `Answer key ${id}: entry must be an object`);
+    const { expected, category, explanation } = entry;
+    checkExpected(id, expected);
+    assert.ok(categories.includes(category),
+      `Answer key ${id}: "category" must be one of ${categories.join(", ")}. Found ${JSON.stringify(category)}`);
+    assert.ok(typeof explanation === "string" && explanation.trim(),
+      `Answer key ${id}: "explanation" must be a non-blank string`);
+  }
+}
+
+export function expectedDecision(assignment, key) {
+  const expected = key[assignment.id]?.expected;
+  checkExpected(assignment.id, expected);
   if (expected === "tie") return "tie";
   return assignment.A === expected ? "A" : "B";
 }
@@ -96,7 +120,7 @@ function tally(judgments) {
 }
 
 export function scoreReplies(cases, key, seed, replies) {
-  assert.deepEqual(sorted(Object.keys(key)), sorted(cases.map(({ id }) => id)), "Answer key and cases differ");
+  checkAnswerKey(cases, key);
   const judgments = passes.flatMap((pass) => {
     const packet = makePacket(cases, seed, pass);
     checkReply(replies[pass], packet, pass);
@@ -140,6 +164,7 @@ export const mockReviewers = {
 };
 
 export function mockReply(cases, key, seed, pass, reviewer) {
+  checkAnswerKey(cases, key);
   const { packet, assignments } = makePacket(cases, seed, pass);
   return {
     packet,
