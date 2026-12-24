@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "Các màn hình của trình cài đặt chưa được kiểm thử: nó được chạy ở chế độ im lặng.",
   "ai.knownIssues.windows.label1": "Tệp cần xóa",
   "ai.knownIssues.windows.workaround1": "Nếu các mô hình không khởi động, hãy cài đặt lại và chọn {screen1}. Nếu quá trình gỡ cài đặt để lại cấu hình, hãy xóa nó trước:",
-  "ai.knownIssues.workaround": "Cách khắc phục",
+  "ai.knownIssues.workaround": "Giải pháp tạm thời",
   "ai.meta.download.description": "Tải bản phát hành thử nghiệm 6529 AI. Bản này chưa được kiểm thử.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Cài đặt 6529 AI trên Mac, Windows hoặc Linux và bắt đầu cuộc trò chuyện đầu tiên.",
