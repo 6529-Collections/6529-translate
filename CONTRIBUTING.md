@@ -171,7 +171,9 @@ A prefix with no matches is an error.
 
 For UK English, a filtered brief adds `origin`. An `explicit` message has
 its own entry in `en-GB.json`, even if it matches US English. An `inherited`
-message uses the US wording shown in `source`.
+message uses the US wording shown in `source`. While the UK status of artwork
+or page sharing is `inherited`, its file is a full copy of US English, so
+every message there is `inherited`.
 
 Review the diff and stage only the files you changed. Use `git commit -s`
 to sign off your own commit, push your branch to your fork and open a pull

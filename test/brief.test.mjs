@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { test } from "node:test";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { makeBrief } from "../tools/brief.mjs";
 
 const script = fileURLToPath(new URL("../tools/brief.mjs", import.meta.url));
@@ -11,6 +13,8 @@ const run = (...args) => spawnSync(process.execPath, [script, ...args], {
   encoding: "utf8", maxBuffer: 32 * 1024 * 1024,
 });
 const session = "chainIdentity.session.";
+const locales = (catalog) => JSON.parse(read("catalogs/" + catalog + "/manifest.json")).locales;
+const inherits = (entry) => entry.status === "inherited" || entry.inherits === "en-US";
 
 test("a brief without a prefix keeps its shape, content and CLI output", () => {
   for (const [locale, catalog] of [["tr-TR", "sitewide"], ["en-GB", "sitewide"], ["en-GB", "artwork-share"], ["pt-BR"]]) {
@@ -22,7 +26,7 @@ test("a brief without a prefix keeps its shape, content and CLI output", () => {
       context: JSON.parse(read(directory + "context.json")),
       source: JSON.parse(read(directory + "en-US.json")),
       current: JSON.parse(read(directory + locale + ".json")),
-      inheritsSource: locale === "en-GB",
+      inheritsSource: inherits(locales(catalog ?? "header-search")[locale]),
     };
     // Compare serialized text so that a change in key order also fails.
     const text = JSON.stringify(expected, null, 2);
@@ -86,36 +90,77 @@ test("a narrow prefix keeps notes for its parent group and drops unrelated ones"
   assert.ok(saving.parameters.title);
 });
 
-test("UK briefs separate explicit entries from inherited US wording", () => {
-  const prefix = "chainIdentity.profile.";
-  const { source, current, origin, inheritsSource } = makeBrief("en-GB", "sitewide", { prefix });
-  assert.equal(inheritsSource, true);
-  assert.deepEqual(Object.keys(origin), Object.keys(source));
-  assert.deepEqual(new Set(Object.values(origin)), new Set(["explicit", "inherited"]));
-  for (const id of Object.keys(source)) {
-    assert.equal(origin[id], Object.hasOwn(current, id) ? "explicit" : "inherited", id);
+// UK wording and status can change, so read the expected origins from the files.
+test("UK briefs report the origins recorded in the current catalogs", () => {
+  for (const [catalog, prefix] of [
+    ["sitewide", "chainIdentity.profile."], ["sitewide", session], ["header-search", "headerSearch."],
+    ["artwork-share", "artworkShare."], ["page-share", "headerShare."],
+  ]) {
+    const where = catalog + " " + prefix;
+    const entry = locales(catalog)["en-GB"];
+    const source = JSON.parse(read("catalogs/" + catalog + "/en-US.json"));
+    const uk = JSON.parse(read("catalogs/" + catalog + "/en-GB.json"));
+    const ids = Object.keys(source).filter((id) => id.startsWith(prefix));
+    const brief = makeBrief("en-GB", catalog, { prefix });
+    assert.deepEqual(Object.keys(brief.source), ids, where);
+    assert.deepEqual(brief.current, Object.fromEntries(Object.entries(uk).filter(([id]) => id.startsWith(prefix))), where);
+    assert.equal(brief.inheritsSource, inherits(entry), where);
+    if (!inherits(entry)) {
+      assert.equal(Object.hasOwn(brief, "origin"), false, where);
+      continue;
+    }
+    // Inherited artwork and page sharing files are full copies of US English.
+    const copied = entry.status === "inherited" && catalog !== "header-search";
+    assert.deepEqual(brief.origin, Object.fromEntries(ids.map((id) =>
+      [id, !copied && Object.hasOwn(uk, id) ? "explicit" : "inherited"])), where);
   }
+});
 
-  // An explicit entry can match US English and is still an explicit choice.
-  const same = "desktop.home.playArtwork";
-  const matching = makeBrief("en-GB", "sitewide", { prefix: same });
-  assert.equal(matching.current[same], matching.source[same]);
-  assert.equal(matching.origin[same], "explicit");
+test("fixed UK entries cover inherited, explicit and matching wording", async (t) => {
+  const root = mkdtempSync(join(tmpdir(), "brief-"));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  const write = (file, value) => writeFileSync(join(root, file), JSON.stringify(value));
+  const addCatalog = (catalog, entry, source, uk) => {
+    const directory = "catalogs/" + catalog + "/";
+    mkdirSync(join(root, directory), { recursive: true });
+    write(directory + "manifest.json", { source: "en-US", locales: { "en-US": { status: "source" }, "en-GB": entry } });
+    write(directory + "context.json", {});
+    write(directory + "en-US.json", source);
+    write(directory + "en-GB.json", uk);
+  };
 
-  const inherited = makeBrief("en-GB", "sitewide", { prefix: session });
-  assert.deepEqual(inherited.current, {});
-  assert.ok(Object.values(inherited.origin).every((value) => value === "inherited"));
-
-  const search = makeBrief("en-GB", "header-search", { prefix: "headerSearch." });
-  assert.deepEqual(Object.keys(search.origin).filter((id) => search.origin[id] === "explicit").sort(),
-    Object.keys(search.current).sort());
-
-  // These UK files repeat US English in full while their status is inherited.
-  for (const [catalog, start] of [["artwork-share", "artworkShare."], ["page-share", "headerShare."]]) {
-    const copied = makeBrief("en-GB", catalog, { prefix: start });
-    assert.deepEqual(copied.current, copied.source);
-    assert.ok(Object.values(copied.origin).every((value) => value === "inherited"), catalog);
+  // The tools find catalogs relative to themselves, so copies use the fixture.
+  for (const directory of ["tools", "glossary"]) mkdirSync(join(root, directory));
+  for (const file of ["brief.mjs", "catalog.mjs"]) {
+    copyFileSync(new URL("../tools/" + file, import.meta.url), join(root, "tools", file));
   }
+  writeFileSync(join(root, "BRIEF.md"), "Brief\n");
+  write("glossary/terms.json", {});
+
+  addCatalog("sitewide", { status: "draft", inherits: "en-US" }, {
+    "plain.open": "Open", "plain.close": "Close",
+    "mixed.color": "Color", "mixed.save": "Save", "mixed.cancel": "Cancel",
+  }, { "mixed.color": "Colour", "mixed.save": "Save" });
+  addCatalog("header-search", { status: "inherited" },
+    { "headerSearch.color": "Color", "headerSearch.clear": "Clear" }, { "headerSearch.color": "Colour" });
+  const sharing = { "artworkShare.copy": "Copy", "artworkShare.copied": "Copied" };
+  addCatalog("artwork-share", { status: "inherited" }, sharing, sharing);
+
+  const fixture = await import(pathToFileURL(join(root, "tools", "brief.mjs")));
+  const check = (catalog, prefix, current, origin) => {
+    const brief = fixture.makeBrief("en-GB", catalog, { prefix });
+    assert.deepEqual(brief.current, current, prefix);
+    assert.deepEqual(brief.origin, origin, prefix);
+  };
+
+  check("sitewide", "plain.", {}, { "plain.open": "inherited", "plain.close": "inherited" });
+  // "Save" matches US English and is still an explicit choice.
+  check("sitewide", "mixed.", { "mixed.color": "Colour", "mixed.save": "Save" },
+    { "mixed.color": "explicit", "mixed.save": "explicit", "mixed.cancel": "inherited" });
+  check("header-search", "headerSearch.", { "headerSearch.color": "Colour" },
+    { "headerSearch.color": "explicit", "headerSearch.clear": "inherited" });
+  check("artwork-share", "artworkShare.", sharing,
+    { "artworkShare.copy": "inherited", "artworkShare.copied": "inherited" });
 });
 
 test("a prefix that matches nothing reports the catalog and prefix", () => {
