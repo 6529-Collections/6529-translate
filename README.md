@@ -255,9 +255,10 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [Cymraeg](catalogs/sitewide/cy-GB.json) `cy-GB` | [Search](catalogs/header-search/cy-GB.json) | [Artwork](catalogs/artwork-share/cy-GB.json) | [Page](catalogs/page-share/cy-GB.json) |
 | [isiZulu](catalogs/sitewide/zu-ZA.json) `zu-ZA` | [Search](catalogs/header-search/zu-ZA.json) | [Artwork](catalogs/artwork-share/zu-ZA.json) | [Page](catalogs/page-share/zu-ZA.json) |
 | [فارسی](catalogs/sitewide/fa-IR.json) `fa-IR` | [Search](catalogs/header-search/fa-IR.json) | [Artwork](catalogs/artwork-share/fa-IR.json) | [Page](catalogs/page-share/fa-IR.json) |
+| [Lietuvių](catalogs/sitewide/lt-LT.json) `lt-LT` | [Search](catalogs/header-search/lt-LT.json) | [Artwork](catalogs/artwork-share/lt-LT.json) | [Page](catalogs/page-share/lt-LT.json) |
 
-The Persian community draft is open for review. Each app decides when to
-offer it in its language picker.
+The Persian and Lithuanian community drafts are open for review. Each app
+decides when to offer them in its language picker.
 
 US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
 can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and
