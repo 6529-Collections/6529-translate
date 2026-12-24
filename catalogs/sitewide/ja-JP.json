@@ -5835,7 +5835,7 @@
   "delegation.consolidationBuilder.description": "統合内のウォレットの各ペアが双方向にリンクを登録します。ご自身が管理するウォレットを{limit}個まで入力し、表示された順に各ウォレットごとに一度ずつ取引に署名してください。コールドボルトのために署名するDelegation Managerは代わりにリンクごとに一度ずつ取引を送信します。",
   "delegation.consolidationBuilder.entry": "ガイド付きセットアップ",
   "delegation.consolidationBuilder.fourthSlot.staleLinks": "これらのリンクの一部は{date}より前に登録されています。四つ目のウォレットで有効にするため、再度登録されます。",
-  "delegation.consolidationBuilder.fourthSlot.waits": "四つのウォレットの統合は、{date}以降に登録されたリンクのみが対象です。このグループの各ステップは{opens}に開始され、少し遅れて処理されるため、開始前にリンクが確定することはありません。",
+  "delegation.consolidationBuilder.fourthSlot.waits": "四つのウォレットの統合は、{date}以降に登録されたリンクのみが対象です。開始前にリンクが登録されないように、このグループの各ステップは開始時刻の数分後の{opens}から実行できます。",
   "delegation.consolidationBuilder.metadataDescription": "管理しているウォレット間のリンクを計画して署名します。ウォレットごとに一つのトランザクションです。コールドボールトの代わりにマネージャーが署名する場合は、リンクごとに一つです。",
   "delegation.consolidationBuilder.outOfOrder": "一部の新しいウォレットが、すでに統合内にあるウォレットより先にリンクを登録しました。最後のステップが確認されるまで統合が分割される可能性があるため、残りのステップは連続して署名してください。",
   "delegation.consolidationBuilder.policy.loading": "統合設定を読み込み中…",

@@ -20452,7 +20452,7 @@
   "transactions.send.to.intoShared": "Un portefeuille partagé ne peut pas recevoir d’argent pour le moment. Envoyez vers le portefeuille d’une personne.",
   "transactions.send.to.label": "Vers",
   "transactions.send.to.lowerForm": "Le 6529 Network l’enregistre en minuscules : {address}",
-  "transactions.send.to.neverSigned": "Cette adresse n’a encore rien signé sur le 6529 Network. Envoyez uniquement vers une adresse dont le propriétaire signe dans une application de portefeuille. Une adresse d’échange ne peut pas les envoyer.",
+  "transactions.send.to.neverSigned": "Cette adresse n’a encore rien signé sur le 6529 Network. Envoyez uniquement vers une adresse dont le propriétaire signe dans une application de portefeuille. Une adresse de plateforme d’échange ne peut pas transférer les fonds à son tour.",
   "transactions.send.to.noHandle": "Aucune identité ne porte le pseudo {handle}.",
   "transactions.send.to.ownWallet": "C’est un autre portefeuille de votre identité.",
   "transactions.send.to.self": "C’est l’adresse d’où vous envoyez.",
