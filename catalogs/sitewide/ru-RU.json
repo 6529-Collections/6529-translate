@@ -12358,7 +12358,7 @@
   "network.definitions.terms.tdh.currentRulesLink": "TDH",
   "network.definitions.terms.tdh.description": "TDH (без усиления) × усилители. Актуальные правила см. в {currentRulesLink}.",
   "network.definitions.terms.tdh.term": "TDH:",
-  "network.definitions.terms.tdhUnboosted.description": "TDH с весами по размеру тиража (FirstGM 3,941 = базовая 1.0).",
+  "network.definitions.terms.tdhUnboosted.description": "TDH с весами по размеру тиража (FirstGM 3 941 = базовая 1,0).",
   "network.definitions.terms.tdhUnboosted.term": "TDH (без усиления):",
   "network.definitions.terms.tdhUnweighted.description": "«Всего дней владения» — каждый NFT добавляет по одной единице за каждый день владения; значения суммируются по всем NFT и рассчитываются ежедневно в 00:00 UTC.",
   "network.definitions.terms.tdhUnweighted.term": "TDH (невзвешенный):",

@@ -12358,7 +12358,7 @@
   "network.definitions.terms.tdh.currentRulesLink": "TDH",
   "network.definitions.terms.tdh.description": "TDH (non potenziato) × potenziatori. Per le regole attuali, vedi {currentRulesLink}.",
   "network.definitions.terms.tdh.term": "TDH:",
-  "network.definitions.terms.tdhUnboosted.description": "TDH ponderato per la dimensione dell’edizione (FirstGM 3,941 = 1.0 di base).",
+  "network.definitions.terms.tdhUnboosted.description": "TDH ponderato per la dimensione dell’edizione (FirstGM 3.941 = 1,0 di base).",
   "network.definitions.terms.tdhUnboosted.term": "TDH (non potenziato):",
   "network.definitions.terms.tdhUnweighted.description": "\"Total Days Held\" — ogni NFT contribuisce con un’unità per ogni giorno di possesso; i valori sono sommati tra tutti gli NFT e calcolati ogni giorno alle 00:00 UTC.",
   "network.definitions.terms.tdhUnweighted.term": "TDH (non ponderato):",

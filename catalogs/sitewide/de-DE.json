@@ -12358,7 +12358,7 @@
   "network.definitions.terms.tdh.currentRulesLink": "TDH",
   "network.definitions.terms.tdh.description": "TDH (ungeboostet) × Booster. Die aktuellen Regeln findest du unter {currentRulesLink}.",
   "network.definitions.terms.tdh.term": "TDH:",
-  "network.definitions.terms.tdhUnboosted.description": "Mit Editionsgröße gewichtetes TDH (FirstGM 3,941 = Basis 1.0).",
+  "network.definitions.terms.tdhUnboosted.description": "Mit Editionsgröße gewichtetes TDH (FirstGM 3.941 = Basis 1,0).",
   "network.definitions.terms.tdhUnboosted.term": "TDH (ungeboostet):",
   "network.definitions.terms.tdhUnweighted.description": "„Total Days Held“ — jedes NFT trägt einen Tag pro Haltetag bei, summiert über alle NFTs, täglich um 00:00 UTC berechnet.",
   "network.definitions.terms.tdhUnweighted.term": "TDH (ungewichtet):",
