@@ -5339,7 +5339,7 @@
   "competitions.voteActivity": "Иш-аракет",
   "competitions.voteClosed": "Добуш берүү азыр жабык же сиз добуш берүүгө укуктуу эмессиз.",
   "competitions.voteListCompleted": "Аяктаган блоктон алынган добуштар дагы эле өзгөрүшү мүмкүн.",
-  "competitions.voteListFinalized": "Акыркы добуштар көрсөтүлүүдө.",
+  "competitions.voteListFinalized": "Финалдаштырылган добуштар көрсөтүлүүдө.",
   "competitions.voteListPrevious": "Мурунку тизме көрсөтүлүүдө. Аны башынан жаңыртуу үчүн кайра аракет кылыңыз.",
   "competitions.voteListRecorded": "Жакында берилген добуштар көрүнүшү үчүн бир аз убакыт кетиши мүмкүн.",
   "competitions.voteRange": "{min} жана {max} ортосундагы бүтүн санды киргизиңиз.",
