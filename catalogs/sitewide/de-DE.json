@@ -5847,7 +5847,7 @@
   "delegation.consolidationBuilder.fourthSlot.staleLinks": "Einige dieser Verknüpfungen wurden vor {date} registriert. Sie werden erneut registriert, damit sie für die vierte Wallet zählen.",
   "delegation.consolidationBuilder.fourthSlot.waits": "Konsolidierungen mit vier Wallets zählen nur für Verknüpfungen, die ab {date} registriert wurden. Jeder Schritt dieser Gruppe öffnet um {opens}, einige Minuten später, damit keine Verknüpfung vor dem Start eingehen kann.",
   "delegation.consolidationBuilder.metadataDescription": "Plane und signiere die Verknüpfungen zwischen Wallets, die du kontrollierst, mit einer Transaktion pro Wallet. Ein Manager, der für einen Cold Vault signiert, sendet eine pro Verknüpfung.",
-  "delegation.consolidationBuilder.outOfOrder": "Einige neue Wallets haben ihre Verknüpfungen früher registriert als die Wallets, die bereits zu deiner Konsolidierung gehören. Deine Konsolidierung kann geteilt sein, bis der letzte Schritt bestätigt ist, daher signiere die verbleibenden Schritte direkt nacheinander.",
+  "delegation.consolidationBuilder.outOfOrder": "Einige neue Wallets haben Verknüpfungen registriert, bevor die Wallets, die bereits zu deiner Konsolidierung gehören, ihre Verknüpfungen registriert haben. Deine Konsolidierung kann geteilt sein, bis der letzte Schritt bestätigt ist, daher signiere die verbleibenden Schritte direkt nacheinander.",
   "delegation.consolidationBuilder.policy.loading": "Einstellungen der Konsolidierung werden geladen…",
   "delegation.consolidationBuilder.policy.unavailable": "Einstellungen der Konsolidierung konnten nicht geladen werden. Signieren, das nicht verfügbare Einstellungen erfordert, ist pausiert; versuche es erneut.",
   "delegation.consolidationBuilder.retry": "Erneut versuchen",

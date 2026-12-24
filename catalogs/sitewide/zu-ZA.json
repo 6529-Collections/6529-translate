@@ -24135,7 +24135,7 @@
   "transactions.send.hold.fullFrom": "Lesi sikhwama sesivele sinokuthunyelwa okungu-{limit} okulindele ukufunwa. Zama futhi ngemva kokuba okunye sekufunwe noma sekubuyile.",
   "transactions.send.hold.fullTo": "I-{address} isivele inokudluliswa okungu-{limit} okulindele ukufunwa. Zama futhi ngemva kokuba okunye sekufunwe noma sekubuyile.",
   "transactions.send.hold.small": "Lokhu kungaphansi kwama-$fake6529 angu-{least}, ngakho kufika ngokushesha.",
-  "transactions.send.hold.unknownFrom": "Leli kheli alikaze lisebenzise i-6529 Network, ngakho ama-$fake6529 angu-{amount} azolilinda; futhi inethiwekhi ayishongo ukuthi zingaki izinkokhelo zalesi sikhwama ezisalindile. Zama futhi emizuzwini embalwa.",
+  "transactions.send.hold.unknownFrom": "Leli kheli alikaze lisebenzise i-6529 Network, ngakho ama-$fake6529 angu-{amount} azolilinda; futhi inethiwekhi ayishongo ukuthi zingaki izinkokhelo zalesi sikhwama ezisalindile. Zama futhi ngemva komzuzu.",
   "transactions.send.hold.unknownTo": "I-6529 Network ayishongo ukuthi leli kheli liyisebenzisile yini, ngakho leli khasi alikwazi ukusho ukuthi ama-$fake6529 angu-{amount} azolinda yini. Zama futhi emizuzwini embalwa.",
   "transactions.send.hold.waits": "Leli kheli alikaze lisebenzise i-6529 Network, ngakho ama-$fake6529 angu-{amount} alinda kuze kube yilapho lelo kheli liwafuna. Uma engafunwa ngo-{date}, abuyela kukhwallet yakho.",
   "transactions.send.hold.waitsHead": "Ilindele ukufunwa.",
