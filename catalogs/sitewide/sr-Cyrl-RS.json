@@ -5341,7 +5341,7 @@
   "competitions.voteListCompleted": "Гласови из завршеног блока се и даље могу мењати.",
   "competitions.voteListFinalized": "Приказани су финализовани гласови.",
   "competitions.voteListPrevious": "Приказана је претходна листа. Покушајте поново да је освежите од почетка.",
-  "competitions.voteListRecorded": "Недавни гласови могу потрајати да се појаве.",
+  "competitions.voteListRecorded": "Може потрајати док се недавни гласови не појаве.",
   "competitions.voteRange": "Унесите цео број између {min} и {max}.",
   "competitions.voteValue": "Ваш глас",
   "competitions.voterProfileUnavailable": "Профил недоступан",
