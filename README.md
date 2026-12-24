@@ -30,6 +30,9 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [한국어](catalogs/sitewide/ko-KR.json) `ko-KR` | [Search](catalogs/header-search/ko-KR.json) | [Artwork](catalogs/artwork-share/ko-KR.json) | [Page](catalogs/page-share/ko-KR.json) |
 | [简体中文](catalogs/sitewide/zh-Hans.json) `zh-Hans` | [Search](catalogs/header-search/zh-Hans.json) | [Artwork](catalogs/artwork-share/zh-Hans.json) | [Page](catalogs/page-share/zh-Hans.json) |
 | [繁體中文](catalogs/sitewide/zh-Hant.json) `zh-Hant` | [Search](catalogs/header-search/zh-Hant.json) | [Artwork](catalogs/artwork-share/zh-Hant.json) | [Page](catalogs/page-share/zh-Hant.json) |
+| [العربية](catalogs/sitewide/ar.json) `ar` | [Search](catalogs/header-search/ar.json) | [Artwork](catalogs/artwork-share/ar.json) | [Page](catalogs/page-share/ar.json) |
+| [עברית](catalogs/sitewide/he-IL.json) `he-IL` | [Search](catalogs/header-search/he-IL.json) | [Artwork](catalogs/artwork-share/he-IL.json) | [Page](catalogs/page-share/he-IL.json) |
+| [اردو](catalogs/sitewide/ur-PK.json) `ur-PK` | [Search](catalogs/header-search/ur-PK.json) | [Artwork](catalogs/artwork-share/ur-PK.json) | [Page](catalogs/page-share/ur-PK.json) |
 
 US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
 can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and

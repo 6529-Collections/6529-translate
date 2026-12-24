@@ -284,6 +284,15 @@
     },
     "fa-IR": {
       "status": "draft"
+    },
+    "ar": {
+      "status": "draft"
+    },
+    "he-IL": {
+      "status": "draft"
+    },
+    "ur-PK": {
+      "status": "draft"
     }
   },
   "reviewProcess": {
