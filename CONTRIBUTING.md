@@ -158,11 +158,20 @@ node --test
 To see the source, current translation, context, glossary and brief together,
 run `node tools/brief.mjs pt-BR artwork-share`. Replace the locale and
 catalog as needed. The default catalog is `header-search`. For large
-catalogs, narrow the output to one ID locally.
+catalogs, use `--prefix` to select one screen or message.
 
 ```sh
-node --input-type=module -e "import {makeBrief} from './tools/brief.mjs'; const b = makeBrief('ja-JP', 'sitewide'); const id = 'about.contents.currentItemAriaLabel'; console.log(id, b.source[id], b.current[id])"
+node tools/brief.mjs tr-TR sitewide --prefix chainIdentity.session.
 ```
+
+The prefix matches the start of each message ID, including capitalization.
+End it with a dot to stay within one group. The result keeps the brief,
+the glossary and any screen notes that cover the selected messages.
+A prefix with no matches is an error.
+
+For UK English, a filtered brief adds `origin`. An `explicit` message has
+its own entry in `en-GB.json`, even if it matches US English. An `inherited`
+message uses the US wording shown in `source`.
 
 Review the diff and stage only the files you changed. Use `git commit -s`
 to sign off your own commit, push your branch to your fork and open a pull
