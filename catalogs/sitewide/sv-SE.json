@@ -12358,7 +12358,7 @@
   "network.definitions.terms.tdh.currentRulesLink": "TDH",
   "network.definitions.terms.tdh.description": "TDH (utan boost) × boostfaktorer. Se {currentRulesLink} för aktuella regler.",
   "network.definitions.terms.tdh.term": "TDH:",
-  "network.definitions.terms.tdhUnboosted.description": "TDH viktat efter upplagestorlek (FirstGM 3,941 = 1,0 som baslinje).",
+  "network.definitions.terms.tdhUnboosted.description": "TDH viktat efter upplagestorlek (FirstGM 3 941 = 1,0 som baslinje).",
   "network.definitions.terms.tdhUnboosted.term": "TDH (utan boost):",
   "network.definitions.terms.tdhUnweighted.description": "\"Total Days Held\" – varje NFT bidrar med en enhet per dag den innehas, summerat över alla NFT:er, beräknat dagligen kl. 00:00 UTC.",
   "network.definitions.terms.tdhUnweighted.term": "TDH (oviktat):",
