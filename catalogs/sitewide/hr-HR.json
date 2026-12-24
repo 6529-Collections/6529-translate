@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "Reproduciraj pregled videozapisa",
   "media.video.player": "Reproduktor videozapisa",
   "media.video.position": "{current} od {duration}",
-  "media.video.seek": "Traži u videozapisu",
+  "media.video.seek": "Promijeni položaj reprodukcije videozapisa",
   "media.video.unmute": "Uključi zvuk videozapisa",
   "media.video.unsupported": "Vaš preglednik ne podržava oznaku videozapisa.",
   "memeCalendar.artwork.checkFailed": "Dostupnost umjetničkog djela nije moguće provjeriti. Pokušajte ponovno kasnije.",
