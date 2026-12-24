@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "Бейне алдын ала қарауын ойнату",
   "media.video.player": "Бейне ойнатқыш",
   "media.video.position": "{current} / {duration}",
-  "media.video.seek": "Бейнені іздеу",
+  "media.video.seek": "Бейнені алға не артқа айналдыру",
   "media.video.unmute": "Бейненің дыбысын қосу",
   "media.video.unsupported": "Браузеріңіз video тегін қолдамайды.",
   "memeCalendar.artwork.checkFailed": "Шығарманың қолжетімділігін тексеру мүмкін болмады. Кейінірек қайталап көріңіз.",
