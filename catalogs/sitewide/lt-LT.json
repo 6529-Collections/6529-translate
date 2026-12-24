@@ -3513,7 +3513,7 @@
   "chainIdentity.wallets.identityLimit": "Jūsų tapatybė jau pasiekė didžiausią leidžiamą laukiančių pakeitimų skaičių ({count}). Piniginę pridėkite, kai vienas iš jų baigsis.",
   "chainIdentity.wallets.joinNote": "Pirmiausia pasirašote jūs šia pinigine. Tada pasirašo piniginė {wallet}.",
   "chainIdentity.wallets.joinNoteWaits": "Pirmiausia pasirašote jūs šia pinigine. Tada pasirašo piniginė {wallet}. Prie jūsų tapatybės ji bus pridėta ne anksčiau kaip {date}, po 00:00 UTC, nebent ilgalaikė piniginė pridėjimą prieš tai atšauks arba jis tuo metu nebegalės įsigalioti.",
-  "chainIdentity.wallets.joinWaits": "Jūsų tapatybė turi ilgalaikių piniginių ({count}), todėl čia pridedama piniginė turi palaukti. Laukimo trukmė nuo tada, kai tinklas priima prašymą ją pridėti: {days}. Piniginė bus pridėta kitą dieną po laukimo pabaigos, po 00:00 UTC, ne anksčiau kaip {date}. Pridėjimą čia gali atšaukti bet kuri ilgalaikė jūsų tapatybės piniginė, bet ne vėliau kaip dieną prieš tai, 23:59 UTC.",
+  "chainIdentity.wallets.joinWaits": "Jūsų tapatybė turi ilgalaikių piniginių ({count}), todėl čia pridedama piniginė turi palaukti. Laukimo trukmė nuo tada, kai tinklas priima prašymą ją pridėti: {days}. Piniginė bus pridėta kitą dieną po laukimo pabaigos, ne anksčiau kaip {date}, po 00:00 UTC. Pridėjimą čia gali atšaukti bet kuri ilgalaikė jūsų tapatybės piniginė, bet ne vėliau kaip dieną prieš tai, 23:59 UTC.",
   "chainIdentity.wallets.leave": "Pasitraukti iš šios tapatybės",
   "chainIdentity.wallets.leaveAfter": "Po to savo tapatybę tvarkykite kita jos pinigine. Jei šios naršyklės raktas įjungtas, juo ir toliau bus pasirašoma jūsų tapatybės vardu, kol jį išjungsite.",
   "chainIdentity.wallets.leaveHint": "Kad ši piniginė pasitrauktų, užtenka jos pačios parašo.",
