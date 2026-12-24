@@ -2914,7 +2914,7 @@
   "browserConnector.tx.send": "Cüzdanda göndər",
   "browserConnector.tx.sender.checkUnavailable": "Bu cüzdanın dərc edə bilib-bilmədiyi yoxlanıla bilmədi. Yenidən yoxlaya bilərsiniz.",
   "browserConnector.tx.sender.checking": "Bu cüzdanın bu reyestrə dərc edə bilib-bilmədiyi yoxlanılır…",
-  "browserConnector.tx.sender.confirmUnavailable": "Bu pul kisəsinin dərc etmək icazəsini yoxlamadan davam etmək istəyirəm.",
+  "browserConnector.tx.sender.confirmUnavailable": "Bu cüzdanın dərc etmək icazəsini yoxlamadan davam etmək istəyirəm.",
   "browserConnector.tx.sender.denied": "Bu cüzdan nə nəşriyyatdır, nə də bu reyestrin sahibidir, ona görə əməliyyat uğursuz olacaq. 6529 Desktop-dan icazəli cüzdanla yenidən başlayın.",
   "browserConnector.tx.sender.ok": "Yoxlanıldı: bu cüzdan bu reyestrə dərc edə bilər.",
   "browserConnector.tx.sender.unavailable": "Bu cüzdanın dərc edə bilib-bilmədiyi yoxlanıla bilmədi. Yenidən yoxlaya və ya yenə də göndərə bilərsiniz.",

@@ -2914,7 +2914,7 @@
   "browserConnector.tx.send": "ارسال در کیف‌پول",
   "browserConnector.tx.sender.checkUnavailable": "امکان بررسی مجوز انتشار این کیف‌پول وجود نداشت. می‌توانید دوباره بررسی کنید.",
   "browserConnector.tx.sender.checking": "در حال بررسی مجوز انتشار این کیف‌پول در این رجیستری…",
-  "browserConnector.tx.sender.confirmUnavailable": "می‌خواهم بدون بررسی مجوز انتشار این کیف پول ادامه دهم.",
+  "browserConnector.tx.sender.confirmUnavailable": "می‌خواهم بدون بررسی مجوز انتشار این کیف‌پول ادامه دهم.",
   "browserConnector.tx.sender.denied": "این کیف‌پول نه ناشر است و نه مالک این رجیستری، بنابراین تراکنش ناموفق خواهد بود. با یک کیف‌پول مجاز دوباره از 6529 Desktop شروع کنید.",
   "browserConnector.tx.sender.ok": "بررسی شد: این کیف‌پول مجاز به انتشار در این رجیستری است.",
   "browserConnector.tx.sender.unavailable": "امکان بررسی مجوز انتشار این کیف‌پول وجود نداشت. می‌توانید دوباره بررسی کنید یا به هر حال ارسال کنید.",

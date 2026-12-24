@@ -2914,7 +2914,7 @@
   "browserConnector.tx.send": "Түрийвчээр илгээх",
   "browserConnector.tx.sender.checkUnavailable": "Энэ түрийвч нийтлэх эрхтэй эсэхийг шалгаж чадсангүй. Дахин шалгаж болно.",
   "browserConnector.tx.sender.checking": "Энэ түрийвч энэ бүртгэлд нийтлэх эрхтэй эсэхийг шалгаж байна…",
-  "browserConnector.tx.sender.confirmUnavailable": "Энэ хэтэвчийн нийтлэх эрхийг шалгахгүйгээр үргэлжлүүлэхийг хүсэж байна.",
+  "browserConnector.tx.sender.confirmUnavailable": "Энэ түрийвчийн нийтлэх эрхийг шалгахгүйгээр үргэлжлүүлэхийг хүсэж байна.",
   "browserConnector.tx.sender.denied": "Энэ түрийвч нь нийтлэгч ч биш, мөн энэ бүртгэлийн эзэн ч биш тул гүйлгээ амжилтгүй болно. 6529 Desktop-оос эрх бүхий түрийвчээр дахин эхэлнэ үү.",
   "browserConnector.tx.sender.ok": "Шалгасан: энэ түрийвч энэ бүртгэлд нийтлэх эрхтэй.",
   "browserConnector.tx.sender.unavailable": "Энэ түрийвч нийтлэх эрхтэй эсэхийг шалгаж чадсангүй. Та дахин шалгах эсвэл ямар ч байсан илгээж болно.",
