@@ -20278,7 +20278,7 @@
   "transactions.rows.identity.merge.name": "ادغام دو هویت",
   "transactions.rows.identity.mergeStep.line": "ادغام بزرگ در چند مرحله انجام می‌شود. هر کیف‌پولی در این هویت می‌تواند مرحله بعدی را امضا کند.",
   "transactions.rows.identity.mergeStep.name": "کمک به تکمیل ادغام",
-  "transactions.rows.identity.release.line": "هندل هویت شما را واگذار می‌کند. یکی از کیف‌پول‌های این هویت امضا می‌کند.",
+  "transactions.rows.identity.release.line": "نام کاربری هویت شما را آزاد می‌کند. یکی از کیف‌پول‌های این هویت امضا می‌کند.",
   "transactions.rows.identity.release.name": "آزادسازی نام کاربری",
   "transactions.rows.identity.remove.line": "یک کیف‌پول را از هویت شما خارج می‌کند. یکی از کیف‌پول‌های این هویت امضا می‌کند.",
   "transactions.rows.identity.remove.name": "حذف یک کیف‌پول",
