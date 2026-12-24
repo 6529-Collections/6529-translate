@@ -10360,7 +10360,7 @@
   "memes.submission.documentation.notLinked": "ਤੁਹਾਡੇ ਨੋਟ ਇਸ ਐਂਟਰੀ ਨਾਲ ਲਿੰਕ ਨਹੀਂ ਹਨ। ਇਹਨਾਂ ਨੂੰ ਮੇਰੇ ਆਰਟਵਰਕ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਲੱਭੋ।",
   "memes.submission.draft.discardMessage": "ਤੁਹਾਡੀ ਅਧੂਰੀ Meme Card ਸਬਮਿਸ਼ਨ ਇਸ ਡਿਵਾਈਸ ਤੋਂ ਮਿਟਾ ਦਿੱਤੀ ਜਾਵੇਗੀ।",
   "memes.submission.draft.readFailed": "ਇਹ ਡਿਵਾਈਸ ਤੁਹਾਡਾ ਸੰਭਾਲਿਆ ਡਰਾਫਟ ਲੋਡ ਨਹੀਂ ਕਰ ਸਕੀ। ਇਸਨੂੰ ਬਦਲੇ ਬਿਨਾਂ ਜਾਰੀ ਰੱਖਣ ਲਈ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
-  "memes.submission.draft.removeFailed": "ਇਹ ਡਿਵਾਈਸ ਸੰਭਾਲਿਆ ਡਰਾਫਟ ਹਟਾ ਨਹੀਂ ਸਕੀ। ਫਾਰਮ ਦੁਬਾਰਾ ਖੋਲ੍ਹਣ ਨਾਲ ਸਫਾਈ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਜਾਵੇਗੀ।",
+  "memes.submission.draft.removeFailed": "ਇਹ ਡਿਵਾਈਸ ਸੰਭਾਲਿਆ ਡਰਾਫਟ ਹਟਾ ਨਹੀਂ ਸਕੀ। ਫਾਰਮ ਦੁਬਾਰਾ ਖੋਲ੍ਹਣ ’ਤੇ ਡਰਾਫਟ ਹਟਾਉਣ ਦੀ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਜਾਵੇਗੀ।",
   "memes.submission.draft.storageFailed": "ਇਹ ਡਿਵਾਈਸ ਤੁਹਾਡਾ ਡਰਾਫਟ ਸੰਭਾਲ ਨਹੀਂ ਸਕੀ। ਸੰਪਾਦਨ ਜਾਰੀ ਰੱਖਣ ਲਈ ਇਹ ਵਿੰਡੋ ਖੁੱਲ੍ਹੀ ਰੱਖੋ।",
   "memes.submission.failed": "ਸਬਮਿਸ਼ਨ ਅਸਫਲ ਰਹੀ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
   "memes.submission.failedTitle": "ਇਹ ਆਰਟਵਰਕ ਜਮ੍ਹਾਂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।",
