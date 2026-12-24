@@ -24076,7 +24076,7 @@
   "transactions.rows.wallet.lock.line": "در صورت گم شدن دستگاه، برای مدتی از پرداخت یا هرگونه تغییر مستقل توسط آن جلوگیری می‌کند.",
   "transactions.rows.wallet.lock.name": "قفل کردن کیف‌پول",
   "transactions.rows.wallet.permit.line": "به کیف‌پول دیگری اجازه می‌دهد برخی انواع تراکنش را برای هویت شما امضا کند. یکی از کیف‌پول‌های هویت شما امضا می‌کند.",
-  "transactions.rows.wallet.permit.name": "اجازه دادن به کیف‌پول دیگر برای اقدام به‌جای شما",
+  "transactions.rows.wallet.permit.name": "اجازه به کیف‌پول دیگر برای اقدام از طرف شما",
   "transactions.rows.wallet.permitAccept.line": "مجوزی را که به شما داده شده می‌پذیرد یا رد می‌کند. کیف‌پول شما امضا می‌کند.",
   "transactions.rows.wallet.permitAccept.name": "پذیرش مجوز",
   "transactions.rows.wallet.permitEnd.line": "مجوزی را که اعطا کرده‌اید پایان می‌دهد. یکی از کیف‌پول‌های هویت شما امضا می‌کند.",
