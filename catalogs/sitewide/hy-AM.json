@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "Տեղադրիչի էկրանները չեն փորձարկվել. այն գործարկվել է լուռ։",
   "ai.knownIssues.windows.label1": "Ջնջելու ֆայլ",
   "ai.knownIssues.windows.workaround1": "Եթե մոդելները չեն գործարկվում, վերատեղադրեք և ընտրեք {screen1}։ Եթե տեղահանումը թողնում է կարգավորումները, նախ ջնջեք դրանք։",
-  "ai.knownIssues.workaround": "Լուծում",
+  "ai.knownIssues.workaround": "Շրջանցիկ լուծում",
   "ai.meta.download.description": "Ներբեռնեք 6529 AI փորձնական թողարկումը։ Այն չի փորձարկվել։",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Տեղադրեք 6529 AI-ը Mac-ում, Windows-ում կամ Linux-ում և սկսեք ձեր առաջին զրույցը։",
