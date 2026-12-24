@@ -5339,7 +5339,7 @@
   "competitions.voteActivity": "Faollik",
   "competitions.voteClosed": "Ovoz berish hozir yopiq yoki siz ovoz berishga haqli emassiz.",
   "competitions.voteListCompleted": "Yakunlangan blokdagi ovozlar hali ham o‘zgarishi mumkin.",
-  "competitions.voteListFinalized": "Yakunlangan ovozlar ko‘rsatilmoqda.",
+  "competitions.voteListFinalized": "Yakuniy ovozlar ko‘rsatilmoqda.",
   "competitions.voteListPrevious": "Oldingi ro‘yxat ko‘rsatilmoqda. Uni boshidan yangilash uchun qayta urinib ko‘ring.",
   "competitions.voteListRecorded": "So‘nggi ovozlar paydo bo‘lishi uchun biroz vaqt ketishi mumkin.",
   "competitions.voteRange": "{min} va {max} oralig‘ida butun son kiriting.",
