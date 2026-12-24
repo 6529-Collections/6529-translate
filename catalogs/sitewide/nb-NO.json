@@ -12994,7 +12994,7 @@
   "networkBrowse.metrics.networkHealthHeading": "Helse",
   "networkBrowse.metrics.networkIdentitiesLabel": "Identiteter",
   "networkBrowse.metrics.networkNavLabel": "Nettverk",
-  "networkBrowse.metrics.networkPostersLabel": "Innlegg",
+  "networkBrowse.metrics.networkPostersLabel": "Innleggsforfattere",
   "networkBrowse.metrics.networkPostsLabel": "Innlegg",
   "networkBrowse.metrics.networkTdhLabel": "Nettverks-TDH",
   "networkBrowse.metrics.networkTdhUtilizationLabel": "TDH brukt (%)",

@@ -1347,7 +1347,7 @@
   "ai.releases.column.signer": "Imzolovchi",
   "ai.releases.column.size": "Hajm",
   "ai.releases.commit": "Commit",
-  "ai.releases.eyebrow": "Releases",
+  "ai.releases.eyebrow": "Chiqarishlar",
   "ai.releases.file.linuxArm64": "Linux, ARM64",
   "ai.releases.file.linuxArm64Cuda": "Linux, ARM64, NVIDIA GPU",
   "ai.releases.file.linuxCuda": "Linux, NVIDIA GPU",

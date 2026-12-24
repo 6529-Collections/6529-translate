@@ -20263,7 +20263,7 @@
   "transactions.rows.identity.remove.name": "Видалити гаманець",
   "transactions.rows.identity.renounce.line": "Припиняє делегування, у якому названо один із ваших гаманців. Підписує цей гаманець.",
   "transactions.rows.identity.renounce.name": "Відмовитися від делегування",
-  "transactions.rows.identity.revoke.line": "Припиняє делегування, яке надала ваша мережевa ідентичність. Підписує гаманець у мережевій ідентичності.",
+  "transactions.rows.identity.revoke.line": "Припиняє делегування, яке надала ваша мережева ідентичність. Підписує гаманець у мережевій ідентичності.",
   "transactions.rows.identity.revoke.name": "Припинити делегування",
   "transactions.rows.money.ask.line": "Посилання й QR-код, які просять когось заплатити вам. Одне схвалення, без комісії, нічого не надсилається.",
   "transactions.rows.money.ask.name": "Попросити $fake6529",
