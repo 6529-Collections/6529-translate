@@ -3402,7 +3402,7 @@
   "chainIdentity.requests.lapsedReason.policy": "К тому моменту у {identity} уже были правила подписи. Если она обратится снова, этот кошелёк сможет подписать новый запрос.",
   "chainIdentity.requests.lapsedReason.proposer": "К тому моменту кошелёк, отправивший запрос, уже не был одним из кошельков {identity}. Если снова обратится другой кошелёк {identity}, этот кошелёк сможет подписать новый запрос.",
   "chainIdentity.requests.lapsedReason.rejoinWait": "Этот кошелёк слишком недавно вышел из другой идентичности, чтобы присоединиться к этой. После окончания ожидания он сможет подписать новый запрос от {identity}.",
-  "chainIdentity.requests.lapsedReason.walletBound": "К тому моменту этот кошелёк уже состоял в другой идентичности. Этому кошельку ничего не нужно делать.",
+  "chainIdentity.requests.lapsedReason.walletBound": "К тому моменту этот кошелёк уже входил в состав идентичности. Этому кошельку ничего не нужно делать.",
   "chainIdentity.requests.loadError": "6529.io сейчас не может показать запросы для этого кошелька.",
   "chainIdentity.requests.mustWait": "Этот кошелёк слишком недавно вышел из другой идентичности, чтобы пока присоединиться к этой.",
   "chainIdentity.requests.noHandle": "идентичность {id}",
