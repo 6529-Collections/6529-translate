@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "en-US",
-  "sourceRevision": "c20935dff02707a647fc73df2370717ab11e8f73c1970e7a0e88eb7b7082b887",
+  "sourceRevision": "c980287e7f9cf0b925f3550fa2c5cde5a5050596156acb264d8b8493a05ac0b0",
   "locales": {
     "en-US": {
       "status": "source"
@@ -235,6 +235,15 @@
       "reviewRevision": "7889923e0825e46294f9c9a751ff34fe2a9fcf2dfa58445ab0848e24d8656a4c"
     },
     "fa-IR": {
+      "status": "draft"
+    },
+    "ar": {
+      "status": "draft"
+    },
+    "he-IL": {
+      "status": "draft"
+    },
+    "ur-PK": {
       "status": "draft"
     }
   },
