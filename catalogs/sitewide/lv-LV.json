@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "Atskaņot video priekšskatījumu",
   "media.video.player": "Video atskaņotājs",
   "media.video.position": "{current} no {duration}",
-  "media.video.seek": "Pārvietot video",
+  "media.video.seek": "Mainīt video atskaņošanas pozīciju",
   "media.video.unmute": "Ieslēgt video skaņu",
   "media.video.unsupported": "Jūsu pārlūkprogramma neatbalsta video tagu.",
   "memeCalendar.artwork.checkFailed": "Nevarēja pārbaudīt mākslas darba pieejamību. Mēģiniet vēlāk.",
