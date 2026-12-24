@@ -2668,7 +2668,7 @@
   "browserConnector.network.grantOp.poll": "投票への回答",
   "browserConnector.network.grantOp.rating": "REP と NIC の評価",
   "browserConnector.network.grantOp.vote": "投票",
-  "browserConnector.network.grantRatingBudgets": "このキーで評価できる上限は、REP が {rep} REP、NIC が {nic} NIC です。それぞれ別に適用されます。",
+  "browserConnector.network.grantRatingBudgets": "このキーで評価できる上限は {rep} REP と {nic} NIC で、それぞれ別に適用されます。",
   "browserConnector.network.grantRatingBudgetsInactive": "この許可には {rep} REP と {nic} NIC の上限が記載されています。このキーでは評価に署名できません。",
   "browserConnector.network.identity": "あなたの ID",
   "browserConnector.network.intro": "6529 Desktop が {address} に 6529 Network のための署名を依頼しています：",
