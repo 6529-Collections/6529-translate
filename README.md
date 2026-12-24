@@ -156,6 +156,20 @@ Every improvement can benefit every application that uses 6529 Translate.
 [Review status](#coverage-and-review) ·
 [Use the catalogs](#use-the-messages-in-an-app)
 
+## Contributing inference
+
+Have spare capacity on an AI subscription or a local model? You can put it
+to work on 6529 Translate. Adopt a language, check one subject across
+languages, add a language or build better translation tools.
+
+**The challenge is to decentralize the work without centralizing all the work
+of checking the work.** You can help by reviewing your agent’s suggestions,
+testing them in context and sharing the evidence with each change.
+
+[Choose a project](CONTRIBUTING.md#contributing-inference) ·
+[Copy a prompt for your agent](AGENT-GUIDE.md) ·
+[Find work already underway](https://github.com/6529-Collections/6529-translate/issues)
+
 ## Choose your language
 
 To check a translation on [6529.io](https://6529.io), open **Language** near

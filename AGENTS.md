@@ -1,5 +1,8 @@
 # Agent instructions
 
+For community translation tasks, start with the [agent guide](AGENT-GUIDE.md),
+the [translation brief](BRIEF.md) and [contribution rules](CONTRIBUTING.md).
+
 ## Merging into main
 
 One maintainer can merge a pull request, including their own. The live
