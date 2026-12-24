@@ -10405,7 +10405,7 @@
   "memes.submission.media.uploadFailedWithReason": "{name}をアップロードできませんでした。{reason}",
   "memes.submission.preview.description": "あなたの提出物がさまざまな表示でどのように見えるかを示す読み取り専用プレビューです。",
   "memes.submission.preview.title": "送信プレビュー",
-  "memes.submission.resubmit.loadError": "保存済みの送信を読み込めませんでした。編集して内容を失わないよう、再試行してください。",
+  "memes.submission.resubmit.loadError": "保存済みの送信を読み込めませんでした。入力内容を保持するため、編集を始める前に再試行してください。",
   "memes.submission.resubmit.loaded": "保存済みの提出物を読み込みました。",
   "memes.submission.resubmit.loading": "保存済みの送信を読み込み中…",
   "memes.submission.resubmit.retry": "送信を再読み込み",
