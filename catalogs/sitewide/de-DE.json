@@ -20477,7 +20477,7 @@
   "transactions.state.inBlock": "Es ist in einem Block. Es wird in etwa 10 Minuten endgültig.",
   "transactions.state.replaced": "Eine andere Transaktion aus deiner Wallet wurde stattdessen ausgeführt, daher wird diese nie ausgeführt.",
   "transactions.state.waiting": "Es wartet auf einen Block – das dauert meist weniger als eine Minute.",
-  "transactions.switchWallet": "Wechsle dein Wallet zu {wallet} und versuche es erneut.",
+  "transactions.switchWallet": "Wechsle deine Wallet zu {wallet} und versuche es erneut.",
   "transactions.waiting.action": "Beanspruchung",
   "transactions.waiting.many": "{count} Übertragungen warten auf {wallet}.",
   "transactions.waiting.one": "1 Übertragung wartet auf {wallet}.",
