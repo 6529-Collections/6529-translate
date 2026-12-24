@@ -98,6 +98,9 @@
       "status": "ai-reviewed",
       "reviewRevision": "ab461cf4813f27be3c2f47ba685f2acbe0ba9c0d111812da6377ea662ef155ff"
     },
+    "es-419": {
+      "status": "draft"
+    },
     "lt-LT": {
       "status": "draft"
     },
