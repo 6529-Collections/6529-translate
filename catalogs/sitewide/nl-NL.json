@@ -10412,7 +10412,7 @@
   "memes.submission.shell.resubmissionDescription": "Opnieuw indienen maakt een nieuwe inzending met deze gegevens en vraagt je daarna te bevestigen dat de oorspronkelijke inzending wordt verwijderd.",
   "memes.submission.shell.resubmitTitle": "Werk opnieuw indienen bij The Memes",
   "memes.submission.shell.submitTitle": "Werk indienen bij The Memes",
-  "memes.submission.signing.cancelled": "Autoriseren is geannuleerd. Er is niets ingediend.",
+  "memes.submission.signing.cancelled": "Het ondertekenen is geannuleerd. Er is niets ingediend.",
   "memes.submission.signing.explain": "Wat je kunt verwachten",
   "memes.submission.signing.failed": "We konden je inzending niet ondertekenen. Er is niets ingediend en er zijn geen kosten in rekening gebracht. Probeer het opnieuw.",
   "memes.submission.signing.metamask": "MetaMask",
