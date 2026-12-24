@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "Spela upp videoförhandsvisning",
   "media.video.player": "Videospelare",
   "media.video.position": "{current} av {duration}",
-  "media.video.seek": "Sök i videon",
+  "media.video.seek": "Ändra uppspelningsposition",
   "media.video.unmute": "Slå på ljudet på videon",
   "media.video.unsupported": "Din webbläsare stöder inte videotaggen.",
   "memeCalendar.artwork.checkFailed": "Det gick inte att kontrollera om konstverket är tillgängligt. Försök igen senare.",
