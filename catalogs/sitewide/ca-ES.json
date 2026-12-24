@@ -6557,7 +6557,7 @@
   "distribution.photos.previous": "Mostra la foto de distribució anterior",
   "distribution.photos.slide": "Mostra la foto de distribució {photoNumber} de {photoCount}",
   "distribution.planLink": "Pla de distribució",
-  "distribution.table.actual": "ACTUAL",
+  "distribution.table.actual": "REAL",
   "distribution.table.allowlistSpots": "PLACES D'ALLOWLIST",
   "distribution.table.caption": "Assignacions de carteres per a la distribució de la targeta {collection} #{tokenId}",
   "distribution.table.minted": "Encunyats",

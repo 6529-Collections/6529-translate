@@ -1317,7 +1317,7 @@
   "ai.pinned.stat.origin": "Sobre el origen",
   "ai.pinned.stat.originNote": "{files} archivos en {folders} carpetas del modelo",
   "ai.pinned.stat.serves": "6529 AI puede servir",
-  "ai.pinned.table.does": "¿Sí?",
+  "ai.pinned.table.does": "Qué hace",
   "ai.pinned.table.folder": "CID de la carpeta",
   "ai.pinned.table.hf": "Hugging Face",
   "ai.pinned.table.hfLabel": "{name} en Hugging Face, en la revisión fijada aquí",

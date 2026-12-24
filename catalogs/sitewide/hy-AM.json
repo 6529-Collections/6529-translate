@@ -18591,7 +18591,7 @@
   "tokenPicker.actionHideTextEditor": "Թաքցնել տեքստի խմբագրիչը",
   "tokenPicker.addMoreTokens": "Ավելացնել ավելի շատ թոքեններ կամ միջակայքեր…",
   "tokenPicker.allSelected.deselectAccessible": "Չընտրել բոլոր թոքենները և վերադառնալ ձեռքով ընտրությանը",
-  "tokenPicker.allSelected.deselectAction": "Անընտրել բոլորը",
+  "tokenPicker.allSelected.deselectAction": "Չընտրել բոլորը",
   "tokenPicker.allSelected.deselectForSpecific": "Սեղմեք «Չընտրել բոլորը»՝ կոնկրետ թոքեններ ավելացնելու համար",
   "tokenPicker.allSelected.selectAction": "Ընտրել բոլորը",
   "tokenPicker.allSelected.selectActionCount": "Ընտրել բոլորը({count})",

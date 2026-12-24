@@ -13753,7 +13753,7 @@
   "notifications.inbox.priority": "{wave} कडून प्राधान्य सूचना",
   "notifications.inbox.priorityFallback": "प्राधान्य सूचना",
   "notifications.inbox.proxy": "सूचना पाहण्यासाठी तुमच्या प्राथमिक प्रोफाइलवर स्विच करा.",
-  "notifications.inbox.quote": "{actor} ने तुमचा उल्लेख केला",
+  "notifications.inbox.quote": "{actor} ने तुम्हाला उद्धृत केले",
   "notifications.inbox.react": "{actor} ने तुमच्या Drop वर प्रतिक्रिया दिली",
   "notifications.inbox.reactionCode": "{code}",
   "notifications.inbox.reactions": "तुमच्या Drop वर नवीन प्रतिक्रिया",
