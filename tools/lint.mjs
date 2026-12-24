@@ -94,6 +94,23 @@ function collect(catalogs) {
   // A missing message shows the English. It says nothing about the locale.
   const translated = new Map(locales.map((locale) => [locale, catalogs.flatMap((catalog) =>
     Object.keys(catalog.source).map((id) => Object.hasOwn(catalog.locales[locale] ?? {}, id)))]));
+  // The first catalog with a given source may not have this translation.
+  const firstFor = (own) => {
+    const seen = new Set();
+    return messages.map(({ en }, at) => {
+      if (!own[at] || seen.has(en)) return false;
+      seen.add(en);
+      return true;
+    });
+  };
+  // Complete locales all use the same examples.
+  let complete;
+  const first = new Map(locales.map((locale) => {
+    const own = translated.get(locale);
+    if (!own.every(Boolean)) return [locale, firstFor(own)];
+    complete ??= firstFor(own);
+    return [locale, complete];
+  }));
   const once = (convert) => {
     const done = new Map();
     return (locale) => {
@@ -101,12 +118,12 @@ function collect(catalogs) {
       return done.get(locale);
     };
   };
-  return { messages, locales, texts, translated, plainTexts: once(plain), simplified: once(simplify) };
+  return { messages, locales, texts, translated, first, plainTexts: once(plain), simplified: once(simplify) };
 }
 
 // Number every word, word beginning and word ending in a locale. Languages
 // written without spaces get short runs of characters instead.
-function index(texts) {
+function index(texts, own) {
   const ids = new Map();
   const words = new Map();
   const id = (text) => {
@@ -129,6 +146,7 @@ function index(texts) {
   const last = [];
   const features = texts.map((text, at) => {
     const found = [];
+    if (!own[at]) return found;
     for (const item of text.toLowerCase().match(word) ?? []) {
       let parts = words.get(item);
       if (!parts) words.set(item, parts = split(item));
@@ -147,10 +165,7 @@ function index(texts) {
 // counts when it is several times more common beside that English word than
 // elsewhere. Then ask, for each message, whether the words found and not found
 // fit a translation of this English better than an unrelated text.
-function learn({ messages, locales, plainTexts }) {
-  const seen = new Set();
-  const first = messages.map(({ en }) => !seen.has(en) && Boolean(seen.add(en)));
-  const total = seen.size;
+function learn({ messages, locales, plainTexts, translated, first }) {
   const uses = new Map();
   messages.forEach(({ words }, at) => {
     for (const item of words) {
@@ -158,17 +173,20 @@ function learn({ messages, locales, plainTexts }) {
       uses.get(item).push(at);
     }
   });
-  const known = [...uses].map(([name, all]) => ({ name, all, unique: all.filter((at) => first[at]), reliable: 0, absent: new Map() }))
-    .filter(({ unique }) => unique.length >= 8);
+  const known = [...uses].filter(([, all]) => all.length >= 8)
+    .map(([name, all]) => ({ name, all, reliable: new Map(), absent: new Map() }));
   const wordsAt = messages.map(() => []);
   known.forEach(({ all }, number) => {
     for (const at of all) wordsAt[at].push(number);
   });
   const learned = locales.map((locale) => {
-    const { features, size } = index(plainTexts(locale));
+    const own = translated.get(locale);
+    const sample = first.get(locale);
+    const total = sample.filter(Boolean).length;
+    const { features, size } = index(plainTexts(locale), own);
     const frequency = new Int32Array(size);
     features.forEach((parts, at) => {
-      if (first[at]) for (const part of parts) frequency[part]++;
+      if (sample[at]) for (const part of parts) frequency[part]++;
     });
     const count = new Int32Array(size);
     const marks = new Int32Array(size).fill(-1);
@@ -176,7 +194,9 @@ function learn({ messages, locales, plainTexts }) {
     const chance = new Float32Array(known.length);
     const missing = new Map();
     known.forEach((entry, number) => {
-      const { all, unique, absent } = entry;
+      const { all, reliable, absent } = entry;
+      const unique = all.filter((at) => sample[at]);
+      if (unique.length < 8) return;
       const touched = [];
       for (const at of unique) {
         for (const part of features[at]) if (count[part]++ === 0) touched.push(part);
@@ -197,8 +217,10 @@ function learn({ messages, locales, plainTexts }) {
       rate[number] = 1 - unique.filter(lacks).length / unique.length;
       chance[number] = Math.min(0.5, elsewhere / (total - unique.length));
       if (rate[number] < 0.6) return;
-      entry.reliable++;
-      for (const at of all.filter(lacks)) {
+      for (const at of all) {
+        if (!own[at]) continue;
+        reliable.set(at, (reliable.get(at) ?? 0) + 1);
+        if (!lacks(at)) continue;
         absent.set(at, (absent.get(at) ?? 0) + 1);
         if (!missing.has(at)) missing.set(at, new Set());
         missing.get(at).add(number);
@@ -212,7 +234,7 @@ function learn({ messages, locales, plainTexts }) {
       if (rate[number] < 0.6) continue;
       const { name, absent, reliable } = known[number];
       // A word that many locales leave out says little about any one of them.
-      const others = ((absent.get(at) ?? 0) - lost.has(number)) / reliable;
+      const others = ((absent.get(at) ?? 0) - lost.has(number)) / reliable.get(at);
       const expected = Math.min(0.99, rate[number], 0.99 - others);
       if (expected <= chance[number]) continue;
       result.known++;
@@ -238,22 +260,27 @@ function missingWords(missing, add) {
 }
 
 // Compare each length with the usual length for this locale and for this message.
-function unusualLength({ messages, locales, texts, plainTexts }, add) {
+function unusualLength({ messages, locales, texts, translated, plainTexts }, add) {
   const sentences = (text) => text.split(/[.!?。！？।॥؟۔։။](?:["'”»」』)]*)(?:\s|$)|[。！？]/u).filter((part) => /\p{L}/u.test(part)).length;
   const lengths = messages.map(({ en }) => plain(en).trim().length);
   // One character carries more in these languages, so length says less.
   const dense = new Set(locales.filter((locale) => /^(?:ja|ko|lo|my|th|zh)(?:-|$)/u.test(locale)));
   const bucket = (length) => [12, 25, 50, 100, 200].findLastIndex((limit) => length >= limit);
   const ratios = locales.map((locale) => {
+    const own = translated.get(locale);
     const raw = plainTexts(locale).map((text, at) => Math.log((text.trim().length + 1) / (lengths[at] + 1)));
-    const usual = new Map([...group(raw.keys(), (at) => bucket(lengths[at]))]
+    const present = [...raw.keys()].filter((at) => own[at]);
+    const usual = new Map([...group(present, (at) => bucket(lengths[at]))]
       .map(([name, keys]) => [name, median(keys.map((at) => raw[at]))]));
-    return raw.map((ratio, at) => ratio - usual.get(bucket(lengths[at])));
+    return raw.map((ratio, at) => own[at] ? ratio - usual.get(bucket(lengths[at])) : undefined);
   });
   messages.forEach(({ en }, at) => {
     if (lengths[at] < 25) return;
-    const usual = median(ratios.map((list) => list[at]));
+    const present = ratios.map((list) => list[at]).filter(Number.isFinite);
+    if (!present.length) return;
+    const usual = median(present);
     locales.forEach((locale, number) => {
+      if (ratios[number][at] === undefined) return;
       const ratio = ratios[number][at] - usual;
       const text = texts.get(locale)[at];
       const lost = !dense.has(locale) && ratio < -0.4 && sentences(text) < sentences(en);
@@ -354,25 +381,11 @@ function wrongLabel({ messages, locales, simplified }, missing, add) {
 
 // An English word may be the accepted loanword in a locale. Count how often
 // each locale keeps the word, and how many locales keep it in this message.
-function untranslated({ messages, locales, texts, translated, plainTexts, simplified }, add) {
+function untranslated({ messages, locales, texts, translated, first, plainTexts, simplified }, add) {
   const latin = (text) => new Set((text.match(/(?<![\p{L}\p{M}\d@#$./_-])[A-Za-z]{3,}(?![\p{L}\p{M}\d@/_]|[.-][A-Za-z\d])/gu) ?? [])
     .map((item) => item.toLowerCase()));
   const outsideQuotes = (text) => text.replace(/\([^)]*\)|（[^）]*）|"[^"]*"|“[^”]*”|„[^“”]*[“”]|«[^»]*»|‘[^’]*’|「[^」]*」|『[^』]*』|”[^”]*”|»[^«]*«/gu, " ");
-  const seen = new Set();
-  const first = messages.map(({ en }) => !seen.has(en) && Boolean(seen.add(en)));
   const english = messages.map(({ en }) => latin(plain(en)));
-  const countWords = (includes) => {
-    const total = new Map();
-    english.forEach((words, at) => {
-      if (first[at] && includes(at)) for (const item of words) total.set(item, (total.get(item) ?? 0) + 1);
-    });
-    return total;
-  };
-  const all = countWords(() => true);
-  const totals = new Map(locales.map((locale) => {
-    const own = translated.get(locale);
-    return [locale, own.every(Boolean) ? all : countWords((at) => own[at])];
-  }));
   const source = messages.map(({ en }) => simplify(en));
   const unchanged = source.map((text, at) => locales.filter((locale) => translated.get(locale)[at] && simplified(locale)[at] === text).length);
   const translators = messages.map((_, at) => locales.filter((locale) => translated.get(locale)[at]).length);
@@ -383,9 +396,18 @@ function untranslated({ messages, locales, texts, translated, plainTexts, simpli
     return small.length >= 3 && small.length >= words.length / 2 && small.some((item) => commonWords.has(item));
   });
   const keptBy = messages.map(() => new Map());
+  const totals = new Map();
   const rates = new Map();
   const kept = new Map();
   for (const locale of locales) {
+    const sample = first.get(locale);
+    if (!totals.has(sample)) {
+      const total = new Map();
+      english.forEach((words, at) => {
+        if (sample[at]) for (const item of words) total.set(item, (total.get(item) ?? 0) + 1);
+      });
+      totals.set(sample, total);
+    }
     const rate = new Map();
     kept.set(locale, plainTexts(locale).map((text, at) => {
       if (!translated.get(locale)[at] || !/[A-Za-z]{3}/u.test(text)) return [];
@@ -393,14 +415,14 @@ function untranslated({ messages, locales, texts, translated, plainTexts, simpli
       const same = [...english[at]].filter((item) => local.has(item));
       for (const item of same) {
         keptBy[at].set(item, (keptBy[at].get(item) ?? 0) + 1);
-        if (first[at]) rate.set(item, (rate.get(item) ?? 0) + 1);
+        if (sample[at]) rate.set(item, (rate.get(item) ?? 0) + 1);
       }
       return same;
     }));
     rates.set(locale, rate);
   }
   for (const locale of locales) {
-    const total = totals.get(locale);
+    const total = totals.get(first.get(locale));
     kept.get(locale).forEach((words, at) => {
       if (!words.length) return;
       const local = simplified(locale)[at];
@@ -533,13 +555,15 @@ function wrongLetters({ messages, locales, plainTexts }, add) {
   }
 }
 
-// Many languages double a word on purpose. Ignore any pair used twice, and
+// Many languages double a word on purpose. Ignore pairs used in multiple messages and
 // any message that makes several languages double a word.
 function repeatedWord({ messages, locales, texts }, add) {
   const pair = /(?<![\p{L}\p{M}\p{N}'’-])([\p{L}\p{M}]{4,}) \1(?![\p{L}\p{M}\p{N}'’-])/giu;
   const found = locales.flatMap((locale) => texts.get(locale).flatMap((text, at) => {
     if (messages[at].en.search(pair) >= 0) return [];
-    return [...text.replace(/\{[^}]*\}/gu, "#").matchAll(pair)].map(([, item]) => ({ locale, at, item: item.toLowerCase() }));
+    const matches = text.replace(/\{[^}]*\}/gu, "#").matchAll(pair);
+    const items = new Set(Array.from(matches, ([, item]) => item.toLowerCase()));
+    return [...items].map((item) => ({ locale, at, item }));
   }));
   const words = group(found, ({ locale, item }) => locale + " " + item);
   const places = group(found, ({ at }) => at);

@@ -71,6 +71,29 @@ test("finds a lost sentence", () => {
   assert.deepEqual(find({ "fr-FR": { [kettle]: swap("fr-FR", "Water the yellow kettle.") } }), [["too-short", "fr-FR", kettle]]);
 });
 
+test("missing translations do not teach English wording to a locale", () => {
+  const [garden] = fixture({ "it-IT": { [kettle]: swap("it-IT", "Repair the broken lantern after dinner. Never wake the neighbour.") } });
+  const only = { rules: ["missing-words"] };
+  const expected = lint([garden], only);
+  assert.equal(expected.length, 1);
+  const earlier = { name: "earlier", source, locales: { "it-IT": {} } };
+  assert.deepEqual(lint([earlier, garden], only), expected);
+});
+
+test("missing translations do not change the locale or message length medians", () => {
+  const list = { a: "A".repeat(80), b: "B".repeat(80), c: "C".repeat(80) };
+  const short = { a: "a".repeat(10), b: "b".repeat(40), c: "c".repeat(40) };
+  const garden = { name: "garden", source: list, locales: { "es-ES": short, "de-DE": { ...list } } };
+  const only = { rules: ["too-short"] };
+  const expected = lint([garden], only);
+  assert.equal(expected.length, 1);
+  const attic = { name: "attic", source: list, locales: { "de-DE": list } };
+  assert.deepEqual(lint([garden, attic], only), expected);
+  // Only one locale supplies this message. The fallback cannot be its peer.
+  delete garden.locales["de-DE"].a;
+  assert.deepEqual(lint([garden, attic], only), []);
+});
+
 test("accepts a message that is short in every language", () => {
   assert.deepEqual(find(everywhere(kettle, (locale) => swap(locale, "Water the yellow kettle."))), []);
 });
@@ -129,6 +152,19 @@ test("finds three English words next to two longer ones", () => {
   const text = swap("pl-PL", "Water the yellow kettle") + " before breakfast. " + swap("pl-PL", "Now") + " Then call the " + swap("pl-PL", "gardener.");
   const [hit] = lint(fixture({ "pl-PL": { [kettle]: text } }), { rules: ["english-words"] });
   assert.equal(hit?.why, "left in English: then call the");
+});
+
+test("counts the first translated occurrence of each English source per locale", () => {
+  const labels = Object.fromEntries(Array.from({ length: 8 }, (_, i) => ["lamp." + i, "Repair broken lantern " + i]));
+  const garden = { name: "garden", source: labels, locales: Object.fromEntries(locales.map((locale) =>
+    [locale, Object.fromEntries(Object.entries(labels).map(([id, en]) => [id, swap(locale, en)]))])) };
+  garden.locales["pl-PL"]["lamp.0"] = "Tekst: Repair broken lantern 0";
+  const attic = { name: "attic", source: { "attic.lamp": labels["lamp.0"] }, locales: { "de-DE": {} } };
+  const hits = lint([attic, garden], { rules: ["english-words"] });
+  assert.deepEqual(hits.map(({ locale, id }) => [locale, id]), [["pl-PL", "lamp.0"]]);
+  // Keeping the same words in two distinct messages now exceeds the threshold.
+  garden.locales["pl-PL"]["lamp.1"] = "Tekst: Repair broken lantern 1";
+  assert.deepEqual(lint([attic, garden], { rules: ["english-words"] }), []);
 });
 
 test("learns only from the locales that a catalog has", () => {
@@ -213,6 +249,13 @@ test("finds each doubled word in a message", () => {
   const first = swap("hu-HU", source[other]).replace(swap("hu-HU", "yellow"), "$& $&");
   assert.deepEqual(find({ "hu-HU": { [kettle]: double("hu-HU", "yellow", "gardener"), [other]: first } }, only),
     [["repeated-word", "hu-HU", kettle]]);
+});
+
+test("a pair repeated twice in one message counts as one message", () => {
+  const text = "Bitte bitte lesen. Bitte bitte gehen.";
+  const only = { rules: ["repeated-word"] };
+  assert.deepEqual(find({ "de-DE": { [kettle]: text } }, only), [["repeated-word", "de-DE", kettle]]);
+  assert.deepEqual(find({ "de-DE": { [kettle]: text, [lantern]: "Bitte bitte schauen." } }, only), []);
 });
 
 test("rejects an unknown rule", () => {
