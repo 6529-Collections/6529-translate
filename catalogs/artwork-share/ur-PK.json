@@ -1,6 +1,6 @@
 {
   "artworkShare.title": "آرٹ ورک شیئر کریں",
-  "artworkShare.close": "آرٹ ورک شیئرنگ بند کریں",
+  "artworkShare.close": "آرٹ ورک شیئر کرنے کی ونڈو بند کریں",
   "artworkShare.captionWithArtist": "{title}\nاز {artist} · {collection}\n{url}",
   "artworkShare.captionWithoutArtist": "{title}\n{collection}\n{url}",
   "artworkShare.previewAlt": "شیئر کرنے کے لیے تصویر: {title}",
@@ -12,7 +12,7 @@
   "artworkShare.downloadError": "تصویر ڈاؤن لوڈ نہیں ہو سکی۔ براہ کرم دوبارہ کوشش کریں۔",
   "artworkShare.saveOrShare": "تصویر محفوظ کریں یا شیئر کریں",
   "artworkShare.shareImage": "تصویر شیئر کریں",
-  "artworkShare.shareError": "تصویر شیئر کرنا دستیاب نہیں ہے۔ تصویر ڈاؤن لوڈ کریں اور اپنی ایپ میں اپ لوڈ کریں۔",
+  "artworkShare.shareError": "تصویر شیئر کرنے کی سہولت دستیاب نہیں ہے۔ تصویر ڈاؤن لوڈ کریں اور اپنی ایپ میں اپ لوڈ کریں۔",
   "artworkShare.nativeShareError": "تصویر شیئر نہیں ہو سکی۔ براہ کرم دوبارہ کوشش کریں۔",
   "artworkShare.copyCaption": "کیپشن کاپی کریں",
   "artworkShare.copyLink": "لنک کاپی کریں",
