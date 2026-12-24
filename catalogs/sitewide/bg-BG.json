@@ -9915,7 +9915,7 @@
   "media.video.playPreview": "Пусни предварителен преглед на видеото",
   "media.video.player": "Видео плейър",
   "media.video.position": "{current} от {duration}",
-  "media.video.seek": "Търсене в видеото",
+  "media.video.seek": "Превъртане на видеото",
   "media.video.unmute": "Включи звука на видеото",
   "media.video.unsupported": "Браузърът ви не поддържа видео елемента.",
   "memeCalendar.artwork.checkFailed": "Наличността на творбата не можа да бъде проверена. Опитайте отново по-късно.",
