@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "Орнатушы терезелері тексерілмеген: ол үнсіз режимде іске қосылған.",
   "ai.knownIssues.windows.label1": "Жойылатын файл",
   "ai.knownIssues.windows.workaround1": "Егер модельдер іске қосылмаса, қайта орнатып, {screen1} таңдаңыз. Егер орнатуды алып тастау конфигурацияны қалдырып кетсе, алдымен оны жойыңыз:",
-  "ai.knownIssues.workaround": "Шешім",
+  "ai.knownIssues.workaround": "Уақытша шешім",
   "ai.meta.download.description": "6529 AI сынақ шығарылымын жүктеп алыңыз. Ол тексерілмеген.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Mac, Windows немесе Linux жүйесіне 6529 AI бағдарламасын орнатып, алғашқы чатқа кірісіңіз.",
