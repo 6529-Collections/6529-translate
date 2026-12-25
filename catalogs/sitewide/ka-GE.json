@@ -807,7 +807,7 @@
   "ai.code.copied": "დაკოპირდა",
   "ai.code.copy": "დააკოპირე",
   "ai.code.copyFailed": "კოპირება ვერ მოხერხდა",
-  "ai.code.copyLabel": "{what}-ის კოპირება",
+  "ai.code.copyLabel": "კოპირება: {what}",
   "ai.code.example": "რას გამოიტანს ეკრანზე",
   "ai.code.terminal": "ტერმინალი",
   "ai.download.allDownloads": "ყველა ჩამოტვირთვა",
