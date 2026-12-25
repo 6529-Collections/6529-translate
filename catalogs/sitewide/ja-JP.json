@@ -699,7 +699,7 @@
   "about.subscriptions.reference.modes.title": "ミンティング",
   "about.subscriptions.reference.phases.guarantee": "通常のミント方法と同様、ミントが保証されるのはPhase 0のみです",
   "about.subscriptions.reference.phases.oneTwo": "Phase 1またはPhase 2の対象である場合、Phase 1またはPhase 2の開始時にカードがエアドロップされます",
-  "about.subscriptions.reference.phases.order": "フェーズ開始時に定期購入ミントの数が利用可能なカード数を上回る場合、カードは定期購入の支払いを受領した順にエアドロップされます",
+  "about.subscriptions.reference.phases.order": "フェーズ開始時にサブスクリプションミントの数が利用可能なカード数を上回る場合、カードはサブスクリプションの支払いを受領した順にエアドロップされます",
   "about.subscriptions.reference.phases.popular": "人気のミントでは、あなたの機会はフェーズ、そのミントに対する他のサブスクリプションミント数、および他のサブスクライバーとの登録順によって決まります",
   "about.subscriptions.reference.phases.same": "サブスクリプションミントは通常ミントと同じアローリストとフェーズに従います",
   "about.subscriptions.reference.phases.title": "アローリストとフェーズ",
