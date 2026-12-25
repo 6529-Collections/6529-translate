@@ -1437,7 +1437,13 @@
     "waves.interactions": "Identity means the profile being nominated. Post and Quote are composer titles. Negative votes are below zero.",
     "controlsFeedback": "In a proxy session, the grantor is the profile that delegated authority. A missing allowance differs from an attempt to rate that profile. Keep NIC, Drop, Wave and REP unchanged.",
     "artworkFeedback": "Preserve token ID examples and exact punctuation. Upload limits are exclusive. CID and IPFS refer to content addressing.",
-    "downloadFeedback": "The status placeholder is a numeric HTTP response code."
+    "downloadFeedback": "The status placeholder is a numeric HTTP response code.",
+    "subscriptions.topUp.remainingEon": "Subscription top-up option for The Memes. Covers the remaining mints through the end of the numbered eon. {number} identifies that calendar interval. The card count and price appear separately. Use the local calendar term when unambiguous. If two names could be confused, use the matching calendar legend (Epoch, Period, Era or Eon).",
+    "subscriptions.topUp.remainingEpoch": "Subscription top-up option for The Memes. Covers the remaining mints through the end of the numbered epoch. {number} identifies that calendar interval. The card count and price appear separately. Use the local calendar term when unambiguous. If two names could be confused, use the matching calendar legend (Epoch, Period, Era or Eon).",
+    "subscriptions.topUp.remainingEra": "Subscription top-up option for The Memes. Covers the remaining mints through the end of the numbered era. {number} identifies that calendar interval. The card count and price appear separately. Use the local calendar term when unambiguous. If two names could be confused, use the matching calendar legend (Epoch, Period, Era or Eon).",
+    "subscriptions.topUp.remainingPeriod": "Subscription top-up option for The Memes. Covers the remaining mints through the end of the numbered period. {number} identifies that calendar interval. The card count and price appear separately. Use the local calendar term when unambiguous. If two names could be confused, use the matching calendar legend (Epoch, Period, Era or Eon).",
+    "subscriptions.topUp.remainingSeason": "Subscription top-up option for The Memes. Covers the remaining mints through the end of the numbered season (SZN). {number} identifies that calendar interval. The card count and price appear separately. Use the local name for Season if established in the calendar, otherwise keep SZN.",
+    "subscriptions.topUp.remainingYear": "Subscription top-up option for The Memes. Covers the remaining mints through the end of the numbered year. {number} identifies that calendar interval. The card count and price appear separately. Use the local word for year."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
