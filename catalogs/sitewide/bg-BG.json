@@ -24264,7 +24264,7 @@
   "waves.myVotes.select": "Избери",
   "waves.myVotes.selectAll": "Избери всички",
   "waves.myVotes.selectForReset": "Изберете {title} за нулиране на гласа",
-  "waves.myVotes.selected.one": "{count} избран",
+  "waves.myVotes.selected.one": "{count} избрано",
   "waves.myVotes.selected.other": "{count} избрани",
   "waves.myVotes.sort": "Сортиране по",
   "waves.myVotes.sort.lastVoted": "Последно гласувано",

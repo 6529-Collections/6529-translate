@@ -10323,7 +10323,7 @@
   "memes.quickVote.doneTitle": "Nuk ke më asgjë për të votuar tani",
   "memes.quickVote.expandDescription": "Shiko më shumë",
   "memes.quickVote.inMemesWave": "{leftThisRound}, {unrated} në Wave-in e Memes",
-  "memes.quickVote.leftThisRound": "{count} të mbetura në këtë raund",
+  "memes.quickVote.leftThisRound": "{count} për t'u votuar në këtë raund",
   "memes.quickVote.loading": "Po ngarkohet memja jote e radhës dhe shumat e tua të fundit të votimit të shpejtë.",
   "memes.quickVote.nothingSent": "Nuk u dërgua asgjë.",
   "memes.quickVote.powerLeft": "{amount} {unit} mbetur",
