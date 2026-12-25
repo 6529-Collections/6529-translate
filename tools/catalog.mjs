@@ -54,29 +54,50 @@ function productTermCount(value, term, locale) {
 
 // English names the month: 11 December 2026. These languages write its number:
 // 2026年12月11日, 2026년 12월 11일, ngày 11 tháng 12 năm 2026. English has no
-// digits for it, so compare that number with the name of the month instead.
+// digits for it. So a month's number is left out of the comparison, but only where
+// English names that month with the same day, and only as often as English does.
+// Every other number, also in a date like 2026-12-11, is compared as it is.
 const monthNames = "January February March April May June July August September October November December".split(" ");
-const monthBeforeSign = (sign) => new RegExp("(?<![0-9])(?:1[0-2]|[1-9])(?= ?" + sign + ")", "gu");
+const dayNumber = "(?<![0-9])[0-9]{1,2}(?:st|nd|rd|th)?(?![0-9])";
+const dayNumbers = dayNumber + "(?:(?:, | and | or | to | ?[-–] ?)" + dayNumber + ")*";
+// A name without a number beside it can be another word: "May be out of date".
+const namedDate = new RegExp(
+  "(?:(?<before>" + dayNumbers + ") |(?<in>\\b(?:[Ii]n|[Ss]ince|[Ff]rom|[Uu]ntil|[Bb]efore|[Aa]fter) ))?" +
+  "\\b(?<name>" + monthNames.join("|") + ")\\b(?: (?<after>" + dayNumbers + "))?(?<year> [0-9]{4})?", "gu");
+const monthBeforeDay = (sign) =>
+  new RegExp("(?<![0-9])(?<month>1[0-2]|[1-9]) ?" + sign + "(?: ?(?<day>[0-9]{1,2})(?![0-9]))?", "gu");
 const numericMonths = {
-  "ja-JP": monthBeforeSign("月"),
-  "ko-KR": monthBeforeSign("월"),
-  "vi-VN": /(?<=(?<!\p{L})[Tt]háng )(?:1[0-2]|[1-9])(?![0-9])/gu,
-  "zh-Hans": monthBeforeSign("月"),
-  "zh-Hant": monthBeforeSign("月"),
+  "ja-JP": monthBeforeDay("月"),
+  "ko-KR": monthBeforeDay("월"),
+  "vi-VN": /(?:(?<![0-9])(?<day>[0-9]{1,2}) )?(?<!\p{L})[Tt]háng (?<month>1[0-2]|[1-9])(?![0-9])/gu,
+  "zh-Hans": monthBeforeDay("月"),
+  "zh-Hant": monthBeforeDay("月"),
 };
 
-function withoutMonthNumbers(source, value, where, locale) {
+// "On 22 and 23 November 2026" gives 11/22 and 11/23, "In February 2023" gives 2/.
+function namedDates(source) {
+  return [...source.matchAll(namedDate)].flatMap(({ groups }) => {
+    const month = monthNames.indexOf(groups.name) + 1;
+    const days = (groups.before ?? groups.after)?.match(/[0-9]+/gu);
+    if (days) return days.map((day) => month + "/" + Number(day));
+    return groups.in || groups.year ? [month + "/"] : [];
+  });
+}
+
+function withoutNamedMonths(source, value, locale) {
   const pattern = numericMonths[locale];
   if (!pattern) return value;
-  return value.replace(pattern, (month) => {
-    assert.match(source, new RegExp("\\b" + monthNames[month - 1] + "\\b", "u"), "Month mismatch " + where);
-    return "";
+  const dates = namedDates(source);
+  const take = (date) => dates.includes(date) && dates.splice(dates.indexOf(date), 1).length === 1;
+  return value.replace(pattern, (text, ...rest) => {
+    const { month, day } = rest.at(-1);
+    return (day && take(month + "/" + Number(day))) || take(month + "/") ? " " + (day ?? "") + " " : text;
   });
 }
 
 function checkSitewide(source, value, where, locale) {
   const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
-  assert.deepEqual(numbers(withoutMonthNumbers(source, value, where, locale)), numbers(source), "Number mismatch " + where);
+  assert.deepEqual(numbers(withoutNamedMonths(source, value, locale)), numbers(source), "Number mismatch " + where);
   // ETH must not be satisfied by the last three characters of WETH.
   const assets = (s) => (s.match(/(?<![A-Za-z])W?ETH(?![A-Za-z])/gu) ?? []).sort();
   const units = assets(source);
