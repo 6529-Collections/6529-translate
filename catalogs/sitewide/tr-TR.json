@@ -12070,7 +12070,7 @@
   "museum.squiggle.steps.decide.boldOff": "Bayt 23 = {value} → 15 veya daha fazla: Bold değil",
   "museum.squiggle.steps.decide.boldOn": "Bayt 23 = {value} → 15'in altında: Slinky, Pipe veya Fuzzy geçerli değilse Bold",
   "museum.squiggle.steps.decide.forward": "Bayt 30 = {value} → 128 veya üzeri: ton değeri yukarı sayar",
-  "museum.squiggle.steps.decide.heights": "Bayt {number} = {value} → {number}. nokta, bandın tepesinden aşağı {share}% mesafede",
+  "museum.squiggle.steps.decide.heights": "Bayt {number} = {value} → {number}. nokta, bandın tepesinden aşağı %{share} mesafede",
   "museum.squiggle.steps.decide.ht": "Bayt 27 = {value} → yükseklik {ht} → bant, ortadan tuvalin yüksekliği ÷ {ht} kadar uzağa ulaşır",
   "museum.squiggle.steps.decide.hyper": "Bayt 28 = {value} → 3'ün altında: renk yayılımı 0.5 → ton her diskte iki ilerler",
   "museum.squiggle.steps.decide.pipeOff": "Bayt 22 = {value} → 32 veya üzeri: ne Pipe ne Fuzzy",
