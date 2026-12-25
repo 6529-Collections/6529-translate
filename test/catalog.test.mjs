@@ -323,6 +323,26 @@ test("sitewide amounts preserve decimal values and distinguish ETH from WETH", (
   assert.throws(() => check("Fee 2.5%", "Gebühr 5,2 %"), /Decimal mismatch/);
 });
 
+test("the month of a date may be a number where the language writes it that way", () => {
+  const check = (locale, english, text) => checkStrings({ date: english }, locale, { date: text }, false, "sitewide");
+  const english = "Deployed: 11 December 2026";
+  check("ja-JP", english, "デプロイ：2026年12月11日");
+  check("ko-KR", english, "배포: 2026년 12월 11일");
+  check("vi-VN", english, "Triển khai: ngày 11 tháng 12 năm 2026");
+  check("zh-Hans", english, "部署：2026年12月11日");
+  check("zh-Hant", english, "部署：2026年12月11日");
+  // The month in words stays valid, and one name can cover two days.
+  check("ja-JP", english, "デプロイ：2026年十二月11日");
+  check("zh-Hans", "On 22 and 23 November 2026", "2026年11月22日和11月23日");
+  assert.throws(() => check("ja-JP", english, "デプロイ：2026年11月11日"), /Month mismatch/);
+  assert.throws(() => check("zh-Hans", english, "部署：2026年12月12日"), /Number mismatch/);
+  assert.throws(() => check("vi-VN", english, "Triển khai: tháng 12 năm 2026"), /Number mismatch/);
+  // A duration is not a month, and other languages keep the month's name.
+  assert.throws(() => check("ja-JP", "Wait 3 months", "3月お待ちください"), /Month mismatch/);
+  check("ko-KR", "Wait 3 months", "3개월 기다리세요");
+  assert.throws(() => check("de-DE", english, "Bereitgestellt: 11. 12. 2026"), /Number mismatch/);
+});
+
 test("sitewide amounts stay paired with their own asset in either order", () => {
   const check = (source, value) => checkStrings({ pay: source }, "de-DE", { pay: value }, false, "sitewide");
   const source = "Pay 1 ETH and 2 WETH";

@@ -52,9 +52,31 @@ function productTermCount(value, term, locale) {
   return localized ? (value.match(localized) ?? []).length : value.split(term).length - 1;
 }
 
+// English names the month: 11 December 2026. These languages write its number:
+// 2026年12月11日, 2026년 12월 11일, ngày 11 tháng 12 năm 2026. English has no
+// digits for it, so compare that number with the name of the month instead.
+const monthNames = "January February March April May June July August September October November December".split(" ");
+const monthBeforeSign = (sign) => new RegExp("(?<![0-9])(?:1[0-2]|[1-9])(?=" + sign + ")", "gu");
+const numericMonths = {
+  "ja-JP": monthBeforeSign("月"),
+  "ko-KR": monthBeforeSign("월"),
+  "vi-VN": /(?<=(?<!\p{L})[Tt]háng )(?:1[0-2]|[1-9])(?![0-9])/gu,
+  "zh-Hans": monthBeforeSign("月"),
+  "zh-Hant": monthBeforeSign("月"),
+};
+
+function withoutMonthNumbers(source, value, where, locale) {
+  const pattern = numericMonths[locale];
+  if (!pattern) return value;
+  return value.replace(pattern, (month) => {
+    assert.match(source, new RegExp("\\b" + monthNames[month - 1] + "\\b", "u"), "Month mismatch " + where);
+    return "";
+  });
+}
+
 function checkSitewide(source, value, where, locale) {
   const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
-  assert.deepEqual(numbers(value), numbers(source), "Number mismatch " + where);
+  assert.deepEqual(numbers(withoutMonthNumbers(source, value, where, locale)), numbers(source), "Number mismatch " + where);
   // ETH must not be satisfied by the last three characters of WETH.
   const assets = (s) => (s.match(/(?<![A-Za-z])W?ETH(?![A-Za-z])/gu) ?? []).sort();
   const units = assets(source);
