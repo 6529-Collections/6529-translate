@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Bu cüzdandan edilən başqa bir dəyişiklik hələ də keçməyi gözləyir. Bir dəqiqə gözləyin, sonra yenidən cəhd edin.",
   "chainIdentity.error.SELF_RATING": "Öz kimliyinizi qiymətləndirə bilməzsiniz.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Kimliyinizdə 6529 Network-un icazə verdiyi qədər brauzer açarı var. Başqa brauzerdəki açarı söndürün və ya biri bitənədək gözləyin.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "İmzalayan cüzdanlar bunun üçün imzalama qaydalarına uyğun gəlmir. Səbəb kodu SIGNER_THRESHOLD-dir.",
   "chainIdentity.error.STALE_VERSION": "Bu, səhifə yüklənəndən sonra dəyişib. Yeniləyin və yenidən cəhd edin.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network bu dəyişikliyi həmin kimliyə tətbiq edə bilmir.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network hələ heç bir TDH saymayıb. Sonra yenidən cəhd edin.",

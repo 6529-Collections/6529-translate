@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Perubahan lain daripada dompet ini masih menunggu untuk diproses. Tunggu seminit, kemudian cuba lagi.",
   "chainIdentity.error.SELF_RATING": "Anda tidak boleh menilai identiti anda sendiri.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Identiti anda mempunyai sebanyak kunci pelayar yang dibenarkan oleh Rangkaian 6529. Matikan kunci pada pelayar lain, atau tunggu sehingga salah satu tamat.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Dompet yang menandatangani tidak memenuhi peraturan menandatangani untuk ini. Kod sebabnya ialah SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Ini telah berubah sejak halaman dimuatkan. Muat semula dan cuba lagi.",
   "chainIdentity.error.TARGET_INACTIVE": "Rangkaian 6529 tidak boleh menggunakan perubahan ini pada identiti itu.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Rangkaian 6529 belum mengira sebarang TDH. Cuba lagi kemudian.",

@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "এই ওয়ালেট থেকে আরেকটি পরিবর্তন এখনও প্রক্রিয়াকরণের জন্য অপেক্ষায় আছে। এক মিনিট অপেক্ষা করে আবার চেষ্টা করুন।",
   "chainIdentity.error.SELF_RATING": "আপনি নিজের পরিচয়কে রেট করতে পারবেন না।",
   "chainIdentity.error.SESSION_KEY_LIMIT": "6529 Network যত ব্রাউজার কী অনুমোদন করে, আপনার পরিচয়ের ততগুলো আছে। অন্য ব্রাউজারের কী বন্ধ করুন, অথবা একটি শেষ হওয়া পর্যন্ত অপেক্ষা করুন।",
+  "chainIdentity.error.SIGNER_THRESHOLD": "যে ওয়ালেটগুলো সই করেছে, সেগুলো এর সাইনিং নিয়ম পূরণ করে না। এর কারণ কোড SIGNER_THRESHOLD।",
   "chainIdentity.error.STALE_VERSION": "পৃষ্ঠা লোড হওয়ার পর থেকে এটি পরিবর্তিত হয়েছে। রিলোড করে আবার চেষ্টা করুন।",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network এই পরিচয়ে এই পরিবর্তন প্রয়োগ করতে পারে না।",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network এখনো কোনো TDH গণনা করেনি। পরে আবার চেষ্টা করুন।",

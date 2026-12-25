@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Druga promjena s ovog novčanika još čeka da prođe. Sačekajte minutu, pa pokušajte ponovo.",
   "chainIdentity.error.SELF_RATING": "Ne možete ocijeniti vlastiti identitet.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Vaš identitet ima onoliko ključeva preglednika koliko dopušta 6529 Network. Isključite ključ u drugom pregledniku ili sačekajte da jedan istekne.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Novčanici koji su potpisali ne zadovoljavaju pravila potpisivanja za ovo. Njegov razlog je kod SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Ovo se promijenilo nakon učitavanja stranice. Ponovo učitajte stranicu i pokušajte ponovo.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network ne može primijeniti ovu promjenu na taj identitet.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network još nije uračunao nijedan TDH. Pokušajte ponovo kasnije.",

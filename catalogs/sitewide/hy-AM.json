@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Այս դրամապանակից մեկ այլ փոփոխություն դեռ սպասում է անցնելուն։ Սպասեք մեկ րոպե, ապա փորձեք կրկին։",
   "chainIdentity.error.SELF_RATING": "Դուք չեք կարող գնահատել ձեր սեփական ինքնությունը։",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Ձեր ինքնությունն ունի այնքան զննարկիչի բանալի, որքան թույլ է տալիս 6529 Network-ը։ Անջատեք բանալին մեկ այլ զննարկիչում կամ սպասեք, մինչև մեկը ավարտվի։",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Ստորագրած դրամապանակները չեն բավարարում սրա ստորագրման կանոններին։ Դրա պատճառի կոդը՝ SIGNER_THRESHOLD։",
   "chainIdentity.error.STALE_VERSION": "Սա փոխվել է էջը բեռնելուց հետո։ Վերաբեռնեք և փորձեք կրկին։",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network-ը չի կարող կիրառել այս փոփոխությունը այդ ինքնության վրա։",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network-ը դեռ ոչ մի TDH չի հաշվել։ Փորձեք ավելի ուշ։",

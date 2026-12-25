@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Bidla oħra minn dan il-wallet għadha qed tistenna biex tgħaddi. Stenna minuta, imbagħad erġa' pprova.",
   "chainIdentity.error.SELF_RATING": "Ma tistax tivvaluta l-identità tiegħek stess.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "L-identità tiegħek għandha daqs kemm jippermetti n-Netwerk 6529 ċwievet tal-browser. Itfi ċ-ċavetta fuq browser ieħor, jew stenna sakemm tintemm waħda.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Il-kartieri li ffirmaw ma jissodisfawx ir-regoli ta’ ffirmar għal dan. Il-kodiċi tar-raġuni tiegħu huwa SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Dan inbidel minn meta tgħabbet il-paġna. Erġa' għabbi u erġa' pprova.",
   "chainIdentity.error.TARGET_INACTIVE": "In-Netwerk 6529 ma jistax japplika din il-bidla għal dik l-identità.",
   "chainIdentity.error.TDH_NOT_APPLIED": "In-Netwerk 6529 għadu ma għaddx ebda TDH. Erġa’ pprova aktar tard.",

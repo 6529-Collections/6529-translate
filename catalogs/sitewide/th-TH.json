@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "มีการเปลี่ยนแปลงอื่นจากกระเป๋าเงินนี้ยังรอดำเนินการอยู่ รอหนึ่งนาทีแล้วลองใหม่อีกครั้ง",
   "chainIdentity.error.SELF_RATING": "คุณไม่สามารถให้คะแนนตัวตนของคุณเองได้",
   "chainIdentity.error.SESSION_KEY_LIMIT": "ตัวตนของคุณมีคีย์เบราว์เซอร์ครบตามจำนวนสูงสุดที่ 6529 Network อนุญาตแล้ว ปิดคีย์บนเบราว์เซอร์อื่น หรือรอจนกว่าคีย์หนึ่งจะสิ้นสุด",
+  "chainIdentity.error.SIGNER_THRESHOLD": "กระเป๋าเงินที่ลงนามไม่เป็นไปตามกฎการลงนามสำหรับรายการนี้ รหัสเหตุผลคือ SIGNER_THRESHOLD",
   "chainIdentity.error.STALE_VERSION": "รายการนี้เปลี่ยนแปลงตั้งแต่โหลดหน้า โหลดใหม่แล้วลองอีกครั้ง",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network ไม่สามารถนำการเปลี่ยนแปลงนี้ไปใช้กับตัวตนนั้นได้",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network ยังไม่นับ TDH ใดๆ ลองใหม่อีกครั้งภายหลัง",

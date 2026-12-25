@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Mae newid arall o’r waled hon yn dal i aros i fynd trwodd. Arhoswch funud, yna rhowch gynnig arall arni.",
   "chainIdentity.error.SELF_RATING": "Ni allwch sgorio eich hunaniaeth eich hun.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Mae gan eich hunaniaeth gynifer o allweddi porwr ag y mae’r 6529 Network yn ei ganiatáu. Diffoddwch yr allwedd ar borwr arall, neu arhoswch nes bydd un yn dod i ben.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Nid yw'r waledi a lofnododd yn bodloni'r rheolau llofnodi ar gyfer hyn. Ei god rheswm yw SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Mae hyn wedi newid ers i’r dudalen lwytho. Ail-lwythwch a rhowch gynnig arall arni.",
   "chainIdentity.error.TARGET_INACTIVE": "Ni all y 6529 Network gymhwyso'r newid hwn i'r hunaniaeth honno.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Nid yw'r 6529 Network wedi cyfrif unrhyw TDH eto. Rhowch gynnig arall arni yn ddiweddarach.",

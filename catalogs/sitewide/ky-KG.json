@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Бул капчыктан келген дагы бир өзгөртүү дагы эле өтүп кетүүнү күтүп жатат. Бир мүнөт күтүп, кайра аракет кылыңыз.",
   "chainIdentity.error.SELF_RATING": "Сиз өзүңүздүн инсандыгыңызга рейтинг бере албайсыз.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Сиздин инсандыгыңызда 6529 Network уруксат бергендей эле көп браузер ачкычы бар. Башка браузердеги ачкычты өчүрүңүз же бирөө бүткүчө күтүңүз.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Кол койгон капчыктар бул үчүн кол коюу эрежелерине жооп бербейт. Анын себеп коду SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Бул барак жүктөлгөндөн кийин өзгөрдү. Кайра жүктөп, аракет кылыңыз.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network бул өзгөртүүнү ошол инсандыкка колдоно албайт.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network азырынча эч кандай TDH эсептеген жок. Кийинчерээк кайра аракет кылыңыз.",

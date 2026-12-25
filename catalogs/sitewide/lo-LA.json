@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "ການປ່ຽນແປງອື່ນຈາກກະເປົາເງິນນີ້ຍັງລໍຖ້າດຳເນີນການຢູ່. ລໍຖ້າສັກໜຶ່ງນາທີແລ້ວລອງໃໝ່.",
   "chainIdentity.error.SELF_RATING": "ທ່ານບໍ່ສາມາດໃຫ້ຄະແນນຕົວຕົນຂອງຕົວເອງໄດ້.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "ຕົວຕົນຂອງທ່ານມີກະແຈໃນບຣາວເຊີຫຼາຍເທົ່າທີ່ 6529 Network ອະນຸຍາດໃຫ້ແລ້ວ. ປິດກະແຈໃນບຣາວເຊີອື່ນ ຫຼື ລໍຈົນກວ່າກະແຈໜຶ່ງຈະໝົດອາຍຸ.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "ກະເປົ໋າທີ່ເຊັນບໍ່ຕອບສະໜອງກົດການເຊັນສຳລັບສິ່ງນີ້. ລະຫັດເຫດຜົນແມ່ນ SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "ສິ່ງນີ້ປ່ຽນແປງໄປແລ້ວຕັ້ງແຕ່ທີ່ໜ້ານີ້ໂຫຼດ. ໂຫຼດໃໝ່ແລ້ວລອງອີກຄັ້ງ.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network ບໍ່ສາມາດນຳການປ່ຽນແປງນີ້ໄປໃຊ້ກັບຕົວຕົນນັ້ນໄດ້.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network ຍັງບໍ່ໄດ້ນັບ TDH ໃດໆເທື່ອ. ລອງໃໝ່ພາຍຫຼັງ.",

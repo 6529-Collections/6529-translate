@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Nog 'n verandering van hierdie beursie wag steeds om deur te gaan. Wag 'n minuut en probeer dan weer.",
   "chainIdentity.error.SELF_RATING": "Jy kan nie jou eie identiteit gradeer nie.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Jou identiteit het soveel blaaier-sleutels as wat die 6529 Network toelaat. Skakel die sleutel in 'n ander blaaier af, of wag totdat een verval.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Die beursies wat onderteken het, voldoen nie aan die ondertekeningsreëls hiervoor nie. Die redekode is SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Dit het verander sedert die bladsy gelaai het. Herlaai en probeer weer.",
   "chainIdentity.error.TARGET_INACTIVE": "Die 6529 Network kan nie hierdie verandering op daardie identiteit toepas nie.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Die 6529-netwerk het nog geen TDH getel nie. Probeer later weer.",

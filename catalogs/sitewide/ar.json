@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "لا يزال تغيير آخر من هذه المحفظة بانتظار التنفيذ. انتظر دقيقة، ثم أعد المحاولة.",
   "chainIdentity.error.SELF_RATING": "لا يمكنك تقييم هويتك.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "لدى هويتك أكبر عدد من مفاتيح المتصفحات تسمح به شبكة 6529. أوقف المفتاح في متصفح آخر، أو انتظر حتى ينتهي أحدها.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "المحافظ التي وقّعت لا تستوفي قواعد التوقيع لهذا. رمز السبب هو SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "تغيّر هذا منذ تحميل الصفحة. أعد تحميل الصفحة وأعد المحاولة.",
   "chainIdentity.error.TARGET_INACTIVE": "لا يمكن لشبكة 6529 تطبيق هذا التغيير على تلك الهوية.",
   "chainIdentity.error.TDH_NOT_APPLIED": "لم تحتسب شبكة 6529 أي TDH بعد. أعد المحاولة لاحقاً.",

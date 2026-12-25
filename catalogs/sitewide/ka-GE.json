@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "ამ საფულიდან სხვა ცვლილება ჯერ კიდევ ელოდება გავლას. დაელოდეთ ერთი წუთით და სცადეთ ხელახლა.",
   "chainIdentity.error.SELF_RATING": "საკუთარი იდენტობის შეფასება არ შეგიძლიათ.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "თქვენს იდენტობას იმდენი ბრაუზერის გასაღები აქვს, რამდენსაც 6529 Network უშვებს. გამორთეთ გასაღები სხვა ბრაუზერში ან დაელოდეთ ერთის დასრულებას.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "ხელმომწერი საფულეები ამ ოპერაციისთვის ხელმოწერის წესებს არ აკმაყოფილებენ. მიზეზის კოდია SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "ეს გვერდი ჩატვირთვის შემდეგ შეიცვალა. გადატვირთეთ და სცადეთ ხელახლა.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network-ს ეს ცვლილება ამ იდენტობაზე ვერ გამოიყენებს.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network-ს ჯერ არცერთი TDH არ დაუთვლია. სცადეთ მოგვიანებით.",

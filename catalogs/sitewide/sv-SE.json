@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "En annan ändring från denna plånbok väntar fortfarande på att gå igenom. Vänta en minut och försök igen.",
   "chainIdentity.error.SELF_RATING": "Du kan inte betygsätta din egen identitet.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Din identitet har så många webbläsarnycklar som 6529 Network tillåter. Stäng av nyckeln i en annan webbläsare eller vänta tills en av dem upphör.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Plånböckerna som signerade uppfyller inte signeringsreglerna för detta. Dess orsakskod är SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Detta ändrades sedan sidan laddades. Ladda om och försök igen.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network kan inte tillämpa denna ändring på den identiteten.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network har inte räknat någon TDH än. Försök igen senare.",

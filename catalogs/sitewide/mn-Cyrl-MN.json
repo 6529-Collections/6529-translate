@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Энэ түрийвчнээс гарсан өөр нэг өөрчлөлт хараахан дамжин гарахаар хүлээгдэж байна. Нэг минут хүлээгээд дахин оролдоно уу.",
   "chainIdentity.error.SELF_RATING": "Та өөрийн таниулыг үнэлэх боломжгүй.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Таны таниулд 6529 Network-ийн зөвшөөрдөг хэмжээгээр хөтчийн түлхүүр байна. Өөр хөтөч дээрх түлхүүрийг унтраах эсвэл нэг нь дуусахыг хүлээнэ үү.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Гарын үсэг зурсан түрийвчнүүд энэ зүйлд тавигдах гарын үсгийн дүрмийг хангахгүй байна. Шалтгааны код нь SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Хуудас ачаалснаас хойш энэ өөрчлөгдсөн байна. Дахин ачаалаад дахин оролдоно уу.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network энэ өөрчлөлтийг тэр таниулд хэрэгжүүлж чадахгүй.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network хараахан TDH тооцоогүй байна. Дараа дахин оролдоно уу.",

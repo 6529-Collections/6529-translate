@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Un altre canvi d'aquesta cartera encara està esperant a passar. Espera un minut i torna-ho a provar.",
   "chainIdentity.error.SELF_RATING": "No pots valorar la teva pròpia identitat.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "La teva identitat té tantes claus de navegador com permet la 6529 Network. Desactiva la clau d'un altre navegador o espera que una acabi.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Les carteres que han signat no compleixen les regles de signatura per a això. El seu codi de motiu és SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Això ha canviat des que es va carregar la pàgina. Recarrega-la i torna-ho a provar.",
   "chainIdentity.error.TARGET_INACTIVE": "La 6529 Network no pot aplicar aquest canvi a aquesta identitat.",
   "chainIdentity.error.TDH_NOT_APPLIED": "La 6529 Network encara no ha comptat cap TDH. Torna-ho a provar més endavant.",

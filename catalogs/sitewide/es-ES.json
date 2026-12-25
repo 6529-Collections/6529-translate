@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Otro cambio de esta cartera aún está en espera de procesarse. Espera un minuto e inténtalo de nuevo.",
   "chainIdentity.error.SELF_RATING": "No puedes valorar tu propia identidad.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Tu identidad tiene tantas claves de navegador como permite la 6529 Network. Desactiva la clave en otro navegador o espera a que finalice una.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Las carteras que firmaron no cumplen las reglas de firma para esto. Su código de motivo es SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Esto ha cambiado desde que se cargó la página. Recarga e inténtalo de nuevo.",
   "chainIdentity.error.TARGET_INACTIVE": "La 6529 Network no puede aplicar este cambio a esa identidad.",
   "chainIdentity.error.TDH_NOT_APPLIED": "La red 6529 aún no ha contabilizado ningún TDH. Inténtalo de nuevo más tarde.",

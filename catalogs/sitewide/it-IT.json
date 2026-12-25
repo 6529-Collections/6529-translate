@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Un'altra modifica da questo wallet è ancora in attesa di essere elaborata. Aspetta un minuto, poi riprova.",
   "chainIdentity.error.SELF_RATING": "Non puoi valutare la tua identità.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "La tua identità ha già tutte le chiavi browser consentite dal 6529 Network. Disattiva la chiave su un altro browser o aspetta che una scada.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "I wallet che hanno firmato non soddisfano le regole di firma per questo. Il suo codice motivo è SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Questo è cambiato da quando la pagina è stata caricata. Ricarica e riprova.",
   "chainIdentity.error.TARGET_INACTIVE": "La 6529 Network non può applicare questa modifica a quell'identità.",
   "chainIdentity.error.TDH_NOT_APPLIED": "La 6529 Network non ha ancora conteggiato alcun TDH. Riprova più tardi.",

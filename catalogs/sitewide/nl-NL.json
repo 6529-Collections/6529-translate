@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Een andere wijziging van deze wallet wacht nog op verwerking. Wacht een minuut en probeer het opnieuw.",
   "chainIdentity.error.SELF_RATING": "Je kunt je eigen identiteit niet beoordelen.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Je identiteit heeft zoveel browsersleutels als het 6529 Network toestaat. Schakel de sleutel op een andere browser uit of wacht tot een ervan eindigt.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "De wallets die hebben ondertekend, voldoen niet aan de autorisatieregels hiervoor. De redencode is SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Dit is gewijzigd sinds de pagina is geladen. Herlaad en probeer het opnieuw.",
   "chainIdentity.error.TARGET_INACTIVE": "Het 6529 Network kan deze wijziging niet toepassen op die identiteit.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Het 6529 Network heeft TDH nog niet meegerekend. Probeer het later opnieuw.",

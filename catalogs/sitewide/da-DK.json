@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "En anden ændring fra denne wallet venter stadig på at blive gennemført. Vent et minut, og prøv igen.",
   "chainIdentity.error.SELF_RATING": "Du kan ikke vurdere din egen identitet.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Din identitet har lige så mange browsernøgler, som 6529 Network tillader. Slå nøglen fra i en anden browser, eller vent, til en af dem slutter.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "De wallets, der signerede, opfylder ikke signeringsreglerne for dette. Årsagskoden er SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Dette er ændret, siden denne side blev indlæst. Genindlæs siden, og prøv igen.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network kan ikke anvende denne ændring på den identitet.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network har ikke talt nogen TDH endnu. Prøv igen senere.",

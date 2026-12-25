@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Một thay đổi khác từ ví này vẫn đang chờ được xử lý. Hãy chờ một phút rồi thử lại.",
   "chainIdentity.error.SELF_RATING": "Bạn không thể xếp hạng danh tính của chính mình.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Danh tính của bạn đã có số khóa trình duyệt tối đa mà Mạng 6529 cho phép. Hãy tắt khóa trên một trình duyệt khác, hoặc đợi đến khi một khóa hết hạn.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Các ví đã ký không đáp ứng các quy tắc ký cho thao tác này. Mã lý do là SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Dữ liệu này đã thay đổi kể từ khi trang được tải. Hãy tải lại và thử lại.",
   "chainIdentity.error.TARGET_INACTIVE": "Mạng 6529 không thể áp dụng thay đổi này cho danh tính đó.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Mạng 6529 vẫn chưa tính bất kỳ TDH nào. Hãy thử lại sau.",

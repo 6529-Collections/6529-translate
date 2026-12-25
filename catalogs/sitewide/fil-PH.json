@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "May isa pang pagbabago mula sa wallet na ito na naghihintay pa ring maiproseso. Maghintay ng isang minuto, pagkatapos ay subukan ulit.",
   "chainIdentity.error.SELF_RATING": "Hindi mo puwedeng i-rate ang sarili mong identity.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Puno na ang mga browser key ng iyong identity ayon sa pinapayagan ng 6529 Network. I-off ang key sa ibang browser, o maghintay hanggang matapos ang isa.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Hindi natutugunan ng mga wallet na pumirma ang mga tuntunin sa paglagda para dito. Ang code ng dahilan nito ay SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Nagbago ito mula nang mag-load ang page. I-refresh at subukan ulit.",
   "chainIdentity.error.TARGET_INACTIVE": "Hindi mailalapat ng 6529 Network ang pagbabagong ito sa identity na iyon.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Wala pang binibilang na TDH ang 6529 Network. Subukan ulit mamaya.",

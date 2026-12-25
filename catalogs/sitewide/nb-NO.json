@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "En annen endring fra denne lommeboken venter fortsatt på å bli behandlet. Vent et minutt og prøv igjen.",
   "chainIdentity.error.SELF_RATING": "Du kan ikke vurdere din egen identitet.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Identiteten din har så mange nettlesernøkler som 6529 Network tillater. Slå av nøkkelen i en annen nettleser, eller vent til én utløper.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Lommebøkene som signerte, oppfyller ikke signeringsreglene for dette. Årsakskoden er SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Dette ble endret siden siden ble lastet inn. Last inn på nytt og prøv igjen.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network kan ikke anvende denne endringen på den identiteten.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network har ikke telt noen TDH ennå. Prøv igjen senere.",

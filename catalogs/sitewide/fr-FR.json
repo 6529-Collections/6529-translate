@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Un autre changement depuis ce portefeuille est encore en attente d'application. Attendez une minute, puis réessayez.",
   "chainIdentity.error.SELF_RATING": "Vous ne pouvez pas attribuer de note à votre propre identité.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Votre identité a autant de clés de navigateur que le 6529 Network l'autorise. Désactivez la clé sur un autre navigateur ou attendez qu'une clé expire.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Les portefeuilles ayant signé ne satisfont pas aux règles de signature pour cette transaction. Son code de motif est SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Ceci a changé depuis le chargement de la page. Rechargez et réessayez.",
   "chainIdentity.error.TARGET_INACTIVE": "Le 6529 Network ne peut pas appliquer ce changement à cette identité.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Le réseau 6529 n’a encore comptabilisé aucun TDH. Réessayez plus tard.",

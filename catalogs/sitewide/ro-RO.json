@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "O altă modificare de la acest portofel încă așteaptă să treacă. Așteaptă un minut, apoi încearcă din nou.",
   "chainIdentity.error.SELF_RATING": "Nu îți poți evalua propria identitate.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Identitatea ta are atâtea chei de browser câte permite 6529 Network. Dezactivează cheia din alt browser sau așteaptă până când una se încheie.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Portofelele care au semnat nu îndeplinesc regulile de semnare pentru asta. Codul motivului este SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "Asta s-a schimbat de când s-a încărcat pagina. Reîncarcă și încearcă din nou.",
   "chainIdentity.error.TARGET_INACTIVE": "6529 Network nu poate aplica această modificare acelei identități.",
   "chainIdentity.error.TDH_NOT_APPLIED": "6529 Network nu a numărat încă niciun TDH. Încearcă din nou mai târziu.",
