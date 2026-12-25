@@ -10894,7 +10894,7 @@
   "museum.catalogue.faq.record.release.p2": "Iga väljaanne nimetab kaks IPFS-is hoitavat loendit: manifesti kõigist kirjetest, mida see sisaldab, ja failiindeksi kõigist failidest koos iga faili suuruse, sõrmejälje ja aadressiga. Pitser määrab, kui palju kirjeid väljaanne sisaldab, ja manifest ütleb, millised need on. 6529 Provenance'i tööriistakomplekti verify-skript, vaba tarkvara, mis loeb ja kontrollib registreid, kinnitab, et need kaks on kooskõlas.",
   "museum.catalogue.faq.record.release.p3": "Väljaanne 1 sisaldab kogu kataloogi, 3 676 kirjet. See avati 11. detsembril 2026 kell 22:23 UTC, võttis oma kirjed vastu neljakümne seitsmes tehingus ja pitseeriti kell 22:39 UTC.",
   "museum.catalogue.faq.record.release.question": "Mis on väljaanne ja mida tähendab „pitseeritud“?",
-  "museum.catalogue.faq.record.where.cid": "selle CID, nende sisu aadress IPFS-is;",
+  "museum.catalogue.faq.record.where.cid": "selle CID ehk selle sisu aadress IPFS-is;",
   "museum.catalogue.faq.record.where.hash": "selle räsi, lühike sõrmejälg, mis on arvutatud kirje sisust ja mis muutub, kui muutub kas või üks märk;",
   "museum.catalogue.faq.record.where.history": "kirje, millele see kuulub, ja selle koht selle kirje ajaloos.",
   "museum.catalogue.faq.record.where.p1": "Ethereum hoiab lühifakte, mille abil lugeja saab kõike muud kontrollida. Iga kirje iga versiooni kohta säilitab register:",
