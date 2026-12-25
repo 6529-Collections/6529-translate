@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Publik",
   "dropForge.settings.helpPublicLive": "Saat pembaruan sudah on-chain",
   "dropForge.settings.helpReset": "Atur Ulang Langganan menghapus data pelanggan yang telah disiapkan sehingga Anda dapat memilih mode persiapan lagi. Unggahan artis dan tim tetap disimpan.",
-  "dropForge.settings.helpRetry": "Izin admin kontrak yang hilang atau ETH yang tidak cukup dapat memicu satu percobaan ulang otomatis per fase jika waktu masih cukup. Untuk Fase 0, percobaan ulang biasanya dijadwalkan pukul {time}. Lihat Percobaan berikutnya di Launch untuk percobaan ulang yang dijadwalkan.",
+  "dropForge.settings.helpRetry": "Izin admin kontrak yang hilang atau ETH yang tidak cukup dapat memicu satu percobaan ulang otomatis per fase jika waktu masih cukup. Untuk Fase 0, percobaan ulang biasanya dijadwalkan pukul {time}. Untuk melihat jadwal percobaan ulang, lihat “Percobaan berikutnya” di halaman “Luncurkan Klaim”.",
   "dropForge.settings.helpRetryNow": "Setelah memperbaiki dompet, gunakan Coba lagi sekarang selama jendela fase masih memungkinkan.",
   "dropForge.settings.helpRetryTitle": "Blokir dompet dan percobaan ulang",
   "dropForge.settings.helpScheduledTimes": "Ini adalah waktu terjadwal. Airdrop menunggu konfirmasi on-chain yang diperlukan.",

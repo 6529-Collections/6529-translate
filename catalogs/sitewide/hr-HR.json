@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Javno",
   "dropForge.settings.helpPublicLive": "Kada je ažuriranje na lancu",
   "dropForge.settings.helpReset": "„Ponovno postavi pretplate“ briše pripremljene podatke o pretplatnicima kako biste ponovno mogli odabrati način pripreme. Učitani podaci za umjetnika i tim ostaju.",
-  "dropForge.settings.helpRetry": "Nedostatak administratorskih dopuštenja ugovora ili nedovoljno ETH-a može pokrenuti jedan automatski ponovni pokušaj po fazi ako preostane dovoljno vremena. Za fazu 0 taj se pokušaj obično zakazuje za {time}. Pogledajte „Sljedeći pokušaj“ u Launchu za zakazani ponovni pokušaj.",
+  "dropForge.settings.helpRetry": "Nedostatak administratorskih dopuštenja ugovora ili nedovoljno ETH-a može pokrenuti jedan automatski ponovni pokušaj po fazi ako preostane dovoljno vremena. Za fazu 0 taj se pokušaj obično zakazuje za {time}. Zakazani ponovni pokušaj potražite na stranici za pokretanje pod „Sljedeći pokušaj“.",
   "dropForge.settings.helpRetryNow": "Nakon što popravite novčanik, upotrijebite „Pokušaj ponovno sada“ dok to još dopušta vremenski prozor faze.",
   "dropForge.settings.helpRetryTitle": "Blokade novčanika i ponovni pokušaji",
   "dropForge.settings.helpScheduledTimes": "Ovo su zakazana vremena. Airdropovi čekaju potrebne potvrde na lancu.",

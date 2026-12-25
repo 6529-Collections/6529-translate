@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Công khai",
   "dropForge.settings.helpPublicLive": "Khi bản cập nhật đã lên chuỗi",
   "dropForge.settings.helpReset": "Đặt lại Đăng ký sẽ xóa dữ liệu người đăng ký đã chuẩn bị để bạn có thể chọn lại chế độ chuẩn bị. Các tệp tải lên của nghệ sĩ và nhóm được giữ lại.",
-  "dropForge.settings.helpRetry": "Thiếu quyền quản trị viên hợp đồng hoặc không đủ ETH có thể kích hoạt một lần thử lại tự động cho mỗi giai đoạn nếu còn đủ thời gian. Với Giai đoạn 0, lần thử lại thường diễn ra lúc {time}. Xem Next attempt trong Launch để biết lần thử lại đã lên lịch.",
+  "dropForge.settings.helpRetry": "Thiếu quyền quản trị viên hợp đồng hoặc không đủ ETH có thể kích hoạt một lần thử lại tự động cho mỗi giai đoạn nếu còn đủ thời gian. Với Giai đoạn 0, lần thử lại thường diễn ra lúc {time}. Xem “Lần thử tiếp theo” trên trang “Khởi chạy Claim” để biết thời gian thử lại đã lên lịch.",
   "dropForge.settings.helpRetryNow": "Sau khi khắc phục ví, dùng Retry now khi khung thời gian của giai đoạn vẫn cho phép.",
   "dropForge.settings.helpRetryTitle": "Ví bị chặn và thử lại",
   "dropForge.settings.helpScheduledTimes": "Đây là các thời điểm đã lên lịch. Airdrop chờ các xác nhận trên chuỗi theo yêu cầu.",

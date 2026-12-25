@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Pubblico",
   "dropForge.settings.helpPublicLive": "Quando l’aggiornamento è on-chain",
   "dropForge.settings.helpReset": "Reset Subscriptions cancella il lavoro sugli iscritti, così puoi scegliere di nuovo una modalità di preparazione. I caricamenti di artista e team vengono mantenuti.",
-  "dropForge.settings.helpRetry": "La mancanza del permesso di admin del contratto o ETH insufficienti possono attivare un nuovo tentativo automatico per fase, se resta tempo a sufficienza. Per la Fase 0, questo nuovo tentativo è di norma previsto alle {time}. Vedi Next attempt in Launch per il nuovo tentativo programmato.",
+  "dropForge.settings.helpRetry": "La mancanza del permesso di admin del contratto o ETH insufficienti possono attivare un nuovo tentativo automatico per fase, se resta tempo a sufficienza. Per la Fase 0, questo nuovo tentativo è di norma previsto alle {time}. Vedi «Prossimo tentativo» in «Lancia claim» per il nuovo tentativo programmato.",
   "dropForge.settings.helpRetryNow": "Dopo aver sistemato il wallet, usa Retry now finché la finestra della fase lo consente.",
   "dropForge.settings.helpRetryTitle": "Blocchi del wallet e nuovi tentativi",
   "dropForge.settings.helpScheduledTimes": "Questi sono orari programmati. Gli airdrop attendono le conferme on-chain richieste.",

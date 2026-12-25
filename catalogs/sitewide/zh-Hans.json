@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "公开",
   "dropForge.settings.helpPublicLive": "当更新上链时",
   "dropForge.settings.helpReset": "“重置订阅”会清除已准备的订阅者数据，以便你再次选择准备模式。艺术家和团队上传内容会保留。",
-  "dropForge.settings.helpRetry": "缺少合约管理员权限或 ETH 不足时，如果剩余时间充足，每个阶段可触发一次自动重试。阶段 0 的重试通常安排在 {time}。请在 Launch 的“下次尝试”中查看计划的重试。",
+  "dropForge.settings.helpRetry": "缺少合约管理员权限或 ETH 不足时，如果剩余时间充足，每个阶段可触发一次自动重试。阶段 0 的重试通常安排在 {time}。请在“Launch 申领列表”页面的“下次尝试”中查看计划的重试时间。",
   "dropForge.settings.helpRetryNow": "修复钱包后，在阶段窗口仍允许时使用“立即重试”。",
   "dropForge.settings.helpRetryTitle": "钱包阻止和重试",
   "dropForge.settings.helpScheduledTimes": "这些是计划时间。空投会等待所需的链上确认。",

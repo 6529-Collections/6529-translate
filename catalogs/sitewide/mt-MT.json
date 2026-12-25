@@ -20763,7 +20763,7 @@
   "user.collected.stats.walletActivity.action.receivedAirdrop": "{wallet} irċieva airdrop ta’ {item}",
   "user.collected.stats.walletActivity.action.receivedBurn": "{wallet} irċieva burn ta' {item} mingħand {sender}",
   "user.collected.stats.walletActivity.action.seized": "{wallet} irċieva {item} mal-ħruġ {price}",
-  "user.collected.stats.walletActivity.action.seizedTo": "{wallet} ħoloq {item} {recipient} {price}",
+  "user.collected.stats.walletActivity.action.seizedTo": "{wallet} għamel mint ta' {item} {recipient} {price}",
   "user.collected.stats.walletActivity.action.sold": "{wallet} biegħ {item} lil {recipient} għal {price}",
   "user.collected.stats.walletActivity.action.transferred": "{wallet} ittrasferixxa {item} lil {recipient} għal {price}",
   "user.collected.stats.walletActivity.empty.airdrops": "L-ebda airdrop",

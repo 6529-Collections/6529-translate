@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "公開",
   "dropForge.settings.helpPublicLive": "當更新上鏈時",
   "dropForge.settings.helpReset": "「重設訂閱」會清除已準備的訂閱者資料，讓你再次選擇準備模式。藝術家與團隊上傳內容會保留。",
-  "dropForge.settings.helpRetry": "缺少合約管理員權限或 ETH 不足時，若時間仍足夠，每個 Phase 可觸發一次自動重試。Phase 0 的重試通常排定在 {time}。請在 Launch 的「下次嘗試」查看排定的重試。",
+  "dropForge.settings.helpRetry": "缺少合約管理員權限或 ETH 不足時，若時間仍足夠，每個 Phase 可觸發一次自動重試。Phase 0 的重試通常排定在 {time}。請在「Launch 申領列表」頁面的「下次嘗試」查看排定的重試時間。",
   "dropForge.settings.helpRetryNow": "修正錢包後，若 Phase 時間窗仍允許，請使用「立即重試」。",
   "dropForge.settings.helpRetryTitle": "錢包封鎖與重試",
   "dropForge.settings.helpScheduledTimes": "這些是排定時間。空投會等待所需的鏈上確認。",

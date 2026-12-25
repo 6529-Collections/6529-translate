@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Pampubliko",
   "dropForge.settings.helpPublicLive": "Kapag nasa on-chain na ang update",
   "dropForge.settings.helpReset": "Binubura ng “I-reset ang mga subscription” ang inihandang data ng mga subscriber para makapili ka muli ng mode ng paghahanda. Mananatili ang mga upload ng artist at team.",
-  "dropForge.settings.helpRetry": "Ang kakulangan ng pahintulot ng admin ng kontrata o hindi sapat na ETH ay maaaring mag-trigger ng isang awtomatikong pagtatangka muli bawat phase kung sapat pa ang natitirang oras. Para sa Phase 0, karaniwang nakatakda sa {time} ang pagtatangka muling ito. Tingnan ang Next attempt sa Launch para sa nakatakdang pagtatangka muli.",
+  "dropForge.settings.helpRetry": "Ang kakulangan ng pahintulot ng admin ng kontrata o hindi sapat na ETH ay maaaring mag-trigger ng isang awtomatikong pagtatangka muli bawat phase kung sapat pa ang natitirang oras. Para sa Phase 0, karaniwang nakatakda sa {time} ang muling pagsubok na ito. Para malaman ang oras ng nakatakdang muling pagsubok, tingnan ang “Susunod na pagtatangka” sa pahinang “Ilunsad ang mga Claim”.",
   "dropForge.settings.helpRetryNow": "Pagkatapos ayusin ang wallet, gamitin ang Retry now habang pinapayagan pa ito ng window ng phase.",
   "dropForge.settings.helpRetryTitle": "Mga hadlang sa wallet at mga pagtatangka muli",
   "dropForge.settings.helpScheduledTimes": "Ito ay mga nakatakdang oras. Naghihintay ang mga airdrop sa mga kinakailangang on-chain na kumpirmasyon.",

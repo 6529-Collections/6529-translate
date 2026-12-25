@@ -20762,7 +20762,7 @@
   "user.collected.stats.walletActivity.action.received": "{wallet} tog emot {item} från {sender} {price}",
   "user.collected.stats.walletActivity.action.receivedAirdrop": "{wallet} tog emot airdrop {item}",
   "user.collected.stats.walletActivity.action.receivedBurn": "{wallet} tog emot bränning {item} från {sender}",
-  "user.collected.stats.walletActivity.action.seized": "{wallet} präglade {item} {price}",
+  "user.collected.stats.walletActivity.action.seized": "{wallet} fick {item} vid präglingen {price}",
   "user.collected.stats.walletActivity.action.seizedTo": "{wallet} präglade {item} {recipient} {price}",
   "user.collected.stats.walletActivity.action.sold": "{wallet} sålde {item} till {recipient} {price}",
   "user.collected.stats.walletActivity.action.transferred": "{wallet} överförde {item} till {recipient} {price}",

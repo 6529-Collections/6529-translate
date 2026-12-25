@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "İctimai",
   "dropForge.settings.helpPublicLive": "Yeniləmə on-chain olduqda",
   "dropForge.settings.helpReset": "“Abunəlikləri sıfırla” hazırlanmış abunəçi məlumatlarını silir ki, hazırlıq rejimini yenidən seçə biləsiniz. Rəssam və komanda yükləmələri saxlanılır.",
-  "dropForge.settings.helpRetry": "Müqavilə administratoru icazəsinin olmaması və ya kifayət qədər ETH-in olmaması, kifayət qədər vaxt qaldıqda hər mərhələ üçün bir avtomatik təkrar cəhdə səbəb ola bilər. Mərhələ 0 üçün təkrar cəhd adətən {time} vaxtına planlaşdırılır. Planlaşdırılmış təkrar cəhd üçün Launch-da Next attempt bölməsinə baxın.",
+  "dropForge.settings.helpRetry": "Müqavilə administratoru icazəsinin olmaması və ya kifayət qədər ETH-in olmaması, kifayət qədər vaxt qaldıqda hər mərhələ üçün bir avtomatik təkrar cəhdə səbəb ola bilər. Mərhələ 0 üçün təkrar cəhd adətən {time} vaxtına planlaşdırılır. Planlaşdırılmış təkrar cəhdin vaxtı üçün işə salma səhifəsində «Növbəti cəhd» sətrinə baxın.",
   "dropForge.settings.helpRetryNow": "Cüzdanı düzəltdikdən sonra, mərhələ pəncərəsi hələ imkan verdikdə Retry now istifadə edin.",
   "dropForge.settings.helpRetryTitle": "Cüzdan blokları və təkrar cəhdlər",
   "dropForge.settings.helpScheduledTimes": "Bunlar planlaşdırılmış vaxtlardır. Airdroplar tələb olunan on-chain təsdiqləri gözləyir.",

@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Público",
   "dropForge.settings.helpPublicLive": "Cuando la actualización está on-chain",
   "dropForge.settings.helpReset": "«Restablecer suscripciones» borra los datos preparados de los suscriptores para que puedas volver a elegir un modo de preparación. Las cargas del artista y del equipo se conservan.",
-  "dropForge.settings.helpRetry": "La falta de permiso de administrador del contrato o un saldo insuficiente de ETH pueden activar un reintento automático por fase si queda tiempo suficiente. El reintento de la Fase 0 se programa normalmente a las {time}. Consulta Next attempt en Launch para ver el reintento programado.",
+  "dropForge.settings.helpRetry": "La falta de permiso de administrador del contrato o un saldo insuficiente de ETH pueden activar un reintento automático por fase si queda tiempo suficiente. El reintento de la Fase 0 se programa normalmente a las {time}. Consulta «Próximo intento» en Launch para ver el reintento programado.",
   "dropForge.settings.helpRetryNow": "Después de corregir la billetera, usa Retry now mientras la ventana de la fase lo permita.",
   "dropForge.settings.helpRetryTitle": "Bloqueos de billetera y reintentos",
   "dropForge.settings.helpScheduledTimes": "Estas son horas programadas. Los airdrops esperan las confirmaciones on-chain necesarias.",

@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Publisks",
   "dropForge.settings.helpPublicLive": "Kad atjauninājums ir ķēdē",
   "dropForge.settings.helpReset": "Darbība “Atiestatīt abonementus” notīra sagatavotos abonentu datus, lai jūs varētu atkal izvēlēties sagatavošanas režīmu. Tiek saglabātas mākslinieka un komandas augšupielādes.",
-  "dropForge.settings.helpRetry": "Trūkstoša līguma administratora atļauja vai nepietiekams ETH var izraisīt vienu automātisku atkārtotu mēģinājumu katrai fāzei, ja paliek pietiekami daudz laika. 0. fāzes atkārtotais mēģinājums parasti ir paredzēts plkst. {time}. Skatiet Next attempt sadaļā Launch, lai redzētu ieplānoto atkārtoto mēģinājumu.",
+  "dropForge.settings.helpRetry": "Trūkstoša līguma administratora atļauja vai nepietiekams ETH var izraisīt vienu automātisku atkārtotu mēģinājumu katrai fāzei, ja paliek pietiekami daudz laika. 0. fāzes atkārtotais mēģinājums parasti ir paredzēts plkst. {time}. Ieplānotā atkārtotā mēģinājuma laiku skatiet palaišanas lapas rindā “Nākamais mēģinājums”.",
   "dropForge.settings.helpRetryNow": "Pēc maka labošanas izmantojiet Retry now, kamēr fāzes logs to vēl pieļauj.",
   "dropForge.settings.helpRetryTitle": "Maka bloķējumi un atkārtotie mēģinājumi",
   "dropForge.settings.helpScheduledTimes": "Šie ir ieplānotie laiki. Airdrop gaida nepieciešamos ķēdes apstiprinājumus.",

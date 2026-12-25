@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Publiczny",
   "dropForge.settings.helpPublicLive": "Gdy aktualizacja jest on-chain",
   "dropForge.settings.helpReset": "Opcja Resetuj subskrypcje usuwa przygotowane dane subskrybentów, dzięki czemu możesz ponownie wybrać tryb przygotowania. Przesłane dane artysty i zespołu są zachowywane.",
-  "dropForge.settings.helpRetry": "Brak uprawnień administratora kontraktu lub niewystarczająca kwota ETH może wywołać jedną automatyczną ponowną próbę na fazę, jeśli pozostanie wystarczająco dużo czasu. W fazie 0 ta ponowna próba jest zwykle zaplanowana na {time}. Zaplanowaną ponowną próbę znajdziesz w sekcji Następna próba w Launch.",
+  "dropForge.settings.helpRetry": "Brak uprawnień administratora kontraktu lub niewystarczająca kwota ETH może wywołać jedną automatyczną ponowną próbę na fazę, jeśli pozostanie wystarczająco dużo czasu. W fazie 0 ta ponowna próba jest zwykle zaplanowana na {time}. Termin ponownej próby znajdziesz na stronie uruchamiania w wierszu „Następna próba”.",
   "dropForge.settings.helpRetryNow": "Po naprawieniu portfela użyj Ponów teraz, dopóki okno fazy na to pozwala.",
   "dropForge.settings.helpRetryTitle": "Blokady portfela i ponowne próby",
   "dropForge.settings.helpScheduledTimes": "To są zaplanowane godziny. Airdropy czekają na wymagane potwierdzenia on-chain.",

@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "Public",
   "dropForge.settings.helpPublicLive": "Quand la mise à jour est on-chain",
   "dropForge.settings.helpReset": "Reset Subscriptions efface le travail lié aux abonnés afin que vous puissiez à nouveau choisir un mode de préparation. Les téléversements de l’artiste et de l’équipe sont conservés.",
-  "dropForge.settings.helpRetry": "Une permission d’administrateur du contrat manquante ou un solde ETH insuffisant peut déclencher une nouvelle tentative automatique par phase s’il reste suffisamment de temps. Pour la phase 0, cette nouvelle tentative est normalement prévue à {time}. Consultez Next attempt dans Launch pour connaître la nouvelle tentative planifiée.",
+  "dropForge.settings.helpRetry": "Une permission d’administrateur du contrat manquante ou un solde ETH insuffisant peut déclencher une nouvelle tentative automatique par phase s’il reste suffisamment de temps. Pour la phase 0, cette nouvelle tentative est normalement prévue à {time}. Consultez « Prochaine tentative » dans Launch pour connaître la nouvelle tentative planifiée.",
   "dropForge.settings.helpRetryNow": "Après avoir corrigé le portefeuille, utilisez Retry now tant que la fenêtre de la phase le permet encore.",
   "dropForge.settings.helpRetryTitle": "Blocages du portefeuille et nouvelles tentatives",
   "dropForge.settings.helpScheduledTimes": "Il s’agit d’heures planifiées. Les airdrops attendent les confirmations on-chain requises.",

@@ -7269,7 +7269,7 @@
   "dropForge.settings.helpPublic": "공개",
   "dropForge.settings.helpPublicLive": "업데이트가 온체인에 올라가면",
   "dropForge.settings.helpReset": "구독 재설정은 구독자 작업을 초기화하여 준비 모드를 다시 선택할 수 있게 해요. 아티스트 및 팀 업로드는 유지돼요.",
-  "dropForge.settings.helpRetry": "컨트랙트 관리자 권한 누락 또는 ETH 부족 시 시간이 충분하면 단계당 자동 재시도가 한 번 실행될 수 있어요. 0단계의 재시도는 일반적으로 {time}에 이루어져요. 예약된 재시도는 런치의 다음 시도에서 확인하세요.",
+  "dropForge.settings.helpRetry": "컨트랙트 관리자 권한 누락 또는 ETH 부족 시 시간이 충분하면 단계당 자동 재시도가 한 번 실행될 수 있어요. 0단계의 재시도는 일반적으로 {time}에 이루어져요. 예약된 재시도 시간은 ‘Launch 청구 목록’ 화면의 ‘다음 시도’에서 확인하세요.",
   "dropForge.settings.helpRetryNow": "지갑 문제를 해결한 후 단계 기간이 허용하는 동안 지금 다시 시도를 사용하세요.",
   "dropForge.settings.helpRetryTitle": "지갑 차단 및 재시도",
   "dropForge.settings.helpScheduledTimes": "예약된 시간이에요. 에어드롭은 필요한 온체인 확인을 기다려요.",
