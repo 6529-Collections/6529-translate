@@ -21343,7 +21343,7 @@
   "validator.guide.template": "il modello",
   "validator.guide.terminal": "In un terminale, nella cartella in cui l’hai salvato, esegui:",
   "validator.guide.terminalArchive": "Archivio per il terminale",
-  "validator.guide.todayAlt": "La pagina Oggi dell’app dopo la configurazione: È tutto pronto. La tua prima firma è domani.",
+  "validator.guide.todayAlt": "La pagina Today dell’app dopo la configurazione: È tutto pronto. La tua prima firma è domani.",
   "validator.guide.unavailable": "La release di test non è ancora disponibile. Quando lo sarà, i suoi download compariranno qui.",
   "validator.guide.unsafe": "La release più recente, {version}, è indicata come non sicura da eseguire, quindi non è offerta qui.",
   "validator.guide.upgrade": "Se è installata una release di test precedente, esegui il nuovo Setup.exe sopra di essa. Sostituisce la release precedente, rimuove eventuali voci extra di 6529 Validator in App installate e conserva la tua chiave e i tuoi record.",
