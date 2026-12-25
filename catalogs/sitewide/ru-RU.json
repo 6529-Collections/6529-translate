@@ -22070,7 +22070,7 @@
   "validatorGuide.reading.prose.yourComputer.validatorWorksOnlyWhileComputerAwake": "Валидатор работает, только пока компьютер не спит. Экран можно заблокировать. В спящем режиме валидатор останавливается.",
   "validatorGuide.reading.prose.yourComputer.waitUntilSaysTookUnderMinutes": "Подождите, пока в разделе {label1} не появится {label2} или {label3}. В наших тестах на Windows и Ubuntu это заняло меньше 2 минут. Если через 10 минут соединения нет, см. {link4}.",
   "validatorGuide.reading.prose.yourComputer.walletBrowserComputer": "Если кошелёк в браузере на этом компьютере:",
-  "validatorGuide.reading.prose.yourComputer.walletPhonePressFollow": "Если кошелёк на телефоне, нажмите {label1} и следуйте инструкциям в {link2}.",
+  "validatorGuide.reading.prose.yourComputer.walletPhonePressFollow": "Если кошелёк на телефоне, нажмите {label1} и выполните {link2}.",
   "validatorGuide.reading.prose.yourComputer.walletShowsMessageSignNoFee": "Кошелёк покажет сообщение для подписания без комиссии. Проверьте, что в нём указано {label1}, адрес сайта состоит из {code2} и числа, а один из ключей валидатора в сообщении заканчивается вашим кодом ключа (регистр букв не важен). Прокрутите сообщение до ключей. Адрес вашего кошелька вверху — другая строка ({link3}). Затем подпишите. Если название, сайт или код не совпадает, запрашивается комиссия или предлагается одобрить операцию либо перевести средства, отклоните запрос и задайте вопрос в {link4}.",
   "validatorGuide.reading.prose.yourComputer.walletSigningStep6": "Подпись кошелька и шаг 6.",
   "validatorGuide.reading.prose.yourComputer.weRanTheseOn22November2026That": "Мы запускали их 22 ноября 2026 года, с тестовыми выпусками того уик-энда:",
