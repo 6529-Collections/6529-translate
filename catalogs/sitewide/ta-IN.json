@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "நிறுவியின் திரைகள் சோதிக்கப்படவில்லை: இது அமைதியாக இயக்கப்பட்டது.",
   "ai.knownIssues.windows.label1": "நீக்க வேண்டிய கோப்பு",
   "ai.knownIssues.windows.workaround1": "மாதிரிகள் தொடங்கவில்லை என்றால், மீண்டும் நிறுவி {screen1} என்பதைத் தேர்ந்தெடுக்கவும். நிறுவல் நீக்கம் கட்டமைப்பை விட்டுச் சென்றால், முதலில் அதை நீக்கவும்:",
-  "ai.knownIssues.workaround": "தீர்வு",
+  "ai.knownIssues.workaround": "மாற்றுத் தீர்வு",
   "ai.meta.download.description": "6529 AI சோதனை வெளியீட்டைப் பதிவிறக்கவும். இது சோதிக்கப்படவில்லை.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Mac, Windows அல்லது Linux இல் 6529 AI ஐ நிறுவி, உங்கள் முதல் அரட்டையைத் தொடங்கவும்.",
