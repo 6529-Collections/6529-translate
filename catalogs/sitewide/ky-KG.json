@@ -19638,7 +19638,7 @@
   "transactions.records.ESCROW_FUND.ask": "эскроуга кошуу",
   "transactions.records.ESCROW_FUND.did": "эскроуга кошту",
   "transactions.records.ESCROW_FUND.label": "Эскроу",
-  "transactions.records.ESCROW_REFUND.ask": "эскроонун акчасын кайтарып берүү",
+  "transactions.records.ESCROW_REFUND.ask": "эскроунун акчасын кайтарып берүү",
   "transactions.records.ESCROW_REFUND.did": "эскроунун акчасын кайтарып берди",
   "transactions.records.ESCROW_REFUND.label": "Эскроу",
   "transactions.records.ESCROW_RELEASE.ask": "эскроуну төлөп берүү",
