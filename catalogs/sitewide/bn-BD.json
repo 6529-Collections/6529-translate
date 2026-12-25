@@ -11391,7 +11391,7 @@
   "museum.catalogue.standards.heading": "জাদুঘরের মানদণ্ডে",
   "museum.catalogue.standards.hide": "{document} লুকান",
   "museum.catalogue.standards.hideShort": "লুকান",
-  "museum.catalogue.standards.iiif.about": "International Image Interoperability Framework (আন্তর্জাতিক চিত্র আন্তঃকার্যক্ষমতা কাঠামো), যা যেকোনো IIIF ভিউয়ারকে একটি কাজের ছবি ও তার বিবরণ দেখাতে দেয়; ব্রিটিশ লাইব্রেরি ও স্মিথসোনিয়ান এটি ব্যবহার করে।",
+  "museum.catalogue.standards.iiif.about": "International Image Interoperability Framework (আন্তর্জাতিক চিত্র আন্তঃকার্যক্ষমতা কাঠামো), যা যেকোনো IIIF ভিউয়ারকে একটি শিল্পকর্মের ছবিগুলো ও সেগুলোর বিবরণ দেখাতে দেয়; ব্রিটিশ লাইব্রেরি ও স্মিথসোনিয়ান এটি ব্যবহার করে।",
   "museum.catalogue.standards.iiif.document": "IIIF ম্যানিফেস্ট",
   "museum.catalogue.standards.iiif.manifestLink": "IIIF ম্যানিফেস্ট",
   "museum.catalogue.standards.iiif.name": "IIIF",
