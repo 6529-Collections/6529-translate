@@ -208,3 +208,23 @@ test("the prototype carries the CC0 dedication", () => {
   assert.equal(data.license, "CC0-1.0");
   assert.match(read("glossary/senses/README.md"), /creativecommons\.org\/publicdomain\/zero\/1\.0/);
 });
+
+test("full-copy UK catalogs identify inherited text without hiding explicit overrides", () => {
+  for (const catalog of ["artwork-share", "page-share"]) {
+    const source = JSON.parse(read(`catalogs/${catalog}/en-US.json`));
+    for (const [id, text] of Object.entries(source)) {
+      assert.deepEqual(lookupMessage(`${catalog}/${id}`, "en-US", "en-GB"),
+        { source: text, target: text, inheritedFrom: "en-US" }, id);
+    }
+  }
+
+  const entriesFor = () => ({ example: "Color" });
+  const manifest = { source: "en-US", locales: { "en-GB": { status: "inherited" } } };
+  assert.deepEqual(resolveMessage("header-search/example", "en-GB", manifest, entriesFor),
+    { text: "Color", inheritedFrom: null });
+  assert.deepEqual(resolveMessage("artwork-share/example", "en-GB", manifest,
+    (locale) => locale === "en-US" ? { example: "Color" } : { example: "Colour" }),
+    { text: "Colour", inheritedFrom: null });
+  assert.deepEqual(resolveMessage("page-share/example", "en-GB", manifest, entriesFor),
+    { text: "Color", inheritedFrom: "en-US" });
+});
