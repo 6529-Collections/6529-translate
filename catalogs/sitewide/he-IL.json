@@ -1085,7 +1085,7 @@
   "ai.models.filter.makes.image": "מייצר תמונות",
   "ai.models.filter.makes.text": "מייצר טקסט",
   "ai.models.filter.memory": "זיכרון",
-  "ai.models.filter.memoryHint": "לא בטוחים מה מתאים? העמוד Start של האפליקציה יראה לכם.",
+  "ai.models.filter.memoryHint": "לא בטוחים מה מתאים? התשובה מופיעה בעמוד Start של האפליקציה.",
   "ai.models.filter.none": "אין מודל שתואם את המסננים האלה.",
   "ai.models.filter.reads": "קורא",
   "ai.models.filter.reads.any": "קורא הכול",
