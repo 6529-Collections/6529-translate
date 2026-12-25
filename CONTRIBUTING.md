@@ -202,6 +202,19 @@ that, so look at the screen and the language before changing anything. The tool 
 grammar. An empty list is not a review. If a hit could mislead someone about
 a payment, a signature or a permission, follow [SECURITY.md](SECURITY.md).
 
+For quantities written as English words rather than digits, use the
+[source number-word report](tools/number-review.mjs):
+
+```sh
+node tools/number-review.mjs --catalog sitewide --prefix museum. --json
+```
+
+It lists source IDs and uncommon number words (such as fourteen,
+forty-seven and thousand), without reading translations. Each candidate
+needs a meaning review; some words are approximate, instructional or
+ambiguous. It is not a multilingual number check or a complete list of
+numbers. Leave catalog changes to the normal translation review process.
+
 ## How review works
 
 The [status report](tools/status.mjs) reads the current files and manifests.
