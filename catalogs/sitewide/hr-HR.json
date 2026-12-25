@@ -3566,7 +3566,7 @@
   "chainIdentity.waves.create.lastMadeNotCopied": "Vaš je posljednji novi Wave izrađen, pa ništa nije potpisano. 6529.io ga još ne prikazuje. Pričekajte nekoliko minuta, zatim ga ponovno otvorite.",
   "chainIdentity.waves.create.noWallet": "Povežite svoj novčanik kako biste stvorili Wave.",
   "chainIdentity.waves.create.notCopiedYet": "Vaš je Wave izrađen. 6529.io ga još ne prikazuje. Otvorite ga ponovno za nekoliko minuta.",
-  "chainIdentity.waves.create.onChainNote": "Ovaj je Wave izrađen na 6529 Networku. Vaš ga novčanik potpisuje i ima naknadu.",
+  "chainIdentity.waves.create.onChainNote": "Ovaj Wave stvarate na 6529 Networku. Vaš ga novčanik potpisuje. Za izradu Wavea plaća se naknada.",
   "chainIdentity.waves.create.open": "Otvori ga",
   "chainIdentity.waves.create.parentUnreadable": "6529.io nije mogao učitati ovaj Wave. Pokušajte ponovno za minutu.",
   "chainIdentity.waves.create.receipt.checking": "Provjerava se je li vaš Wave još u bloku. Nemojte ga ponovno potpisivati.",
