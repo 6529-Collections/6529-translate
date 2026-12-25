@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "ছাবস্ক্ৰাইব কৰক",
   "home.mintSubscriptions.subscribedLabel": "ছাবস্ক্ৰাইব কৰা হৈছে",
   "home.mintSubscriptions.subscriptionsCount.none": "কোনো ছাবস্ক্ৰিপচন নাই",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} ছাবস্ক্ৰিপচন{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – ছাবস্ক্ৰিপচনৰ সংখ্যা: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "ছাবস্ক্ৰিপচনৰ সংখ্যা লোড কৰি আছে",
   "home.mintSubscriptions.tooltip.connect": "ছাবস্ক্ৰিপচন মিণ্টিং ছেট আপ কৰিবলৈ সংযোগ কৰক।",
   "home.mintSubscriptions.tooltip.dropped": "এই ড্ৰপৰ বাবে ছাবস্ক্ৰিপচন মিণ্টিং বন্ধ।",

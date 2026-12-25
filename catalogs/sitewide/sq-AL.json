@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Abonohu",
   "home.mintSubscriptions.subscribedLabel": "I abonuar",
   "home.mintSubscriptions.subscriptionsCount.none": "Nuk ka abonime",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} abonim{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – numri i abonimeve: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Po ngarkohet numri i abonimeve",
   "home.mintSubscriptions.tooltip.connect": "Lidhu për të konfiguruar prerjen e abonimit.",
   "home.mintSubscriptions.tooltip.dropped": "Krijimi me abonim është i mbyllur për këtë Drop.",

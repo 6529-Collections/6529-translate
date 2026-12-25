@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Teken in",
   "home.mintSubscriptions.subscribedLabel": "Ingeteken",
   "home.mintSubscriptions.subscriptionsCount.none": "Geen intekeninge nie",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} intekening{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – aantal intekeninge: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Laai intekeningtelling",
   "home.mintSubscriptions.tooltip.connect": "Koppel om intekening-munting op te stel.",
   "home.mintSubscriptions.tooltip.dropped": "Intekening-munting is gesluit vir hierdie Drop.",

@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Претплати се",
   "home.mintSubscriptions.subscribedLabel": "Претплаћено",
   "home.mintSubscriptions.subscriptionsCount.none": "Нема претплата",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} претплата{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – број претплата: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Учитавање броја претплата",
   "home.mintSubscriptions.tooltip.connect": "Повежите се да подесите ковање претплатом.",
   "home.mintSubscriptions.tooltip.dropped": "Ковање претплатом је затворено за овај Drop.",

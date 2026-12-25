@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "გამოწერა",
   "home.mintSubscriptions.subscribedLabel": "გამოწერილია",
   "home.mintSubscriptions.subscriptionsCount.none": "გამოწერები არ არის",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} გამოწერა{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – გამოწერების რაოდენობა: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "გამოწერების რაოდენობა იტვირთება",
   "home.mintSubscriptions.tooltip.connect": "დააკავშირეთ საფულე, რომ გამოწერით მინტი დააყენოთ.",
   "home.mintSubscriptions.tooltip.dropped": "ამ Drop-ისთვის გამოწერით მინტი დახურულია.",

@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Абонирай се",
   "home.mintSubscriptions.subscribedLabel": "Абониран",
   "home.mintSubscriptions.subscriptionsCount.none": "Няма абонаменти",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} абонамент{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – брой абонаменти: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Зареждане на броя абонаменти",
   "home.mintSubscriptions.tooltip.connect": "Свържете се, за да настроите сечене чрез абонамент.",
   "home.mintSubscriptions.tooltip.dropped": "Сеченето чрез абонамент е затворено за този Drop.",

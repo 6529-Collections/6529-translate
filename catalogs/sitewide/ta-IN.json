@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "சந்தா செய்யவும்",
   "home.mintSubscriptions.subscribedLabel": "சந்தா செய்யப்பட்டது",
   "home.mintSubscriptions.subscriptionsCount.none": "சந்தாக்கள் இல்லை",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} சந்தா{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – சந்தாக்களின் எண்ணிக்கை: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "சந்தா எண்ணிக்கை ஏற்றப்படுகிறது",
   "home.mintSubscriptions.tooltip.connect": "சந்தா மின்டிங்கை அமைக்க இணைக்கவும்.",
   "home.mintSubscriptions.tooltip.dropped": "இந்த Drop-க்கான சந்தா மின்டிங் மூடப்பட்டுள்ளது.",

@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "ಚಂದಾದಾರರಾಗಿ",
   "home.mintSubscriptions.subscribedLabel": "ಚಂದಾದಾರರಾಗಿದ್ದೀರಿ",
   "home.mintSubscriptions.subscriptionsCount.none": "ಚಂದಾದಾರಿಕೆಗಳಿಲ್ಲ",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} ಚಂದಾದಾರಿಕೆ{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – ಚಂದಾದಾರಿಕೆಗಳ ಸಂಖ್ಯೆ: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "ಚಂದಾದಾರಿಕೆ ಸಂಖ್ಯೆಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ",
   "home.mintSubscriptions.tooltip.connect": "ಚಂದಾದಾರಿಕೆ ಮಿಂಟಿಂಗ್ ಸೆಟ್ ಅಪ್ ಮಾಡಲು ಸಂಪರ್ಕಿಸಿ.",
   "home.mintSubscriptions.tooltip.dropped": "ಈ ಡ್ರಾಪ್‌ಗಾಗಿ ಚಂದಾದಾರಿಕೆ ಮಿಂಟಿಂಗ್ ಮುಚ್ಚಲಾಗಿದೆ.",

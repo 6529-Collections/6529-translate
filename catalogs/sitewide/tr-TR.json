@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Abone ol",
   "home.mintSubscriptions.subscribedLabel": "Aboneliğiniz var",
   "home.mintSubscriptions.subscriptionsCount.none": "Abonelik yok",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} abonelik{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – abonelik sayısı: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Abonelik sayısı yükleniyor",
   "home.mintSubscriptions.tooltip.connect": "Abonelikle mint ayarlamak için bağlanın.",
   "home.mintSubscriptions.tooltip.dropped": "Bu Drop için abonelikle mint kapalı.",

@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "સબસ્ક્રાઇબ કરો",
   "home.mintSubscriptions.subscribedLabel": "સબસ્ક્રાઇબ કરેલ",
   "home.mintSubscriptions.subscriptionsCount.none": "કોઈ સબસ્ક્રિપ્શન નથી",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} સબસ્ક્રિપ્શન{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – સબસ્ક્રિપ્શનની સંખ્યા: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "સબસ્ક્રિપ્શનની સંખ્યા લોડ થઈ રહી છે",
   "home.mintSubscriptions.tooltip.connect": "સબસ્ક્રિપ્શન મિન્ટિંગ સેટ કરવા કનેક્ટ કરો.",
   "home.mintSubscriptions.tooltip.dropped": "આ Drop માટે સબસ્ક્રિપ્શન મિન્ટિંગ બંધ છે.",
