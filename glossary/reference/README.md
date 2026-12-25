@@ -1,6 +1,6 @@
 # Crypto reference
 
-**AI-assisted beta** · 7,500 concepts · 74 locales · [Browse by topic](TOPICS.md) · [Language codes](manifest.json) · [Product terminology](../terms.json)
+**AI-assisted beta** · 15,000 concepts · 74 locales · [Browse by topic](TOPICS.md) · [Language codes](manifest.json) · [Product terminology](../terms.json)
 
 Look up a term in English or another language. Each entry explains a concept,
 gives an illustrative example and distinguishes it from a related idea.
