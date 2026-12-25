@@ -860,7 +860,7 @@
   "ai.files.description.notes": "ບັນທຶກການປ່ອຍສະບັບທັງໝົດ",
   "ai.files.description.other": "ໄຟລ໌ອື່ນ",
   "ai.files.description.signature": "ລາຍເຊັນຂອງ 6529 AI ສຳລັບ SHA256SUMS",
-  "ai.files.description.sums": "SHA-256 ຂອງໄຟລ໌ທຸກໄຟ",
+  "ai.files.description.sums": "SHA-256 ຂອງທຸກໄຟລ໌",
   "ai.files.description.windowsDetail": "Intel ຫຼື AMD 64 ບິດ",
   "ai.files.description.windowsNeeds": "Windows 10 ຫຼື 11, 64 ບິດ",
   "ai.files.download.label": "ດາວໂຫຼດ {file}",
