@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Skipanalínan",
   "ai.use.title": "Nota 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Textinn: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech-skjárinn þarf tallíkan, til dæmis {code1} (0.6 GB). {screen2} tekur upp frá hljóðnemanum þínum og {screen3} tekur við hljóð- eða myndbandsskrá. Ýttu síðan á {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech-skjárinn þarf talgreiningarlíkan, til dæmis {code1} (0.6 GB). {screen2} tekur upp frá hljóðnemanum þínum og {screen3} tekur við hljóð- eða myndbandsskrá. Ýttu síðan á {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} afritar það og {screen2} setur það í spjall. Tal í texta þarf ffmpeg. apt setur það upp með {code3}; á Mac eða Windows setur þú það upp sjálf/ur.",
   "ai.use.turnSpeechIntoText.title1": "Breyta tali í texta",
   "ai.use.uninstall.alt1": "6529 AI Fjarlægja: Ertu viss um að þú viljir fjarlægja 6529 AI og alla hluta þess algjörlega? Já eða Nei.",

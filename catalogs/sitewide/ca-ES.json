@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "La línia d'ordres",
   "ai.use.title": "Utilitza 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "El text: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech necessita un model de veu, com ara {code1} (0,6 GB). {screen2} enregistra des del micròfon, i {screen3} accepta un fitxer d'àudio o de vídeo. Després prem {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech necessita un model de reconeixement de veu, com ara {code1} (0,6 GB). {screen2} enregistra des del micròfon, i {screen3} accepta un fitxer d'àudio o de vídeo. Després prem {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} ho copia, i {screen2} ho posa en un xat. La conversió de veu a text necessita ffmpeg. apt l'instal·la amb el {code3}; en un Mac o Windows l'instal·les tu mateix.",
   "ai.use.turnSpeechIntoText.title1": "Converteix la parla en text",
   "ai.use.uninstall.alt1": "Desinstal·la 6529 AI: Segur que vols eliminar completament 6529 AI i tots els seus components? Sí o No.",

@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Kommandoraden",
   "ai.use.title": "Använd 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Texten: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech kräver en talmodell, till exempel {code1} (0.6 GB). {screen2} spelar in från din mikrofon och {screen3} tar emot en ljud- eller videofil. Tryck sedan på {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech kräver en taligenkänningsmodell, till exempel {code1} (0.6 GB). {screen2} spelar in från din mikrofon och {screen3} tar emot en ljud- eller videofil. Tryck sedan på {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} kopierar den och {screen2} lägger den i en chatt. Tal till text kräver ffmpeg. apt installerar det med {code3}; på en Mac eller Windows installerar du det själv.",
   "ai.use.turnSpeechIntoText.title1": "Gör tal till text",
   "ai.use.uninstall.alt1": "Avinstallera 6529 AI: Är du säker på att du vill ta bort 6529 AI och alla dess komponenter helt? Ja eller Nej.",

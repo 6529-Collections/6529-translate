@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Kommandolinjen",
   "ai.use.title": "Bruk 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Teksten: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech trenger en talemodell, for eksempel {code1} (0,6 GB). {screen2} tar opp fra mikrofonen din, og {screen3} tar imot en lyd- eller videofil. Trykk deretter på {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech trenger en talegjenkjenningsmodell, for eksempel {code1} (0,6 GB). {screen2} tar opp fra mikrofonen din, og {screen3} tar imot en lyd- eller videofil. Trykk deretter på {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} kopierer det, og {screen2} legger det inn i en chat. Tale til tekst trenger ffmpeg. apt installerer det med {code3}; på en Mac eller Windows installerer du det selv.",
   "ai.use.turnSpeechIntoText.title1": "Gjør tale om til tekst",
   "ai.use.uninstall.alt1": "Avinstaller 6529 AI: Er du sikker på at du vil fjerne 6529 AI og alle komponentene helt? Ja eller Nei.",
