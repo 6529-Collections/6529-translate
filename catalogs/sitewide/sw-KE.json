@@ -1440,7 +1440,7 @@
   "ai.use.showOutput": "Onyesha matokeo (mistari {lines})",
   "ai.use.signInToThePage.alt1": "Skrini ya Chat, ukiwa umeingia: Bado hakuna modeli ya kuzungumza nayo. Endesha moja kwenye kompyuta hii. Kitufe cha Get started.",
   "ai.use.signInToThePage.alt2": "Kidirisha cha Kuingia na ufunguo wa programu: umeingia, sehemu ya ufunguo wa programu, chaguo la mandhari, na modeli kwenye seva hii.",
-  "ai.use.signInToThePage.paragraph1": "Ukurasa hujibu kwenye {code1} tu, na huingiza kivinjari kwa kiungo kinachotumika mara moja tu. Kwenye Mac, kufungua {screen2} kutoka Applications hutengeneza kiungo kipya na kukifungua. Kwenye Windows, {screen3} katika menyu ya Anza hufanya vivyo hivyo. Kwenye Linux:",
+  "ai.use.signInToThePage.paragraph1": "Ukurasa hujibu kwenye {code1} tu, na huruhusu kivinjari kuingia kwa kutumia kiungo kinachotumika mara moja tu. Kwenye Mac, kufungua {screen2} kutoka Applications hutengeneza kiungo kipya na kukifungua. Kwenye Windows, {screen3} katika menyu ya Anza hufanya vivyo hivyo. Kwenye Linux:",
   "ai.use.signInToThePage.paragraph2": "Upau wa juu kisha husema {screen1}. Kama bado hakuna modeli, skrini ya Chat husema {screen2} Bonyeza {screen3}.",
   "ai.use.signInToThePage.paragraph3": "{screen1} hufungua kuingia kwa kivinjari hiki, ufunguo wa programu kwa ukurasa, na mandhari: {screen2}, {screen3}, au {screen4}.",
   "ai.use.signInToThePage.title1": "Ingia kwenye ukurasa",
