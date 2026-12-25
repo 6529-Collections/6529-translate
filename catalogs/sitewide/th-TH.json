@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "บรรทัดคำสั่ง",
   "ai.use.title": "ใช้ 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "ข้อความ: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "หน้าจอ Speech ต้องใช้โมเดลเสียงพูด เช่น {code1} (0.6 GB). {screen2} บันทึกจากไมโครโฟน และ {screen3} รับไฟล์เสียงหรือวิดีโอ จากนั้นกด {screen4}",
+  "ai.use.turnSpeechIntoText.paragraph1": "หน้าจอ Speech ต้องใช้โมเดลแปลงเสียงพูดเป็นข้อความ เช่น {code1} (0.6 GB). {screen2} บันทึกจากไมโครโฟน และ {screen3} รับไฟล์เสียงหรือวิดีโอ จากนั้นกด {screen4}",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} คัดลอก และ {screen2} จะใส่ลงในแชต การแปลงเสียงพูดเป็นข้อความต้องใช้ ffmpeg apt จะติดตั้งด้วย {code3} บน Mac หรือ Windows คุณต้องติดตั้งเอง",
   "ai.use.turnSpeechIntoText.title1": "แปลงเสียงพูดเป็นข้อความ",
   "ai.use.uninstall.alt1": "6529 AI Uninstall: คุณแน่ใจหรือไม่ว่าต้องการลบ 6529 AI และส่วนประกอบทั้งหมดออกอย่างสมบูรณ์? Yes หรือ No",

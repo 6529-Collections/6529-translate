@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "命令行",
   "ai.use.title": "使用 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "文字：“And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.”",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech 屏幕需要一个语音模型，例如 {code1}（0.6 GB）。{screen2} 会通过你的麦克风录音，{screen3} 会接收音频或视频文件。然后按 {screen4}。",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech 屏幕需要一个语音识别模型，例如 {code1}（0.6 GB）。{screen2} 会通过你的麦克风录音，{screen3} 会接收音频或视频文件。然后按 {screen4}。",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} 会复制它，{screen2} 会将它放入聊天中。语音转文字需要 ffmpeg。apt 会随 {code3} 一起安装它；在 Mac 或 Windows 上，你需要自行安装。",
   "ai.use.turnSpeechIntoText.title1": "将语音转换为文字",
   "ai.use.uninstall.alt1": "6529 AI Uninstall：确定要完全移除 6529 AI 及其所有组件吗？是或否。",

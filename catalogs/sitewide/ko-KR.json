@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "명령줄",
   "ai.use.title": "6529 AI 사용",
   "ai.use.turnSpeechIntoText.alt1": "텍스트: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech 화면에는 {code1}(0.6 GB)과 같은 음성 모델이 필요해요. {screen2}는 마이크에서 녹음하고, {screen3}는 오디오 또는 비디오 파일을 사용해요. 그다음 {screen4}를 누르세요.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech 화면에는 {code1}(0.6 GB)과 같은 음성 인식 모델이 필요해요. {screen2}는 마이크에서 녹음하고, {screen3}는 오디오 또는 비디오 파일을 사용해요. 그다음 {screen4}를 누르세요.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1}은 텍스트를 복사하고, {screen2}는 채팅에 넣어요. 음성 텍스트 변환에는 ffmpeg가 필요해요. apt는 {code3}를 설치할 때 ffmpeg도 함께 설치하고, Mac이나 Windows에서는 직접 설치해야 해요.",
   "ai.use.turnSpeechIntoText.title1": "음성을 텍스트로 변환",
   "ai.use.uninstall.alt1": "6529 AI 제거: 6529 AI와 모든 구성 요소를 완전히 제거할까요? 예 또는 아니요.",

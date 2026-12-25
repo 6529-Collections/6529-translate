@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "コマンドライン",
   "ai.use.title": "6529 AI を使う",
   "ai.use.turnSpeechIntoText.alt1": "テキスト：「And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.」",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech 画面には、{code1}（0.6 GB）などの音声モデルが必要です。{screen2}でマイクから録音し、{screen3}で音声ファイルまたは動画ファイルを選択します。その後、{screen4}を押します。",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech 画面には、{code1}（0.6 GB）などの音声認識モデルが必要です。{screen2}でマイクから録音し、{screen3}で音声ファイルまたは動画ファイルを選択します。その後、{screen4}を押します。",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1}でコピーし、{screen2}でチャットに入れます。音声認識にはffmpegが必要です。aptは{code3}と一緒にffmpegもインストールします。MacまたはWindowsでは自分でインストールしてください。",
   "ai.use.turnSpeechIntoText.title1": "音声をテキストに変換",
   "ai.use.uninstall.alt1": "6529 AI のアンインストール：6529 AI とそのすべてのコンポーネントを完全に削除してもよろしいですか？はい または いいえ。",

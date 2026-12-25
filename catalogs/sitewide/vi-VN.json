@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Dòng lệnh",
   "ai.use.title": "Sử dụng 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Văn bản: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Màn hình Speech cần một mô hình giọng nói, chẳng hạn {code1} (0.6 GB). {screen2} ghi âm từ micrô của bạn, còn {screen3} nhận tệp âm thanh hoặc video. Sau đó nhấn {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Màn hình Speech cần một mô hình nhận dạng giọng nói, chẳng hạn {code1} (0.6 GB). {screen2} ghi âm từ micrô của bạn, còn {screen3} nhận tệp âm thanh hoặc video. Sau đó nhấn {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} sao chép nó, và {screen2} đưa nó vào cuộc trò chuyện. Chuyển giọng nói thành văn bản cần ffmpeg. apt cài đặt nó bằng {code3}; trên Mac hoặc Windows, bạn tự cài đặt.",
   "ai.use.turnSpeechIntoText.title1": "Chuyển giọng nói thành văn bản",
   "ai.use.uninstall.alt1": "Gỡ cài đặt 6529 AI: Bạn có chắc muốn xóa hoàn toàn 6529 AI và tất cả các thành phần của nó không? Có hoặc Không.",

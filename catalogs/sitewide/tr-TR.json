@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Komut satırı",
   "ai.use.title": "6529 AI'ı kullan",
   "ai.use.turnSpeechIntoText.alt1": "Metin: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech ekranı için bir konuşma modeli gerekir; örneğin {code1} (0,6 GB). {screen2} mikrofonunuzdan kaydeder, {screen3} bir ses veya video dosyası alır. Ardından {screen4} düğmesine basın.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech ekranı için bir konuşma tanıma modeli gerekir; örneğin {code1} (0,6 GB). {screen2} mikrofonunuzdan kaydeder, {screen3} bir ses veya video dosyası alır. Ardından {screen4} düğmesine basın.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} metni kopyalar, {screen2} onu bir sohbete koyar. Konuşmadan metne için ffmpeg gerekir. apt bunu {code3} ile kurar; Mac veya Windows'ta kendiniz kurarsınız.",
   "ai.use.turnSpeechIntoText.title1": "Konuşmayı metne dönüştür",
   "ai.use.uninstall.alt1": "6529 AI Kaldırma: 6529 AI ve tüm bileşenlerini tamamen kaldırmak istediğinizden emin misiniz? Evet veya Hayır.",
