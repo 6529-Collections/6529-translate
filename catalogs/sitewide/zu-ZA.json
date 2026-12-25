@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Umugqa womyalo",
   "ai.use.title": "Sebenzisa i-6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Umbhalo: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "I-Speech idinga imodeli yenkulumo, njenge-{code1} (0.6 GB). I-{screen2} iqopha kusuka kumakrofoni yakho, futhi i-{screen3} yamukela ifayela lomsindo noma levidiyo. Bese ucindezela i-{screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "I-Speech idinga imodeli eguqula inkulumo ibe umbhalo, njenge-{code1} (0.6 GB). I-{screen2} iqopha kusuka kumakrofoni yakho, futhi i-{screen3} yamukela ifayela lomsindo noma levidiyo. Bese ucindezela i-{screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "I-{screen1} iyakopisha, bese i-{screen2} iyifaka ekuxoxeni. Ukuguqula inkulumo kube umbhalo kudinga i-ffmpeg. I-apt iyayifaka nge-{code3}; ku-Mac noma ku-Windows uyifaka ngokwakho.",
   "ai.use.turnSpeechIntoText.title1": "Shintsha inkulumo ibe umbhalo",
   "ai.use.uninstall.alt1": "Ukususa i-6529 AI: Uqinisekile ukuthi ufuna ukususa ngokuphelele i-6529 AI nazo zonke izingxenye zayo? Yebo noma Cha.",

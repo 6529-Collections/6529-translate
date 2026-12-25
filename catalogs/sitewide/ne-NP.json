@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "कमाण्ड लाइन",
   "ai.use.title": "6529 AI प्रयोग गर्नुहोस्",
   "ai.use.turnSpeechIntoText.alt1": "पाठ: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech स्क्रिनका लागि बोली मोडेल चाहिन्छ, जस्तै {code1} (0.6 GB)। {screen2} ले तपाईंको माइक्रोफोनबाट रेकर्ड गर्छ, र {screen3} ले अडियो वा भिडियो फाइल लिन्छ। त्यसपछि {screen4} थिच्नुहोस्।",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech स्क्रिनका लागि बोलीलाई पाठमा बदल्ने मोडेल चाहिन्छ, जस्तै {code1} (0.6 GB)। {screen2} ले तपाईंको माइक्रोफोनबाट रेकर्ड गर्छ, र {screen3} ले अडियो वा भिडियो फाइल लिन्छ। त्यसपछि {screen4} थिच्नुहोस्।",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} ले यसलाई कपी गर्छ, र {screen2} ले यसलाई च्याटमा राख्छ। Speech to text का लागि ffmpeg चाहिन्छ। apt ले यसलाई {code3} सँग इन्स्टल गर्छ; Mac वा Windows मा तपाईंले आफैं इन्स्टल गर्नुपर्छ।",
   "ai.use.turnSpeechIntoText.title1": "बोलीलाई पाठमा बदल्नुहोस्",
   "ai.use.uninstall.alt1": "6529 AI अनइन्स्टल: के तपाईं 6529 AI र यसका सबै कम्पोनेन्ट पूर्ण रूपमा हटाउन निश्चित हुनुहुन्छ? हो वा होइन।",

@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "કમાન્ડ લાઇન",
   "ai.use.title": "6529 AI વાપરો",
   "ai.use.turnSpeechIntoText.alt1": "ટેક્સ્ટ: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech માટે સ્પીચ મોડેલ જોઈએ, જેમ કે {code1} (0.6 GB). {screen2} તમારા માઇક્રોફોનમાંથી રેકોર્ડ કરે છે, અને {screen3} ઓડિયો કે વિડિયો ફાઇલ લે છે. પછી {screen4} દબાવો.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech માટે સ્પીચ ટુ ટેક્સ્ટ મોડેલ જોઈએ, જેમ કે {code1} (0.6 GB). {screen2} તમારા માઇક્રોફોનમાંથી રેકોર્ડ કરે છે, અને {screen3} ઓડિયો કે વિડિયો ફાઇલ લે છે. પછી {screen4} દબાવો.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} તેને કૉપિ કરે છે, અને {screen2} તેને ચેટમાં મૂકે છે. સ્પીચ ટુ ટેક્સ્ટ માટે ffmpeg જોઈએ. apt તેને {code3} થી ઇન્સ્ટોલ કરે છે; Mac કે Windows પર તમે તેને જાતે ઇન્સ્ટોલ કરો છો.",
   "ai.use.turnSpeechIntoText.title1": "સ્પીચને ટેક્સ્ટમાં ફેરવો",
   "ai.use.uninstall.alt1": "6529 AI Uninstall: શું તમે ખરેખર 6529 AI અને તેના બધા ઘટકોને સંપૂર્ણપણે દૂર કરવા માંગો છો? હા અથવા ના.",

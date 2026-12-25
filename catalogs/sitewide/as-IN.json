@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "কমাণ্ড লাইন",
   "ai.use.title": "6529 AI ব্যৱহাৰ কৰক",
   "ai.use.turnSpeechIntoText.alt1": "টেক্সট: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech ৰ বাবে এটা স্পীচ মডেল লাগে, যেনে {code1} (0.6 GB)। {screen2} এ আপোনাৰ মাইক্ৰফোনৰ পৰা ৰেকৰ্ড কৰে, আৰু {screen3} এ এটা অডিঅ' বা ভিডিঅ' ফাইল গ্ৰহণ কৰে। তাৰ পিছত {screen4} টিপক।",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech ৰ বাবে কথাক টেক্সটলৈ ৰূপান্তৰ কৰা এটা মডেল লাগে, যেনে {code1} (0.6 GB)। {screen2} এ আপোনাৰ মাইক্ৰফোনৰ পৰা ৰেকৰ্ড কৰে, আৰু {screen3} এ এটা অডিঅ' বা ভিডিঅ' ফাইল গ্ৰহণ কৰে। তাৰ পিছত {screen4} টিপক।",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} এ ইয়াক কপি কৰে, আৰু {screen2} এ ইয়াক চেটত ৰাখে। স্পীচৰ পৰা টেক্সটলৈ ৰূপান্তৰ কৰিবলৈ ffmpeg লাগে। apt এ ইয়াক {code3} ৰ সৈতে ইনষ্টল কৰে; Mac বা Windows ত আপুনি নিজে ইনষ্টল কৰে।",
   "ai.use.turnSpeechIntoText.title1": "কথাক টেক্সটলৈ ৰূপান্তৰ কৰক",
   "ai.use.uninstall.alt1": "6529 AI আনইনষ্টল: আপুনি নিশ্চিতনে যে আপুনি সম্পূৰ্ণৰূপে 6529 AI আৰু ইয়াৰ সকলো উপাদান আঁতৰাব বিচাৰে? Yes বা No।",

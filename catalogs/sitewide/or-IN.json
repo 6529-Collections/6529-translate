@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "କମାଣ୍ଡ ଲାଇନ",
   "ai.use.title": "6529 AI ବ୍ୟବହାର କରନ୍ତୁ",
   "ai.use.turnSpeechIntoText.alt1": "ଟେକ୍ସଟ୍: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech ସ୍କ୍ରିନ୍ ପାଇଁ ଏକ ସ୍ପିଚ୍ ମଡେଲ ଦରକାର, ଯେପରିକି {code1} (0.6 GB)। {screen2} ଆପଣଙ୍କ ମାଇକ୍ରୋଫୋନରୁ ରେକର୍ଡ କରେ, ଏବଂ {screen3} ଏକ ଅଡିଓ କିମ୍ବା ଭିଡିଓ ଫାଇଲ ଗ୍ରହଣ କରେ। ତାପରେ {screen4} ଦବାନ୍ତୁ।",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech ସ୍କ୍ରିନ୍ ପାଇଁ ଏକ ସ୍ପିଚ୍ ଟୁ ଟେକ୍ସଟ୍ ମଡେଲ ଦରକାର, ଯେପରିକି {code1} (0.6 GB)। {screen2} ଆପଣଙ୍କ ମାଇକ୍ରୋଫୋନରୁ ରେକର୍ଡ କରେ, ଏବଂ {screen3} ଏକ ଅଡିଓ କିମ୍ବା ଭିଡିଓ ଫାଇଲ ଗ୍ରହଣ କରେ। ତାପରେ {screen4} ଦବାନ୍ତୁ।",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} ଏହାକୁ କପି କରେ, ଏବଂ {screen2} ଏହାକୁ ଏକ ଚାଟରେ ରଖେ। ସ୍ପିଚ୍ ଟୁ ଟେକ୍ସଟ୍ ପାଇଁ ffmpeg ଦରକାର। apt ଏହାକୁ {code3} ସହିତ ଇନଷ୍ଟଲ କରେ; Mac କିମ୍ବା Windows ରେ ଆପଣ ନିଜେ ଇନଷ୍ଟଲ କରନ୍ତି।",
   "ai.use.turnSpeechIntoText.title1": "ସ୍ପିଚ୍‌କୁ ଟେକ୍ସଟରେ ପରିଣତ କରନ୍ତୁ",
   "ai.use.uninstall.alt1": "6529 AI ଅନଇନଷ୍ଟଲ୍: ଆପଣ ନିଶ୍ଚିତ କି 6529 AI ଏବଂ ଏହାର ସମସ୍ତ ଉପାଦାନ ସମ୍ପୂର୍ଣ୍ଣ ଭାବେ ହଟାଇବାକୁ ଚାହାନ୍ତି? ହଁ କିମ୍ବା ନା।",
