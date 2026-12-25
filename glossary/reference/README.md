@@ -71,6 +71,12 @@ node tools/reference.mjs --check
 node --test test/reference.test.mjs
 ```
 
+While editing a single locale, run `node tools/reference.mjs --check es-ES`
+(replace `es-ES` with the locale you are working on). This checks the
+complete English source, topic and file inventory, and every entry in that
+locale, not the contents of other translations. The JSON result names the
+scope and locale; run the full `--check` above before proposing a change.
+
 Follow the [contribution guide](../../CONTRIBUTING.md), including the
 commit signoff. Use [private reporting](../../SECURITY.md) for sensitive
 issues. Never include private wallet or account data.
