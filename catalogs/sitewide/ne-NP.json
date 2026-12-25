@@ -19650,7 +19650,7 @@
   "transactions.records.EXTERNAL_INPUT_SUBMIT.ask": "एथेरियम डेटाको एउटा अंश प्रमाणित गर्नु",
   "transactions.records.EXTERNAL_INPUT_SUBMIT.did": "एथेरियम डेटाको एउटा अंश प्रमाणित गर्‍यो",
   "transactions.records.EXTERNAL_INPUT_SUBMIT.label": "एथेरियम प्रमाण",
-  "transactions.records.FEE_SPONSOR_REVOKE.ask": "अरूका लागि शुल्क तिर्न रोक्नुहोस्",
+  "transactions.records.FEE_SPONSOR_REVOKE.ask": "अरूका लागि शुल्क तिर्न छोड्नु",
   "transactions.records.FEE_SPONSOR_REVOKE.did": "अरूका लागि शुल्क तिर्न रोक्यो",
   "transactions.records.FEE_SPONSOR_REVOKE.label": "शुल्क",
   "transactions.records.FEE_SPONSOR_SET.ask": "अरूका लागि कुन शुल्क तिर्ने सेट गर्नु",
