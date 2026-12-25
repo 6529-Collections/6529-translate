@@ -959,7 +959,7 @@
   "ai.guide.windowsOpenStep.result1": "Windows, değişiklik yapmasına izin verilip verilmeyeceğini sorar ve doğrulanmış yayıncı {publisher1} adını gösterir. {screen2} seçeneğini seçin. Başka bir ad gösteriyorsa çalıştırmayın.",
   "ai.guide.windowsOpenStep.result2": "İmzalı olmadığı için Windows SmartScreen \"Windows bilgisayarınızı korudu\" iletisini gösterir. {screen1} seçeneğini seçin, dosya adını kontrol edin, ardından {screen2} seçeneğini seçin.",
   "ai.guide.windowsOpenStep.text1": "{file1} dosyasını açın.",
-  "ai.how.chat.body": "Tarayıcınızda sohbet et. Her şey bu bilgisayarda çalışır.",
+  "ai.how.chat.body": "Tarayıcında sohbet et. Her şey bu bilgisayarda çalışır.",
   "ai.how.chat.title": "Sohbet",
   "ai.how.heading": "Nasıl çalışır",
   "ai.how.install.body": "İndirdiğin dosyayı aç. 6529 AI'yı arka planda çalışacak şekilde kurar.",
