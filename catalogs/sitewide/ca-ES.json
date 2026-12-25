@@ -4421,7 +4421,7 @@
   "collect.offerPlan.reason.amount": "L’import no es pot representar de manera segura. Introdueix un preu més baix.",
   "collect.offerPlan.reason.budget": "Aquesta oferta supera el pressupost disponible del pla.",
   "collect.offerPlan.reason.discountAsk": "Calculat per sota del preu demanat observat aplicable.",
-  "collect.offerPlan.reason.ethComparison": "El preu de venda en ETH natiu es compara amb WETH a 1:1, sense comptar el cost de la conversió.",
+  "collect.offerPlan.reason.ethComparison": "El preu de venda en ETH natiu es compara amb WETH a 1:1, abans de comptar els costos d’embolcall.",
   "collect.offerPlan.reason.funding": "La cartera de pagament necessita més WETH disponible per a aquestes ofertes.",
   "collect.offerPlan.reason.goal": "Una proposta inicial conservadora dins de la política d’assignació.",
   "collect.offerPlan.reason.improveBid": "Calculat per sobre de l’oferta WETH observada aplicable.",

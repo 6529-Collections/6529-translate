@@ -22483,7 +22483,7 @@
   "waveStreamControls.actions.holdThreshold": "Angi en tid for å kreve at poengsummen holder seg på eller over terskelen.",
   "waveStreamControls.actions.optionalThreshold": "Valgfritt. La stå tomt for å godkjenne så snart terskelen er nådd.",
   "waveStreamControls.actions.paymentAddress": "Betalingsadresse",
-  "waveStreamControls.actions.weightedThreshold": "Holdtiden måles mot den tidsvektede poengsummen.",
+  "waveStreamControls.actions.weightedThreshold": "I holdeperioden kontrolleres den tidsvektede poengsummen.",
   "waveStreamControls.artist": "Artist",
   "waveStreamControls.baseAsset": "Basisaktiva",
   "waveStreamControls.boostedEmphasis": "forsterket",

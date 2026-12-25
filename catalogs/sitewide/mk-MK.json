@@ -4811,7 +4811,7 @@
   "collect.tdhTarget.deadline": "Проектиран TDH на {date} (UTC).",
   "collect.tdhTarget.description": "Изберете колку TDH сакате и кога. Споредете ја траекторијата на вашата постоечка колекција со купувања што би можеле да ја затворат разликата.",
   "collect.tdhTarget.failed": "Оваа цел не можеше да се провери. Обидете се повторно.",
-  "collect.tdhTarget.feesIncluded": "Меѓузбирот за купување веќе вклучува {fees} во потпишани надоместоци за огласување.",
+  "collect.tdhTarget.feesIncluded": "Меѓузбирот за купување веќе вклучува {fees} за надоместоците наведени во потпишаните налози за продажба.",
   "collect.tdhTarget.find": "Најди план за купување",
   "collect.tdhTarget.gas": "Проценет гас",
   "collect.tdhTarget.gasAtReview": "Се прикажува при прегледот на купувањето",

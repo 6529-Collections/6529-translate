@@ -5110,7 +5110,7 @@
   "competitions.archiveIrreversible": "此動作永久生效且無法復原。此決策無法重新開啟。",
   "competitions.archiveNameHelp": "請在下方一字不差地輸入決策全名，包括大小寫、空格與標點符號，才能啟用「確認」。",
   "competitions.archiveStopConsequences": "此動作將永久停止新的提交、投票及未來的得獎者選拔。參賽作品、投票、現有得獎者及已授予的獎勵仍保留於歷史紀錄中。此決策無法重新開啟。",
-  "competitions.available": "可用總額度",
+  "competitions.available": "可用投票總額度",
   "competitions.back": "所有決策",
   "competitions.cancelChanges": "取消",
   "competitions.cancelEdit": "關閉編輯器",

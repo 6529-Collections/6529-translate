@@ -22385,7 +22385,7 @@
   "waveFeedback.schedule.decisions.few": "{count} riżultati skedati",
   "waveFeedback.schedule.decisions.many": "{count}-il riżultat skedat",
   "waveFeedback.schedule.decisions.one": "{count} riżultat skedat",
-  "waveFeedback.schedule.decisions.other": "{count} riżultati skedati",
+  "waveFeedback.schedule.decisions.other": "Riżultati skedati: {count}",
   "waveFeedback.schedule.firstResult": "L-ewwel riżultat",
   "waveFeedback.schedule.immediate": "Immedjat",
   "waveFeedback.schedule.open": "Miftuħ",

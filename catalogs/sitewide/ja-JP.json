@@ -4687,7 +4687,7 @@
   "collect.rules.manage": "収集ルール",
   "collect.rules.mode": "固定の対象を保存し、承認用に購入を準備します。どの購入も確認とウォレットでの承認が必要です。",
   "collect.rules.pause": "一時停止",
-  "collect.rules.pending": "確認途中の購入内容を開く",
+  "collect.rules.pending": "確認待ちの購入内容を開く",
   "collect.rules.perItem": "まで（アイテムあたり）",
   "collect.rules.planningLimits": "上限はこのルールを通じて準備した購入に適用されます。このウォレットからの他の支出は制限されません。一時停止しても、すでにウォレットに提示されたトランザクションは取り消せません。",
   "collect.rules.prepare": "購入候補を探して確認",

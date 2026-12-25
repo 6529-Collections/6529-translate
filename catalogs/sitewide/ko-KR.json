@@ -25060,7 +25060,7 @@
   "waves.voteInsights.viewVoters": "투표자 보기",
   "waves.voteInsights.voteByName": "{name}: {vote} {unit}",
   "waves.voteInsights.voteChanged": "투표 변경함",
-  "waves.voteInsights.votePlaced": "투표:",
+  "waves.voteInsights.votePlaced": "투표함",
   "waves.voteMode.groupLabel": "투표 입력 모드",
   "waves.voteMode.numeric": "숫자",
   "waves.voteMode.slider": "슬라이더",
