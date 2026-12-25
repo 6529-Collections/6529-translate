@@ -3,6 +3,11 @@ import assert from "node:assert/strict";
 import { checkStrings, checkCatalog, checkInstructions, checkProtectedParts, checkSitewideCoverage, revision, reviewStatus } from "../tools/catalog.mjs";
 import { makeBrief } from "../tools/brief.mjs";
 
+// Both integration tests read the same immutable checkout. Keep validation lazy
+// so running either test alone still validates the whole sitewide catalog.
+let sitewideReport;
+const getSitewideReport = () => sitewideReport ??= checkCatalog("sitewide");
+
 const source = {
   "headerSearch.clear": "Clear search",
   "headerSearch.clearShort": "Clear",
@@ -214,7 +219,7 @@ test("sitewide translation excerpts keep the original formatting and meaning cue
 });
 
 test("sitewide source and translations agree with their manifest", () => {
-  const catalog = checkCatalog("sitewide");
+  const catalog = getSitewideReport();
   assert.equal(catalog.locales, 75);
   assert.equal(catalog.reviews["en-US"], "source");
   assert.equal(catalog.counts["en-US"], catalog.messages);
@@ -227,7 +232,7 @@ test("sitewide source and translations agree with their manifest", () => {
 
 // This guards against identical labels. Review the meaning of each address separately.
 test("delegated minting distinguishes the represented address from the recipient", () => {
-  const catalog = checkCatalog("sitewide");
+  const catalog = getSitewideReport();
   const source = makeBrief("en-US", "sitewide").current;
   for (const locale of Object.keys(catalog.counts)) {
     const { current } = makeBrief(locale, "sitewide");
