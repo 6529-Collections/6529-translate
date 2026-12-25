@@ -66,6 +66,11 @@ that contain those letters. Check your total against the
 
 ## Read the files in an application
 
+The files are organized by concept ID. The 60 directories in
+[entries](entries/) each hold 250 concepts. A directory contains one
+file per language and an index that assigns each concept to one topic.
+Entries about the same network can appear in many directories.
+
 Pin a revision so the entries and their indexes stay together.
 The [manifest](manifest.json) lists the format version, source language,
 supported languages, concept count and number of entries per directory.

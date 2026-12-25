@@ -1,7 +1,12 @@
 # Networks, protocols and standards
 
-The links in each table open English glossary entries. The last column
-lists the [topics](TOPICS.md) those entries belong to.
+This index groups selected examples under 84 names. For example, the
+Bitcoin row links to four entries, including Bitcoin Script. You can
+find more in [Bitcoin and proof of work](TOPICS.md) and other topics.
+
+The links open English glossary entries. The last column lists the
+topic codes for those examples. The index covers a selection of the
+networks, protocols, projects and standards in the glossary.
 
 Each entry has an ID that stays the same across languages. To read an
 entry in another language, use its ID and the language code from the

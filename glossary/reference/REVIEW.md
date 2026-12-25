@@ -149,5 +149,13 @@ both models. One review found wording that confused staking with betting.
 We checked other uses of the same word across the glossary, keeping
 the betting terminology where the example concerned an actual wager.
 
+### Terminology review
+
+After sampling, we reviewed 1,015 entries for terminology and grammar.
+We checked whether the Lithuanian wording distinguished tokens used for
+staking from bets and company shares. We also checked the terms for
+liquidity pools, smart contracts and the difference between a price peg
+and a bonding curve.
+
 The samples describe this review of Lithuanian. They leave room for
 errors that a speaker or a protocol specialist could catch.
