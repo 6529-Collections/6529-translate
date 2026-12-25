@@ -296,3 +296,18 @@ test("the command line prints blind prompts and scores saved replies", () => {
     assert.equal(run(...args).status, 1);
   }
 });
+
+test("reject unusable benchmark cases before packet construction", () => {
+  const first = cases[0];
+  const packet = (entries) => makePacket(entries, "109", "original");
+  assert.throws(() => packet([]), /non-empty array/);
+  assert.throws(() => packet([first, first]), /duplicate case ID/i);
+  assert.throws(() => packet([{ ...first, id: " " }]), /case ID.*non-blank/);
+  assert.throws(() => packet([{ ...first, context: 42 }]), /case-01.*context.*non-blank/);
+  assert.throws(() => packet([{ ...first, source: "" }]), /case-01.*source.*non-blank/);
+  assert.throws(() => packet([{ ...first, candidates: { x: "Un dibujo" } }]), /case-01.*candidate y.*non-blank/);
+  assert.throws(() => packet([{ ...first, candidates: { x: " ", y: "Un dibujo" } }]), /case-01.*candidate x.*non-blank/);
+  assert.throws(() => packet([{ ...first, candidates: { x: "Un dibujo", y: "Un dibujo " } }]), /case-01.*distinct/);
+  assert.throws(() => scoreReplies([], {}, "109", {}), /non-empty array/);
+  assert.notEqual(packet([first]).packet, makePacket([first], "109", "swapped").packet);
+});
