@@ -230,6 +230,22 @@ test("finds an open bracket or quotation mark but not a legal reference", () => 
   assert.deepEqual(find({ "es-ES": { [kettle]: swap("es-ES", source[kettle]) + " c)" } }), []);
 });
 
+test("paired delimiters must close after opening, but list markers are allowed", () => {
+  const only = { rules: ["brackets"] };
+  const id = "shed.pick";
+  for (const [open, close] of [["(", ")"], ["[", "]"], ["「", "」"], ["『", "』"], ["（", "）"]]) {
+    const broken = `Pick a kettle ${close}or a ladder${open} from the shed`;
+    const correct = `Pick a kettle ${open}or a ladder${close} from the shed`;
+    assert.deepEqual(find({ "es-ES": { [id]: correct } }, only), []);
+    assert.deepEqual(find({ "es-ES": { [id]: broken } }, only), [["brackets", "es-ES", id]]);
+  }
+  assert.deepEqual(find({ "es-ES": { [id]: "a) " + swap("es-ES", source[id]) } }, only), []);
+  assert.deepEqual(find({ "es-ES": { [id]: "2) " + swap("es-ES", source[id]) } }, only), []);
+  const fragment = { name: "demo", source: { fragment: "part )continued(" },
+    locales: { "es-ES": { fragment: "parte )continuación(" } } };
+  assert.deepEqual(lint([fragment], only), []);
+});
+
 test("finds a doubled word unless a language doubles it on purpose", () => {
   const twice = (id) => swap("hu-HU", source[id]).replace(/^(\S+)/u, "$1 $1");
   const only = { rules: ["repeated-word"] };
