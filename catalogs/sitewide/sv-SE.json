@@ -1010,7 +1010,7 @@
   "ai.knownIssues.fixed.fixed1": "En modells nedladdningsförlopp fryser inte längre när sidan är dold.",
   "ai.knownIssues.fixed.fixed2": "Modeller som körs tillsammans men inte får plats i minnet visar nu det, i stället för {screen1}.",
   "ai.knownIssues.fixed.fixed3": "En modell som startar om gång på gång visar varför dess motor stoppades.",
-  "ai.knownIssues.fixed.fixed4": "På en Mac med 12 GB minne eller mindre startar chattmodeller med ett 4K-kontext, och sidan föreslår mindre modeller.",
+  "ai.knownIssues.fixed.fixed4": "På en Mac med 12 GB minne eller mindre startar chattmodeller med en 4K-kontext, och sidan föreslår mindre modeller.",
   "ai.knownIssues.fixedUpdate": "På en tidigare utgåva? {fixed0}Ladda ner den senaste{fixed1} och installera den.",
   "ai.knownIssues.lead": "Det här är en otestad testutgåva: räkna med problem och förlita dig inte på den för något som är viktigt. Nedan: buggarna och begränsningarna som är kända hittills, sedan det som inte har testats.",
   "ai.knownIssues.linux.issue1": "Testad bara på Ubuntu 22.04 och 24.04.",

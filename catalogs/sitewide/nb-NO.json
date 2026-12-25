@@ -980,7 +980,7 @@
   "ai.knownIssues.bugs.fix3": "{link1} og installer den over den gamle, én gang. Deretter oppdaterer den seg selv.",
   "ai.knownIssues.bugs.fix3Link1": "Last ned den nyeste utgivelsen",
   "ai.knownIssues.bugs.fix4": "Installer hver ny utgivelse fra {link1}, med administratornavn og passord.",
-  "ai.knownIssues.bugs.fix4Link1": "nedlastingsside",
+  "ai.knownIssues.bugs.fix4Link1": "nedlastingssiden",
   "ai.knownIssues.bugs.fix5": "Avinstaller den og behold modellene når den spør. Installer den så på nytt, og behold mappen installasjonsprogrammet foreslår.",
   "ai.knownIssues.bugs.fix6": "Installer {code1} fra hver nye utgivelse over den, som under {screen2} i {link3}.",
   "ai.knownIssues.bugs.fix6Link3": "veiledningen",
