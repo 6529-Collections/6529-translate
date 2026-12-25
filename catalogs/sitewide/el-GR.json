@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "Οι οθόνες του προγράμματος εγκατάστασης δεν έχουν δοκιμαστεί: εκτελέστηκε αθόρυβα.",
   "ai.knownIssues.windows.label1": "Αρχείο για διαγραφή",
   "ai.knownIssues.windows.workaround1": "Αν τα μοντέλα δεν ξεκινούν, επανεγκαταστήστε και επιλέξτε {screen1}. Αν η απεγκατάσταση αφήσει πίσω τις ρυθμίσεις, διαγράψτε τις πρώτα:",
-  "ai.knownIssues.workaround": "Λύση",
+  "ai.knownIssues.workaround": "Προσωρινή λύση",
   "ai.meta.download.description": "Κατεβάστε τη δοκιμαστική έκδοση του 6529 AI. Δεν έχει δοκιμαστεί.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Εγκαταστήστε το 6529 AI σε Mac, Windows ή Linux και ξεκινήστε την πρώτη σας συνομιλία.",
