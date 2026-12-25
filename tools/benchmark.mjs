@@ -30,10 +30,36 @@ Judge each item on its own. Do not assume how often any decision occurs.`;
 export const loadCases = () => json("cases.json").cases;
 export const loadAnswerKey = () => json("answer-key.json");
 
+const isPlainObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
+
+// Keep invalid cases out of both the blinded prompt and the scoring denominators.
+// Annotation fields are allowed but makePacket copies only the named fields.
+function checkCases(cases) {
+  assert.ok(Array.isArray(cases) && cases.length > 0, "Cases must be a non-empty array");
+  const ids = new Set();
+  const nonBlank = (value) => typeof value === "string" && value.trim();
+  for (const entry of cases) {
+    assert.ok(isPlainObject(entry), "Each case must be an object");
+    assert.ok(nonBlank(entry.id), "Each case ID must be a non-blank string");
+    assert.ok(!ids.has(entry.id), "Duplicate case ID " + entry.id);
+    ids.add(entry.id);
+    for (const field of ["context", "source"]) {
+      assert.ok(nonBlank(entry[field]), `Case ${entry.id}: ${field} must be a non-blank string`);
+    }
+    assert.ok(isPlainObject(entry.candidates), `Case ${entry.id}: candidates must be an object`);
+    for (const slot of ["x", "y"]) {
+      assert.ok(nonBlank(entry.candidates[slot]), `Case ${entry.id}: candidate ${slot} must be a non-blank string`);
+    }
+    assert.notEqual(entry.candidates.x.trim(), entry.candidates.y.trim(),
+      `Case ${entry.id}: candidates must be distinct`);
+  }
+}
+
 // This function never receives the answer key. It also copies named fields only,
 // so a note added to a case cannot reach the reviewer by accident.
 export function makePacket(cases, seed, pass) {
   assert.ok(passes.includes(pass), "Choose the original or swapped pass");
+  checkCases(cases);
   // Hashing the seed with each ID gives a repeatable order on every platform.
   const order = cases
     .map((entry) => ({ entry, rank: hash("item", seed, entry.id) }))
@@ -60,8 +86,6 @@ export function makePacket(cases, seed, pass) {
   return { packet, prompt, assignments };
 }
 
-const isPlainObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
-
 function checkExpected(id, expected) {
   assert.ok(verdicts.includes(expected),
     `Answer key ${id}: "expected" must be one of ${verdicts.join(", ")}. Found ${JSON.stringify(expected)}`);
@@ -69,6 +93,7 @@ function checkExpected(id, expected) {
 
 // A typo in the key would change the scores without any other sign, so check every value first.
 export function checkAnswerKey(cases, key) {
+  checkCases(cases);
   assert.ok(isPlainObject(key), "Answer key must be an object");
   assert.deepEqual(sorted(Object.keys(key)), sorted(cases.map(({ id }) => id)), "Answer key and cases differ");
   for (const [id, entry] of Object.entries(key)) {
