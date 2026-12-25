@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Komandrinda",
   "ai.use.title": "Izmantojiet 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Teksts: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Ekrānam Speech nepieciešams runas modelis, piemēram, {code1} (0.6 GB). {screen2} ieraksta no mikrofona, un {screen3} pieņem audio vai video failu. Pēc tam nospiediet {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Ekrānam Speech nepieciešams runas atpazīšanas modelis, piemēram, {code1} (0.6 GB). {screen2} ieraksta no mikrofona, un {screen3} pieņem audio vai video failu. Pēc tam nospiediet {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} to nokopē, un {screen2} ievieto to tērzēšanā. Runas pārvēršanai tekstā nepieciešams ffmpeg. apt to instalē ar {code3}; Mac vai Windows datorā tas jāinstalē pašam.",
   "ai.use.turnSpeechIntoText.title1": "Pārvērst runu tekstā",
   "ai.use.uninstall.alt1": "6529 AI atinstalēšana: Vai tiešām vēlaties pilnībā noņemt 6529 AI un visas tā sastāvdaļas? Jā vai Nē.",

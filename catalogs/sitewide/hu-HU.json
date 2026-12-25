@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "A parancssor",
   "ai.use.title": "6529 AI használata",
   "ai.use.turnSpeechIntoText.alt1": "A szöveg: \"És így, honfitársaim, ne azt kérdezzétek, mit tehet értetek az országotok, kérdezzétek, mit tehettek ti az országotokért.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "A Speech (Beszéd) képernyőhöz beszédmodell kell, például a {code1} (0.6 GB). A {screen2} a mikrofonjáról rögzít, a {screen3} pedig hang- vagy videófájlt fogad. Ezután nyomja meg a(z) {screen4} gombot.",
+  "ai.use.turnSpeechIntoText.paragraph1": "A Speech (Beszéd) képernyőhöz beszédfelismerő modell kell, például a {code1} (0.6 GB). A {screen2} a mikrofonjáról rögzít, a {screen3} pedig hang- vagy videófájlt fogad. Ezután nyomja meg a(z) {screen4} gombot.",
   "ai.use.turnSpeechIntoText.paragraph2": "A {screen1} másolja, a {screen2} pedig beilleszti egy csevegésbe. A beszéd szöveggé alakításához ffmpeg kell. Az apt a {code3} csomaggal együtt telepíti; Macen vagy Windowson Önnek kell telepítenie.",
   "ai.use.turnSpeechIntoText.title1": "Beszéd szöveggé alakítása",
   "ai.use.uninstall.alt1": "6529 AI eltávolítása: Biztosan teljesen el szeretné távolítani a 6529 AI-t és az összes összetevőjét? Igen vagy Nem.",

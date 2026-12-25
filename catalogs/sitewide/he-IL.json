@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "שורת הפקודה",
   "ai.use.title": "שימוש ב-6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "הטקסט: \"ולכן, אזרחיי האמריקאים, אל תשאלו מה ארצכם יכולה לעשות למענכם, שאלו מה אתם יכולים לעשות למען ארצכם.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "המסך Speech דורש מודל דיבור, כגון {code1} (0.6 GB). {screen2} מקליט מהמיקרופון, ו-{screen3} מקבל קובץ אודיו או וידאו. לאחר מכן יש ללחוץ על {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "המסך Speech דורש מודל לזיהוי דיבור, כגון {code1} (0.6 GB). {screen2} מקליט מהמיקרופון, ו-{screen3} מקבל קובץ אודיו או וידאו. לאחר מכן יש ללחוץ על {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} מעתיק אותו, ו-{screen2} מכניס אותו לצ'אט. המרת דיבור לטקסט דורשת ffmpeg. apt מתקין אותו עם {code3}; ב-Mac או ב-Windows יש להתקין אותו בעצמכם.",
   "ai.use.turnSpeechIntoText.title1": "המרת דיבור לטקסט",
   "ai.use.uninstall.alt1": "הסרת 6529 AI: האם ברצונכם להסיר לחלוטין את 6529 AI ואת כל רכיביו? כן או לא.",

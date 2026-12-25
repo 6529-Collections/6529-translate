@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Komentorivi",
   "ai.use.title": "Käytä 6529 AI:ta",
   "ai.use.turnSpeechIntoText.alt1": "Teksti: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech-näyttö tarvitsee puhemallin, kuten {code1} (0.6 GB). {screen2} tallentaa mikrofonistasi, ja {screen3} ottaa vastaan ääni- tai videotiedoston. Paina sitten {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech-näyttö tarvitsee puheentunnistusmallin, kuten {code1} (0.6 GB). {screen2} tallentaa mikrofonistasi, ja {screen3} ottaa vastaan ääni- tai videotiedoston. Paina sitten {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} kopioi sen ja {screen2} lisää sen keskusteluun. Puheen muuntaminen tekstiksi vaatii ffmpegin. apt asentaa sen {code3}-paketin mukana; Macissa tai Windowsissa asennat sen itse.",
   "ai.use.turnSpeechIntoText.title1": "Muunna puhe tekstiksi",
   "ai.use.uninstall.alt1": "6529 AI:n poisto: Haluatko varmasti poistaa 6529 AI:n ja kaikki sen komponentit kokonaan? Kyllä vai Ei.",
