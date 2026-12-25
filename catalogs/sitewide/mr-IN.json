@@ -11188,7 +11188,7 @@
   "museum.catalogue.shell.caption.artistsSeparator": ",{fixed0}",
   "museum.catalogue.shell.caption.dateSeparator": ",{fixed0}",
   "museum.catalogue.shell.decisionName.accession": "संग्रहप्रवेश: {title}",
-  "museum.catalogue.shell.decisionName.amendment": "दुरुस्ती: {title}",
+  "museum.catalogue.shell.decisionName.amendment": "सुधारणा: {title}",
   "museum.catalogue.shell.decisionName.approval": "मंजुरी: {title}",
   "museum.catalogue.shell.decisionName.correction": "दुरुस्ती: {title}",
   "museum.catalogue.shell.decisionName.giftAcceptance": "भेट स्वीकृती: {title}",
