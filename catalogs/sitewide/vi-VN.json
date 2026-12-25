@@ -12159,7 +12159,7 @@
   "museum.squiggle.steps.param.spread": "Độ trải màu",
   "museum.squiggle.steps.param.startHue": "Màu bắt đầu",
   "museum.squiggle.steps.param.toForward": "Chạy màu theo chiều xuôi",
-  "museum.squiggle.steps.param.toReverse": "Đảo ngược màu",
+  "museum.squiggle.steps.param.toReverse": "Chạy màu theo chiều ngược",
   "museum.squiggle.steps.param.type": "Loại",
   "museum.squiggle.steps.parameters.text": "Trước khi vẽ, script chuyển các byte 22 đến 31 thành các số và các công tắc mà nó dùng để vẽ. Các giá trị này áp dụng cho toàn bộ đường.",
   "museum.squiggle.steps.points.height": "Mỗi byte đặt độ cao của điểm tương ứng, từ 0 ở đỉnh dải đến 255 ở đáy. Byte 27 là {b27}, nên dải đạt tới chiều cao canvas ÷ {ht} tính từ đường giữa lên và xuống.",
