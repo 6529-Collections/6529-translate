@@ -24277,7 +24277,7 @@
   "waves.myVotes.voteUpdateError": "Váš hlas sa nepodarilo aktualizovať.",
   "waves.myVotes.voteUpdated": "Hlas aktualizovaný.",
   "waves.myVotes.voter.one": "hlasujúci",
-  "waves.myVotes.voter.other": "hlasujúcich",
+  "waves.myVotes.voter.other": "hlasujúci(ch)",
   "waves.myVotes.voterAvatar": "Hlasujúci {profile}",
   "waves.myVotes.votesGivenNow": "Hlasy udelené teraz",
   "waves.myVotes.yourVotes": "Vaše hlasy",

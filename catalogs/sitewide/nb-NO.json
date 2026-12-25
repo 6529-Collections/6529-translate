@@ -22087,7 +22087,7 @@
   "walletAddress.copy.optionsAriaLabel": "Alternativer for kopiering av lommebokadresse",
   "walletAddress.copy.tooltip": "Kopier",
   "walletAddress.copy.walletAriaLabel": "Kopier lommebokadresse",
-  "wave.create.drafts.count": "{count} lagrede utkast",
+  "wave.create.drafts.count": "Lagrede utkast: {count}",
   "wave.create.drafts.deleteLabel": "Slett utkastet \"{name}\"",
   "wave.create.drafts.description": "Lagres på denne enheten mens du jobber. Trykk på én for å fortsette der du slapp — Wave-bildet og beskrivelsen lagres ikke, alt annet gjør det.",
   "wave.create.drafts.heading": "Lagrede utkast",

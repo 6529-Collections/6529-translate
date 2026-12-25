@@ -10323,7 +10323,7 @@
   "memes.quickVote.doneTitle": "Masz już wszystko nadrobione",
   "memes.quickVote.expandDescription": "Pokaż więcej",
   "memes.quickVote.inMemesWave": "{leftThisRound}, {unrated} w Wave memów",
-  "memes.quickVote.leftThisRound": "Pozostało {count} w tej rundzie",
+  "memes.quickVote.leftThisRound": "Pozostało w tej rundzie: {count}",
   "memes.quickVote.loading": "Ładowanie następnego mema i Twoich ostatnich kwot szybkiego głosowania.",
   "memes.quickVote.nothingSent": "Nic nie zostało wysłane.",
   "memes.quickVote.powerLeft": "Pozostało {amount} {unit}",
