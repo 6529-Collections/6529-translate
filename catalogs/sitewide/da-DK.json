@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "Installationsprogrammets skærme er ikke testet: det blev kørt i stille tilstand.",
   "ai.knownIssues.windows.label1": "Fil, der skal slettes",
   "ai.knownIssues.windows.workaround1": "Hvis modellerne ikke starter, skal du geninstallere og vælge {screen1}. Hvis afinstallationen efterlader konfigurationen, skal du slette den først:",
-  "ai.knownIssues.workaround": "Løsning",
+  "ai.knownIssues.workaround": "Midlertidig løsning",
   "ai.meta.download.description": "Download 6529 AI-testudgivelsen. Den er ikke testet.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Installér 6529 AI på en Mac, Windows eller Linux, og start din første chat.",
