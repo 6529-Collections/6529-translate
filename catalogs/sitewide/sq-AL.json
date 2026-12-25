@@ -23048,7 +23048,7 @@
   "waves.create.dates.rank.announcements.summarySingular": "{count} shpallje",
   "waves.create.dates.rank.announcements.title": "Shpalljet e fituesve",
   "waves.create.dates.rank.end.aboutFixedTitle": "Rreth datës së përfundimit të Wave",
-  "waves.create.dates.rank.end.aboutRecurringTitle": "Rreth fituesve periodikë",
+  "waves.create.dates.rank.end.aboutRecurringTitle": "Rreth shpalljeve periodike të fituesve",
   "waves.create.dates.rank.end.beforeVotingError": "Data e përfundimit të Wave-it nuk mund të jetë para fillimit të votimit.",
   "waves.create.dates.rank.end.clearAriaLabel": "Fshi datën e përfundimit",
   "waves.create.dates.rank.end.collapsedLabel": "Data e përfundimit të Wave",

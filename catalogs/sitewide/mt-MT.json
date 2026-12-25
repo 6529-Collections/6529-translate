@@ -23048,7 +23048,7 @@
   "waves.create.dates.rank.announcements.summarySingular": "{count} tħabbira",
   "waves.create.dates.rank.announcements.title": "Tħabbiriet tar-rebbieħa",
   "waves.create.dates.rank.end.aboutFixedTitle": "Dwar id-Data tat-Tmiem tal-Wave",
-  "waves.create.dates.rank.end.aboutRecurringTitle": "Dwar ir-Rebbieħa Rikorrenti",
+  "waves.create.dates.rank.end.aboutRecurringTitle": "Dwar it-Tħabbiriet Rikorrenti tar-Rebbieħa",
   "waves.create.dates.rank.end.beforeVotingError": "Id-data tat-tmiem tal-Wave ma tistax tkun qabel ma tibda l-votazzjoni.",
   "waves.create.dates.rank.end.clearAriaLabel": "Neħħi d-data tat-tmiem",
   "waves.create.dates.rank.end.collapsedLabel": "Data tat-Tmiem tal-Wave",

@@ -4487,7 +4487,7 @@
   "collect.plan.missingNfts": "Še manjkajoči NFT-ji ({count})",
   "collect.plan.noPurchases": "Za ta načrt ni na voljo nobenih nakupov.",
   "collect.plan.notPriced": "Cena nakupa ni na voljo",
-  "collect.plan.observedPool": "Najboljša kombinacija med opaženimi oglasi (pregledanih: {count}). Morda obstajajo še drugi oglasi.",
+  "collect.plan.observedPool": "Najboljša kombinacija med opaženimi možnostmi nakupa (pregledanih: {count}). Morda obstajajo še drugi oglasi.",
   "collect.plan.open": "Oglejte si načrt",
   "collect.plan.orderGone": "To natančno naročilo ni več na voljo. Osvežite načrt, da izberete drugo.",
   "collect.plan.outcome": "Izpolnjene zahteve po tem nakupu: {owned} od {total}",

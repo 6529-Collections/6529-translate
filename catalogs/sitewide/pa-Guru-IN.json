@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "ਇਨਾਮ ਤੋਂ ਬਿਨਾਂ ਜਾਰੀ ਰੱਖੋ, ਜਾਂ ਅਜਿਹਾ ਇਨਾਮ ਜਾਂ ਕਾਰਵਾਈ ਸ਼ਾਮਲ ਕਰੋ ਜੋ ਆਯੋਜਕ ਪੂਰੀ ਕਰੇਗਾ।",
   "waves.create.outcomes.empty.title": "ਕੋਈ ਇਨਾਮ ਸ਼ਾਮਲ ਨਹੀਂ ਕੀਤਾ ਗਿਆ",
   "waves.create.outcomes.nicPositiveError": "NIC ਇੱਕ ਧਨਾਤਮਕ ਸੰਖਿਆ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ",
-  "waves.create.outcomes.optionalDescription": "ਵਿਕਲਪਿਕ ਤੌਰ 'ਤੇ ਦੱਸੋ ਕਿ ਜੇਤੂਆਂ ਨੂੰ ਕੀ ਮਿਲਦਾ ਹੈ ਜਾਂ ਮਨਜ਼ੂਰੀ ਤੋਂ ਬਾਅਦ ਕੀ ਹੁੰਦਾ ਹੈ। ਆਯੋਜਕ ਇਹ ਇਨਾਮ ਜਾਂ ਕਾਰਵਾਈਆਂ ਹੱਥੀਂ ਪੂਰੀਆਂ ਕਰਦਾ ਹੈ। ਇਨਾਮਾਂ ਤੋਂ ਬਿਨਾਂ ਨਿਰਧਾਰਤ ਰੈਂਕਿੰਗ ਫ਼ੈਸਲਾ ਇੱਕ ਜੇਤੂ ਚੁਣਦਾ ਹੈ।",
+  "waves.create.outcomes.optionalDescription": "ਵਿਕਲਪਿਕ ਤੌਰ 'ਤੇ ਦੱਸੋ ਕਿ ਜੇਤੂਆਂ ਨੂੰ ਕੀ ਮਿਲਦਾ ਹੈ ਜਾਂ ਮਨਜ਼ੂਰੀ ਤੋਂ ਬਾਅਦ ਕੀ ਹੁੰਦਾ ਹੈ। ਆਯੋਜਕ ਇਹ ਇਨਾਮ ਜਾਂ ਕਾਰਵਾਈਆਂ ਹੱਥੀਂ ਪੂਰੀਆਂ ਕਰਦਾ ਹੈ। ਇਨਾਮਾਂ ਜਾਂ ਕਾਰਵਾਈਆਂ ਤੋਂ ਬਿਨਾਂ ਨਿਰਧਾਰਤ ਰੈਂਕਿੰਗ ਫ਼ੈਸਲਾ ਇੱਕ ਜੇਤੂ ਚੁਣਦਾ ਹੈ।",
   "waves.create.outcomes.perpetual.description": "ਇਹ Wave ਲਗਾਤਾਰ ਰੈਂਕ ਕਰਦਾ ਹੈ — ਕੋਈ ਜੇਤੂ ਘੋਸ਼ਿਤ ਨਹੀਂ ਹੁੰਦੇ ਅਤੇ Wave ਕਦੇ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦਾ, ਇਸ ਲਈ ਸੰਰਚਿਤ ਕਰਨ ਜਾਂ ਦਿਖਾਉਣ ਲਈ ਕੋਈ ਇਨਾਮ ਨਹੀਂ ਹੁੰਦਾ। ਲਾਈਵ ਲੀਡਰਬੋਰਡ ਹੀ ਨਤੀਜਾ ਹੈ।",
   "waves.create.outcomes.perpetual.title": "ਨਤੀਜਾ ਲੀਡਰਬੋਰਡ ਸਥਾਨ ਹੈ",
   "waves.create.outcomes.rankAdvancedSummary": "ਇਨਾਮਾਂ ਦੀ ਦਿੱਖ",

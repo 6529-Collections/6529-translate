@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "Continua sense cap premi, o afegeix una recompensa o una acció que l'organitzador complirà.",
   "waves.create.outcomes.empty.title": "No s'ha afegit cap premi",
   "waves.create.outcomes.nicPositiveError": "NIC ha de ser un nombre positiu",
-  "waves.create.outcomes.optionalDescription": "Opcionalment, descriu què reben els guanyadors o què passa després de l'aprovació. L'organitzador fa efectius aquests premis manualment. Una decisió de classificació programada sense premis selecciona un guanyador.",
+  "waves.create.outcomes.optionalDescription": "Opcionalment, descriu què reben els guanyadors o què passa després de l'aprovació. L'organitzador lliura els premis o duu a terme les accions manualment. Una decisió de classificació programada sense premis ni accions selecciona un guanyador.",
   "waves.create.outcomes.perpetual.description": "Aquesta wave classifica les candidatures contínuament: no s'anuncien guanyadors i la wave no acaba mai, així que no hi ha premis per configurar ni mostrar. La classificació en directe és el resultat.",
   "waves.create.outcomes.perpetual.title": "El resultat és la posició a la classificació",
   "waves.create.outcomes.rankAdvancedSummary": "Visibilitat dels premis",

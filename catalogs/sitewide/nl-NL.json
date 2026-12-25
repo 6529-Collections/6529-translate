@@ -23048,7 +23048,7 @@
   "waves.create.dates.rank.announcements.summarySingular": "{count} bekendmaking",
   "waves.create.dates.rank.announcements.title": "Bekendmakingen van winnaars",
   "waves.create.dates.rank.end.aboutFixedTitle": "Over de einddatum van de Wave",
-  "waves.create.dates.rank.end.aboutRecurringTitle": "Over terugkerende winnaars",
+  "waves.create.dates.rank.end.aboutRecurringTitle": "Over terugkerende bekendmakingen van winnaars",
   "waves.create.dates.rank.end.beforeVotingError": "De einddatum van de Wave kan niet vóór het begin van de stemming liggen.",
   "waves.create.dates.rank.end.clearAriaLabel": "Einddatum wissen",
   "waves.create.dates.rank.end.collapsedLabel": "Einddatum van de Wave",

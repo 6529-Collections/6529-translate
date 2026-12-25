@@ -4467,7 +4467,7 @@
   "collect.orders.updated": "Жаңыртылды {time}",
   "collect.plan.assumptions": "Пландын божомолдору",
   "collect.plan.availabilityScope": "Жеткиликтүүлүк бул максат үчүн табылган колдоого алынган жарыяларды камтыйт. Башка жарыялар да болушу мүмкүн. Шайкеш NFTлер бир нече топтом талабыңызды канааттандыра алат; жалпы сумма ар бир сатып алууну бир жолу эсептейт.",
-  "collect.plan.availableCopies": "{count} максатыңыз үчүн бааланды",
+  "collect.plan.availableCopies": "Максатыңыз үчүн баасы бар: {count}",
   "collect.plan.basket": "Коллекция планыңызды карап чыгыңыз",
   "collect.plan.batchDescription": "Тандалган жарыялар бир транзакцияда чогуу аткарылат. Баа жана газ ырастаудан мурун текшерилет.",
   "collect.plan.buyCopies": "Сатып алуу: {count}",

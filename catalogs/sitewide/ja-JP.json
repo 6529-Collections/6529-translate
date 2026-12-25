@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "報酬なしで続行するか、主催者が実行する報酬やアクションを追加してください。",
   "waves.create.outcomes.empty.title": "報酬は追加されていません",
   "waves.create.outcomes.nicPositiveError": "NICは正の数である必要があります",
-  "waves.create.outcomes.optionalDescription": "任意で、受賞者が何を受け取るか、または承認後に何が起きるかを記述してください。報酬の付与などは主催者が手動で行います。スケジュールを設定した「ランキング」タイプの決定で報酬を設定しない場合は、受賞者が一人選ばれます。",
+  "waves.create.outcomes.optionalDescription": "任意で、受賞者が何を受け取るか、または承認後に何が起きるかを記述してください。報酬の付与などは主催者が手動で行います。スケジュールを設定した「ランキング」タイプの決定で報酬もアクションも設定しない場合は、受賞者が一人選ばれます。",
   "waves.create.outcomes.perpetual.description": "このWaveでは継続的にランク付けが行われます。受賞者は発表されず、Waveは終了しないため、設定または表示する報酬はありません。ライブリーダーボードが結果です。",
   "waves.create.outcomes.perpetual.title": "結果はリーダーボード順位",
   "waves.create.outcomes.rankAdvancedSummary": "報酬の表示",
