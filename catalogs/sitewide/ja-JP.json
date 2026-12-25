@@ -21922,7 +21922,7 @@
   "validatorGuide.reading.prose.troubleshooting.thenTakesAboutMinuteWithoutFirst": "{code1}、次に {code2} を実行します。約一分かかります。最初の行を省くと {code3} と表示されて停止します",
   "validatorGuide.reading.prose.troubleshooting.todayHistorySayWhyPostScreenshots": "「今日」と「履歴」に理由が表示されます。理由が分からなければ両方のスクリーンショットを {link1} に投稿してください",
   "validatorGuide.reading.prose.troubleshooting.todayLogoSays": "「今日」またはロゴに {label1} と表示される",
-  "validatorGuide.reading.prose.troubleshooting.todaySaysAnotherValidatorsHasnSigned": "「今日」に、自分の別のパソコンのバリデーターが、表示された日付以降署名していないと表示される",
+  "validatorGuide.reading.prose.troubleshooting.todaySaysAnotherValidatorsHasnSigned": "「Today」（今日）のページに、自分の別のパソコンのバリデーターが、表示された日付以降署名していないと表示される",
   "validatorGuide.reading.prose.troubleshooting.todaySaysAuthorizationDoesnTCountToday": "「今日」に「Your authorization doesn't count today.」（あなたの承認は今日は有効ではありません）と表示される",
   "validatorGuide.reading.prose.troubleshooting.todaySaysComputerDidnSignDay": "「今日」に、このパソコンがある日に署名しなかったと表示される",
   "validatorGuide.reading.prose.troubleshooting.todaySaysKeySignedAnotherComputer": "「今日」に、この鍵で別のパソコンから署名したと表示される（{label1}）",
