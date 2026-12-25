@@ -7,6 +7,7 @@ We randomly sampled 40 entries per target locale and mixed in eight controls. We
 | Batch | New concepts | Entries incl. US English | Targeted pairs | Blind pairs | Material flags | Critical subset | Controls detected |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 1 | 2,500 | 185,000 | 88,622 | 5,840 | 57 | 0 | 1168/1168 |
+| 2 | 5,000 | 370,000 | 193,304 | 5,840 | 42 | 0 | 1167/1168 |
 
 A swapped definition is easier to detect than a subtle error of usage or protocol behavior. Models can share errors. Sampling does not establish a population accuracy rate. A fluent speaker has not checked every entry.
 
@@ -21,3 +22,12 @@ After combining replacements and checking language, we drew a fresh sample of 20
 | Batch | Random pairs | Additional targeted pairs | Material flags across both | Controls detected |
 |---|---:|---:|---:|---:|
 | 1 | 1,460 | 130 | 5 | 292/292 |
+| 2 | 1,460 | 279 | 4 | 292/292 |
+
+## Numerical and language review
+
+We ran two additional numerical checks on selected English entries. We corrected or clarified seven earlier examples across all locales in batch 2, including annual yield, confirmation depth, transaction fees and amounts. We also screened for stray characters from unrelated writing systems and corrected affected translations. We checked the revised content separately. The historical sample counts above describe each review at the time it ran.
+
+We also revised technical entries after sampling, including references to numbered standards. The replacements received separate checks on meaning, headings, language and quantities.
+
+In the second batch a reviewer missed one intentionally swapped definition in the Norwegian replacement sample. We checked both actual entries, clarified the wording of mutual cancellation, and repeated the full Norwegian sample with a different model. It detected all eight controls. The table retains the original result.
