@@ -23783,7 +23783,7 @@
   "waves.drops.searchModal.filters.title": "Филтери претраге",
   "waves.drops.searchModal.idle.description": "Укуцајте знакове (најмање {minLength}) или додајте филтер да бисте претражили овај Wave.",
   "waves.drops.searchModal.idle.title": "Спремно за претрагу",
-  "waves.drops.searchModal.inputDescription": "Укуцајте најмање {minLength} знакова или додајте филтер да бисте претражили поруке у {waveName}.",
+  "waves.drops.searchModal.inputDescription": "Укуцајте знакове (најмање {minLength}) или додајте филтер да бисте претражили поруке у {waveName}.",
   "waves.drops.searchModal.inputLabel": "Претражи поруке у {waveName}",
   "waves.drops.searchModal.loadMore": "Учитај више",
   "waves.drops.searchModal.loading.description": "Претраживање у {waveName}.",
