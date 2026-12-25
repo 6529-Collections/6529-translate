@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "ইনস্টলারের স্ক্রিনগুলো পরীক্ষা করা হয়নি: এটি নীরবে চালানো হয়েছিল।",
   "ai.knownIssues.windows.label1": "মুছে ফেলার ফাইল",
   "ai.knownIssues.windows.workaround1": "মডেল চালু না হলে, পুনরায় ইনস্টল করুন এবং {screen1} বেছে নিন। আনইনস্টলের পর কনফিগ ফাইল রয়ে গেলে, আগে সেটি মুছে ফেলুন:",
-  "ai.knownIssues.workaround": "সমাধান",
+  "ai.knownIssues.workaround": "বিকল্প সমাধান",
   "ai.meta.download.description": "6529 AI টেস্ট রিলিজ ডাউনলোড করুন। এটি পরীক্ষিত নয়।",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Mac, Windows বা Linux-এ 6529 AI ইনস্টল করুন এবং আপনার প্রথম চ্যাট শুরু করুন।",
