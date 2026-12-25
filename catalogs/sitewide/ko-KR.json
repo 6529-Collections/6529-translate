@@ -10870,7 +10870,7 @@
   "museum.catalogue.faq.museum.own.p3": "일부 페이지에는 비교를 위해 박물관이 보유하지 않은 작품도 표시돼요. Chromie Squiggle 페이지에는 컬렉션에 있는 작품 옆에 다른 Squiggle이 표시돼요. Snowfro는 2020년에 프로그램으로 생성한 예술을 위한 플랫폼인 Art Blocks에서 프로그램이 그리는 선 시리즈인 Chromie Squiggle을 출시했어요.",
   "museum.catalogue.faq.museum.own.question": "박물관은 전시하는 작품을 소유하나요?",
   "museum.catalogue.faq.museum.provenance.p1": "{provenance}는 컬렉션의 기록을 이더리움 또는 이더리움 호환 블록체인에 게시하는 자유 소프트웨어입니다. 기록에는 박물관이 작품을 수집한 이유와 큐레이터가 작품에 대해 쓴 내용이 담기며, 이후의 각 수정은 최초 버전과 함께 보관돼요.",
-  "museum.catalogue.faq.museum.provenance.p2": "이 소프트웨어는 레지스트리를 중심으로 만들어졌습니다. 레지스트리란 이더리움에서 실행되는 프로그램인 컨트랙트로, 한 소유자의 기록을 보관해요. 누구나 자신의 레지스트리를 배포하여 컨트랙트의 새 사본을 체인에 올릴 수 있어요. 박물관은 카탈로그를, 작가는 카탈로그 라종네(작품 전체 목록)를 레지스트리에 보관할 수 있어요. 레지스트리 소유자와 소유자가 권한을 부여한 계정만 쓸 수 있으며, 누구나 읽을 수 있어요.",
+  "museum.catalogue.faq.museum.provenance.p2": "이 소프트웨어는 레지스트리를 중심으로 만들어졌어요. 레지스트리란 이더리움에서 실행되는 프로그램인 컨트랙트로, 한 소유자의 기록을 보관해요. 누구나 자신의 레지스트리를 배포하여 컨트랙트의 새 사본을 체인에 올릴 수 있어요. 박물관은 카탈로그를, 작가는 카탈로그 레조네(작품 전체 목록)를 레지스트리에 보관할 수 있어요. 레지스트리 소유자와 소유자가 권한을 부여한 계정만 기록을 쓸 수 있으며, 누구나 읽을 수 있어요.",
   "museum.catalogue.faq.museum.provenance.p3": "6529 Network Museum은 Ethereum의 레지스트리에 카탈로그를 보관해요. 2026년 십이월 11일에 함께 게시된 레코드 묶음인 첫 번째 릴리스에는 3,676개의 레코드가 있어요.",
   "museum.catalogue.faq.museum.provenance.question": "6529 Provenance란 무엇인가요?",
   "museum.catalogue.faq.museum.wallet.p1": "아니요. 박물관을 방문하고 기록을 확인하는 데는 이더리움 계정의 키를 보관하는 앱인 지갑도, 결제도 필요하지 않아요. 투표에는 6529 NFT가 필요하며, 그 TDH가 각 투표의 가중치를 정해요.",
