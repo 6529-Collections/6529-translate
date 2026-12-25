@@ -696,7 +696,7 @@
   "about.subscriptions.reference.gas.context": "Meme Card-ים הם יחסית לא יקרים ({cardPrice} ETH), ולכן בתקופות של גז Ethereum גבוה, עלויות ההנפקה יכולות להפוך לאחוז % משמעותי מעלות הכרטיס",
   "about.subscriptions.reference.gas.gwei20": "במחיר גז של {gwei} gwei, עלויות ההנפקה מהוות {percent} מעלות הכרטיס",
   "about.subscriptions.reference.gas.gwei200": "במחיר גז של {gwei} gwei, עלויות ההנפקה מהוות {percent} מעלות הכרטיס",
-  "about.subscriptions.reference.gas.oneCard": "מי שמנפיק כרטיס אחד בכל פעם באמצעות מנוי יחסוך כ־{percent} בעלויות הגז",
+  "about.subscriptions.reference.gas.oneCard": "מי שמנפיק כרטיס 1 בכל פעם באמצעות מנוי יחסוך כ־{percent} בעלויות הגז",
   "about.subscriptions.reference.gas.tenCards": "מי שמנפיק 10 כרטיסים בכל פעם באמצעות מנוי (בהעברת ETH אחת) יחסוך כ־{percent} בעלויות הגז",
   "about.subscriptions.reference.gas.title": "חיסכון בגז",
   "about.subscriptions.reference.gas.transfer": "העברות ETH הן העסקה הזולה ביותר ברשת אתריום",
