@@ -56,7 +56,7 @@ function productTermCount(value, term, locale) {
 // 2026年12月11日, 2026년 12월 11일, ngày 11 tháng 12 năm 2026. English has no
 // digits for it, so compare that number with the name of the month instead.
 const monthNames = "January February March April May June July August September October November December".split(" ");
-const monthBeforeSign = (sign) => new RegExp("(?<![0-9])(?:1[0-2]|[1-9])(?=" + sign + ")", "gu");
+const monthBeforeSign = (sign) => new RegExp("(?<![0-9])(?:1[0-2]|[1-9])(?= ?" + sign + ")", "gu");
 const numericMonths = {
   "ja-JP": monthBeforeSign("月"),
   "ko-KR": monthBeforeSign("월"),

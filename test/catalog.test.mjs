@@ -331,6 +331,7 @@ test("the month of a date may be a number where the language writes it that way"
   check("vi-VN", english, "Triển khai: ngày 11 tháng 12 năm 2026");
   check("zh-Hans", english, "部署：2026年12月11日");
   check("zh-Hant", english, "部署：2026年12月11日");
+  check("zh-Hant", english, "部署：2026 年 12 月 11 日");
   // The month in words stays valid, and one name can cover two days.
   check("ja-JP", english, "デプロイ：2026年十二月11日");
   check("zh-Hans", "On 22 and 23 November 2026", "2026年11月22日和11月23日");
