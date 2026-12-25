@@ -19870,7 +19870,7 @@
   "transactions.records.PROPOSAL_APPROVE.ask.approve.rules": "approuver les nouvelles règles de signature proposées",
   "transactions.records.PROPOSAL_APPROVE.ask.cancel": "annuler une proposition",
   "transactions.records.PROPOSAL_APPROVE.ask.cancel.cancel": "annuler une proposition visant à annuler une modification ou une proposition en attente",
-  "transactions.records.PROPOSAL_APPROVE.ask.cancel.payment": "annuler un paiement proposé dans une proposition intermédiaire plus précise",
+  "transactions.records.PROPOSAL_APPROVE.ask.cancel.payment": "annuler un paiement proposé",
   "transactions.records.PROPOSAL_APPROVE.ask.cancel.recovery": "annuler une récupération proposée",
   "transactions.records.PROPOSAL_APPROVE.ask.cancel.rules": "annuler les nouvelles règles de signature proposées",
   "transactions.records.PROPOSAL_APPROVE.ask.withdraw": "retirer son approbation d’une proposition",
