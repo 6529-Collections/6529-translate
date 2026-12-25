@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Buyruq satri",
   "ai.use.title": "6529 AI dan foydalanish",
   "ai.use.turnSpeechIntoText.alt1": "Matn: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech ekrani uchun nutq modeli kerak, masalan {code1} (0.6 GB). {screen2} mikrofoningizdan yozib oladi, {screen3} esa audio yoki video faylni qabul qiladi. So‘ng {screen4} ni bosing.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech ekrani uchun nutqni matnga aylantiradigan model kerak, masalan {code1} (0.6 GB). {screen2} mikrofoningizdan yozib oladi, {screen3} esa audio yoki video faylni qabul qiladi. So‘ng {screen4} ni bosing.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} uni nusxalaydi, {screen2} esa uni chatga joylaydi. Nutqni matnga aylantirish uchun ffmpeg kerak. apt uni {code3} bilan o‘rnatadi; Mac yoki Windows da uni o‘zingiz o‘rnatishingiz kerak.",
   "ai.use.turnSpeechIntoText.title1": "Nutqni matnga aylantirish",
   "ai.use.uninstall.alt1": "6529 AI Uninstall: 6529 AI va uning barcha komponentlarini butunlay olib tashlamoqchimisiz? Yes yoki No.",

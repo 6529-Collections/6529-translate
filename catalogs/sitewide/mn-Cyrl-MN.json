@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Командын мөр",
   "ai.use.title": "6529 AI ашиглах",
   "ai.use.turnSpeechIntoText.alt1": "Текст: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech дэлгэцэд ярианы загвар хэрэгтэй, жишээ нь {code1} (0.6 GB). {screen2} нь таны микрофоноос бичлэг хийнэ, {screen3} нь аудио эсвэл видео файл хүлээн авна. Дараа нь {screen4} дарна уу.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech дэлгэцэд яриа таних загвар хэрэгтэй, жишээ нь {code1} (0.6 GB). {screen2} нь таны микрофоноос бичлэг хийнэ, {screen3} нь аудио эсвэл видео файл хүлээн авна. Дараа нь {screen4} дарна уу.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} үүнийг хуулна, {screen2} нь чат руу хийнэ. Яриаг текст болгоход ffmpeg хэрэгтэй. apt үүнийг {code3}-ээр суулгана; Mac эсвэл Windows дээр та өөрөө суулгана.",
   "ai.use.turnSpeechIntoText.title1": "Яриаг текст болгох",
   "ai.use.uninstall.alt1": "6529 AI-г устгах: Та 6529 AI болон түүний бүх бүрэлдэхүүнийг бүрэн устгахдаа итгэлтэй байна уу? Тийм эсвэл Үгүй.",

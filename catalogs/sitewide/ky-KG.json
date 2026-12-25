@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Буйрук сабы",
   "ai.use.title": "6529 AI колдонуу",
   "ai.use.turnSpeechIntoText.alt1": "Текст: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech экранына сүйлөө модели керек, мисалы {code1} (0.6 GB). {screen2} микрофонуңуздан жазат, ал эми {screen3} аудио же видео файлды кабыл алат. Андан кийин {screen4} басыңыз.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech экранына сүйлөөнү текстке айландыруучу модель керек, мисалы {code1} (0.6 GB). {screen2} микрофонуңуздан жазат, ал эми {screen3} аудио же видео файлды кабыл алат. Андан кийин {screen4} басыңыз.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} аны көчүрөт, ал эми {screen2} аны чатка салат. Сүйлөөнү текстке айландыруу үчүн ffmpeg керек. apt аны {code3} менен орнотот; Mac же Windows'то аны өзүңүз орнотосуз.",
   "ai.use.turnSpeechIntoText.title1": "Сүйлөөнү текстке айландыруу",
   "ai.use.uninstall.alt1": "6529 AI өчүрүү: 6529 AI жана анын бардык компоненттерин толугу менен алып салууну каалайсызбы? Ооба же Жок.",

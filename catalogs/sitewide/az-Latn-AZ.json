@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Komanda sətri",
   "ai.use.title": "6529 AI-dən istifadə edin",
   "ai.use.turnSpeechIntoText.alt1": "Mətn: \"Və belə, həmvətənlərim, ölkənizin sizin üçün nə edə biləcəyini yox, ölkəniz üçün sizin nə edə biləcəyinizi soruşun.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech ekranı üçün nitq modeli lazımdır, məsələn {code1} (0.6 GB). {screen2} mikrofonunuzdan səs yazır, {screen3} isə audio və ya video faylı qəbul edir. Sonra {screen4} basın.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech ekranı üçün nitqi tanıma modeli lazımdır, məsələn {code1} (0.6 GB). {screen2} mikrofonunuzdan səs yazır, {screen3} isə audio və ya video faylı qəbul edir. Sonra {screen4} basın.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} onu kopyalayır, {screen2} isə onu çata yerləşdirir. Nitqdən mətnə üçün ffmpeg lazımdır. apt onu {code3} ilə quraşdırır; Mac və ya Windows-da isə onu özünüz quraşdırırsınız.",
   "ai.use.turnSpeechIntoText.title1": "Nitqi mətnə çevir",
   "ai.use.uninstall.alt1": "6529 AI silinməsi: 6529 AI-ni və onun bütün komponentlərini tamamilə silmək istədiyinizə əminsiniz? Bəli və ya Xeyr.",

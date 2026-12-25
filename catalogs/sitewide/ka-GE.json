@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "ბრძანების ხაზი",
   "ai.use.title": "6529 AI-ის გამოყენება",
   "ai.use.turnSpeechIntoText.alt1": "ტექსტი: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech-ს სჭირდება მეტყველების მოდელი, მაგალითად {code1} (0.6 GB). {screen2} ჩაწერს თქვენი მიკროფონიდან, ხოლო {screen3} იღებს აუდიო ან ვიდეო ფაილს. შემდეგ დააჭირეთ {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech-ს სჭირდება მეტყველების ამოცნობის მოდელი, მაგალითად {code1} (0.6 GB). {screen2} ჩაწერს თქვენი მიკროფონიდან, ხოლო {screen3} იღებს აუდიო ან ვიდეო ფაილს. შემდეგ დააჭირეთ {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} აკოპირებს მას, ხოლო {screen2} ათავსებს ჩატში. მეტყველებიდან ტექსტად გადაყვანისთვის საჭიროა ffmpeg. apt აყენებს მას {code3}-ით; Mac-ზე ან Windows-ზე თავად დააყენებთ.",
   "ai.use.turnSpeechIntoText.title1": "მეტყველების ტექსტად გადაქცევა",
   "ai.use.uninstall.alt1": "6529 AI-ის დეინსტალაცია: დარწმუნებული ხართ, რომ გსურთ 6529 AI-ის და მისი ყველა კომპონენტის სრულად წაშლა? დიახ ან არა.",

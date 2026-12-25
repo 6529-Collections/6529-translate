@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Safu ya amri",
   "ai.use.title": "Tumia 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Maandishi: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Skrini ya Speech inahitaji modeli ya usemi, kama {code1} (0.6 GB). {screen2} hurekodi kutoka kwenye maikrofoni yako, na {screen3} hupokea faili ya sauti au video. Kisha bonyeza {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Skrini ya Speech inahitaji modeli ya utambuzi wa usemi, kama {code1} (0.6 GB). {screen2} hurekodi kutoka kwenye maikrofoni yako, na {screen3} hupokea faili ya sauti au video. Kisha bonyeza {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} hunakili maandishi, na {screen2} huyaweka kwenye gumzo. Usemi hadi maandishi unahitaji ffmpeg. apt huisakinisha pamoja na {code3}; kwenye Mac au Windows unaisakinisha mwenyewe.",
   "ai.use.turnSpeechIntoText.title1": "Geuza usemi kuwa maandishi",
   "ai.use.uninstall.alt1": "Ondoa 6529 AI: Una uhakika unataka kuondoa kabisa 6529 AI na vipengele vyake vyote? Ndiyo au Hapana.",
