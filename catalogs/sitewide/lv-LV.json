@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "Instalētāja ekrāni nav pārbaudīti: tas tika palaists klusajā režīmā.",
   "ai.knownIssues.windows.label1": "Dzēšamais fails",
   "ai.knownIssues.windows.workaround1": "Ja modeļi nesāk darboties, pārinstalējiet un izvēlieties {screen1}. Ja atinstalēšana atstāj konfigurāciju, vispirms to izdzēsiet:",
-  "ai.knownIssues.workaround": "Risinājums",
+  "ai.knownIssues.workaround": "Pagaidu risinājums",
   "ai.meta.download.description": "Lejupielādējiet 6529 AI testa laidienu. Tas nav pārbaudīts.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Instalējiet 6529 AI Mac, Windows vai Linux datorā un sāciet savu pirmo sarunu.",
