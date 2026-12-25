@@ -4416,7 +4416,7 @@
   "collect.offerPlan.pricing": "Метод одређивања цене",
   "collect.offerPlan.proposed": "Предложене понуде ({count})",
   "collect.offerPlan.published": "Понуда објављена",
-  "collect.offerPlan.publishedUnknown": "Проверите стварне износе објављених понуда пре него што расподелите још средстава из овог буџета.",
+  "collect.offerPlan.publishedUnknown": "Проверите који су износи стварно везани у понудама пре него што расподелите још средстава из овог буџета.",
   "collect.offerPlan.quantityFor": "Количина понуде за {title}",
   "collect.offerPlan.reason.amount": "Износ се не може безбедно представити. Унесите мању цену.",
   "collect.offerPlan.reason.budget": "Ова понуда премашује доступни буџет плана.",

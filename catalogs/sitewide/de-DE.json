@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "Fahre ohne Belohnung fort oder füge eine Belohnung oder Aktion hinzu, die der Organisator umsetzt.",
   "waves.create.outcomes.empty.title": "Keine Belohnungen hinzugefügt",
   "waves.create.outcomes.nicPositiveError": "NIC muss eine positive Zahl sein",
-  "waves.create.outcomes.optionalDescription": "Beschreibe optional, was Gewinner erhalten oder was nach der Genehmigung geschieht. Der Organisator vergibt diese Belohnungen manuell. Eine geplante Ranglisten-Entscheidung ohne Belohnungen wählt genau einen Gewinner aus.",
+  "waves.create.outcomes.optionalDescription": "Beschreibe optional, was Gewinner erhalten oder was nach der Genehmigung geschieht. Der Organisator vergibt die Belohnungen oder führt die Aktionen manuell aus. Eine geplante Ranglisten-Entscheidung ohne Belohnungen oder Aktionen wählt genau einen Gewinner aus.",
   "waves.create.outcomes.perpetual.description": "Diese Wave erstellt fortlaufend eine Rangliste – es werden keine Gewinner bekannt gegeben und die Wave endet nie, daher gibt es keine Belohnungen, die konfiguriert oder angezeigt werden könnten. Die Live-Bestenliste ist das Ergebnis.",
   "waves.create.outcomes.perpetual.title": "Ergebnis ist die Position in der Bestenliste",
   "waves.create.outcomes.rankAdvancedSummary": "Sichtbarkeit der Belohnungen",

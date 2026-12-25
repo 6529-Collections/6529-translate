@@ -23048,7 +23048,7 @@
   "waves.create.dates.rank.announcements.summarySingular": "{count} објавување",
   "waves.create.dates.rank.announcements.title": "Објавувања на победниците",
   "waves.create.dates.rank.end.aboutFixedTitle": "За датумот на завршување на Wave",
-  "waves.create.dates.rank.end.aboutRecurringTitle": "За повторливите победници",
+  "waves.create.dates.rank.end.aboutRecurringTitle": "За повторливите објавувања на победници",
   "waves.create.dates.rank.end.beforeVotingError": "Датумот на завршување на Wave не може да биде пред почетокот на гласањето.",
   "waves.create.dates.rank.end.clearAriaLabel": "Исчисти го датумот на завршување",
   "waves.create.dates.rank.end.collapsedLabel": "Датум на завршување на Wave",

@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "Lanjutkan tanpa imbalan, atau tambahkan hadiah atau tindakan yang akan dipenuhi penyelenggara.",
   "waves.create.outcomes.empty.title": "Belum ada imbalan yang ditambahkan",
   "waves.create.outcomes.nicPositiveError": "NIC harus berupa angka positif",
-  "waves.create.outcomes.optionalDescription": "Secara opsional, jelaskan apa yang diterima pemenang atau apa yang terjadi setelah persetujuan. Penyelenggara memberikan imbalan ini secara manual. Keputusan Peringkat terjadwal tanpa imbalan akan memilih satu pemenang.",
+  "waves.create.outcomes.optionalDescription": "Secara opsional, jelaskan apa yang diterima pemenang atau apa yang terjadi setelah persetujuan. Penyelenggara memberikan imbalan atau menjalankan tindakan ini secara manual. Keputusan Peringkat terjadwal tanpa imbalan atau tindakan akan memilih satu pemenang.",
   "waves.create.outcomes.perpetual.description": "Wave ini memberi peringkat secara berkelanjutan — tidak ada pemenang yang diumumkan dan wave tidak pernah berakhir, sehingga tidak ada imbalan yang perlu dikonfigurasi atau ditampilkan. Papan peringkat langsung adalah hasilnya.",
   "waves.create.outcomes.perpetual.title": "Hasilnya adalah posisi di papan peringkat",
   "waves.create.outcomes.rankAdvancedSummary": "Visibilitas imbalan",

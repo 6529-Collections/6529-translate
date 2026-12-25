@@ -4525,7 +4525,7 @@
   "collect.receipt.back": "Əsərlərə qayıt",
   "collect.receipt.block": "Blok",
   "collect.receipt.confirmed": "Ethereum-da təsdiqlənib",
-  "collect.receipt.confirmedAt": "Bloka daxil edilib",
+  "collect.receipt.confirmedAt": "Bloka daxil edilmə vaxtı",
   "collect.receipt.contracts": "Müqavilələr və sifariş təfərrüatları",
   "collect.receipt.costIncomplete": "Göstərilən xərclər aşağıdakı qeydə alınmış əməliyyatları əhatə edir. Digər icazə xərcləri mövcud olmaya bilər.",
   "collect.receipt.costPending": "Faktiki şəbəkə xərci hələ mövcud deyil. Nəzərdən keçirilmiş haqq limiti ödəniş deyil.",

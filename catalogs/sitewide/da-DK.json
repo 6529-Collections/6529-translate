@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "Fortsæt uden en præmie, eller tilføj en belønning eller handling, som arrangøren står for.",
   "waves.create.outcomes.empty.title": "Ingen præmier tilføjet",
   "waves.create.outcomes.nicPositiveError": "NIC skal være et positivt tal",
-  "waves.create.outcomes.optionalDescription": "Beskriv eventuelt, hvad vinderne får, eller hvad der sker efter godkendelse. Arrangøren leverer disse præmier manuelt. En planlagt beslutning af typen Rangering uden præmier vælger én vinder.",
+  "waves.create.outcomes.optionalDescription": "Beskriv eventuelt, hvad vinderne får, eller hvad der sker efter godkendelse. Arrangøren leverer præmierne eller udfører handlingerne manuelt. En planlagt beslutning af typen Rangering uden præmier eller handlinger vælger én vinder.",
   "waves.create.outcomes.perpetual.description": "Denne Wave rangordner løbende bidragene — der annonceres ingen vindere, og Waven slutter aldrig, så der er ingen præmier at konfigurere eller vise. Den live rangliste er resultatet.",
   "waves.create.outcomes.perpetual.title": "Resultatet er placeringen på ranglisten",
   "waves.create.outcomes.rankAdvancedSummary": "Synlighed af præmier",

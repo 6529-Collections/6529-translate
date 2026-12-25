@@ -23048,7 +23048,7 @@
   "waves.create.dates.rank.announcements.summarySingular": "{count} annuncio",
   "waves.create.dates.rank.announcements.title": "Annunci dei vincitori",
   "waves.create.dates.rank.end.aboutFixedTitle": "Informazioni sulla data di fine Wave",
-  "waves.create.dates.rank.end.aboutRecurringTitle": "Informazioni sui vincitori ricorrenti",
+  "waves.create.dates.rank.end.aboutRecurringTitle": "Informazioni sugli annunci ricorrenti dei vincitori",
   "waves.create.dates.rank.end.beforeVotingError": "La data di fine della Wave non può precedere l’inizio della votazione.",
   "waves.create.dates.rank.end.clearAriaLabel": "Cancella data di fine",
   "waves.create.dates.rank.end.collapsedLabel": "Data di fine Wave",

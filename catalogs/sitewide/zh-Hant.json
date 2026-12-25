@@ -23325,7 +23325,7 @@
   "waves.create.outcomes.empty.description": "你可以不設獎勵並繼續，或新增由主辦方履行的獎勵或行動。",
   "waves.create.outcomes.empty.title": "未新增獎勵",
   "waves.create.outcomes.nicPositiveError": "NIC 必須為正數",
-  "waves.create.outcomes.optionalDescription": "你可以選擇說明得獎者會獲得什麼，或核准後會發生什麼事。這些獎勵由主辦方手動履行。若已排程的「排名」決策未設定獎勵，則選出一名得獎者。",
+  "waves.create.outcomes.optionalDescription": "你可以選擇說明得獎者會獲得什麼，或核准後會發生什麼事。這些獎勵或行動由主辦方手動履行。若已排程的「排名」決策未設定獎勵或行動，則選出一名得獎者。",
   "waves.create.outcomes.perpetual.description": "此 Wave 會持續更新排名——不會公布得獎者，且 Wave 永遠不會結束，因此沒有可設定或顯示的獎勵。即時排行榜就是結果。",
   "waves.create.outcomes.perpetual.title": "結果為排行榜名次",
   "waves.create.outcomes.rankAdvancedSummary": "獎勵可見性",
