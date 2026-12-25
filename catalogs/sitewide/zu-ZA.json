@@ -655,7 +655,7 @@
   "about.subscriptions.overview.notMintpass.choice": "Unganquma ukuthi uyashaya yini noma ungashayi noma yiliphi ikhadi elithile le-Meme",
   "about.subscriptions.overview.notMintpass.eligibility": "Ukubhalisa kuhlonipha uhlu lwezimvume nenqubo yesigaba: ukubhalisa kukuvumela kuphela ukuthi ushaye esigabeni obekuzofanele ukufanelekele kuso",
   "about.subscriptions.overview.notMintpass.remoteMinting": "Kungcono ukucabanga ngokubhalisa njenge-“remote minting”",
-  "about.subscriptions.overview.notMintpass.title": "Ukubhalisa {not} ipasi lokushaya:",
+  "about.subscriptions.overview.notMintpass.title": "Ukubhalisa {not} i-mintpass:",
   "about.subscriptions.overview.regularMinting.alternative": "Ukubhalisa kungenye indlela yokushaya kulabo abakhetha ukuyisebenzisa",
   "about.subscriptions.overview.regularMinting.normal": "Usengashaya ngendlela evamile uma ungabhalisile",
   "about.subscriptions.overview.regularMinting.title": "Ukubhalisa {not} indawo yenqubo evamile yokushaya:",
