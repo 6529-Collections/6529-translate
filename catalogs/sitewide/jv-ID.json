@@ -20266,7 +20266,7 @@
   "transactions.rows.assets.tokenMint.name": "Terbitake luwih akeh token",
   "transactions.rows.assets.work.line": "Karya anyar dening identitasmu, minangka draf sing bakal mbukak nalika saben pangripta wis nampa.",
   "transactions.rows.assets.work.name": "Usulake karya",
-  "transactions.rows.identity.control.line": "Dompet utama sawijining identitas, utawa dompet endi sing bisa mbuwang, kaya aturan wiwitan biyen. Dompet ing identitas kasebut sing nandatangani.",
+  "transactions.rows.identity.control.line": "Dompet utama sawijining identitas, utawa dompet endi sing bisa mblanjakake dana, kaya aturan wiwitan biyen. Dompet ing identitas kasebut sing nandatangani.",
   "transactions.rows.identity.control.name": "Ganti dompet utama",
   "transactions.rows.identity.create.line": "Dompetmu miwiti identitas ing 6529 Network. Dompetmu sing nandatangani.",
   "transactions.rows.identity.create.name": "Gawe identitas",
