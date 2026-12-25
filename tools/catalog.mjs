@@ -435,6 +435,15 @@ export function checkCatalog(catalog = "header-search") {
   assert.deepEqual(readdirSync(root).sort(), ["context.json", "manifest.json", ...Object.keys(meta.locales).map(loc => loc + ".json")].sort());
   if (catalog === "sitewide") {
     assert.deepEqual(Object.keys(meta.locales).sort(), ["af-ZA", "ar", "as-IN", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "cy-GB", "da-DK", "de-DE", "el-GR", "en-GB", "en-US", "es-ES", "et-EE", "fa-IR", "fi-FI", "fil-PH", "fr-FR", "gl-ES", "gu-IN", "he-IL", "hi-IN", "hr-HR", "hu-HU", "hy-AM", "id-ID", "is-IS", "it-IT", "ja-JP", "jv-ID", "ka-GE", "kk-Cyrl-KZ", "kn-IN", "ko-KR", "ky-KG", "lo-LA", "lt-LT", "lv-LV", "mk-MK", "ml-IN", "mn-Cyrl-MN", "mr-IN", "ms-MY", "mt-MT", "my-MM", "nb-NO", "ne-NP", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sl-SI", "sq-AL", "sr-Cyrl-RS", "sv-SE", "sw-KE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "ur-PK", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant", "zu-ZA"]);
+  } else {
+    // A scoped catalog can be internally consistent while missing or replacing
+    // a locale from the sitewide inventory. Compare locale IDs, not just counts.
+    const sitewide = JSON.parse(readFileSync(new URL("manifest.json", catalogRoot("sitewide")), "utf8"));
+    assert.deepEqual(
+      Object.keys(meta.locales).sort(),
+      Object.keys(sitewide.locales).sort(),
+      "Locale inventory mismatch in " + catalog,
+    );
   }
   const reviews = {};
   const counts = {};
