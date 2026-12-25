@@ -21279,7 +21279,7 @@
   "validator.guide.authorizeAlt": "Rakenduse Authorize-samm: Autoriseeri oma rahakotiga. Sinu rahakott allkirjastab ühe sõnumi. See ei maksa gaasi ega liiguta midagi.",
   "validator.guide.background": "macOS ütleb Background Items Added. See on valideerija, mis töötab alati, kui oled sisse logitud.",
   "validator.guide.command": "{cpu} paigalduskäsk",
-  "validator.guide.computer": "64-bitine arvuti: Mac, millel on macOS 11 või uuem; Windows 10 või 11 arvuti; või Linuxi arvuti; nende seast Raspberry Pi 4 või 5.",
+  "validator.guide.computer": "64-bitine arvuti: Mac, millel on macOS 11 või uuem, Windows 10 või 11 arvuti või Linuxi arvuti, sealhulgas Raspberry Pi 4 või 5.",
   "validator.guide.deadline": "Kui kasutad versioonist {version} vanemat väljalaset, uuenda hiljemalt {deadline}.",
   "validator.guide.deb": ".deb on mõeldud Ubuntule, Debianile, Mintile ja Raspberry Pi OS-ile. Fedoral või muul Linuxil Intelil või AMD-l:",
   "validator.guide.debInstall": "Käivita faili sisaldavas kaustas {command}, mille järel on faili nimi. {guide} sisaldab neid samme, samuti {pi} samme.",

@@ -21282,7 +21282,7 @@
   "validator.guide.computer": "64-bittinen tietokone: Mac, jossa on macOS 11 tai uudempi, Windows 10- tai 11-PC tai Linux-tietokone, mukaan lukien Raspberry Pi 4 tai 5.",
   "validator.guide.deadline": "Jos käytät julkaisua ennen versiota {version}, päivitä viimeistään {deadline}.",
   "validator.guide.deb": ".deb on tarkoitettu Ubuntulle, Debianille, Mintille ja Raspberry Pi OS:lle. Fedorassa tai muussa Linuxissa Intel- tai AMD-arkkitehtuurilla:",
-  "validator.guide.debInstall": "Suorita kansiossa, jossa tiedosto on, komento {command} ja tiedoston nimi. Ohjeessa {guide} on vaiheet, samoin Raspberry Pi -ohjeessa {pi}.",
+  "validator.guide.debInstall": "Suorita kansiossa, jossa tiedosto on, komento {command}, jonka perässä on tiedoston nimi. Vaiheet löytyvät täältä: {guide}. Raspberry Pi:n vaiheet löytyvät täältä: {pi}.",
   "validator.guide.debPackage": ".deb-paketti",
   "validator.guide.download": "Lataa järjestelmälle {system}",
   "validator.guide.drawing": "Mitä näet (piirros)",
