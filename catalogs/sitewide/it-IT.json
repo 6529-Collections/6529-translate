@@ -5339,7 +5339,7 @@
   "competitions.voteActivity": "Attività",
   "competitions.voteClosed": "Le votazioni sono attualmente chiuse o non sei idoneo a votare.",
   "competitions.voteListCompleted": "I voti di un blocco completato possono ancora cambiare.",
-  "competitions.voteListFinalized": "Mostra i voti finalizzati.",
+  "competitions.voteListFinalized": "Sono visualizzati i voti finalizzati.",
   "competitions.voteListPrevious": "Mostrata la lista precedente. Riprova per ricaricarla dall’inizio.",
   "competitions.voteListRecorded": "I voti recenti potrebbero richiedere del tempo per comparire.",
   "competitions.voteRange": "Inserisci un numero intero tra {min} e {max}.",
