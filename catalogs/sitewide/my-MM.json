@@ -21513,7 +21513,7 @@
   "validatorGuide.reading.prose.check.askHelpPostScreenshotsTodayNetwork": "အကူအညီတောင်းရန် Today နှင့် Network ၏ ဖန်သားပြင်ဓာတ်ပုံများကို {link1} တွင် တင်ပါ။ သင့်ပိုက်ဆံအိတ်လိပ်စာကို ဖုံးကွယ်နိုင်သည်။",
   "validatorGuide.reading.prose.check.daysGoWithoutBlockOwnValidators": "သင့်ကိုယ်ပိုင် block မရှိဘဲ ရက်များ ကုန်ဆုံးသွားနိုင်သည်။ Validator များသည် block များဖန်တီးရန် အလှည့်ကျလုပ်ဆောင်ကြပြီး TDH ပိုများလေ ပိုမကြာခဏ လုပ်ဆောင်ကြသည်။ အထောက်အထားငယ်တစ်ခုသည် block တစ်ခုမပါဘဲ ရက်ပေါင်းများစွာ ကုန်ဆုံးသွားနိုင်သည်။",
   "validatorGuide.reading.prose.check.eachChangeCanSignNetworkEach": "သင်သည် ကွန်ရက်ပေါ်တွင် လက်မှတ်ရေးထိုးနိုင်သော ပြောင်းလဲမှုတစ်ခုစီ။ တစ်ခုစီ၏ ဖန်သားပြင်တွင် ၎င်း၏ အခကြေးငွေကို ပြသည်။",
-  "validatorGuide.reading.prose.check.eachComputerIdentityShareRecentDays": "သင့်အထောက်အထား၏ ကွန်ပျူတာတစ်လုံးစီ၊ ၎င်း၏ share နှင့် ၎င်း၏ မကြာသေးမီရက်များ",
+  "validatorGuide.reading.prose.check.eachComputerIdentityShareRecentDays": "သင့်အထောက်အထား၏ ကွန်ပျူတာတစ်လုံးစီ၊ ၎င်း၏ ဝေစုနှင့် ၎င်း၏ မကြာသေးမီရက်များ",
   "validatorGuide.reading.prose.check.eachDayComputerSignedWhyDidn": "ဤကွန်ပျူတာ လက်မှတ်ထိုးခဲ့သည့် နေ့တစ်နေ့စီနှင့် လွတ်သွားသည့်နေ့တွင် အဘယ်ကြောင့် မလက်မှတ်ထိုးခဲ့သည်ကို ပြသည်",
   "validatorGuide.reading.prose.check.fake6529ValidatorEarnedItsTransfers": "သင့် validator ရရှိခဲ့သော $fake6529 နှင့် ၎င်း၏ လွှဲပြောင်းမှုများ။",
   "validatorGuide.reading.prose.check.gray": "မီးခိုးရောင်",
