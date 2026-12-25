@@ -37,7 +37,7 @@
   "about.apply.threeActiveSubmissions": "Kolme aktiivista lähetystä",
   "about.apply.twoEligibilityWaysToSubmit": "On kaksi tapaa saada oikeus lähettää kortteja:",
   "about.apply.upToThreeSimultaneousDesigns": "Sinulla voi olla enintään 3 Meme-korttisuunnitelmaa lähetettynä samanaikaisesti.",
-  "about.apply.visitFaqAfterBrief": "Käy {link1} sen jälkeen, kun olet lukenut {link2}.",
+  "about.apply.visitFaqAfterBrief": "Kun {link2} on luettu, käy täällä: {link1}.",
   "about.apply.visitWaveShareWorkAndStory": "Käy Wavessa {link1} ja jaa olemassa olevat työsi sekä tarinasi. Tämän jälkeen yhteisön jäsenet voivat asettaa sinut ehdolle.",
   "about.contact.alternativeContactMethodsHeading": "Vaihtoehtoiset, mutta ei yhtä hyvät, tavat ottaa meihin yhteyttä ovat:",
   "about.contact.bestWayToFindUs": "Parhaiten löydät meidät osoitteesta {link1}.",

@@ -980,7 +980,7 @@
   "ai.knownIssues.bugs.fix3": "{link1} un vienreiz instalējiet to virs vecās versijas. No tā brīža tā atjauninās pati.",
   "ai.knownIssues.bugs.fix3Link1": "Lejupielādēt jaunāko laidienu",
   "ai.knownIssues.bugs.fix4": "Instalējiet katru jauno laidienu no {link1}, norādot administratora vārdu un paroli.",
-  "ai.knownIssues.bugs.fix4Link1": "lejupielādes lapa",
+  "ai.knownIssues.bugs.fix4Link1": "lejupielādes lapas",
   "ai.knownIssues.bugs.fix5": "Atinstalējiet to un, kad tas jautā, saglabājiet savus modeļus. Pēc tam instalējiet to vēlreiz un saglabājiet mapi, ko iesaka instalētājs.",
   "ai.knownIssues.bugs.fix6": "Instalējiet katra jaunā laidiena {code1} virs tā, kā norādīts sadaļā {screen2} {link3}.",
   "ai.knownIssues.bugs.fix6Link3": "ceļvedī",
