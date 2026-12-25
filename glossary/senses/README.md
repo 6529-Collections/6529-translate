@@ -1,16 +1,21 @@
-# Glossary by sense
+# Meanings in context
 
-English uses one word for several things on 6529. *Drop* can be a post, a
-file gesture, an NFT release or part of a product name. This prototype gives
-each sense its own entry, starting with Brazilian Portuguese in
-[pt-BR.json](pt-BR.json).
+On 6529.io, “drop” can mean a post in a Wave, the release of an NFT
+or the action of dropping a file into an upload area. It can also be
+part of a name, as in Drop Forge.
 
-It adds to [terms.json](../terms.json) and replaces nothing. Existing tools
-read the same files as before. Catalog messages stay as they are.
+This [Brazilian Portuguese pilot](pt-BR.json) records each meaning
+separately. It explains which word fits each use and gives the IDs of
+messages where that meaning appears.
+
+For product names, see [6529 product terms](../terms.json). For a
+definition you can compare across languages, see the [crypto glossary](../reference/README.md).
+The pilot uses application message IDs. It leaves the product terms,
+catalogs and existing tools in place.
 
 ## Look up a word
 
-Run these from the repository root with Node.js 22 or later.
+From the repository root, use Node.js 22 or later.
 
 ```sh
 node tools/glossary-senses.mjs
@@ -18,15 +23,20 @@ node tools/glossary-senses.mjs pt-BR drop
 node tools/glossary-senses.mjs pt-BR waves.submissionButtonLabel.defaultDrop
 ```
 
-The first command prints the full sheet. The others print the senses that
-match a word, a sense ID or a listed message ID. Every run validates the
-file first. Message text comes from the current catalogs.
+The first command shows all entries. You can narrow the results by word,
+meaning ID or message ID. Each run checks the file and reads the current
+message text from the catalogs.
 
-One message can show several senses. `waves.mobile.profileFeed.subtitle` is
-*Featured drops from profile waves*, so it is listed under both Wave and Wave
-Drop. Looking up its ID prints both, in file order.
+A single message can use more than one term. For example,
+`waves.mobile.profileFeed.subtitle` reads “Featured drops from profile
+waves”. Looking up that ID returns both Wave and Wave Drop in file order.
 
 ## What a first-time reader sees
+
+These are estimates of how a new reader might interpret the words.
+We drafted them with AI and compared them with the catalog messages
+and available screen notes. We haven’t tested them with readers or in
+the app. A Brazilian Portuguese speaker should review them before use.
 
 | Sense | In pt-BR | Likely first reading | What it is | Verdict |
 | --- | --- | --- | --- | --- |
@@ -37,15 +47,12 @@ Drop. Looking up its ID prints both, in file order.
 | Drop Forge | Drop Forge | A named place, purpose unknown | The tool for preparing and launching cards | Keep the full name |
 | To mint | emitir, emissão | Issuing something, perhaps a document | Issuing a token on-chain | Translation is clearer. Name the token nearby |
 
-The full comparison is in `firstTimeReader` for each sense, next to the
-control it describes. These readings are editorial predictions drafted with
-AI assistance. They were checked against catalog text and any screen notes
-in the catalogs, not with real readers or in the running app. A Brazilian Portuguese speaker
-should review them before anyone relies on them.
+The `firstTimeReader` field gives the full comparison for each control.
 
 ## Format
 
-Each locale has one `<locale>.json` file. A sense has these fields.
+Each language has one `<locale>.json` file. Each entry describes one
+meaning and the messages that use it.
 
 | Field | Purpose |
 | --- | --- |
@@ -59,21 +66,26 @@ Each locale has one `<locale>.json` file. A sense has these fields.
 | `exceptions` | Rules for messages that look like this sense but need other wording or care. |
 | `firstTimeReader` | A `control`, its likely `reading`, its `actual` effect and a `recommendation`. |
 
-To try another language, copy the structure and write that language's own
-decisions. The pt-BR choice of *postagem* does not carry over. Then run the
-tool with the new locale and `node --test`.
+## Add a language
 
-The tool checks structure and that each message ID resolves in both locales.
-It follows the fallback declared in each catalog's `manifest.json`, through
-`inherits` or an `inherited` status. Only UK English uses this today. For
-example, `navigation.waves.discover` has no `en-GB` entry, so a UK sheet shows
-*Discover Waves (inherited from en-US)*. In code, `lookupMessage` returns
-`inheritedFrom`, which is `en-US` here and `null` when the locale has its own
-entry. An ID missing from any other locale, or from the fallback too, is an
-error.
+Use the same structure and make the wording decisions for that language.
+For instance, the choice of *postagem* applies to Brazilian Portuguese.
+Run the lookup tool with the new language code, then run `node --test`.
 
-The tool cannot tell whether a message fits its sense. If a listed ID is renamed
-or removed, the check fails until the reference is updated.
+The tool checks the file structure and looks up each message ID in both
+languages. If a message changes its ID or disappears, update the reference.
+A reviewer still needs to check that the message uses the intended meaning.
+
+### UK English
+
+The tool reads `inherits` or the `inherited` status from each catalog’s
+`manifest.json`. Only UK English uses this fallback today.
+
+For example, `navigation.waves.discover` has no UK entry. The tool
+shows *Discover Waves (inherited from en-US)*. In code, `lookupMessage`
+returns `en-US` in `inheritedFrom` for that message and `null` when
+a language supplies its own wording. A missing ID without a valid
+fallback produces an error.
 
 ## License
 

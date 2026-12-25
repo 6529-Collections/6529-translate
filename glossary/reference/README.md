@@ -1,79 +1,113 @@
-# Crypto reference
+# Crypto glossary
 
-**AI-assisted beta** · 15,000 concepts · 74 locales · [Browse by topic](TOPICS.md) · [Language codes](manifest.json) · [Product terminology](../terms.json)
+The glossary explains 15,000 concepts in 75 languages and regional
+variants. Start with a [topic](TOPICS.md) to explore a subject or use
+the [protocol index](PROTOCOLS.md) to find entries about a particular
+network, project or standard.
 
-Look up a term in English or another language. Each entry explains a concept,
-gives an illustrative example and distinguishes it from a related idea.
-One ID follows the same meaning across languages. For example, compare
-`g00001` in [English](entries/g00001/en-US.json) and
-[Japanese](entries/g00001/ja-JP.json).
+**This is an early beta.** AI helped draft and review the entries.
+Errors remain, and protocols change. Check the current documentation
+for the protocol before relying on an explanation. The examples
+illustrate how a concept works. They carry no recommendation to transact.
+
+## Inside an entry
+
+Each entry gives a definition, an example and a short explanation of
+how the concept differs from a related one. Here is the entry for an
+Ethereum Name Service resolver.
+
+### [resolver (ENS)](entries/g00001/en-US.json#L125)
+
+**Definition**
+
+A contract that answers requests for records associated with an ENS name,
+such as a cryptocurrency address or a text record.
+
+**Example**
+
+A wallet asks the resolver for the Ethereum address associated with alice.eth.
+
+**How it differs from the registry**
+
+The registry records which resolver to consult for a name. The resolver
+supplies the requested data.
+
+The ID for this concept is `g00124` in every language. Compare the
+entry in [Arabic](entries/g00001/ar.json#L125),
+[German](entries/g00001/de-DE.json#L125),
+[Japanese](entries/g00001/ja-JP.json#L125) or
+[Brazilian Portuguese](entries/g00001/pt-BR.json#L125).
 
 ## Find a term
 
-From the repository root, use Node.js 22 or later. No package installation,
-account or API key is needed.
+Choose a code from the [language directory](../../LANGUAGES.md).
+From the repository root, run the search tool with Node.js 22 or later.
+You can use it offline without installing packages or setting up an account.
 
 ```sh
 node tools/reference.mjs --locales
 node tools/reference.mjs de-DE wallet
-node tools/reference.mjs ja-JP g00001
+node tools/reference.mjs ja-JP g00124
 node tools/reference.mjs pt-BR wallets
 ```
 
-Search returns one JSON object per line. A query matches a complete ID, a
-topic code or part of the English or localized term. Unknown locales fail
-explicitly. There is no fallback to another language.
+The first command lists the available languages. The next three search
+for a word in German or English, open the Japanese entry for `g00124`
+and look up the `wallets` topic in Brazilian Portuguese.
+
+The tool prints one JSON object per line. It matches a complete ID,
+a topic code or part of a term in English or the chosen language.
+An unsupported language code returns an error.
+
+For a complete topic review, keep the results whose `topic` field
+matches the code exactly. A search for `art` can also return words
+that contain those letters. Check your total against the
+[topic directory](TOPICS.md).
 
 ## Read the files in an application
 
-1. Read [manifest.json](manifest.json) for the format version, source,
-   supported locale codes, concept count and number of entries per directory.
-2. Use a stable concept ID, such as `g00001`. The directory is named for the
-   first ID of its group. For the numeric part `n`, the first number is
-   `1 + Math.floor((n - 1) / partSize) * partSize`. Pad to five digits and
-   prefix with `g`.
-3. Load `entries/<first ID>/index.json` for the topic and
-   `entries/<first ID>/<locale>.json` for the text. Read the same ID in
-   both objects. Look up the topic code in [topics.json](topics.json).
-4. Each translation has four plain text fields, `term`, `definition`,
-   `example` and `distinction`. Render them as text. Set the language and
-   direction for the intended locale and isolate embedded identifiers.
+Pin a revision so the entries and their indexes stay together.
+The [manifest](manifest.json) lists the format version, source language,
+supported languages, concept count and number of entries per directory.
 
-Pin a revision when integrating. Entries in this reference are separate
-from application message IDs, translation keys and the product glossary.
-A concept ID describes meaning. It does not prescribe the exact form of a
-word in a sentence.
+1. Find the directory for the concept ID. Each directory takes its name from the first ID it contains. For example, `g00124` belongs to `entries/g00001/`.
+2. Read the topic code for that ID from [index.json](entries/g00001/index.json). Look up the code in [topics.json](topics.json).
+3. Read the same ID from the language file in that directory, for example [de-DE.json](entries/g00001/de-DE.json).
+4. Display `term`, `definition`, `example` and `distinction` as plain text. Set the language and reading direction for the text and isolate embedded identifiers.
+
+To calculate the directory name, take the numeric part of the ID as
+`n` and read `partSize` from the manifest. The first number in the
+directory is `1 + Math.floor((n - 1) / partSize) * partSize`. Pad it to
+five digits and add `g` at the beginning.
+
+For wording that fits a particular sentence or button, consult the
+[application translations](../../INTERFACE.md).
 
 ## Review and improve an entry
 
-The initial edition uses machine-generated drafts and model reviews.
-Checks cover completeness, script, figures, actors, permissions and
-meaning. Each release adds a blind sample with deliberately mismatched
-definitions as controls. Controls stay outside the published files.
-[Review notes](REVIEW.md) explain the results and limitations.
+Read the [review notes](REVIEW.md) for the checks we ran and the errors
+they can miss. To [review a concept](../../CONTRIBUTING.md#review-a-concept),
+compare the definition with a primary source. Check who signs, pays or
+controls the asset in the example. If the English meaning changes,
+identify the translations that need another look.
 
-Errors can remain, including plausible mistakes shared by multiple models.
-Protocol behavior and legal requirements can change. Consult the current
-primary source before relying on a definition for a consequential decision.
-Examples illustrate concepts and carry no recommendation to transact.
-
-Pick one topic and one locale, or start with a single phrase. Check the
-original meaning against a primary reference, read the example aloud and
-check who pays, signs or controls the asset. Open a focused pull request
-with the ID, locale, reason and a public source where relevant. Keep each
-entry on one line with the same ID, field names and order. Retain numeric
-digit groups within each sentence. Use the locale’s own decimal digits if
-appropriate. If the English meaning needs correction, flag the affected
-translations as well.
+Keep each entry on one line with the same ID, field names and field order.
+Preserve the digit groups in each field, including repeated numbers.
+You can use the decimal digits customary in the target language.
 
 ```sh
 node tools/reference.mjs --check
 node --test test/reference.test.mjs
 ```
 
-Follow the [contribution guide](../../CONTRIBUTING.md), including the
-commit signoff. Use [private reporting](../../SECURITY.md) for sensitive
-issues. Never include private wallet or account data.
+Include the ID, language code, reason for the change and any relevant
+public source in your pull request. Follow the [signoff](../../CONTRIBUTING.md#sign-your-work)
+and [contribution terms](../../CONTRIBUTING.md#contribution-terms).
+[Report sensitive findings privately](../../SECURITY.md) and leave out
+private wallet and account data.
+
+You can also [propose a concept](../../CONTRIBUTING.md#propose-a-concept)
+or [add a language](../../CONTRIBUTING.md#add-a-language).
 
 ## Reuse
 
