@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Y llinell orchymyn",
   "ai.use.title": "Defnyddio 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Y testun: \"Ac felly, fy nghyd- Americanwyr, gofynnwch nid beth all eich gwlad ei wneud i chi, gofynnwch beth allwch chi ei wneud i'ch gwlad.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Mae angen model lleferydd ar y sgrin Speech, fel {code1} (0.6 GB). Mae {screen2} yn recordio o'ch meicroffon, ac mae {screen3} yn derbyn ffeil sain neu fideo. Yna pwyswch {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Mae angen model adnabod lleferydd ar y sgrin Speech, fel {code1} (0.6 GB). Mae {screen2} yn recordio o'ch meicroffon, ac mae {screen3} yn derbyn ffeil sain neu fideo. Yna pwyswch {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "Mae {screen1} yn ei gopïo, ac mae {screen2} yn ei roi mewn sgwrs. Mae angen ffmpeg ar gyfer lleferydd-i-destun. Mae apt yn ei osod gyda'r {code3}; ar Mac neu Windows rydych chi'n ei osod eich hun.",
   "ai.use.turnSpeechIntoText.title1": "Troi lleferydd yn destun",
   "ai.use.uninstall.alt1": "Dadosod 6529 AI: Ydych chi'n siŵr eich bod am dynnu 6529 AI a'i holl gydrannau yn llwyr? Iawn neu Na.",

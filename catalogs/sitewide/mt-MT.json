@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Il-linja tal-kmand",
   "ai.use.title": "Uża 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "It-test: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech jeħtieġ mudell tad-diskors, bħal {code1} (0.6 GB). {screen2} jirrekordja mill-mikrofonu tiegħek, u {screen3} jaċċetta fajl awdjo jew vidjo. Imbagħad agħfas {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech jeħtieġ mudell għar-rikonoxximent tad-diskors, bħal {code1} (0.6 GB). {screen2} jirrekordja mill-mikrofonu tiegħek, u {screen3} jaċċetta fajl awdjo jew vidjo. Imbagħad agħfas {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} jikkopjah, u {screen2} jqiegħdu f'chat. Biex id-diskors jinbidel f'test, jeħtieġ ffmpeg. apt jinstallah bl-{code3}; fuq Mac jew Windows tinstallah int stess.",
   "ai.use.turnSpeechIntoText.title1": "Biddel id-diskors f'test",
   "ai.use.uninstall.alt1": "6529 AI Uninstall: Żgur li trid tneħħi għal kollox 6529 AI u l-komponenti kollha tiegħu? Iva jew Le.",

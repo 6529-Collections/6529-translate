@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Linia de comandă",
   "ai.use.title": "Folosește 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Textul: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Ecranul Speech are nevoie de un model de vorbire, cum ar fi {code1} (0.6 GB). {screen2} înregistrează de la microfon, iar {screen3} acceptă un fișier audio sau video. Apoi apasă {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Ecranul Speech are nevoie de un model de recunoaștere a vorbirii, cum ar fi {code1} (0.6 GB). {screen2} înregistrează de la microfon, iar {screen3} acceptă un fișier audio sau video. Apoi apasă {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} îl copiază, iar {screen2} îl pune într-un chat. Vorbirea în text are nevoie de ffmpeg. apt îl instalează cu {code3}; pe un Mac sau Windows îl instalezi singur.",
   "ai.use.turnSpeechIntoText.title1": "Transformă vorbirea în text",
   "ai.use.uninstall.alt1": "Dezinstalare 6529 AI: Sigur vrei să elimini complet 6529 AI și toate componentele sale? Da sau Nu.",

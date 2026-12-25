@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Príkazový riadok",
   "ai.use.title": "Používať 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Text: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Obrazovka Speech potrebuje model reči, napríklad {code1} (0.6 GB). {screen2} nahráva z vášho mikrofónu a {screen3} prijme zvukový alebo video súbor. Potom stlačte {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Obrazovka Speech potrebuje model na rozpoznávanie reči, napríklad {code1} (0.6 GB). {screen2} nahráva z vášho mikrofónu a {screen3} prijme zvukový alebo video súbor. Potom stlačte {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} ho skopíruje a {screen2} ho vloží do chatu. Prevod reči na text potrebuje ffmpeg. apt ho nainštaluje pomocou {code3}; na Macu alebo Windows ho nainštalujete sami.",
   "ai.use.turnSpeechIntoText.title1": "Prevod reči na text",
   "ai.use.uninstall.alt1": "Odinstalovanie 6529 AI: Naozaj chcete úplne odstrániť 6529 AI a všetky jeho komponenty? Áno alebo Nie.",
