@@ -22087,7 +22087,7 @@
   "walletAddress.copy.optionsAriaLabel": "வாலட்டை நகலெடுப்பதற்கான விருப்பங்கள்",
   "walletAddress.copy.tooltip": "நகலெடு",
   "walletAddress.copy.walletAriaLabel": "பணப்பை முகவரியை நகலெடு",
-  "wave.create.drafts.count": "{count} சேமிக்கப்பட்ட வரைவுகள்",
+  "wave.create.drafts.count": "சேமிக்கப்பட்ட வரைவுகள்: {count}",
   "wave.create.drafts.deleteLabel": "வரைவு \"{name}\" ஐ நீக்கு",
   "wave.create.drafts.description": "நீங்கள் வேலை செய்யும்போது இந்தச் சாதனத்தில் சேமிக்கப்படும். நீங்கள் நிறுத்திய இடத்திலிருந்து தொடர ஒன்றைத் தட்டவும் — Wave படமும் விளக்கமும் சேமிக்கப்படாது, மற்ற அனைத்தும் சேமிக்கப்படும்.",
   "wave.create.drafts.heading": "சேமிக்கப்பட்ட வரைவுகள்",

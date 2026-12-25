@@ -22087,7 +22087,7 @@
   "walletAddress.copy.optionsAriaLabel": "വാലറ്റ് ഓപ്ഷനുകൾ പകർത്തുക",
   "walletAddress.copy.tooltip": "പകർത്തുക",
   "walletAddress.copy.walletAriaLabel": "വാലറ്റ് വിലാസം പകർത്തുക",
-  "wave.create.drafts.count": "{count} സേവ് ചെയ്ത ഡ്രാഫ്റ്റുകൾ",
+  "wave.create.drafts.count": "സേവ് ചെയ്ത ഡ്രാഫ്റ്റുകൾ: {count}",
   "wave.create.drafts.deleteLabel": "ഡ്രാഫ്റ്റ് \"{name}\" ഇല്ലാതാക്കുക",
   "wave.create.drafts.description": "നിങ്ങൾ ജോലി ചെയ്യുമ്പോൾ ഈ ഉപകരണത്തിൽ സേവ് ചെയ്യുന്നു. നിർത്തിയിടത്ത് നിന്ന് തുടരാൻ ഒന്നിൽ ടാപ്പ് ചെയ്യുക — Wave ചിത്രവും വിവരണവും സൂക്ഷിക്കില്ല, ബാക്കിയെല്ലാം സൂക്ഷിക്കും.",
   "wave.create.drafts.heading": "സേവ് ചെയ്ത ഡ്രാഫ്റ്റുകൾ",

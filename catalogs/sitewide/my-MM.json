@@ -24277,7 +24277,7 @@
   "waves.myVotes.voteUpdateError": "သင့်မဲကို အပ်ဒိတ်မလုပ်နိုင်ပါ။",
   "waves.myVotes.voteUpdated": "မဲ အပ်ဒိတ်လုပ်ပြီးပါပြီ။",
   "waves.myVotes.voter.one": "မဲပေးသူ",
-  "waves.myVotes.voter.other": "မဲပေးသူများ",
+  "waves.myVotes.voter.other": "မဲပေးသူ",
   "waves.myVotes.voterAvatar": "မဲပေးသူ {profile}",
   "waves.myVotes.votesGivenNow": "ယခု ပေးထားသော မဲများ",
   "waves.myVotes.yourVotes": "သင့်မဲများ",

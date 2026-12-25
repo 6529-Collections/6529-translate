@@ -10323,7 +10323,7 @@
   "memes.quickVote.doneTitle": "ನೀವು ಎಲ್ಲವನ್ನೂ ಮುಗಿಸಿದ್ದೀರಿ",
   "memes.quickVote.expandDescription": "ಹೆಚ್ಚು ತೋರಿಸಿ",
   "memes.quickVote.inMemesWave": "{leftThisRound}, memes wave ನಲ್ಲಿ {unrated}",
-  "memes.quickVote.leftThisRound": "ಈ ಸುತ್ತಿನಲ್ಲಿ {count} ಉಳಿದಿವೆ",
+  "memes.quickVote.leftThisRound": "ಈ ಸುತ್ತಿನಲ್ಲಿ ಉಳಿದಿರುವುದು: {count}",
   "memes.quickVote.loading": "ನಿಮ್ಮ ಮುಂದಿನ meme ಮತ್ತು ಇತ್ತೀಚಿನ ತ್ವರಿತ-ಮತದಾನದ ಮೊತ್ತಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ.",
   "memes.quickVote.nothingSent": "ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗಿಲ್ಲ.",
   "memes.quickVote.powerLeft": "{amount} {unit} ಉಳಿದಿದೆ",
