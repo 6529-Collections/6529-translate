@@ -660,9 +660,14 @@ function main() {
   const chosen = list("catalog");
   const prefixes = list("prefix");
   for (const name of chosen ?? []) assert.ok(catalogs.some((catalog) => catalog.name === name), "Unknown catalog " + name);
-  for (const name of locales ?? []) assert.ok(catalogs.some((catalog) => Object.hasOwn(catalog.locales, name)), "Unknown or English locale " + name);
+  const selected = catalogs.filter((catalog) => !chosen || chosen.includes(catalog.name));
+  for (const name of locales ?? []) {
+    assert.ok(catalogs.some((catalog) => Object.hasOwn(catalog.locales, name)), "Unknown or English locale " + name);
+    assert.ok(selected.some((catalog) => Object.hasOwn(catalog.locales, name)), "Locale " + name + " is absent from selected catalogs");
+  }
+  const scope = selected.filter((catalog) => !locales || locales.some((locale) => Object.hasOwn(catalog.locales, locale)));
   for (const prefix of prefixes ?? []) {
-    assert.ok(catalogs.some(({ source }) => Object.keys(source).some((id) => id.startsWith(prefix))), "No ID starts with " + prefix);
+    assert.ok(scope.some(({ source }) => Object.keys(source).some((id) => id.startsWith(prefix))), "No ID starts with " + prefix + " in selected catalog/locale scope");
   }
   // Filter after the checks. They need every locale to know what is usual.
   const hits = lint(catalogs, { all: values.all, rules: list("rule") }).filter((hit) =>
