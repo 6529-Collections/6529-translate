@@ -21782,7 +21782,7 @@
   "validatorGuide.reading.prose.keysAndPrivacy.installerSSignatureDataFolderOnWindows": "{code1}, ইনষ্টলাৰৰ স্বাক্ষৰ আৰু Windows-ৰ ডাটা ফোল্ডাৰ।",
   "validatorGuide.reading.prose.keysAndPrivacy.keepAwakeSwitchTimeMachineLeavingFolderOut": "keep-awake switch, Time Machine এ ফোল্ডাৰটো বাদ দিয়া, আৰু চুৰি হোৱা ৱালেটৰ বাবে কৰিবলগীয়া পদক্ষেপ।",
   "validatorGuide.reading.prose.keysAndPrivacy.macAppSignedCollectionLlcNotarized": "Mac এপ্লিকেচনটো 6529 Collection LLC ৰে স্বাক্ষৰিত আৰু Apple ৰে notarized। Windows ইনষ্টলাৰটো 6529 Collection LLC ৰে স্বাক্ষৰিত। আপোনাৰ ভেলিডেটৰে কেৱল তেতিয়াহে এটা আপডেট ইনষ্টল কৰে যদি ৰিলিজটো 6529 ৰ স্বাক্ষৰিত ৰিলিজৰ তালিকাত থাকে আৰু ফাইলৰ আকাৰ আৰু SHA-256 তালিকাখনৰ সৈতে মিলে।",
-  "validatorGuide.reading.prose.keysAndPrivacy.macWindowsPcValidatorKeepsComputer": "Mac বা Windows PC ত, ভেলিডেটৰে কম্পিউটাৰটো প্লাগ-ইন হৈ থকা সময়ছোৱাত সাৰ হৈ ৰাখে ({link1})।",
+  "validatorGuide.reading.prose.keysAndPrivacy.macWindowsPcValidatorKeepsComputer": "Mac বা Windows PC ত, ভেলিডেটৰে কম্পিউটাৰটো প্লাগ-ইন হৈ থকা সময়ছোৱাত জাগ্ৰত ৰাখে ({link1})।",
   "validatorGuide.reading.prose.keysAndPrivacy.makeNewKeyEachComputersAuthorize": "আপোনাৰ প্ৰতিটো কম্পিউটাৰত এটা নতুন key বনাওক, আৰু আপোনাৰ নতুন পৰিচয়ৰ অন্তৰ্গত এখন ৱালেটৰ পৰা সেই নতুন key বোৰ authorize কৰক। পুৰণি key বোৰ আকৌ authorize নকৰিব।",
   "validatorGuide.reading.prose.keysAndPrivacy.memoryDataFolderOnUbuntuCloudServers": "Ubuntu ক্লাউড ছাৰ্ভাৰত মেমৰি আৰু ডাটা ফোল্ডাৰ।",
   "validatorGuide.reading.prose.keysAndPrivacy.mustMatch": "যাৰ সৈতে মিলিব লাগিব",
