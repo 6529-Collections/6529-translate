@@ -19906,7 +19906,7 @@
   "transactions.records.PROPOSAL_CREATE.ask": "leggja fram tillögu fyrir sameiginlegt veski",
   "transactions.records.PROPOSAL_CREATE.ask.cancel": "leggja fram tillögu um að afturkalla breytingu eða tillögu sameiginlega veskisins sem bíður",
   "transactions.records.PROPOSAL_CREATE.ask.payment": "leggja fram greiðslu úr sameiginlegu veski",
-  "transactions.records.PROPOSAL_CREATE.ask.recovery": "leggja fram endurheimt sameiginlegs veskis",
+  "transactions.records.PROPOSAL_CREATE.ask.recovery": "leggja fram tillögu um endurheimt sameiginlegs veskis",
   "transactions.records.PROPOSAL_CREATE.ask.rules": "leggja fram nýjar undirritunarreglur fyrir sameiginlegt veski",
   "transactions.records.PROPOSAL_CREATE.did": "lagði fram tillögu fyrir sameiginlegt veski",
   "transactions.records.PROPOSAL_CREATE.did.cancel": "lagði til að hætta við biðbreytingu eða tillögu í sameiginlegu veski",
