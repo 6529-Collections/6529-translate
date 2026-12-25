@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "ইনষ্টলাৰৰ স্ক্ৰীণবোৰ পৰীক্ষা কৰা হোৱা নাই: ইয়াক নীৰৱে চলোৱা হৈছিল।",
   "ai.knownIssues.windows.label1": "মচিবলগীয়া ফাইল",
   "ai.knownIssues.windows.workaround1": "যদি মডেলবোৰ আৰম্ভ নহয়, পুনৰ ইনষ্টল কৰক আৰু {screen1} বাছনি কৰক। যদি আনইনষ্টলে কনফিগ এৰি যায়, তেন্তে প্ৰথমে সেইটো মচক:",
-  "ai.knownIssues.workaround": "সমাধান",
+  "ai.knownIssues.workaround": "বিকল্প সমাধান",
   "ai.meta.download.description": "6529 AI টেষ্ট ৰিলিজ ডাউনলোড কৰক। ই পৰীক্ষা কৰা হোৱা নাই।",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Mac, Windows বা Linux ত 6529 AI ইনষ্টল কৰক আৰু আপোনাৰ প্ৰথম চেট আৰম্ভ কৰক।",
