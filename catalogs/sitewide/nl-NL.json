@@ -12159,7 +12159,7 @@
   "museum.squiggle.steps.param.spread": "Kleurspreiding",
   "museum.squiggle.steps.param.startHue": "Startkleur",
   "museum.squiggle.steps.param.toForward": "De kleur vooruit laten lopen",
-  "museum.squiggle.steps.param.toReverse": "De kleur omkeren",
+  "museum.squiggle.steps.param.toReverse": "De kleur achteruit laten lopen",
   "museum.squiggle.steps.param.type": "Type",
   "museum.squiggle.steps.parameters.text": "Voordat het tekent, zet het script bytes 22 tot 31 om in de getallen en schakelaars waarmee het tekent. Ze gelden voor de hele lijn.",
   "museum.squiggle.steps.points.height": "Elke byte bepaalt de hoogte van het bijbehorende punt, van 0 bovenaan de band tot 255 onderaan. Byte 27 is {b27}, dus de band reikt tot de hoogte van het canvas ÷ {ht} boven en onder het midden.",
