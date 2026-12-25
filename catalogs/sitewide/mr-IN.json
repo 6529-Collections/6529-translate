@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "इन्स्टॉलरच्या स्क्रीनची चाचणी केलेली नाही: तो सायलेंट पद्धतीने चालवला गेला होता.",
   "ai.knownIssues.windows.label1": "हटवायची फाइल",
   "ai.knownIssues.windows.workaround1": "मॉडेल सुरू होत नसल्यास, पुन्हा इन्स्टॉल करा आणि {screen1} निवडा. अनइन्स्टॉल केल्यावर कॉन्फिग शिल्लक राहिल्यास, आधी ते हटवा:",
-  "ai.knownIssues.workaround": "उपाय",
+  "ai.knownIssues.workaround": "पर्यायी उपाय",
   "ai.meta.download.description": "6529 AI ची चाचणी आवृत्ती डाउनलोड करा. ती न चाचणी केलेली आहे.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Mac, Windows किंवा Linux वर 6529 AI इन्स्टॉल करा आणि तुमची पहिली चॅट सुरू करा.",
