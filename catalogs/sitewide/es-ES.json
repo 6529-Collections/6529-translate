@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "La línea de comandos",
   "ai.use.title": "Usar 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "El texto: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech necesita un modelo de voz, como {code1} (0,6 GB). {screen2} graba desde tu micrófono y {screen3} acepta un archivo de audio o vídeo. Después pulsa {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech necesita un modelo de reconocimiento de voz, como {code1} (0,6 GB). {screen2} graba desde tu micrófono y {screen3} acepta un archivo de audio o vídeo. Después pulsa {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} lo copia y {screen2} lo pone en un chat. La conversión de voz a texto necesita ffmpeg. apt lo instala con {code3}; en Mac o Windows lo instalas tú.",
   "ai.use.turnSpeechIntoText.title1": "Convertir voz en texto",
   "ai.use.uninstall.alt1": "Desinstalar 6529 AI: ¿Seguro que quieres eliminar por completo 6529 AI y todos sus componentes? Sí o No.",

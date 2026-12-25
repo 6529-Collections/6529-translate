@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Командная строка",
   "ai.use.title": "Использовать 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Текст: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Для экрана Speech нужна речевая модель, например {code1} (0,6 ГБ). {screen2} записывает с вашего микрофона, а {screen3} принимает аудио- или видеофайл. Затем нажмите {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Для экрана Speech нужна модель распознавания речи, например {code1} (0,6 ГБ). {screen2} записывает с вашего микрофона, а {screen3} принимает аудио- или видеофайл. Затем нажмите {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} копирует текст, а {screen2} помещает его в чат. Для преобразования речи в текст нужен ffmpeg. apt устанавливает его с помощью {code3}; на Mac или Windows установите его самостоятельно.",
   "ai.use.turnSpeechIntoText.title1": "Преобразовать речь в текст",
   "ai.use.uninstall.alt1": "Удаление 6529 AI: вы уверены, что хотите полностью удалить 6529 AI и все его компоненты? Да или Нет.",

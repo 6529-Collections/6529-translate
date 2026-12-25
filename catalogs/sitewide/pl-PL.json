@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "Wiersz poleceń",
   "ai.use.title": "Używaj 6529 AI",
   "ai.use.turnSpeechIntoText.alt1": "Tekst: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Ekran Speech wymaga modelu mowy, takiego jak {code1} (0.6 GB). {screen2} nagrywa z mikrofonu, a {screen3} przyjmuje plik audio lub wideo. Następnie naciśnij {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Ekran Speech wymaga modelu rozpoznawania mowy, takiego jak {code1} (0.6 GB). {screen2} nagrywa z mikrofonu, a {screen3} przyjmuje plik audio lub wideo. Następnie naciśnij {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} to kopiuje, a {screen2} wstawia do czatu. Mowa na tekst wymaga ffmpeg. apt instaluje go za pomocą {code3}; na Macu lub Windows instalujesz go samodzielnie.",
   "ai.use.turnSpeechIntoText.title1": "Zamień mowę na tekst",
   "ai.use.uninstall.alt1": "Odinstalowanie 6529 AI: Czy na pewno chcesz całkowicie usunąć 6529 AI i wszystkie jego komponenty? Tak lub Nie.",

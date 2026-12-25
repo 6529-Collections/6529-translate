@@ -1453,7 +1453,7 @@
   "ai.use.theCommandLine.title1": "De opdrachtregel",
   "ai.use.title": "6529 AI gebruiken",
   "ai.use.turnSpeechIntoText.alt1": "De tekst: \"And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country.\"",
-  "ai.use.turnSpeechIntoText.paragraph1": "Speech heeft een spraakmodel nodig, zoals {code1} (0,6 GB). {screen2} neemt op via je microfoon en {screen3} accepteert een audio- of videobestand. Druk dan op {screen4}.",
+  "ai.use.turnSpeechIntoText.paragraph1": "Speech heeft een spraakherkenningsmodel nodig, zoals {code1} (0,6 GB). {screen2} neemt op via je microfoon en {screen3} accepteert een audio- of videobestand. Druk dan op {screen4}.",
   "ai.use.turnSpeechIntoText.paragraph2": "{screen1} kopieert het en {screen2} zet het in een chat. Spraak naar tekst heeft ffmpeg nodig. apt installeert het met {code3}; op een Mac of Windows installeer je het zelf.",
   "ai.use.turnSpeechIntoText.title1": "Spraak omzetten naar tekst",
   "ai.use.uninstall.alt1": "6529 AI verwijderen: Weet je zeker dat je 6529 AI en al zijn onderdelen volledig wilt verwijderen? Ja of Nee.",
