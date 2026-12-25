@@ -1378,7 +1378,7 @@
   "ai.use.chat.alt2": "Dieselfde klets, gevra om dag twee gratis te maak: geen kaartjies, geen betaalde kos nie. Die model herskryf dag twee.",
   "ai.use.chat.note1": "Op 'n 24 GB-grafiese kaart skryf hierdie model 'n paar paragrawe in 'n paar sekondes; op 'n M2 Mac neem dit omtrent drie keer so lank.",
   "ai.use.chat.paragraph1": "Kies die model bo-aan, tik en druk {screen1}. Die antwoord stroom in. 'n Model wat eers dink, wys sy redenasie onder {screen2}, toegevou. Onder elke antwoord is die model, sy spoed en {screen3}.",
-  "ai.use.chat.paragraph2": "Die klets hou sy geskiedenis, so 'n opvolg werk.",
+  "ai.use.chat.paragraph2": "Die klets hou sy geskiedenis, dus werk 'n opvolgvraag.",
   "ai.use.chat.paragraph3": "Kletse word net in hierdie blaaier gehou. {screen1} begin nog een, en {screen2} stel een vir hierdie klets in.",
   "ai.use.chat.phoneAlt1": "'n Antwoord teen foonwydte: Thinking, toegevou, dan drie sinne oor 'n foto van die Aarde vanaf die Maan, en onder hulle gemma-4-26b-a4b, 70.7 tokens/s en Copy.",
   "ai.use.chat.title1": "Klets",
