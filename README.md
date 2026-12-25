@@ -259,9 +259,10 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [עברית](catalogs/sitewide/he-IL.json) `he-IL` | [Search](catalogs/header-search/he-IL.json) | [Artwork](catalogs/artwork-share/he-IL.json) | [Page](catalogs/page-share/he-IL.json) |
 | [اردو](catalogs/sitewide/ur-PK.json) `ur-PK` | [Search](catalogs/header-search/ur-PK.json) | [Artwork](catalogs/artwork-share/ur-PK.json) | [Page](catalogs/page-share/ur-PK.json) |
 | [Lietuvių](catalogs/sitewide/lt-LT.json) `lt-LT` | [Search](catalogs/header-search/lt-LT.json) | [Artwork](catalogs/artwork-share/lt-LT.json) | [Page](catalogs/page-share/lt-LT.json) |
+| [Euskara](catalogs/sitewide/eu-ES.json) `eu-ES` | [Search](catalogs/header-search/eu-ES.json) | [Artwork](catalogs/artwork-share/eu-ES.json) | [Page](catalogs/page-share/eu-ES.json) |
 
-The Arabic, Hebrew, Lithuanian, Persian and Urdu community drafts are open
-for review. Each app decides when to offer them in its language picker.
+The Arabic, Basque, Hebrew, Lithuanian, Persian and Urdu community drafts are
+open for review. Each app decides when to offer them in its language picker.
 
 US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
 can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and
