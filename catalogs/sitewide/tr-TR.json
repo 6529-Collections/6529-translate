@@ -11586,7 +11586,7 @@
   "museum.onchain.unlistedCode": "Listelenmemiş değer: {code}",
   "museum.onchain.unverified.heading": "Kayıtlar doğrulanmadı",
   "museum.squiggle.acquisition.chronology": "Kronoloji",
-  "museum.squiggle.acquisition.drawnLabel": "Chromie Squiggle #6529'un karma değerinden üretken çizimi: kalın gri bir çizgi beyaz bir alan üzerinde dönerek sağ üstte menekşe rengi bir noktaya ulaşır; gri çizginin içinde ince yeşil ve mavi yaylar vardır.",
+  "museum.squiggle.acquisition.drawnLabel": "Chromie Squiggle #6529'un hash'inden üretken çizimi: kalın gri bir çizgi beyaz bir alan üzerinde dönerek sağ üstte menekşe rengi bir noktaya ulaşır; gri çizginin içinde ince yeşil ve mavi yaylar vardır.",
   "museum.squiggle.acquisition.drawnNote": "Tarayıcıda, token'ın hash'inden, Müze'nin Snowfro'nun betiğini kendi koduyla yeniden yazdığı sürümle çizilir.",
   "museum.squiggle.acquisition.eth": "{amount} ETH",
   "museum.squiggle.acquisition.fact.decided": "Karar saati",
