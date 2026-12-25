@@ -575,15 +575,24 @@ function repeatedWord({ messages, locales, texts }, add) {
 
 function brackets({ messages, locales, texts }, add) {
   const count = (text, mark) => text.split(mark).length - 1;
-  // Legal references such as "point c)" have no opening bracket.
-  const clean = (text) => text.replace(/(?<=\s)[\p{L}\p{N}]\)/gu, "");
-  const uneven = (text, [open, close]) => count(text, open) !== count(text, close);
+  // Legal references such as "point c)" and leading list markers have no opening bracket.
+  const clean = (text) => text.replace(/(?<!\S)[\p{L}\p{N}]\)/gu, "");
+  // Equal counts are not enough: a closer must have a preceding opener.
+  const unbalanced = (text, [open, close]) => {
+    if (!text.includes(open) && !text.includes(close)) return false;
+    let depth = 0;
+    for (const mark of text) {
+      if (mark === open) depth++;
+      else if (mark === close && --depth < 0) return true;
+    }
+    return depth !== 0;
+  };
   const pairs = [["(", ")"], ["[", "]"], ["「", "」"], ["『", "』"], ["（", "）"]];
   for (const locale of locales) {
     texts.get(locale).forEach((text, at) => {
       if (!/[()[\]「」『』（）«»“”„"]/u.test(text)) return;
       const { en } = messages[at];
-      const round = pairs.find((pair) => uneven(text, pair) && uneven(clean(text), pair) && !uneven(en, pair));
+      const round = pairs.find((pair) => unbalanced(text, pair) && unbalanced(clean(text), pair) && !unbalanced(en, pair));
       const straight = count(text, '"') % 2 && !(count(en, '"') % 2);
       const curly = (text.match(/[“”„«»]/gu) ?? []).length % 2 && !((en.match(/[“”„«»]/gu) ?? []).length % 2);
       if (round || straight || curly) add("brackets", locale, at, "unpaired " + (round ? round.join("") : straight ? '"' : text.match(/[“”„«»]/u)[0]), 5);
