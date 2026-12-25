@@ -514,6 +514,9 @@
     "networkBrowse.headingConsolidatedNetworkMetrics": "Heading for the data export that groups linked wallets together. Distinguish this dataset from Network Metrics by keeping the meaning of consolidated.",
     "networkBrowse.headingNetworkStats": "Short page title for community statistics on the 6529 Network. The navigation section name follows separately.",
     "networkBrowse.tools.agentExplanation": "\"Browser origin\" is the technical web term for this one site address inside this browser: the login tokens are stored only there. Wrong: where the browser comes from. \"Route\" is another server address, not a road.",
+    "networkBrowse.tools.loginAddress": "The named field must contain a valid Ethereum address. Keep {field} exactly as supplied. It represents a field name in code.",
+    "networkBrowse.tools.loginObject": "The named field must be a JSON object, not an array. Keep {field} exactly as supplied. It represents a field name in code.",
+    "networkBrowse.tools.loginString": "The named field must be a text string that contains more than whitespace. Keep {field} exactly as supplied. It represents a field name in code.",
     "nextgen.about.sections.artistProvenance": "\"Provenance\" is the art-world term: the documented record that ties a work to its artist. Wrong: the artist's birthplace, ancestry or nationality.",
     "nextgen.about.sections.personalization": "\"Collector Provenance\" uses the art-world term: the record of who collected the work. Wrong: the collector's ancestry or place of birth.",
     "nextgenActions.admin.form.artistSecondary": "\"Split\" is a noun: the share that goes to the artist, here the secondary one next to the \"primary split\". Wrong: dividing or separating the artist, or a \"secondary artist\".",
@@ -1017,10 +1020,7 @@
     "waves.voteInsights.topVoters": "The leading voters, those whose votes are the largest here. Wrong reading: \"the most voters\" as a number of people, or voters at the top of the page.",
     "wavesMove.entryEditLocked": "An \"entry\" is a work submitted to a competition in a wave; it cannot be edited here if that wave moves to the 6529 Network. Wrong reading: data input or a record.",
     "wavesMove.resultPending": "\"Due\" means scheduled for that day and time; the result will be counted on the 6529 Network after the second time given. The code puts in the names of the weekdays in their basic form (\"Monday\"), so choose a wording in which they need no other ending. Wrong reading: owed or payable like a debt, or lapsing or expiring.",
-    "wavesMove.writeCheck.checking": "\"This site\" is this website, and it is still checking whether the wave has moved to the 6529 Network. Wrong reading: this place, town or location.",
-    "networkBrowse.tools.loginAddress": "The named field must contain a valid Ethereum address. Keep {field} exactly as supplied. It represents a field name in code.",
-    "networkBrowse.tools.loginObject": "The named field must be a JSON object, not an array. Keep {field} exactly as supplied. It represents a field name in code.",
-    "networkBrowse.tools.loginString": "The named field must be a text string that contains more than whitespace. Keep {field} exactly as supplied. It represents a field name in code."
+    "wavesMove.writeCheck.checking": "\"This site\" is this website, and it is still checking whether the wave has moved to the 6529 Network. Wrong reading: this place, town or location."
   },
   "controlGroups": {
     "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
