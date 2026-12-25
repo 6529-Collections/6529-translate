@@ -856,7 +856,7 @@
   "ai.files.description.linuxCuda": "Ubuntu 22.04, Debian 12 trở lên, trình điều khiển NVIDIA 575 trở lên",
   "ai.files.description.linuxX64": "Ubuntu 22.04, Debian 12 trở lên, x86-64",
   "ai.files.description.macNeeds": "macOS 13.3 trở lên, Apple silicon",
-  "ai.files.description.manifest": "Nội dung của từng tệp và commit mà nó được tạo ra",
+  "ai.files.description.manifest": "Nội dung của từng tệp và commit nguồn của tệp đó",
   "ai.files.description.notes": "Toàn bộ ghi chú phát hành",
   "ai.files.description.other": "Tệp khác",
   "ai.files.description.signature": "Chữ ký của 6529 AI cho SHA256SUMS",
