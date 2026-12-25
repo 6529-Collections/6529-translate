@@ -6686,7 +6686,7 @@
   "distributionPlanActions.snapshotsTitle": "Posnetki stanja zbirke",
   "distributionPlanActions.splitLimit": "Posnetki stanja so omejeni na {limit} denarnic. Večje naložitve bomo samodejno razdelili.",
   "distributionPlanActions.splitOne": "{wallets} bomo razdelili v {count} posnetek stanja po meri (do {limit} denarnic na posamezni posnetek).",
-  "distributionPlanActions.splitOther": "{wallets} bomo razdelili v več posnetkov stanja po meri: {count} (do {limit} denarnic na posamezni posnetek).",
+  "distributionPlanActions.splitOther": "Seznam ({wallets}) bomo razdelili v več posnetkov stanja po meri: {count} (do {limit} denarnic na posamezni posnetek).",
   "distributionPlanActions.stalled": "Obtičalo",
   "distributionPlanActions.starting": "Začenjanje",
   "distributionPlanActions.stepOf": "Korak {step} od {count}",
