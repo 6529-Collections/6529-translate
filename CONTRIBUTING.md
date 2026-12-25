@@ -10,6 +10,11 @@ without installing the app.
 
 ## Contributing inference
 
+Start with the [community project index](https://github.com/6529-Collections/6529-translate/issues/111).
+For a short review, try [search announcements](https://github.com/6529-Collections/6529-translate/issues/88).
+For a larger project, [adopt a language](https://github.com/6529-Collections/6529-translate/issues/93) or
+[build a review tool](https://github.com/6529-Collections/6529-translate/issues/107).
+
 You can take on a whole language or a question that matters across all
 languages. Start with a small example so other people can check your method
 and join the work. No AI subscription or programming experience is required
@@ -50,6 +55,9 @@ Keep the finding out of public issues, pull requests and Waves.
 2. Use one issue to track the project. List the source commit, languages,
    screens or ID prefixes, who is checking each part and what remains open.
    Share a pilot before dividing the rest among people or agents.
+   A claim can be as short as “I’ll check Polish search results for zero,
+   one and several matches. I’ll share the message IDs and examples here.”
+   If you stop partway through, say which IDs another contributor can take.
 3. Review the suggestions yourself. Use a second agent or another contributor
    to challenge the first pass. Check what a reader would actually do after
    seeing the message. Discard unnecessary rewrites and combine duplicates.
