@@ -1,7 +1,7 @@
 {
   "Wave": {
     "meaning": "A named conversation or community space on 6529.",
-    "guidance": "Keep Wave and Waves as product terms. Preserve the spelling of a community's chosen name."
+    "guidance": "Keep Wave and Waves as product terms. Preserve the spelling of a community's chosen name. In Slovenian (sl-SI), decline Wave without its silent e: Wave, Wava, Wavu, z Wavom, and in the plural Wavi, Wavov, v Wavih."
   },
   "Drop": {
     "meaning": "A post shared in a Wave.",
@@ -17,7 +17,7 @@
   },
   "Mint": {
     "meaning": "To create an NFT or token on-chain, or the event in which a collection's editions are created and sold.",
-    "guidance": "Use the target language's term for issuing a token, not a transliteration of mint. Use the same word for the verb and the event, and keep it distinct from creating an artwork. In Brazilian Portuguese, use emitir and emissão. In Persian, use the established NFT term مینت for minting. Keep ضرب for multiplication."
+    "guidance": "Use the target language's term for issuing a token, not a transliteration of mint. Use the same word for the verb and the event, and keep it distinct from creating an artwork. In Brazilian Portuguese, use emitir and emissão. In Persian, use the established NFT term مینت for minting. In Slovenian, use the established NFT term: mint, mintati, zmintati. Keep ضرب for multiplication."
   },
   "Meme Card": {
     "meaning": "An NFT in The Memes collection.",

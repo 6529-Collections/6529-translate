@@ -266,6 +266,15 @@ test("drag-and-drop instructions distinguish the verb from the post type", () =>
   assert.throws(() => check({ "drop.title": "Voir le message" }), /Missing Drop/);
 });
 
+test("Slovenian declines Wave without its silent e", () => {
+  const source = { "wave.title": "View Wave", "waves.title": "Waves", "wave.pair": "Wave or Wave" };
+  const check = (locale, entries) => checkStrings(source, locale, entries, false, "sitewide");
+  check("sl-SI", { "wave.title": "Ogled Wava", "waves.title": "Wavi", "wave.pair": "V Wavu ali z Wavom" });
+  assert.throws(() => check("sl-SI", { "wave.title": "Ogled vala" }), /Missing Wave/);
+  assert.throws(() => check("sl-SI", { "wave.pair": "V Wavu ali valu" }), /Missing Wave/);
+  assert.throws(() => check("sr-Latn-RS", { "wave.title": "Pregled Wava" }), /Missing Wave/);
+});
+
 test("Brazilian Portuguese names a Drop post as a postagem", () => {
   const source = { "drop.title": "View Drop", "drops.title": "Drops", "drop.pair": "Drop or Drop" };
   const check = (locale, entries) => checkStrings(source, locale, entries, false, "sitewide");
