@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "ഇൻസ്റ്റാളറിന്റെ സ്ക്രീനുകൾ പരീക്ഷിച്ചിട്ടില്ല: ഇത് നിശബ്ദമായി പ്രവർത്തിപ്പിച്ചു.",
   "ai.knownIssues.windows.label1": "ഇല്ലാതാക്കേണ്ട ഫയൽ",
   "ai.knownIssues.windows.workaround1": "മോഡലുകൾ ആരംഭിക്കുന്നില്ലെങ്കിൽ, വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്ത് {screen1} തിരഞ്ഞെടുക്കുക. അൺഇൻസ്റ്റാൾ ചെയ്യുമ്പോൾ കോൺഫിഗ് ബാക്കി വന്നാൽ, ആദ്യം അത് നീക്കം ചെയ്യുക:",
-  "ai.knownIssues.workaround": "പരിഹാരം",
+  "ai.knownIssues.workaround": "ബദൽ പരിഹാരം",
   "ai.meta.download.description": "6529 AI ടെസ്റ്റ് റിലീസ് ഡൗൺലോഡ് ചെയ്യുക. ഇത് പരീക്ഷിച്ചിട്ടില്ല.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Mac, Windows അല്ലെങ്കിൽ Linux-ൽ 6529 AI ഇൻസ്റ്റാൾ ചെയ്ത് നിങ്ങളുടെ ആദ്യ ചാറ്റ് ആരംഭിക്കുക.",
