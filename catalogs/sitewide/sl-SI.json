@@ -3222,6 +3222,7 @@
   "chainIdentity.error.REPLACEMENT_UNDERPRICED": "Druga sprememba iz te denarnice še čaka na izvedbo. Počakajte minuto in poskusite znova.",
   "chainIdentity.error.SELF_RATING": "Svoje identitete ne morete oceniti.",
   "chainIdentity.error.SESSION_KEY_LIMIT": "Vaša identiteta ima toliko ključev brskalnika, kolikor jih omrežje 6529 Network dovoli. Izklopite ključ v drugem brskalniku ali počakajte, da en poteče.",
+  "chainIdentity.error.SIGNER_THRESHOLD": "Denarnice, ki so podpisale, ne izpolnjujejo pravil podpisovanja za to. Njegova koda razloga je SIGNER_THRESHOLD.",
   "chainIdentity.error.STALE_VERSION": "To se je spremenilo od nalaganja strani. Znova naložite stran in poskusite znova.",
   "chainIdentity.error.TARGET_INACTIVE": "Omrežje 6529 Network te spremembe ne more uporabiti za to identiteto.",
   "chainIdentity.error.TDH_NOT_APPLIED": "Omrežje 6529 Network še ni upoštevalo nobenega TDH. Poskusite znova pozneje.",
