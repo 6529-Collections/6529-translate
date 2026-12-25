@@ -324,6 +324,19 @@ The [report](tools/status.mjs) validates all catalogs and shows entry counts,
 US fallback counts and review status. [CI](.github/workflows/catalog.yml)
 runs the tests and `node tools/catalog.mjs` on pushes and pull requests.
 
+Compare parallel translation-only pull requests by message ID before attempting
+a merge. Fetch the common base and the proposal commits locally, then run:
+
+```sh
+node tools/overlap.mjs sitewide BASE HEAD_A HEAD_B --json
+```
+
+The [overlap report](tools/overlap.mjs) separates identical edits from
+conflicting edits to the same locale and ID, without printing message text.
+It refuses changes to the selected catalog's source, context or manifest.
+It does not merge, check text-level Git conflicts, validate translations, or
+compare other files. Run the catalog checks on the combined result separately.
+
 ## Use the messages in an app
 
 1. Pin a reviewed commit. Bundle the source, context and translations from
