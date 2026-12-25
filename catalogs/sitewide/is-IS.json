@@ -1030,7 +1030,7 @@
   "ai.knownIssues.windows.issue3": "Skjáir uppsetningarforritsins hafa ekki verið prófaðir: það var keyrt hljóðlaust.",
   "ai.knownIssues.windows.label1": "Skrá til að eyða",
   "ai.knownIssues.windows.workaround1": "Ef líkön ræsast ekki skaltu setja upp aftur og velja {screen1}. Ef uppsetningin skilur stillingarnar eftir skaltu eyða þeim fyrst:",
-  "ai.knownIssues.workaround": "Lausn",
+  "ai.knownIssues.workaround": "Tímabundin lausn",
   "ai.meta.download.description": "Sæktu prófunarútgáfu 6529 AI. Hún er óprófuð.",
   "ai.meta.download.title": "6529 AI",
   "ai.meta.guide.description": "Settu 6529 AI upp á Mac, Windows eða Linux og byrjaðu fyrsta spjallið þitt.",
