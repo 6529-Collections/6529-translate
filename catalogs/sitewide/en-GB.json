@@ -3013,7 +3013,7 @@
   "profileCmsStudioUpload.processing": "Processing image…",
   "profileCmsStudioUpload.processing_failed": "Image processing failed. Choose another image.",
   "profileCmsStudioUpload.progress": "Upload progress",
-  "profileCmsStudioUpload.publicHelp": "PNG, JPEG, WebP or GIF, up to 20 MiB. Uploads are public before you publish your site.",
+  "profileCmsStudioUpload.publicHelp": "PNG, JPEG, WebP or GIF, up to 20 MiB. Anyone can see an image as soon as you upload it, even before you publish your site.",
   "profileCmsStudioUpload.retry": "Retry verification",
   "profileCmsStudioUpload.rights": "Credit or rights (optional)",
   "profileCmsStudioUpload.timed_out": "The upload timed out. Retry to check an existing upload when available.",
