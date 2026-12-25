@@ -152,7 +152,8 @@ Every improvement can benefit every application that uses 6529 Translate.
 **[Choose your language](#choose-your-language)** ·
 [Make your first edit](#make-your-first-edit) ·
 [Translation brief](BRIEF.md) ·
-[Glossary](glossary/terms.json) ·
+[Product terms](glossary/terms.json) ·
+[Crypto reference](glossary/reference/README.md) ·
 [Review status](#coverage-and-review) ·
 [Use the catalogs](#use-the-messages-in-an-app)
 

@@ -1,0 +1,222 @@
+{
+  "wallets": {
+    "title": "Wallets, keys and recovery",
+    "domain": "control"
+  },
+  "address": {
+    "title": "Asset, network and recipient checks",
+    "domain": "control"
+  },
+  "finality": {
+    "title": "Transaction status, fees and finality",
+    "domain": "settlement"
+  },
+  "providers": {
+    "title": "Intermediaries, withdrawal and failure",
+    "domain": "control"
+  },
+  "permissions": {
+    "title": "Connecting, signing and spending",
+    "domain": "control"
+  },
+  "cash": {
+    "title": "Getting in, getting out and choosing cash",
+    "domain": "payments"
+  },
+  "stable": {
+    "title": "Stablecoins and redemption",
+    "domain": "assets"
+  },
+  "trade": {
+    "title": "Buying, trading and selling",
+    "domain": "markets"
+  },
+  "fraud": {
+    "title": "Fraud, mistakes and recourse",
+    "domain": "control"
+  },
+  "money": {
+    "title": "Coins, tokens and financial claims",
+    "domain": "assets"
+  },
+  "ledgers": {
+    "title": "What a blockchain records",
+    "domain": "settlement"
+  },
+  "metrics": {
+    "title": "Reading activity, supply and value",
+    "domain": "infrastructure"
+  },
+  "execution": {
+    "title": "Programmable ledgers and smart contracts",
+    "domain": "settlement"
+  },
+  "admin": {
+    "title": "Who can change a system?",
+    "domain": "governance"
+  },
+  "privacy": {
+    "title": "Privacy and disclosure",
+    "domain": "control"
+  },
+  "remittance": {
+    "title": "Sending money across borders",
+    "domain": "payments"
+  },
+  "yields": {
+    "title": "Staking services, vaults and returns",
+    "domain": "markets"
+  },
+  "rules": {
+    "title": "Local rules, rights and complaints",
+    "domain": "public"
+  },
+  "bitcoin": {
+    "title": "Bitcoin and proof of work",
+    "domain": "settlement"
+  },
+  "proofs": {
+    "title": "Signatures, hashes and proofs",
+    "domain": "settlement"
+  },
+  "bridge": {
+    "title": "Moving value between networks",
+    "domain": "infrastructure"
+  },
+  "compliance": {
+    "title": "Identity checks and regulated transfers",
+    "domain": "public"
+  },
+  "loans": {
+    "title": "Borrowing, collateral and liquidation",
+    "domain": "markets"
+  },
+  "products": {
+    "title": "Funds and exchange-traded access",
+    "domain": "markets"
+  },
+  "art": {
+    "title": "Art, collecting and cultural rights",
+    "domain": "culture"
+  },
+  "forks": {
+    "title": "History, forks and project endings",
+    "domain": "governance"
+  },
+  "invoice": {
+    "title": "Merchant payments, payroll and refunds",
+    "domain": "payments"
+  },
+  "names": {
+    "title": "Names, identity and reputation",
+    "domain": "culture"
+  },
+  "nodes": {
+    "title": "Nodes, interfaces and data services",
+    "domain": "infrastructure"
+  },
+  "oracles": {
+    "title": "Prices, external facts and event feeds",
+    "domain": "infrastructure"
+  },
+  "rollups": {
+    "title": "Scaling and secondary networks",
+    "domain": "infrastructure"
+  },
+  "supply": {
+    "title": "Supply, distribution and incentives",
+    "domain": "assets"
+  },
+  "validators": {
+    "title": "Proof of stake and network operation",
+    "domain": "settlement"
+  },
+  "voting": {
+    "title": "Collective decisions and treasuries",
+    "domain": "governance"
+  },
+  "leverage": {
+    "title": "Derivatives, margins and risk transfer",
+    "domain": "markets"
+  },
+  "tax": {
+    "title": "Records, reporting and taxation",
+    "domain": "public"
+  },
+  "claims": {
+    "title": "Tokenized assets and institutional settlement",
+    "domain": "assets"
+  },
+  "institutions": {
+    "title": "Professional trading and counterparties",
+    "domain": "markets"
+  },
+  "liquidity": {
+    "title": "Swaps and liquidity pools",
+    "domain": "markets"
+  },
+  "narratives": {
+    "title": "Memes, speculation and attention",
+    "domain": "culture"
+  },
+  "social": {
+    "title": "Social networks, membership and expression",
+    "domain": "culture"
+  },
+  "standards": {
+    "title": "Token standards and lifecycle",
+    "domain": "assets"
+  },
+  "delivery": {
+    "title": "Building and maintaining applications",
+    "domain": "infrastructure"
+  },
+  "education": {
+    "title": "Language communities and independent knowledge",
+    "domain": "governance"
+  },
+  "funding": {
+    "title": "Builders, grants and public goods",
+    "domain": "governance"
+  },
+  "local": {
+    "title": "Local economies and access barriers",
+    "domain": "payments"
+  },
+  "preservation": {
+    "title": "Media storage and permanence",
+    "domain": "culture"
+  },
+  "launch": {
+    "title": "Launching and financing projects",
+    "domain": "assets"
+  },
+  "games": {
+    "title": "Games, virtual goods and work",
+    "domain": "culture"
+  },
+  "resources": {
+    "title": "Energy, equipment and public costs",
+    "domain": "public"
+  },
+  "storage": {
+    "title": "Storage and connectivity markets",
+    "domain": "services"
+  },
+  "compute": {
+    "title": "Compute, AI and machine payments",
+    "domain": "services"
+  },
+  "ordering": {
+    "title": "Transaction ordering and routing",
+    "domain": "infrastructure"
+  },
+  "prediction": {
+    "title": "Event markets and outcomes",
+    "domain": "markets"
+  },
+  "maps": {
+    "title": "Mapping, sensing and contributed data",
+    "domain": "services"
+  }
+}
