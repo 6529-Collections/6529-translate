@@ -247,7 +247,18 @@ export function compareSnapshots({ catalog, locale, from, to }) {
         : null,
     },
   };
-  const changed = changes?.length || context?.length || inherits.from !== inherits.to;
+  // Review records can change independently of text and context. Limit this
+  // comparison to the requested locale, not other locales' review records.
+  const reviewRecord = (manifest) => {
+    const entry = own(manifest.locales ?? {}, locale) ?? {};
+    return { status: entry.status ?? null, reviewRevision: entry.reviewRevision ?? null };
+  };
+  const review = both("manifest") ? {
+    from: reviewRecord(from.manifest),
+    to: reviewRecord(to.manifest),
+  } : null;
+  if (review) review.changed = !isDeepStrictEqual(review.from, review.to);
+  const changed = changes?.length || context?.length || inherits.from !== inherits.to || review?.changed;
   return {
     catalog,
     locale,
@@ -257,6 +268,7 @@ export function compareSnapshots({ catalog, locale, from, to }) {
     status: missing.length ? "incomplete" : changed ? "changed" : "unchanged",
     missing,
     inherits,
+    review,
     counts,
     changes,
     context,
@@ -319,7 +331,7 @@ export function formatJson(report) {
 }
 
 export function formatText(report) {
-  const { catalog, locale, from, to, status, missing, inherits, counts, changes, context } = report;
+  const { catalog, locale, from, to, status, missing, inherits, review, counts, changes, context } = report;
   const quote = (value) => (value === undefined || value === null ? "(none)" : JSON.stringify(value));
   const number = (value) => value ?? "not compared";
   const lines = [
@@ -330,6 +342,12 @@ export function formatText(report) {
   ];
   for (const { side, file } of missing) lines.push(`Missing in ${side}: ${file}`);
   if (missing.length) lines.push("Comparisons that need a missing file say \"not compared\". That does not mean zero.");
+  if (review) {
+    lines.push(`Review status: ${quote(review.from.status)} -> ${quote(review.to.status)}`,
+      `Review revision: ${quote(review.from.reviewRevision)} -> ${quote(review.to.reviewRevision)}`);
+  } else {
+    lines.push("Review metadata: not compared");
+  }
   const { english } = counts;
   lines.push(
     "",

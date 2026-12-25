@@ -402,3 +402,52 @@ test("an inherited copy that no longer matches US English stays visible", () => 
   assert.deepEqual(find(report, "copy").translation.after, { origin: "file", text: "Copy" });
   assert.deepEqual(report.counts.inheritedIds, { from: 2, to: 1 });
 });
+
+test("selected-locale review metadata changes are separate from message changes", () => {
+  const manifest = (status, reviewRevision) => ({
+    ...base.manifest, locales: {
+      ...base.manifest.locales,
+      "de-DE": { status, ...(reviewRevision && { reviewRevision }) },
+    },
+  });
+  const first = "a".repeat(64);
+  const second = "b".repeat(64);
+  const reviewed = manifest("ai-reviewed", first);
+  const report = compare({}, { manifest: reviewed });
+  assert.equal(report.status, "changed");
+  assert.deepEqual(report.changes, []);
+  assert.deepEqual(report.review, {
+    from: { status: "draft", reviewRevision: null },
+    to: { status: "ai-reviewed", reviewRevision: first },
+    changed: true,
+  });
+  assert.match(formatText(report), /Review status: "draft" -> "ai-reviewed"/);
+  assert.match(formatText(report), /Review revision: \(none\) -> "a{64}"/);
+  const revised = compare({ manifest: reviewed }, { manifest: manifest("ai-reviewed", second) });
+  assert.equal(revised.status, "changed");
+  assert.deepEqual(revised.changes, []);
+  assert.equal(revised.review.changed, true);
+  assert.equal(compare({ manifest: reviewed }, { manifest: reviewed }).review.changed, false);
+
+  const unrelated = structuredClone(base.manifest);
+  unrelated.locales["en-GB"].status = "reviewed";
+  assert.equal(compare({}, { manifest: unrelated }).status, "unchanged");
+  const incomplete = compare({ manifest: null }, { manifest: reviewed });
+  assert.equal(incomplete.status, "incomplete");
+  assert.equal(incomplete.review, null);
+  assert.match(formatText(incomplete), /Review metadata: not compared/);
+});
+
+test("a copy becoming an explicit fallback override is visible even when inheritance stays on", () => {
+  const source = { demo: "Color" };
+  const before = { source, target: source, manifest: inheritedUk };
+  const after = { ...before, manifest: {
+    source: "en-US", locales: { "en-GB": { status: "draft", inherits: "en-US" } },
+  } };
+  const report = compareUk("artwork-share", before, after);
+  assert.equal(report.status, "changed");
+  assert.deepEqual(report.changes, []);
+  assert.deepEqual(report.inherits, { from: true, to: true });
+  assert.deepEqual(report.counts.inheritedIds, { from: 1, to: 0 });
+  assert.equal(report.review.changed, true);
+});
