@@ -11023,7 +11023,7 @@
   "museum.catalogue.home.loop.proof.recordId": "გადაწყვეტილების ჩანაწერის ID",
   "museum.catalogue.home.loop.proof.safe": "Safe",
   "museum.catalogue.home.loop.proof.sources": "წყაროები",
-  "museum.catalogue.home.loop.proof.sourcesText": "ამ ნამუშევრის ფაქტები მოდის მისი ჩანაწერებიდან Ethereum-ზე რეესტრში და მათი ბაიტებიდან IPFS-ზე. მუზეუმის Safe, ასევე Ethereum-ზე, ასახელებს მის ხელმომწერებს, ხოლო მათი სახელები მოდის Ethereum Name Service-დან (ENS) და 6529 Network-დან.",
+  "museum.catalogue.home.loop.proof.sourcesText": "ფაქტები ამ ნამუშევრის შესახებ აღებულია Ethereum-ზე არსებულ რეესტრში დაცული მისი ჩანაწერებიდან და IPFS-ზე შენახული მათი ბაიტებიდან. მუზეუმის Safe, რომელიც ასევე Ethereum-ზეა, ასახელებს მის ხელმომწერებს, ხოლო მათი სახელები აღებულია Ethereum Name Service-დან (ENS) და 6529 Network-დან.",
   "museum.catalogue.home.loop.proof.token": "ტოკენი",
   "museum.catalogue.home.loop.proof.tokenLink": "ტოკენი Etherscan-ზე",
   "museum.catalogue.home.loop.proof.transfer": "გადაცემა Safe-ში",

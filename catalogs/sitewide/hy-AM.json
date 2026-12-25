@@ -11331,7 +11331,7 @@
   "museum.catalogue.shell.status.notAdopted": "Չընդունված",
   "museum.catalogue.shell.status.open": "Բաց",
   "museum.catalogue.shell.status.proposed": "Առաջարկված",
-  "museum.catalogue.shell.status.selectedNote": "Դեռ չի ստեղծվել որպես NFT կամ մուտքագրվել։",
+  "museum.catalogue.shell.status.selectedNote": "Դեռ չի ստեղծվել որպես NFT և չի ընդունվել հավաքածու։",
   "museum.catalogue.shell.title": "{title} · 6529 Network Museum",
   "museum.catalogue.shell.viewer.close": "Փակել",
   "museum.catalogue.shell.viewer.dialog": "{caption}, ամբողջ էկրանով",

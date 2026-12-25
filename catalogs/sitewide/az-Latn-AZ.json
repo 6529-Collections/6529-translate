@@ -12274,7 +12274,7 @@
   "museum.squiggle.types.group.spectrums": "Spektrlər",
   "museum.squiggle.types.namesCaption": "SquiggleDAO-nun Chromie Squiggles üçün adları, hər birinin izlədiyi qayda, ona sahib tokenlərin sayı və ona sahib ən aşağı nömrəli token",
   "museum.squiggle.types.namesHeading": "SquiggleDAO-nun adları",
-  "museum.squiggle.types.namesIntro": "Squiggle kolleksiyaçılarından ibarət SquiggleDAO öz Trait Explorer-də daha geniş lüğət saxlayır. Tərif qayda verdikdə, Muzey onu bütün 10.000 tokenə, onların heşləri, nömrələri və zərb tarixləri əsasında tətbiq edib. Aşağıdakı {count} adın hər biri üçün Muzeyin özünün hesabladığı say SquiggleDAO-nun dərc etdiyi sayla üst-üstə düşür.",
+  "museum.squiggle.types.namesIntro": "Squiggle kolleksiyaçılarından ibarət SquiggleDAO öz Trait Explorer-ində daha geniş lüğət saxlayır. Tərif qayda verdikdə, Muzey onu bütün 10.000 tokenə, onların heşləri, nömrələri və zərb tarixləri əsasında tətbiq edib. Aşağıdakı {count} adın hər biri üçün Muzeyin özünün hesabladığı say SquiggleDAO-nun dərc etdiyi sayla üst-üstə düşür.",
   "museum.squiggle.types.namesSource": "Təriflər SquiggleDAO-nun Trait Explorer-indən, 6 dekabr 2026-cı ildə oxunub. Çalar VonMises-in saydığı kimi hesablanır: seqmentlər çarpı addımlar bölünür yayılmaya, üstəgəl bir.",
   "museum.squiggle.types.namesSourceLink": "SquiggleDAO, Trait Explorer",
   "museum.squiggle.types.rule.Bold": "Bayt 23 15-dən aşağıdır və xətt Slinky, Pipe və ya Fuzzy deyil. Hər disk kətanın hündürlüyünün on üçdə biri əvəzinə beşdə biri qədər enindədir, buna görə xətt iki yarım dəfədən çox qalındır.",
