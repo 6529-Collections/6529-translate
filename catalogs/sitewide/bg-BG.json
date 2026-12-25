@@ -22080,7 +22080,7 @@
   "validatorGuide.reading.prose.yourComputer.windowOpensTickPress": "Прозорецът {label1} се отваря. Отметнете {label2} и натиснете {label3}.",
   "validatorGuide.reading.prose.yourComputer.windows": "На Windows:",
   "validatorGuide.reading.prose.yourComputer.windows10MacInstallStepsMacos1114": "Windows 10, стъпките за инсталиране на Mac, macOS 11 до 14, Debian, Linux Mint и собствените стъпки на Ubuntu desktop (отваряне на приложението от приложенията ви, настройката Power).",
-  "validatorGuide.reading.prose.yourComputer.windowsAsksAllowChangesPressIf": "Windows пита дали да разрешите промени и показва {label1}. Натиснете {label2}. Ако изчакате повече от 2 минути, въпросът се затваря и инсталаторът казва {label3}. Натиснете {label4}, след това {label5}.",
+  "validatorGuide.reading.prose.yourComputer.windowsAsksAllowChangesPressIf": "Windows пита дали разрешавате промени и показва {label1}. Натиснете {label2}. Ако изчакате повече от 2 минути, въпросът се затваря и инсталаторът казва {label3}. Натиснете {label4}, след това {label5}.",
   "validatorGuide.reading.prose.yourComputer.windowsBit": "Windows 10 или 11, 64-битова",
   "validatorGuide.reading.prose.yourComputer.windowsValidatorUpdaterThenAddsWindows": "На Windows програмата за обновяване на валидатора след това добавя правило за Windows Firewall в рамките на 15 минути. То допуска телефони само в мрежа, която Windows нарича Private.",
   "validatorGuide.reading.prose.yourComputer.winter0015UtcIs0015London": "През зимата 00:15 UTC е 00:15 в Лондон, 01:15 в Берлин и 7:15 вечерта предния ден в Ню Йорк, а 19:00 UTC е 2 следобед в Ню Йорк. Потърсете „UTC time now“, за да намерите вашите часове.",

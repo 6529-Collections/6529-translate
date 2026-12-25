@@ -21884,7 +21884,7 @@
   "validatorGuide.reading.prose.troubleshooting.awsConnectAsAsPiUse": "Ar AWS, cysylltwch fel {code1} gyda {code2}, fel yn {link3}. Ar Pi, defnyddiwch yr enw defnyddiwr a’r cyfrinair rydych chi wedi’u gosod yn Imager",
   "validatorGuide.reading.prose.troubleshooting.between0000About0020UtcIs": "Rhwng 00:00 ac oddeutu 00:20 UTC mae’n normal. Wedi hynny, mae Today yn dweud a yw’r cyfrifiadur hwn yn achosi hyn.",
   "validatorGuide.reading.prose.troubleshooting.checkComputerClockAgainstPhoneMinute": "Gwiriwch gloc y cyfrifiadur yn erbyn eich ffôn, i’r funud, a gwiriwch y parth amser. Mae Tor yn derbyn ei gyfeiriadur, sef ei restr o gyfnewidwyr, dim ond os yw’r cyfeiriadur yn cyd-fynd ag amser y cyfrifiadur.",
-  "validatorGuide.reading.prose.troubleshooting.checkFirstBelowThenAskForAnotherValidator": "Gwiriwch {label1} yn gyntaf (isod). Yna gofynnwch yn y {link2} am gyfeiriad dilysydd arall, a’i gludo i Settings › Peers › {label3}",
+  "validatorGuide.reading.prose.troubleshooting.checkFirstBelowThenAskForAnotherValidator": "Gwiriwch {label1} yn gyntaf (isod). Yna gofynnwch yn y {link2} am gyfeiriad dilysydd arall, a’i ludo i Settings › Peers › {label3}",
   "validatorGuide.reading.prose.troubleshooting.checkInstallerNamesCollectionLlcThen": "Gwiriwch fod y gosodwr yn enwi 6529 Collection LLC ({link1}), yna gofynnwch yn y {link2}",
   "validatorGuide.reading.prose.troubleshooting.computerOffAsleepCanConnectCheck": "Mae’r cyfrifiadur hwnnw i ffwrdd, yn cysgu, neu’n methu cysylltu. Gwiriwch ef",
   "validatorGuide.reading.prose.troubleshooting.copyRunsElsewhereStopThenPress": "Mae copi yn rhedeg yn rhywle arall. Ataliwch ef, yna pwyswch {label1} a {label2} ar y cyfrifiadur rydych yn ei gadw",
