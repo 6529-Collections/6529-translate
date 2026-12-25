@@ -653,7 +653,7 @@
   "about.subscriptions.overview.gasSavings": "Z oszczędnością gazu sięgającą do 98% i/lub",
   "about.subscriptions.overview.intro": "Mintowanie przez subskrypcję to kolejny sposób na mintowanie Meme Cards",
   "about.subscriptions.overview.notMintpass.choice": "Możesz zdecydować, czy mintować, czy nie mintować dowolnej konkretnej Meme Card",
-  "about.subscriptions.overview.notMintpass.eligibility": "Subskrypcje respektują listę dozwolonych i proces faz: subskrypcja pozwala mintować tylko w fazie, do której i tak masz uprawnienia",
+  "about.subscriptions.overview.notMintpass.eligibility": "Subskrypcje respektują allowlistę i podział na fazy: subskrypcja pozwala mintować tylko w fazie, do której i tak masz uprawnienia",
   "about.subscriptions.overview.notMintpass.remoteMinting": "Lepiej myśleć o subskrypcjach jako o \"zdalnym mintowaniu\"",
   "about.subscriptions.overview.notMintpass.title": "Subskrypcje {not} są mintpassem:",
   "about.subscriptions.overview.regularMinting.alternative": "Subskrypcje to alternatywna metoda mintowania dla tych, którzy zdecydują się z niej korzystać",
