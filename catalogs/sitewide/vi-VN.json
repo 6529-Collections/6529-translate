@@ -15536,7 +15536,7 @@
   "provenance.governance.state.safeDetail": "{threshold} trong số {owners} người ký, nonce tiếp theo {nonce}",
   "provenance.governance.title": "Quản trị sổ đăng ký Provenance",
   "provenance.governance.wallet.connect": "Kết nối ví để ký",
-  "provenance.governance.wallet.signer": "Đang ký với tư cách {address}",
+  "provenance.governance.wallet.signer": "Ký bằng địa chỉ {address}",
   "provenance.governance.wallet.unavailable": "Ví đã kết nối không cung cấp provider mà trang này có thể dùng.",
   "provenance.governance.warning.acceptOwnership": "Safe trở thành chủ sở hữu của sổ đăng ký này.",
   "provenance.governance.warning.declareSuccessor": "Khai báo sổ kế nhiệm cũng đóng băng sổ đăng ký này vĩnh viễn. Sổ đăng ký chỉ kiểm tra rằng địa chỉ sổ kế nhiệm có chứa mã.",
