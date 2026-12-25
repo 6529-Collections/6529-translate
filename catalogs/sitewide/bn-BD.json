@@ -24277,7 +24277,7 @@
   "waves.myVotes.voteUpdateError": "আপনার ভোট আপডেট করা যায়নি।",
   "waves.myVotes.voteUpdated": "ভোট আপডেট হয়েছে।",
   "waves.myVotes.voter.one": "ভোটদাতা",
-  "waves.myVotes.voter.other": "ভোটদাতারা",
+  "waves.myVotes.voter.other": "ভোটদাতা",
   "waves.myVotes.voterAvatar": "ভোটদাতা {profile}",
   "waves.myVotes.votesGivenNow": "এখন দেওয়া ভোট",
   "waves.myVotes.yourVotes": "আপনার ভোটসমূহ",

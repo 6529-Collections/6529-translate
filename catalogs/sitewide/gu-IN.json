@@ -22087,7 +22087,7 @@
   "walletAddress.copy.optionsAriaLabel": "વૉલેટ કૉપિ કરવાના વિકલ્પો",
   "walletAddress.copy.tooltip": "કૉપિ કરો",
   "walletAddress.copy.walletAriaLabel": "વૉલેટ સરનામું કૉપિ કરો",
-  "wave.create.drafts.count": "{count} સાચવેલા ડ્રાફ્ટ્સ",
+  "wave.create.drafts.count": "સાચવેલા ડ્રાફ્ટ્સ: {count}",
   "wave.create.drafts.deleteLabel": "ડ્રાફ્ટ \"{name}\" કાઢી નાખો",
   "wave.create.drafts.description": "તમે કામ કરતાં આ ઉપકરણ પર સાચવવામાં આવે છે. જ્યાંથી છોડ્યું હતું ત્યાંથી ચાલુ કરવા માટે એક પર ટૅપ કરો — Wave નું ચિત્ર અને વર્ણન રાખવામાં આવતાં નથી, બાકીનું બધું રહે છે.",
   "wave.create.drafts.heading": "સાચવેલા ડ્રાફ્ટ",
