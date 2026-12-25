@@ -19600,7 +19600,7 @@
   "transactions.records.DELEGATION_MANAGER_REVOKE.did": "অৰ্পণ পৰিচালক হিচাপে এটা অৰ্পণ শেষ কৰিলে",
   "transactions.records.DELEGATION_MANAGER_REVOKE.did.holder": "{holder}ৰ অৰ্পণ শেষ কৰিলে, ইয়াৰ অৰ্পণ পৰিচালক হিচাপে",
   "transactions.records.DELEGATION_MANAGER_REVOKE.label": "অৰ্পণ শেষ, পৰিচালকৰ দ্বাৰা",
-  "transactions.records.DELEGATION_MANAGER_SET.ask": "প্ৰতিনিধিত্ব পৰিচালক হিচাপে এটা প্ৰতিনিধিত্ব যোগ কৰক",
+  "transactions.records.DELEGATION_MANAGER_SET.ask": "অৰ্পণ পৰিচালক হিচাপে এটা অৰ্পণ যোগ কৰক",
   "transactions.records.DELEGATION_MANAGER_SET.ask.holder": "অৰ্পণ পৰিচালক হিচাপে {holder}ৰ বাবে এটা অৰ্পণ যোগ কৰক",
   "transactions.records.DELEGATION_MANAGER_SET.did": "অৰ্পণ পৰিচালক হিচাপে এটা অৰ্পণ যোগ কৰিলে",
   "transactions.records.DELEGATION_MANAGER_SET.did.holder": "অৰ্পণ পৰিচালক হিচাপে {holder}ৰ বাবে এটা অৰ্পণ যোগ কৰিলে",
