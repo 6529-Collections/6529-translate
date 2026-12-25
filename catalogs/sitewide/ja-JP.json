@@ -15160,7 +15160,7 @@
   "profilePreferences.dm.group.editCriteria": "条件を編集",
   "profilePreferences.dm.group.required": "このオプションを保存するには条件を追加してください。",
   "profilePreferences.dm.group.setCriteria": "条件を設定",
-  "profilePreferences.dm.group.suggestedName": "メッセージを送れる",
+  "profilePreferences.dm.group.suggestedName": "自分にメッセージを送れる人",
   "profilePreferences.dm.group.unavailable": "保存した条件は利用できません。新しい条件を保存するまで、フォロー中の人だけが新しい会話を開始できます。",
   "profilePreferences.dm.heading": "誰があなたとのダイレクトメッセージを開始できますか？",
   "profilePreferences.dm.linkLabel": "メッセージ設定",
