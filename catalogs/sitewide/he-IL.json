@@ -20210,7 +20210,7 @@
   "transactions.refused.send.signAgain": "ההעברה הזאת נחתמה לפני שהעברות לכתובות חדשות החלו להמתין לתביעה, ולכן היא נדחתה ולא נשלח דבר. יש לחתום עליה שוב.",
   "transactions.refused.send.tooSmall": "זה פחות מהסכום הקטן ביותר שיכול להמתין לכתובת חדשה. לא נשלח דבר.",
   "transactions.rows.ai.champion.line": "מייסד הופך זהות שהוא מפעיל לאלוף 6529 AI. הארנק של המייסד חותם.",
-  "transactions.rows.ai.champion.name": "יצירת אלוף",
+  "transactions.rows.ai.champion.name": "הפיכת זהות לאלוף",
   "transactions.rows.ai.championChange.line": "מייסד משנה אלוף שהוא מפעיל. הארנק של המייסד חותם.",
   "transactions.rows.ai.championChange.name": "שינוי אלוף",
   "transactions.rows.ai.model.line": "מוסיף מודל AI לרשימת הרשת. הארנק שלך חותם, וזה עולה עמלה ב-$fake6529.",

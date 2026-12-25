@@ -8575,7 +8575,7 @@
   "home.mintAllowlist.pill.allowlist": "{phase} · {allowlist}x Allowlist",
   "home.mintAllowlist.pill.mixed": "{phase} · {airdrop}x Airdrop · {allowlist}x Allowlist",
   "home.mintAllowlist.unavailable": "Müvəqqəti olaraq əlçatan deyil.",
-  "home.mintSubscriptions.aboveEligibility": "İstənilib {requested} · İcazə verilib {eligible}",
+  "home.mintSubscriptions.aboveEligibility": "İstənilən say: {requested} · Uyğun say: {eligible}",
   "home.mintSubscriptions.action.manage": "İdarə et",
   "home.mintSubscriptions.action.setUp": "Qur",
   "home.mintSubscriptions.awarenessLabel": "Abunə ilə Minting",

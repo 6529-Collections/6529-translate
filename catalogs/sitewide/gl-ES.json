@@ -16289,7 +16289,7 @@
   "rep.categories.grant.searchPlaceholder": "Categoría na que conceder REP",
   "rep.categories.grant.searching": "Buscando categorías existentes…",
   "rep.categories.grant.submissionBadge": "Conta para as presentacións",
-  "rep.categories.grant.submissionHint": "As presentacións de memes requiren {amount} REP en {category}.",
+  "rep.categories.grant.submissionHint": "As propostas para The Memes requiren {amount} REP en {category}.",
   "rep.categories.grant.submissionLookalikeInfo": "\"{category}\" é unha categoría separada. Só {submissionCategory} conta para as presentacións.",
   "rep.categories.grant.toast.loginRequired": "Inicia sesión para continuar.",
   "rep.categories.grant.toast.tryAgain": "Por favor, téntao de novo.",

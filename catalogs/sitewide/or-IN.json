@@ -21115,7 +21115,7 @@
   "user.proxy.status.pending": "ବିଚାରାଧୀନ",
   "user.proxy.status.rejected": "ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯାଇଛି",
   "user.proxy.status.revoked": "ପ୍ରତ୍ୟାହୃତ",
-  "user.proxy.statusDirection": "ତାପରେ",
+  "user.proxy.statusDirection": "ପ୍ରାପ୍ତକର୍ତ୍ତା:",
   "user.proxy.time": "ସମୟ",
   "user.proxy.timeMode": "ସମୟ ମୋଡ୍",
   "user.proxy.timeUnit.DAYS": "ଦିନ",

@@ -2561,7 +2561,7 @@
   "auth.signModal.timeLeft.hours.many": "{count} giờ",
   "auth.signModal.timeLeft.hours.one": "{count} giờ",
   "auth.signModal.timeLeft.lessThanOneHour": "dưới 1 giờ",
-  "auth.signModal.timeLeft.now": "đã hết, hãy nâng cấp ngay",
+  "auth.signModal.timeLeft.now": "đã hết",
   "auth.signModal.upgradeAuthentication": "Nâng cấp xác thực",
   "auth.signModal.walletAddress": "Địa chỉ ví",
   "auth.signOut.error.allProfiles": "Không thể đăng xuất tất cả hồ sơ",

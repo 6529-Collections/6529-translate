@@ -21115,7 +21115,7 @@
   "user.proxy.status.pending": "ਬਕਾਇਆ",
   "user.proxy.status.rejected": "ਅਸਵੀਕਾਰ ਕੀਤੀ ਗਈ",
   "user.proxy.status.revoked": "ਵਾਪਸ ਲਈ ਗਈ",
-  "user.proxy.statusDirection": "ਪ੍ਰਾਪਤਕਰਤਾ ਦਾ ਜਵਾਬ:",
+  "user.proxy.statusDirection": "ਪ੍ਰਾਪਤਕਰਤਾ:",
   "user.proxy.time": "ਸਮਾਂ",
   "user.proxy.timeMode": "ਸਮਾਂ ਮੋਡ",
   "user.proxy.timeUnit.DAYS": "ਦਿਨ",

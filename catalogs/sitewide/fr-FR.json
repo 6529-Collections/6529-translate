@@ -21115,7 +21115,7 @@
   "user.proxy.status.pending": "En attente",
   "user.proxy.status.rejected": "Rejeté",
   "user.proxy.status.revoked": "Révoqué",
-  "user.proxy.statusDirection": "puis",
+  "user.proxy.statusDirection": "vers",
   "user.proxy.time": "Durée",
   "user.proxy.timeMode": "Unité de temps",
   "user.proxy.timeUnit.DAYS": "Jours",

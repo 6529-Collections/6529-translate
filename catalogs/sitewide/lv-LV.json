@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Abonēt",
   "home.mintSubscriptions.subscribedLabel": "Abonēts",
   "home.mintSubscriptions.subscriptionsCount.none": "Nav abonementu",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} karte{pluralSuffix} abonementā",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – abonementu skaits: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Ielādē abonementu skaitu",
   "home.mintSubscriptions.tooltip.connect": "Pievienojiet maku, lai iestatītu abonementa kalšanu.",
   "home.mintSubscriptions.tooltip.dropped": "Abonementa kalšana šim Drop ir slēgta.",

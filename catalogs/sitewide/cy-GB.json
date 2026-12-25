@@ -23532,7 +23532,7 @@
   "waves.discovery.sort.open": "Trefnu darganfod Wave: {sort}",
   "waves.discovery.sort.quality": "Ansawdd",
   "waves.discovery.sort.rep": "REP",
-  "waves.discovery.sort.status": "Wave ({sort})",
+  "waves.discovery.sort.status": "Waves ({sort})",
   "waves.discovery.unfollowedDiscussions": "Trafodaethau gweithredol nad ydych yn eu dilyn eto",
   "waves.discovery.viewAll": "Gweld y cyfan",
   "waves.discovery.viewRecommendations": "Gweld yr holl argymhellion",

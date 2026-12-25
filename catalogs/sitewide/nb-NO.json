@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Abonner",
   "home.mintSubscriptions.subscribedLabel": "Abonnert",
   "home.mintSubscriptions.subscriptionsCount.none": "Ingen abonnementer",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} Meme Card{pluralSuffix} via abonnement",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – antall abonnementer: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Laster inn antall abonnementer",
   "home.mintSubscriptions.tooltip.connect": "Koble til for å sette opp abonnementsminting.",
   "home.mintSubscriptions.tooltip.dropped": "Abonnementsminting er stengt for dette droppet.",

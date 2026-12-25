@@ -2771,7 +2771,7 @@
   "browserConnector.network.title.VoteSet": "Piga kura {amount} kwenye ingizo {entry} katika uamuzi {decision}.",
   "browserConnector.network.title.WaveCreate": "Unda Wave mpya kwenye Mtandao wa 6529, inayodhibitiwa na utambulisho wako.",
   "browserConnector.network.title.WavePauseRemove": "Endeleza matokeo ya uamuzi {decision} kwa kuondoa usitishaji wake {pause}.",
-  "browserConnector.network.title.WavePauseSet": "Simamisha matokeo ya uamuzi {decision} kuanzia {start} hadi msimamizi wa Wave aendelee kuyafanya.",
+  "browserConnector.network.title.WavePauseSet": "Sitisha matokeo ya uamuzi {decision} kuanzia {start} hadi msimamizi wa Wave ayarejeshe.",
   "browserConnector.network.title.WavePolicyReplace": "Badilisha mipangilio ya Wave {wave} kwenye Mtandao wa 6529.",
   "browserConnector.network.transferFrom": "Kutoka",
   "browserConnector.network.transferFromWallet": "$fake6529 ya pochi hii yenyewe, si ya utambulisho wako.",

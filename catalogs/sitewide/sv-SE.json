@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Prenumerera",
   "home.mintSubscriptions.subscribedLabel": "Prenumererar",
   "home.mintSubscriptions.subscriptionsCount.none": "Inga prenumerationer",
-  "home.mintSubscriptions.subscriptionsCount.value": "{count} har beställt{pluralSuffix} via prenumeration",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – antal prenumerationer: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Läser in antal prenumerationer",
   "home.mintSubscriptions.tooltip.connect": "Anslut för att ställa in prenumerationsmintning.",
   "home.mintSubscriptions.tooltip.dropped": "Prenumerationsmintning är stängd för den här droppen.",

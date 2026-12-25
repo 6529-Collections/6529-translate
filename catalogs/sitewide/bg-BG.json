@@ -23066,7 +23066,7 @@
   "waves.create.dates.rank.recurring.switchLabel": "Включете повтарящи се цикли",
   "waves.create.dates.rank.recurring.title": "Повтарящи се цикли на обявяване",
   "waves.create.dates.rank.scheduledSummary": "Подаванията започват {submission}. Гласуването започва {voting}. Първи победители: {announcement}.",
-  "waves.create.dates.rank.timeline.submissionDescription": "Създателите започват да подават творби във вълната ви",
+  "waves.create.dates.rank.timeline.submissionDescription": "Създателите започват да подават творби във вашата Wave",
   "waves.create.dates.rank.timeline.submissionLabel": "Отваряне на подаванията",
   "waves.create.dates.rank.timeline.title": "Начални дати",
   "waves.create.dates.rank.timeline.votingDescription": "Започва гласуването от общността за подаванията във вълната",
