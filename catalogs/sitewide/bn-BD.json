@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "সাবস্ক্রাইব",
   "home.mintSubscriptions.subscribedLabel": "সাবস্ক্রাইব করা হয়েছে",
   "home.mintSubscriptions.subscriptionsCount.none": "কোনো সাবস্ক্রিপশন নেই",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} সাবস্ক্রিপশন{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – সাবস্ক্রিপশনের সংখ্যা: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "সাবস্ক্রিপশন সংখ্যা লোড হচ্ছে",
   "home.mintSubscriptions.tooltip.connect": "সাবস্ক্রিপশন মিন্টিং সেট আপ করতে সংযুক্ত করুন।",
   "home.mintSubscriptions.tooltip.dropped": "এই ড্রপের জন্য সাবস্ক্রিপশন মিন্টিং বন্ধ।",

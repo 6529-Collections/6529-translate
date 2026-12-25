@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Жазылуу",
   "home.mintSubscriptions.subscribedLabel": "Жазылды",
   "home.mintSubscriptions.subscriptionsCount.none": "Жазылуулар жок",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} жазылуу{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – жазылуулардын саны: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Жазылуулардын саны жүктөлүүдө",
   "home.mintSubscriptions.tooltip.connect": "Жазылуу минтингин орнотуу үчүн туташтырыңыз.",
   "home.mintSubscriptions.tooltip.dropped": "Бул Drop үчүн жазылуу минтинги жабык.",

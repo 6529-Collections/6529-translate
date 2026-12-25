@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Đăng ký",
   "home.mintSubscriptions.subscribedLabel": "Đã đăng ký",
   "home.mintSubscriptions.subscriptionsCount.none": "Không có đăng ký",
-  "home.mintSubscriptions.subscriptionsCount.value": "{count} đăng ký{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Số lượng đăng ký Meme Card{pluralSuffix}: {count}",
   "home.mintSubscriptions.subscriptionsLoading": "Đang tải số lượng đăng ký",
   "home.mintSubscriptions.tooltip.connect": "Kết nối để thiết lập mint theo đăng ký.",
   "home.mintSubscriptions.tooltip.dropped": "Mint theo đăng ký đã đóng cho Drop này.",

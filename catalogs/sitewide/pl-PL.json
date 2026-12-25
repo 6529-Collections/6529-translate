@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Subskrybuj",
   "home.mintSubscriptions.subscribedLabel": "Zasubskrybowano",
   "home.mintSubscriptions.subscriptionsCount.none": "Brak subskrypcji",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} subskrypcja{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – liczba subskrypcji: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Ładowanie liczby subskrypcji",
   "home.mintSubscriptions.tooltip.connect": "Połącz, aby skonfigurować mintowanie subskrypcji.",
   "home.mintSubscriptions.tooltip.dropped": "Mintowanie subskrypcji jest zamknięte dla tego Dropu.",

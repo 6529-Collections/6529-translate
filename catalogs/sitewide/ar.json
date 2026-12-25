@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "اشتراك",
   "home.mintSubscriptions.subscribedLabel": "مشترك",
   "home.mintSubscriptions.subscriptionsCount.none": "لا توجد اشتراكات",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} اشتراك{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – عدد الاشتراكات: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "جارٍ تحميل عدد الاشتراكات",
   "home.mintSubscriptions.tooltip.connect": "اربط محفظتك لإعداد السكّ بالاشتراك.",
   "home.mintSubscriptions.tooltip.dropped": "السكّ بالاشتراك مغلق لهذا Drop.",

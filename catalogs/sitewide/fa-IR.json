@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "اشتراک",
   "home.mintSubscriptions.subscribedLabel": "اشتراک فعال",
   "home.mintSubscriptions.subscriptionsCount.none": "بدون اشتراک",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} اشتراک{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – تعداد اشتراک‌ها: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "در حال بارگذاری تعداد اشتراک‌ها",
   "home.mintSubscriptions.tooltip.connect": "برای راه‌اندازی مینت اشتراکی متصل شوید.",
   "home.mintSubscriptions.tooltip.dropped": "مینت اشتراکی برای این Drop بسته شده است.",

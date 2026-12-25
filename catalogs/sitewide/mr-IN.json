@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "सदस्यत्व घ्या",
   "home.mintSubscriptions.subscribedLabel": "सदस्यत्व घेतले",
   "home.mintSubscriptions.subscriptionsCount.none": "सदस्यत्वे नाहीत",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} सदस्यत्व{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – सदस्यत्वांची संख्या: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "सदस्यत्व संख्या लोड करत आहे",
   "home.mintSubscriptions.tooltip.connect": "सदस्यत्व मिंटिंग सेट अप करण्यासाठी कनेक्ट करा.",
   "home.mintSubscriptions.tooltip.dropped": "या ड्रॉपसाठी सदस्यत्व मिंटिंग बंद आहे.",

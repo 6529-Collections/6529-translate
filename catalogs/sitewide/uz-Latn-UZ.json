@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "Obuna bo‘lish",
   "home.mintSubscriptions.subscribedLabel": "Obuna bo‘lingan",
   "home.mintSubscriptions.subscriptionsCount.none": "Obunalar yo‘q",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} obuna{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – obunalar soni: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "Obunalar soni yuklanmoqda",
   "home.mintSubscriptions.tooltip.connect": "Obuna orqali mint qilishni sozlash uchun ulang.",
   "home.mintSubscriptions.tooltip.dropped": "Ushbu Drop uchun obuna orqali mint qilish yopildi.",

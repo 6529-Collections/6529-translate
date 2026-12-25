@@ -8588,7 +8588,7 @@
   "home.mintSubscriptions.subscribeLabel": "ସବସ୍କ୍ରାଇବ୍ କରନ୍ତୁ",
   "home.mintSubscriptions.subscribedLabel": "ସବସ୍କ୍ରାଇବ୍ କରାଯାଇଛି",
   "home.mintSubscriptions.subscriptionsCount.none": "କୌଣସି ସବସ୍କ୍ରିପସନ୍ ନାହିଁ",
-  "home.mintSubscriptions.subscriptionsCount.value": "x{count} ସବସ୍କ୍ରିପସନ୍{pluralSuffix}",
+  "home.mintSubscriptions.subscriptionsCount.value": "Meme Card{pluralSuffix} – ସବସ୍କ୍ରିପସନ୍ ସଂଖ୍ୟା: x{count}",
   "home.mintSubscriptions.subscriptionsLoading": "ସବସ୍କ୍ରିପସନ୍ ସଂଖ୍ୟା ଲୋଡ୍ ହେଉଛି",
   "home.mintSubscriptions.tooltip.connect": "ସବସ୍କ୍ରିପସନ୍ ମିଣ୍ଟିଂ ସେଟ୍ ଅପ୍ କରିବାକୁ ସଂଯୋଗ କରନ୍ତୁ।",
   "home.mintSubscriptions.tooltip.dropped": "ଏହି ଡ୍ରପ୍ ପାଇଁ ସବସ୍କ୍ରିପସନ୍ ମିଣ୍ଟିଂ ବନ୍ଦ ଅଛି।",
