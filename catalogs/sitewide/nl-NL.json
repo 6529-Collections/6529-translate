@@ -15427,7 +15427,7 @@
   "provenance.governance.form.error.address": "Voer een Ethereum-adres in.",
   "provenance.governance.form.error.cid": "Voer een CID in base32 (bafk…) of hex in.",
   "provenance.governance.form.error.digest": "Voer 32 bytes hex in: 0x gevolgd door 64 hex-tekens.",
-  "provenance.governance.form.error.literal": "Voer een geldige exacte naam in: {detail}",
+  "provenance.governance.form.error.literal": "Voer een geldige letterlijke waarde in: {detail}",
   "provenance.governance.form.error.range": "De laatste versie mag niet lager zijn dan de eerste.",
   "provenance.governance.form.error.reason": "Voer de reason-digest in: 0x gevolgd door 64 hex-tekens.",
   "provenance.governance.form.error.subject": "Voer het onderwerp in.",
