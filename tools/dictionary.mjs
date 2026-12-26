@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { readFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
@@ -6,7 +6,12 @@ import assert from "node:assert/strict";
 import { readData, text, json, base, concept, root } from "../site/data.mjs";
 import { render, esc, direction } from "../site/views.mjs";
 
-const host = "https://translate.6529.io";
+import { discovery } from "../site/discovery.mjs";
+const host = process.env.DICTIONARY_ORIGIN || "https://translate.6529.io";
+assert(
+  new URL(host).origin === host && host.startsWith("https://"),
+  "Set DICTIONARY_ORIGIN to an HTTPS origin without a path",
+);
 const project = fileURLToPath(root);
 const git = (...args) =>
   execFileSync("git", args, {
@@ -17,6 +22,7 @@ const git = (...args) =>
 export function build({ sample = false } = {}) {
   const commit = git("rev-parse", "HEAD");
   const { meta: m, ids, folders, terms, byTopic } = readData(commit);
+  m.origin = host;
   const { partSize, count, languages, protocols, topics, pending } = m;
   const output = new URL("dist/" + (sample ? "sample/" : commit + "/"), root);
   if (!sample) {
@@ -32,7 +38,12 @@ export function build({ sample = false } = {}) {
       mkdirSync(dir, { recursive: true });
       created.add(dir.href);
     }
-    writeFileSync(path, typeof body === "string" ? body : JSON.stringify(body));
+    writeFileSync(
+      path,
+      Buffer.isBuffer(body) || typeof body === "string"
+        ? body
+        : JSON.stringify(body),
+    );
   };
   const asset = "/assets/" + (sample ? "sample" : commit);
   const publish = (path, value) => put(asset.slice(1) + "/" + path, value);
@@ -48,12 +59,17 @@ export function build({ sample = false } = {}) {
     .sort((a, b) => Number(!!m.evidence[b]) - Number(!!m.evidence[a]));
   for (const name of [
     "style.css",
-    "books.svg",
+    "6529.svg",
+    "OFL.txt",
     "views.mjs",
     "app.mjs",
     "contribute.mjs",
   ])
     publish(name, text("site/" + name));
+  publish(
+    "montserrat.woff2",
+    readFileSync(new URL("site/montserrat.woff2", root)),
+  );
   for (const part of folders) {
     const slice = ids.slice(
       Number(part.slice(1)) - 1,
@@ -111,6 +127,10 @@ export function build({ sample = false } = {}) {
   }
   const { evidence, ...index } = m;
   publish("index.json", index);
+  for (const [file, data] of Object.entries(
+    discovery(m, host, asset, folders, sample),
+  ))
+    put(file, data);
   m.topicOf = Object.fromEntries(ids.map((i) => [i, terms[i].topic]));
   const sitemap = [];
   const params = new URLSearchParams();
@@ -166,7 +186,13 @@ export function build({ sample = false } = {}) {
       '">' +
       '<link rel="icon" href="' +
       asset +
-      '/books.svg"><link href="' +
+      '/6529.svg"><link rel="preload" href="' +
+      asset +
+      '/montserrat.woff2" as="font" type="font/woff2" crossorigin>' +
+      '<link rel="alternate" type="application/json" href="/agents.json" title="Dictionary data and contribution guide">' +
+      '<link rel="help" type="text/plain" href="/llms.txt">' +
+      '<link rel="alternate" type="application/json" href="/tasks.json" title="Review tasks">' +
+      '<link href="' +
       asset +
       '/style.css" rel="stylesheet">' +
       '<script type="module" src="' +

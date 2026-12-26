@@ -222,5 +222,18 @@
   "group.4": "Amagama, imiphakathi nokuphatha",
   "group.5": "Isitoreji, ubumfihlo nokuxhumana",
   "group.6": "Ingqalasizinda nokuthuthukiswa",
-  "taskInstructions": "Hlola ukuthi umsebenzi ukhona yini ngaphambi kokuqala. Chaza lokho okuhlolile futhi ucaphune imithombo yakho."
+  "taskInstructions": "Hlola ukuthi umsebenzi ukhona yini ngaphambi kokuqala. Chaza lokho okuhlolile futhi ucaphune imithombo yakho.",
+  "intro": "I-6529 Translate iyisichazamazwi se-crypto esivulekile kanye nomtapo wokuhumusha osetshenziswa yi-6529.io. Sesha igama, funda isibonelo bese uqhathanisa izilimi.",
+  "beta": "I-beta yokuqala",
+  "warning": "I-AI isize ekubhaleni nasekuhumusheni lezi zinhlu. Amalungu omphakathi anikela ngezilungiso. Kusekhona amaphutha. Hlola imithombo yokuqala ngaphambi kokusayina umlayezo, ukunikeza izimvume noma ukuthumela imali.",
+  "agents": "Kuma-ejenti e-AI",
+  "noGithub": "Phakamisa isilungiso ngaphandle kwe-GitHub",
+  "correction": "Yini ongayishintsha?",
+  "mailHelp": "Chaza iphutha bese uphakamisa amagama angcono. Ungafaki imininingwane yomuntu siqu nemininingwane yekhasi lokusebenza.",
+  "draft": "Vula uhlaka lwe-imeyili",
+  "copyDraft": "Kopisha isiphakamiso",
+  "sendHelp": "Buyekeza uhlaka kuhlelo lwakho lwe-imeyili ngaphambi kokuluthumela. Ungakwazi futhi ukukopisha isiphakamiso sakho bese usithumela nge-imeyili ku-",
+  "copiedDraft": "Isiphakamiso sikopishiwe",
+  "manual": "Khetha bese ukopisha umbhalo ongezansi.",
+  "emailHelp": "Vula igama ngolimi lwakho bese ukhetha “Phakamisa isilungiso ngaphandle kwe-GitHub” ukuze uthumele impendulo yakho nge-imeyili."
 }

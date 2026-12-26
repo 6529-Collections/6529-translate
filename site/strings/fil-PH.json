@@ -222,5 +222,18 @@
   "group.4": "Mga pangalan, komunidad at pamamahala",
   "group.5": "Imbakan, privacy at konektibidad",
   "group.6": "Imprastruktura at pag-develop",
-  "taskInstructions": "Tingnan kung mayroon nang gawain bago magsimula. Ilarawan ang iyong sinuri at banggitin ang iyong mga pinagmulan."
+  "taskInstructions": "Tingnan kung mayroon nang gawain bago magsimula. Ilarawan ang iyong sinuri at banggitin ang iyong mga pinagmulan.",
+  "intro": "Ang 6529 Translate ay isang open-source na diksyunaryo ng crypto at library ng pagsasalin na ginagamit ng 6529.io. Maghanap ng termino, magbasa ng halimbawa, at ihambing ang mga wika.",
+  "beta": "Maagang beta",
+  "warning": "Tumulong ang AI sa pagsulat at pagsasalin ng mga entry na ito. Nag-aambag ang mga miyembro ng komunidad ng mga pagwawasto. May mga natitirang pagkakamali. Suriin ang mga orihinal na pinagmulan bago pumirma ng mensahe, magbigay ng pahintulot, o magpadala ng pondo.",
+  "agents": "Para sa mga AI agent",
+  "noGithub": "Magmungkahi ng pagwawasto nang walang GitHub",
+  "correction": "Ano ang babaguhin mo?",
+  "mailHelp": "Ilarawan ang pagkakamali at magmungkahi ng mas angkop na pananalita. Huwag isama ang personal na impormasyon at mga detalye ng wallet.",
+  "draft": "Buksan ang email draft",
+  "copyDraft": "Kopyahin ang mungkahi",
+  "sendHelp": "Suriin ang draft sa iyong email app bago ito ipadala. Maaari mo ring kopyahin ang iyong mungkahi at ipadala ito sa",
+  "copiedDraft": "Nakopya ang mungkahi",
+  "manual": "Piliin at kopyahin ang teksto sa ibaba.",
+  "emailHelp": "Buksan ang isang termino sa iyong wika at piliin ang “Magmungkahi ng pagwawasto nang walang GitHub” upang ipadala ang iyong feedback sa pamamagitan ng email."
 }

@@ -222,5 +222,18 @@
   "group.4": "Nimet, yhteisöt ja hallinto",
   "group.5": "Tallennus, yksityisyys ja yhteydet",
   "group.6": "Infrastruktuuri ja kehitys",
-  "taskInstructions": "Tarkista olemassa oleva työ ennen aloittamista. Kuvaile, mitä tarkistit, ja mainitse lähteesi."
+  "taskInstructions": "Tarkista olemassa oleva työ ennen aloittamista. Kuvaile, mitä tarkistit, ja mainitse lähteesi.",
+  "intro": "6529 Translate on avoimen lähdekoodin kryptosanakirja ja käännöskirjasto, jota 6529.io käyttää. Hae termiä, lue esimerkki ja vertaile kieliä.",
+  "beta": "Varhainen beta",
+  "warning": "Tekoäly on auttanut näiden merkintöjen kirjoittamisessa ja kääntämisessä. Yhteisön jäsenet ehdottavat korjauksia. Virheitä voi silti olla. Tarkista alkuperäislähteet ennen viestin allekirjoittamista, käyttöoikeuksien myöntämistä tai varojen lähettämistä.",
+  "agents": "Tekoälyagenteille",
+  "noGithub": "Ehdota korjausta ilman GitHub-tiliä",
+  "correction": "Mitä muuttaisit?",
+  "mailHelp": "Kuvaile virhe ja ehdota parempaa sanamuotoa. Älä sisällytä henkilötietoja tai lompakon tietoja.",
+  "draft": "Avaa sähköpostiluonnos",
+  "copyDraft": "Kopioi ehdotus",
+  "sendHelp": "Tarkista luonnos sähköpostisovelluksessasi ennen lähettämistä. Voit myös kopioida ehdotuksesi ja lähettää sen sähköpostitse osoitteeseen",
+  "copiedDraft": "Ehdotus kopioitu",
+  "manual": "Valitse ja kopioi alla oleva teksti.",
+  "emailHelp": "Avaa termi omalla kielelläsi ja valitse ”Ehdota korjausta ilman GitHubia” lähettääksesi palautteesi sähköpostitse."
 }

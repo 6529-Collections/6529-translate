@@ -222,5 +222,18 @@
   "group.4": "Adlar, icmalar və idarəetmə",
   "group.5": "Saxlama, məxfilik və bağlantı",
   "group.6": "İnfrastruktur və inkişaf",
-  "taskInstructions": "Başlamazdan əvvəl mövcud işi yoxlayın. Nəyi yoxladığınızı təsvir edin və mənbələrinizi göstərin."
+  "taskInstructions": "Başlamazdan əvvəl mövcud işi yoxlayın. Nəyi yoxladığınızı təsvir edin və mənbələrinizi göstərin.",
+  "intro": "6529 Translate — 6529.io tərəfindən istifadə olunan açıq mənbəli kripto lüğəti və tərcümə kitabxanasıdır. Termini axtarın, nümunəni oxuyun və dilləri müqayisə edin.",
+  "beta": "Erkən beta",
+  "warning": "Bu qeydlərin yazılmasına və tərcüməsinə AI kömək edib. İcma üzvləri düzəlişlər təqdim edir. Səhvlər qalır. Mesaj imzalamazdan, icazə verməzdən və ya vəsait göndərməzdən əvvəl orijinal mənbələri yoxlayın.",
+  "agents": "AI agentləri üçün",
+  "noGithub": "GitHub olmadan düzəliş təklif edin",
+  "correction": "Nəyi dəyişərdiniz?",
+  "mailHelp": "Səhvi təsvir edin və daha yaxşı ifadə təklif edin. Şəxsi məlumatları və pul kisəsi detallarını qeyd etməyin.",
+  "draft": "E-poçt qaralamasını açın",
+  "copyDraft": "Təklifi kopyalayın",
+  "sendHelp": "Göndərməzdən əvvəl qaralamanı e-poçt tətbiqinizdə nəzərdən keçirin. Təklifinizi kopyalayıb bu ünvana da göndərə bilərsiniz",
+  "copiedDraft": "Təklif kopyalandı",
+  "manual": "Aşağıdakı mətni seçin və kopyalayın.",
+  "emailHelp": "Termini öz dilinizdə açın və rəyinizi e-poçtla göndərmək üçün “GitHub olmadan düzəliş təklif edin” seçimini edin."
 }

@@ -222,5 +222,18 @@
   "group.4": "Noms, comunitats i governança",
   "group.5": "Emmagatzematge, privadesa i connectivitat",
   "group.6": "Infraestructura i desenvolupament",
-  "taskInstructions": "Comprova si ja hi ha feina feta abans de començar. Descriu què has comprovat i cita les teves fonts."
+  "taskInstructions": "Comprova si ja hi ha feina feta abans de començar. Descriu què has comprovat i cita les teves fonts.",
+  "intro": "6529 Translate és un diccionari cripto de codi obert i la biblioteca de traducció que utilitza 6529.io. Consulta un terme, llegeix-ne un exemple i compara idiomes.",
+  "beta": "Beta inicial",
+  "warning": "La IA ha ajudat a escriure i traduir aquestes entrades. Membres de la comunitat hi aporten correccions. Hi poden quedar errors. Comprova les fonts originals abans de signar un missatge, concedir permisos o enviar fons.",
+  "agents": "Per a agents d'IA",
+  "noGithub": "Suggereix una correcció sense GitHub",
+  "correction": "Què canviaries?",
+  "mailHelp": "Descriu l'error i suggereix una redacció millor. No hi incloguis informació personal ni dades de cartera.",
+  "draft": "Obre l'esborrany de correu",
+  "copyDraft": "Copia el suggeriment",
+  "sendHelp": "Revisa l'esborrany a la teva aplicació de correu abans d'enviar-lo. També pots copiar el suggeriment i enviar-lo per correu a",
+  "copiedDraft": "Suggeriment copiat",
+  "manual": "Selecciona i copia el text següent.",
+  "emailHelp": "Obre un terme en el teu idioma i tria «Suggereix una correcció sense GitHub» per enviar els teus comentaris per correu electrònic."
 }

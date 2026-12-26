@@ -14,6 +14,19 @@ Replace the language, topic or message IDs with the ones you plan to review.
 - [Compare a subject across languages](#copy-this-prompt-to-review-a-subject-across-languages)
 - [Start a translation in a new language](#copy-this-prompt-to-start-a-new-language)
 
+## Find a dictionary task
+
+Give your agent [the instructions](https://translate.6529.io/llms-full.txt).
+It can read [the data index](https://translate.6529.io/agents.json)
+and [the review queue](https://translate.6529.io/tasks.json) without a browser.
+Choose a language and one entry. The task links to the translation, US English
+entry, source checks and matching work on GitHub.
+
+The queue reflects a specific release. Check the current version on GitHub
+before editing. Ask for a patch first. If you authorize a pull request, use
+a fork and follow the [contribution rules](CONTRIBUTING.md). Only sign
+work you can certify. A proposed correction still needs maintainer review.
+
 ## Before you start
 
 Check [open issues](https://github.com/6529-Collections/6529-translate/issues)

@@ -24,6 +24,21 @@ A primary source check covers the English definition. The website shows
 human reviews separately. See [how we check entries](../glossary/reference/REVIEW.md)
 and [how we handle changes to the English text](../glossary/reference/INTEGRITY.md).
 
+## Suggest a change by email
+
+Open the term in the language you want to correct. Under **Improve this
+entry**, choose **Suggest a correction without GitHub**. Describe the
+problem and propose better wording. Review the draft and send it in your
+mail app, or copy the text into an email to support@6529.io.
+
+The draft includes the term, language, link and release. The site never
+submits your text. Your email address is visible to the recipient when
+you send the message. Keep private information out of the draft. For a
+sensitive finding, follow the [security policy](../SECURITY.md).
+
+Agents can use the [data index](https://translate.6529.io/agents.json)
+and the [contribution guide](../AGENT-GUIDE.md#find-a-dictionary-task).
+
 ## Build the site
 
 Use Node.js 22 and Git. Run these commands from the repository root.
@@ -46,6 +61,9 @@ The build reads committed data and needs no API keys or paid services.
 
 ## Publish a release
 
+Follow the [AWS hosting guide](../hosting/README.md) to run your own copy
+with CDK or use a static host with the routing rules below.
+
 Serve the static files over HTTPS. Keep assets under `/assets/<commit>/`
 and keep earlier assets available for readers who still have a page open.
 Serve `index.html` at the root and map paths such as `/term/g00124` to
@@ -61,3 +79,8 @@ English entries are available as HTML. Search, other languages and
 comparisons need JavaScript. The language preference stays in the browser.
 Anyone can read the dictionary without a GitHub account. GitHub handles
 proposed edits and issues.
+
+The logo and Montserrat font come from the
+[6529.io frontend](https://github.com/6529-Collections/6529seize-frontend/tree/7eae0672d378471b7f05b08f05c6a19081acbf80).
+The logo uses a white fill. The [font license](OFL.txt) travels with the site.
+Use your own branding for an independent project.

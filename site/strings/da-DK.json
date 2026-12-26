@@ -222,5 +222,18 @@
   "group.4": "Navne, fællesskaber og styring",
   "group.5": "Lagring, privatliv og forbindelse",
   "group.6": "Infrastruktur og udvikling",
-  "taskInstructions": "Kontrollér for eksisterende arbejde, før du starter. Beskriv, hvad du kontrollerede, og angiv dine kilder."
+  "taskInstructions": "Kontrollér for eksisterende arbejde, før du starter. Beskriv, hvad du kontrollerede, og angiv dine kilder.",
+  "intro": "6529 Translate er en open source-kryptordbog og det oversættelsesbibliotek, som 6529.io bruger. Slå et begreb op, læs et eksempel, og sammenlign sprog.",
+  "beta": "Tidlig beta",
+  "warning": "AI har hjulpet med at skrive og oversætte disse opslag. Fællesskabsmedlemmer bidrager med rettelser. Der er stadig fejl. Tjek de oprindelige kilder, før du underskriver en besked, giver tilladelser eller sender midler.",
+  "agents": "Til AI-agenter",
+  "noGithub": "Foreslå en rettelse uden GitHub",
+  "correction": "Hvad vil du ændre?",
+  "mailHelp": "Beskriv fejlen, og foreslå en bedre formulering. Undlad personlige oplysninger og oplysninger om din tegnebog.",
+  "draft": "Åbn e-mailkladde",
+  "copyDraft": "Kopiér forslag",
+  "sendHelp": "Gennemgå kladden i din e-mailapp, før du sender den. Du kan også kopiere dit forslag og sende det pr. e-mail til",
+  "copiedDraft": "Forslag kopieret",
+  "manual": "Markér og kopiér teksten nedenfor.",
+  "emailHelp": "Åbn et begreb på dit sprog, og vælg “Foreslå en rettelse uden GitHub” for at sende din feedback pr. e-mail."
 }

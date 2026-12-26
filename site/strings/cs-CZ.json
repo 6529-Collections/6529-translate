@@ -222,5 +222,18 @@
   "group.4": "Názvy, komunity a správa a řízení",
   "group.5": "Úložiště, soukromí a konektivita",
   "group.6": "Infrastruktura a vývoj",
-  "taskInstructions": "Před zahájením zkontrolujte, zda už neexistuje nějaká práce. Popište, co jste zkontrolovali, a uveďte své zdroje."
+  "taskInstructions": "Před zahájením zkontrolujte, zda už neexistuje nějaká práce. Popište, co jste zkontrolovali, a uveďte své zdroje.",
+  "intro": "6529 Translate je open-source kryptoslovník a překladová knihovna, kterou používá 6529.io. Vyhledejte pojem, přečtěte si příklad a porovnejte jazyky.",
+  "beta": "Raná beta verze",
+  "warning": "Tyto záznamy pomáhal psát a překládat AI. Členové komunity přispívají opravami. Chyby zůstávají. Před podepsáním zprávy, udělením oprávnění nebo odesláním prostředků zkontrolujte původní zdroje.",
+  "agents": "Pro AI agenty",
+  "noGithub": "Navrhnout opravu bez GitHubu",
+  "correction": "Co byste změnili?",
+  "mailHelp": "Popište chybu a navrhněte lepší formulaci. Neuvádějte osobní údaje ani údaje o peněžence.",
+  "draft": "Otevřít koncept e-mailu",
+  "copyDraft": "Kopírovat návrh",
+  "sendHelp": "Před odesláním zkontrolujte koncept ve své e-mailové aplikaci. Můžete také zkopírovat svůj návrh a poslat ho e-mailem na adresu",
+  "copiedDraft": "Návrh zkopírován",
+  "manual": "Vyberte a zkopírujte text níže.",
+  "emailHelp": "Otevřete pojem ve svém jazyce a zvolte „Navrhnout opravu bez GitHubu“, abyste nám poslali zpětnou vazbu e-mailem."
 }

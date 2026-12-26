@@ -222,5 +222,18 @@
   "group.4": "Namen, Communities und Governance",
   "group.5": "Speicher, Privatsphäre und Konnektivität",
   "group.6": "Infrastruktur und Entwicklung",
-  "taskInstructions": "Prüfe zuerst, ob es bereits Arbeit gibt. Beschreibe, was du geprüft hast, und gib deine Quellen an."
+  "taskInstructions": "Prüfe zuerst, ob es bereits Arbeit gibt. Beschreibe, was du geprüft hast, und gib deine Quellen an.",
+  "intro": "6529 Translate ist ein Open-Source-Krypto-Wörterbuch und die Übersetzungsbibliothek, die von 6529.io verwendet wird. Schlage einen Begriff nach, lies ein Beispiel und vergleiche Sprachen.",
+  "beta": "Frühe Beta",
+  "warning": "KI hat beim Verfassen und Übersetzen dieser Einträge geholfen. Community-Mitglieder tragen Korrekturen bei. Fehler bleiben bestehen. Prüfe die Originalquellen, bevor du eine Nachricht signierst, Berechtigungen erteilst oder Geld sendest.",
+  "agents": "Für KI-Agenten",
+  "noGithub": "Korrektur ohne GitHub vorschlagen",
+  "correction": "Was würdest du ändern?",
+  "mailHelp": "Beschreibe den Fehler und schlage eine bessere Formulierung vor. Lass persönliche Informationen und Wallet-Details weg.",
+  "draft": "E-Mail-Entwurf öffnen",
+  "copyDraft": "Vorschlag kopieren",
+  "sendHelp": "Prüfe den Entwurf in deiner E-Mail-App, bevor du ihn sendest. Du kannst deinen Vorschlag auch kopieren und per E-Mail senden an",
+  "copiedDraft": "Vorschlag kopiert",
+  "manual": "Wähle den Text unten aus und kopiere ihn.",
+  "emailHelp": "Öffne einen Begriff in deiner Sprache und wähle „Korrektur ohne GitHub vorschlagen“, um dein Feedback per E-Mail zu senden."
 }

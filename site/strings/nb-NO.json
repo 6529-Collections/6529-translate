@@ -222,5 +222,18 @@
   "group.4": "Navn, fellesskap og styring",
   "group.5": "Lagring, personvern og tilkobling",
   "group.6": "Infrastruktur og utvikling",
-  "taskInstructions": "Sjekk om det finnes eksisterende arbeid før du starter. Beskriv hva du kontrollerte, og oppgi kildene dine."
+  "taskInstructions": "Sjekk om det finnes eksisterende arbeid før du starter. Beskriv hva du kontrollerte, og oppgi kildene dine.",
+  "intro": "6529 Translate er en åpen kildekode-kryptordbok og oversettelsesbiblioteket som brukes av 6529.io. Slå opp et begrep, les et eksempel og sammenlign språk.",
+  "beta": "Tidlig beta",
+  "warning": "KI har bidratt til å skrive og oversette disse oppføringene. Fellesskapets medlemmer bidrar med rettelser. Det finnes fortsatt feil. Kontroller originalkildene før du signerer en melding, gir tillatelser eller sender midler.",
+  "agents": "For KI-agenter",
+  "noGithub": "Foreslå en rettelse uten GitHub",
+  "correction": "Hva ville du endret?",
+  "mailHelp": "Beskriv feilen og foreslå bedre ordlyd. Utelat personopplysninger og lommebokdetaljer.",
+  "draft": "Åpne e-postutkast",
+  "copyDraft": "Kopier forslag",
+  "sendHelp": "Se gjennom utkastet i e-postappen din før du sender det. Du kan også kopiere forslaget ditt og sende det på e-post til",
+  "copiedDraft": "Forslaget er kopiert",
+  "manual": "Merk og kopier teksten nedenfor.",
+  "emailHelp": "Åpne et begrep på ditt språk og velg «Foreslå en rettelse uten GitHub» for å sende tilbakemeldingen din på e-post."
 }

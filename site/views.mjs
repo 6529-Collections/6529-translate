@@ -53,6 +53,7 @@ export function icon(name) {
       "M4 15 12 6l8 9M7 18h10M15 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M7 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0m16 0a3 3 0 1 1-6 0 3 3 0 1 1 6 0",
     link: "M9 15l6-6M7 10l-3 3a5 5 0 0 0 7 7l3-3m3-3 3-3a5 5 0 0 0-7-7l-3 3",
     book: "M2 4q5-2 10 1 5-3 10-1v16q-5-2-10 1-5-3-10-1zM12 5v16",
+    warning: "M12 3 1.8 21h20.4L12 3ZM12 9v5m0 3v.2",
     menu: "M2 6h20M2 12h20M2 18h20",
   };
   return (
@@ -173,32 +174,52 @@ export function render({
       )
       .join("");
   const options = ["home", "topics", "protocols", "languages", "review"];
+  const icons = ["book", "settlement", "services", "globe", "governance"];
   const nav = options
     .map(
-      (k) =>
+      (k, i) =>
         '<a href="' +
         url(k === "home" ? "/" : "/" + k) +
         '"' +
         ([k, k.slice(0, -1)].includes(page) ? ' aria-current="page"' : "") +
-        ">" +
+        ' aria-label="' +
         t(k) +
-        "</a>",
+        '">' +
+        icon(icons[i]) +
+        "<span>" +
+        t(k) +
+        "</span></a>",
     )
     .join("");
   const logo =
     '<a href="' +
     url("/") +
-    '" class="logo" lang="en" dir="ltr"><span>6529</span> Translate</a>';
+    '" class="logo" lang="en" dir="ltr"><img width="40" height="40" src="' +
+    asset +
+    '/6529.svg" alt="6529"> Translate</a>';
+  const agentLink =
+    '<a href="/llms.txt" class="agents">' + t("agents") + icon("ext") + "</a>";
+  const warning =
+    '<aside class="beta">' +
+    icon("warning") +
+    "<div><strong>" +
+    t("beta") +
+    "</strong> " +
+    t("warning") +
+    "</div></aside>";
   const header =
     '<a class="skip" href="#main">' +
     t("skip") +
     '</a><header><div class="bound bar">' +
     logo +
-    '<nav aria-label="' +
+    '<nav id="navigation" aria-label="' +
     t("nav") +
     '">' +
     nav +
-    '</nav><label class="picker">' +
+    "</nav>" +
+    '<div class="utilities">' +
+    agentLink +
+    '<label class="picker">' +
     icon("globe") +
     '<bdi lang="' +
     l +
@@ -210,7 +231,11 @@ export function render({
     t("language") +
     '">' +
     langOptions(l) +
-    "</select></label></div></header>";
+    '</select></label><button hidden type="button" aria-controls="navigation" aria-expanded="false" id="menu" aria-label="' +
+    t("menu") +
+    '">' +
+    icon("menu") +
+    "</button></div></div></header>";
   const query = (params.get("q") || "").slice(0, 150);
   const search =
     '<form role="search" action="/search" class="search">' +
@@ -250,7 +275,9 @@ export function render({
     url("/review") +
     '">' +
     t("review") +
-    '</a><a href="' +
+    "</a>" +
+    agentLink +
+    '<a href="' +
     repo +
     '">GitHub ' +
     icon("ext") +
@@ -391,13 +418,7 @@ export function render({
       repo + "/blob/main/glossary/reference/CONTRIBUTE.md",
       "",
       ...open.map(
-        (i) =>
-          "- [ ] " +
-          i +
-          " · https://translate.6529.io/term/" +
-          i +
-          "?lang=" +
-          l,
+        (i) => "- [ ] " + i + " · " + m.origin + "/term/" + i + "?lang=" + l,
       ),
     ].join("\n");
     const issues =
@@ -466,15 +487,13 @@ export function render({
       " " +
       t("languages") +
       "</div>" +
-      title(t("title")) +
+      title(t("title"), t("intro")) +
+      warning +
       search +
       '<div class="try">' +
       t("popular") +
       ideas.map((i) => link(i, "chip")).join("") +
-      "</div></div>" +
-      '<img alt="" width="480" height="342" src="' +
-      asset +
-      '/books.svg"></section>' +
+      "</div></div></section>" +
       '<section class="homeareas"><div class="sectionTitle"><h2>' +
       t("browse") +
       "</h2>" +
@@ -573,6 +592,10 @@ export function render({
       page === "languages"
         ? title(t("languages"), t("languageHelp"))
         : title(t("help"), t("helpText")) +
+          "<p>" +
+          t("emailHelp") +
+          "</p>" +
+          agentLink +
           '<div class="note">' +
           t("caution") +
           " " +
@@ -756,7 +779,31 @@ export function render({
       " " +
       external(links.privateReport, "private") +
       "</p>" +
+      '<details class="brief feedback"><summary>' +
+      t("noGithub") +
+      "</summary>" +
+      '<p id="mail-help">' +
+      t("mailHelp") +
+      '</p><div hidden id="editor"><label for="comment">' +
+      t("correction") +
+      '</label><textarea autocomplete="off" dir="auto" maxlength="1000" rows="4" id="comment" aria-describedby="mail-help"></textarea>' +
+      '<div class="actions"><button type="button" id="draft" disabled>' +
+      t("draft") +
+      '</button><button type="button" id="copy-draft" disabled>' +
+      t("copyDraft") +
+      "</button></div>" +
+      '<div role="status" id="draft-status"></div><textarea hidden rows="7" readonly dir="auto" id="manual" aria-label="' +
+      t("manual") +
+      '"></textarea></div>' +
       "<p>" +
+      t("sendHelp") +
+      ' <bdi>support@6529.io</bdi></p><small dir="ltr">' +
+      id +
+      " · " +
+      l +
+      " · " +
+      m.commit.slice(0, 8) +
+      "</small></details><p>" +
       t("issueIntro") +
       " " +
       t("public") +
@@ -773,6 +820,7 @@ export function render({
     page +
     '" id="main" tabindex="-1">' +
     (page === "home" ? "" : '<div class="smallsearch">' + search + "</div>") +
+    (page === "term" ? warning : "") +
     main +
     "</main>" +
     footer

@@ -1,3 +1,4 @@
+import { suggestion } from "./contribute.mjs";
 import { key, direction, render, route, rank } from "./views.mjs";
 
 const base = new URL(".", import.meta.url);
@@ -112,6 +113,67 @@ async function start() {
       " · 6529 Translate";
     if (location.hash)
       document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+  const menu = document.getElementById("menu");
+  const nav = document.getElementById("navigation");
+  function expand(open) {
+    menu.setAttribute("aria-expanded", String(open));
+    nav.classList.toggle("collapsed", !open);
+  }
+  menu.hidden = false;
+  expand(false);
+  menu.addEventListener("click", () => {
+    const open = menu.getAttribute("aria-expanded") !== "true";
+    expand(open);
+    if (open) nav.querySelector("a").focus();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+      expand(false);
+      menu.focus();
+    }
+  });
+  if (page === "term") {
+    const field = document.getElementById("comment");
+    const copy = document.getElementById("copy-draft");
+    const draft = document.getElementById("draft");
+    const status = document.getElementById("draft-status");
+    const manual = document.getElementById("manual");
+    const read = () =>
+      suggestion({
+        id,
+        locale,
+        commit: m.commit,
+        origin: m.origin,
+        comment: field.value,
+        term: names[+id.slice(1) - 1],
+      });
+    const fallback = () => {
+      status.textContent = strings.manual;
+      manual.value = read().body;
+      manual.hidden = false;
+      manual.focus();
+      manual.select();
+    };
+    field.addEventListener("input", () => {
+      draft.disabled = copy.disabled = !field.value.trim();
+      status.textContent = "";
+      manual.hidden = true;
+    });
+    draft.addEventListener("click", () => {
+      const { href } = read();
+      if (href.length > 1900) fallback();
+      else location.assign(href);
+    });
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(read().body);
+        status.textContent = strings.copiedDraft;
+      } catch {
+        fallback();
+      }
+    });
+    document.getElementById("editor").hidden = false;
   }
   const change = (tag, comparison) => {
     const url = new URL(location.href);

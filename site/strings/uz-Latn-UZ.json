@@ -222,5 +222,18 @@
   "group.4": "Nomlar, hamjamiyatlar va boshqaruv",
   "group.5": "Saqlash, maxfiylik va ulanish",
   "group.6": "Infratuzilma va ishlab chiqish",
-  "taskInstructions": "Ishni boshlashdan oldin mavjud ishlarni tekshiring. Nimani tekshirganingizni tavsiflang va manbalarni keltiring."
+  "taskInstructions": "Ishni boshlashdan oldin mavjud ishlarni tekshiring. Nimani tekshirganingizni tavsiflang va manbalarni keltiring.",
+  "intro": "6529 Translate — bu ochiq kodli kripto lug‘ati va 6529.io foydalanadigan tarjima kutubxonasi. Atamani qidiring, misolni o‘qing va tillarni solishtiring.",
+  "beta": "Dastlabki beta",
+  "warning": "Ushbu yozuvlarni yozish va tarjima qilishda AI yordam berdi. Hamjamiyat a’zolari tuzatishlar kiritadi. Xatolar qolishi mumkin. Xabar imzolash, ruxsat berish yoki mablag‘ yuborishdan oldin asl manbalarni tekshiring.",
+  "agents": "AI agentlar uchun",
+  "noGithub": "GitHub’siz tuzatish taklif qilish",
+  "correction": "Nimani o‘zgartirgan bo‘lardingiz?",
+  "mailHelp": "Xatoni tavsiflang va yaxshiroq ifoda taklif qiling. Shaxsiy ma’lumotlar va hamyon tafsilotlarini qoldirmang.",
+  "draft": "Email qoralamasini ochish",
+  "copyDraft": "Taklifni nusxalash",
+  "sendHelp": "Yuborishdan oldin qoralamani email ilovangizda ko‘rib chiqing. Taklifingizni nusxalab, quyidagi manzilga ham yuborishingiz mumkin",
+  "copiedDraft": "Taklif nusxalandi",
+  "manual": "Quyidagi matnni belgilab, nusxalang.",
+  "emailHelp": "Atamani o‘z tilingizda oching va fikringizni email orqali yuborish uchun “GitHub’siz tuzatish taklif qilish”ni tanlang."
 }

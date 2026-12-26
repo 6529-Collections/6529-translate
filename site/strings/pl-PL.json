@@ -222,5 +222,18 @@
   "group.4": "Nazwy, społeczności i zarządzanie",
   "group.5": "Przechowywanie, prywatność i łączność",
   "group.6": "Infrastruktura i rozwój",
-  "taskInstructions": "Przed rozpoczęciem sprawdź, czy nie ma już istniejących prac. Opisz, co sprawdzono, i podaj źródła."
+  "taskInstructions": "Przed rozpoczęciem sprawdź, czy nie ma już istniejących prac. Opisz, co sprawdzono, i podaj źródła.",
+  "intro": "6529 Translate to otwarty słownik kryptowalutowy i biblioteka tłumaczeń używana przez 6529.io. Wyszukaj termin, przeczytaj przykład i porównaj języki.",
+  "beta": "Wczesna wersja beta",
+  "warning": "AI pomogło napisać i przetłumaczyć te hasła. Członkowie społeczności zgłaszają poprawki. Błędy nadal występują. Sprawdź oryginalne źródła, zanim podpiszesz wiadomość, udzielisz uprawnień lub wyślesz środki.",
+  "agents": "Dla agentów AI",
+  "noGithub": "Zaproponuj poprawkę bez GitHuba",
+  "correction": "Co byś zmienił?",
+  "mailHelp": "Opisz błąd i zaproponuj lepsze sformułowanie. Nie podawaj danych osobowych ani szczegółów portfela.",
+  "draft": "Otwórz szkic e-maila",
+  "copyDraft": "Skopiuj sugestię",
+  "sendHelp": "Sprawdź szkic w aplikacji e-mail przed wysłaniem. Możesz też skopiować swoją sugestię i wysłać ją e-mailem na adres",
+  "copiedDraft": "Sugestia skopiowana",
+  "manual": "Zaznacz i skopiuj tekst poniżej.",
+  "emailHelp": "Otwórz termin w swoim języku i wybierz „Zaproponuj poprawkę bez GitHuba”, aby przesłać opinię e-mailem."
 }

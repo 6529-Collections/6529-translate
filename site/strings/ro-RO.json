@@ -222,5 +222,18 @@
   "group.4": "Nume, comunități și guvernanță",
   "group.5": "Stocare, confidențialitate și conectivitate",
   "group.6": "Infrastructură și dezvoltare",
-  "taskInstructions": "Verifică dacă există deja muncă înainte de a începe. Descrie ce ai verificat și citează sursele."
+  "taskInstructions": "Verifică dacă există deja muncă înainte de a începe. Descrie ce ai verificat și citează sursele.",
+  "intro": "6529 Translate este un dicționar crypto open-source și biblioteca de traduceri folosită de 6529.io. Caută un termen, citește un exemplu și compară limbile.",
+  "beta": "Versiune beta timpurie",
+  "warning": "IA a ajutat la scrierea și traducerea acestor intrări. Membrii comunității contribuie cu corecturi. Pot exista erori. Verifică sursele originale înainte de a semna un mesaj, de a acorda permisiuni sau de a trimite fonduri.",
+  "agents": "Pentru agenți IA",
+  "noGithub": "Sugerează o corectură fără GitHub",
+  "correction": "Ce ai schimba?",
+  "mailHelp": "Descrie eroarea și sugerează o formulare mai bună. Nu include informații personale sau detalii despre portofel.",
+  "draft": "Deschide ciorna de e-mail",
+  "copyDraft": "Copiază sugestia",
+  "sendHelp": "Verifică ciorna în aplicația de e-mail înainte de a o trimite. Poți, de asemenea, să copiezi sugestia și să o trimiți prin e-mail la",
+  "copiedDraft": "Sugestie copiată",
+  "manual": "Selectează și copiază textul de mai jos.",
+  "emailHelp": "Deschide un termen în limba ta și alege „Sugerează o corectură fără GitHub” pentru a trimite feedbackul prin e-mail."
 }

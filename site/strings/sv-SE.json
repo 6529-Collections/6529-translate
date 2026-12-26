@@ -222,5 +222,18 @@
   "group.4": "Namn, gemenskaper och styrning",
   "group.5": "Lagring, integritet och anslutning",
   "group.6": "Infrastruktur och utveckling",
-  "taskInstructions": "Kontrollera om det redan finns arbete innan du börjar. Beskriv vad du kontrollerade och ange dina källor."
+  "taskInstructions": "Kontrollera om det redan finns arbete innan du börjar. Beskriv vad du kontrollerade och ange dina källor.",
+  "intro": "6529 Translate är en öppen källkodsbaserad kryptordbok och det översättningsbibliotek som används av 6529.io. Slå upp en term, läs ett exempel och jämför språk.",
+  "beta": "Tidig beta",
+  "warning": "AI har hjälpt till att skriva och översätta dessa poster. Medlemmar i communityn bidrar med rättelser. Fel kvarstår. Kontrollera originalkällorna innan du signerar ett meddelande, beviljar behörigheter eller skickar pengar.",
+  "agents": "För AI-agenter",
+  "noGithub": "Föreslå en rättelse utan GitHub",
+  "correction": "Vad skulle du ändra?",
+  "mailHelp": "Beskriv felet och föreslå bättre formulering. Utelämna personuppgifter och plånboksuppgifter.",
+  "draft": "Öppna e-postutkast",
+  "copyDraft": "Kopiera förslag",
+  "sendHelp": "Granska utkastet i din e-postapp innan du skickar det. Du kan också kopiera ditt förslag och skicka det via e-post till",
+  "copiedDraft": "Förslaget har kopierats",
+  "manual": "Markera och kopiera texten nedan.",
+  "emailHelp": "Öppna en term på ditt språk och välj ”Föreslå en rättelse utan GitHub” för att skicka din feedback via e-post."
 }

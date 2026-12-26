@@ -222,5 +222,18 @@
   "group.4": "Nevek, közösségek és irányítás",
   "group.5": "Tárolás, adatvédelem és kapcsolódás",
   "group.6": "Infrastruktúra és fejlesztés",
-  "taskInstructions": "Kezdés előtt ellenőrizze, van-e már meglévő munka. Írja le, mit ellenőrzött, és hivatkozzon a forrásaira."
+  "taskInstructions": "Kezdés előtt ellenőrizze, van-e már meglévő munka. Írja le, mit ellenőrzött, és hivatkozzon a forrásaira.",
+  "intro": "A 6529 Translate egy nyílt forráskódú kriptoszótár és a 6529.io által használt fordítási könyvtár. Keressen rá egy kifejezésre, olvasson el egy példát, és hasonlítsa össze a nyelveket.",
+  "beta": "Korai béta",
+  "warning": "A bejegyzések megírásában és fordításában AI segített. A közösség tagjai javításokat küldenek be. Hibák maradhatnak. Ellenőrizze az eredeti forrásokat, mielőtt üzenetet ír alá, engedélyeket ad meg vagy pénzt küld.",
+  "agents": "AI-ügynököknek",
+  "noGithub": "Javítás javaslása GitHub nélkül",
+  "correction": "Mit változtatna?",
+  "mailHelp": "Írja le a hibát, és javasoljon jobb megfogalmazást. Ne adjon meg személyes adatokat és tárcsaadatokat.",
+  "draft": "E-mail-piszkozat megnyitása",
+  "copyDraft": "Javaslat másolása",
+  "sendHelp": "Küldés előtt ellenőrizze a piszkozatot az e-mail-alkalmazásában. A javaslatát másolhatja is, és elküldheti e-mailben a következő címre:",
+  "copiedDraft": "Javaslat másolva",
+  "manual": "Jelölje ki és másolja ki az alábbi szöveget.",
+  "emailHelp": "Nyisson meg egy kifejezést a saját nyelvén, és válassza a „Javítás javaslása GitHub nélkül” lehetőséget, hogy e-mailben küldje el visszajelzését."
 }

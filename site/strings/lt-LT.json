@@ -222,5 +222,18 @@
   "group.4": "Vardai, bendruomenės ir valdymas",
   "group.5": "Saugykla, privatumas ir ryšys",
   "group.6": "Infrastruktūra ir kūrimas",
-  "taskInstructions": "Prieš pradėdami patikrinkite, ar darbas jau neatliktas. Aprašykite, ką patikrinote, ir nurodykite šaltinius."
+  "taskInstructions": "Prieš pradėdami patikrinkite, ar darbas jau neatliktas. Aprašykite, ką patikrinote, ir nurodykite šaltinius.",
+  "intro": "6529 Translate – atvirojo kodo kriptovaliutų žodynas ir vertimų biblioteka, naudojama 6529.io. Ieškokite termino, skaitykite pavyzdį ir palyginkite kalbas.",
+  "beta": "Ankstyvoji beta versija",
+  "warning": "Šiuos įrašus padėjo rašyti ir versti dirbtinis intelektas. Bendruomenės nariai teikia pataisas. Klaidų vis dar pasitaiko. Prieš pasirašydami pranešimą, suteikdami leidimus ar siųsdami lėšas, patikrinkite pirminius šaltinius.",
+  "agents": "DI agentams",
+  "noGithub": "Pasiūlyti pataisą be GitHub",
+  "correction": "Ką pakeistumėte?",
+  "mailHelp": "Aprašykite klaidą ir pasiūlykite geresnę formuluotę. Nenurodykite asmeninės informacijos ir piniginės duomenų.",
+  "draft": "Atidaryti el. laiško juodraštį",
+  "copyDraft": "Kopijuoti pasiūlymą",
+  "sendHelp": "Prieš siųsdami peržiūrėkite juodraštį savo el. pašto programoje. Taip pat galite nukopijuoti pasiūlymą ir išsiųsti jį el. paštu",
+  "copiedDraft": "Pasiūlymas nukopijuotas",
+  "manual": "Pažymėkite ir nukopijuokite toliau pateiktą tekstą.",
+  "emailHelp": "Atidarykite terminą savo kalba ir pasirinkite „Pasiūlyti pataisą be GitHub“, kad atsiųstumėte atsiliepimą el. paštu."
 }

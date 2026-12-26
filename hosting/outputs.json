@@ -1,0 +1,33 @@
+{
+  "Bucket": {
+    "Value": {
+      "Ref": "Content"
+    }
+  },
+  "DistributionDomainName": {
+    "Value": {
+      "Fn::GetAtt": [
+        "Distribution",
+        "DomainName"
+      ]
+    }
+  },
+  "DistributionId": {
+    "Value": {
+      "Ref": "Distribution"
+    }
+  },
+  "Selector": {
+    "Value": {
+      "Fn::GetAtt": [
+        "ViewerRequest",
+        "FunctionMetadata.FunctionARN"
+      ]
+    }
+  },
+  "ReleaseId": {
+    "Value": {
+      "Ref": "ReleaseId"
+    }
+  }
+}
