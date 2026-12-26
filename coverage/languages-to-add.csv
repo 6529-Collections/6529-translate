@@ -63,7 +63,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 62,Balochi,bal,8000000,0.10%,80.94%,Reported
 63,Bagheli,bfy,8000000,0.10%,81.04%,Reported
 64,Kanuri,kau,8000000,0.10%,81.14%,Reported
-65,Marwari,mwr,8000000,0.10%,81.24%,Reported
+65,Marwari,mwr,8000000,0.10%,81.24%,Reported (conflict)
 66,Sukuma,suk,8000000,0.10%,81.34%,Reported
 67,Tajik,tgk,8000000,0.10%,81.43%,Reported
 68,Tswana,tsn,8000000,0.10%,81.53%,Reported
@@ -133,9 +133,9 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 132,Emiliano,egl,3000000,0.04%,85.34%,Reported
 133,Garhwali,gbm,3000000,0.04%,85.38%,Reported
 134,Godwari,gdx,3000000,0.04%,85.41%,Reported
-135,Northwest Gondi,gon,3000000,0.04%,85.45%,Reported
+135,Northwest Gondi,gon,3000000,0.04%,85.45%,Reported (conflict)
 136,Hazaragi,haz,3000000,0.04%,85.49%,Reported
-137,Hmong,hmn,3000000,0.04%,85.53%,Reported
+137,Hmong,hmn,3000000,0.04%,85.53%,Reported (conflict)
 138,Hunsrik,hrx,3000000,0.04%,85.56%,Reported
 139,Jamaican Creole English,jam,3000000,0.04%,85.60%,Reported
 140,S'gaw Karen,ksw,3000000,0.04%,85.64%,Reported
@@ -158,7 +158,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 157,Alur,alz,2000000,0.02%,86.22%,Reported
 158,Anaang,anw,2000000,0.02%,86.24%,Reported
 159,Batak Toba,bbc,2000000,0.02%,86.27%,Reported
-160,Bikol,bik,2000000,0.02%,86.29%,Reported
+160,Bikol,bik,2000000,0.02%,86.29%,Reported (conflict)
 161,Bini,bin,2000000,0.02%,86.32%,Reported
 162,Braj,bra,2000000,0.02%,86.34%,Reported
 163,Chiga,cgg,2000000,0.02%,86.37%,Reported
@@ -268,12 +268,12 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 267,Kekchí,kek,1000000,0.01%,88.45%,Reported
 268,Khasi,kha,1000000,0.01%,88.47%,Reported
 269,Pwo Eastern Karen,kjp,1000000,0.01%,88.48%,Reported
-270,Kpelle,kpe,1000000,0.01%,88.49%,Reported
+270,Kpelle,kpe,1000000,0.01%,88.49%,Reported (conflict)
 271,Northern Khmer,kxm,1000000,0.01%,88.50%,Reported
 272,Limburgan,lim,1000000,0.01%,88.52%,Reported
 273,Lampung Api,ljp,1000000,0.01%,88.53%,Reported
 274,Laki,lki,1000000,0.01%,88.54%,Reported
-275,Luhya,luy,1000000,0.01%,88.55%,Reported
+275,Luhya,luy,1000000,0.01%,88.55%,Reported (conflict)
 276,Masai,mas,1000000,0.01%,88.57%,Reported
 277,Maguindanao,mdh,1000000,0.01%,88.58%,Reported
 278,Morisyen,mfe,1000000,0.01%,88.59%,Reported
@@ -502,7 +502,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 501,Gamit,gbl,400000,<0.01%,90.49%,Reported
 502,Gbari,gby,400000,<0.01%,90.49%,Reported
 503,Gofa,gof,400000,<0.01%,90.50%,Reported
-504,Liberian Grebo,grb,400000,<0.01%,90.50%,Reported
+504,Liberian Grebo,grb,400000,<0.01%,90.50%,Reported (conflict)
 505,Gwere,gwr,400000,<0.01%,90.51%,Reported
 506,Gurani,hac,400000,<0.01%,90.51%,Reported
 507,Igede,ige,400000,<0.01%,90.52%,Reported
@@ -562,7 +562,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 561,Varli,vav,400000,<0.01%,90.79%,Reported
 562,Berta,wti,400000,<0.01%,90.79%,Reported
 563,Oirad-Kalmyk-Darkhat,xal,400000,<0.01%,90.80%,Reported
-564,Zapotec,zap,400000,<0.01%,90.80%,Reported
+564,Zapotec,zap,400000,<0.01%,90.80%,Reported (conflict)
 565,Zigula-Mushungulu,ziw,400000,<0.01%,90.81%,Reported
 566,Mbandja,zmz,400000,<0.01%,90.81%,Reported
 567,Abé,aba,300000,<0.01%,90.81%,Reported
@@ -711,7 +711,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 710,Cibak,ckl,200000,<0.01%,91.30%,Reported
 711,Anufo,cko,200000,<0.01%,91.30%,Reported
 712,Ron,cla,200000,<0.01%,91.30%,Reported
-713,Cree,cre,200000,<0.01%,91.30%,Reported
+713,Cree,cre,200000,<0.01%,91.30%,Reported (conflict)
 714,Chol,ctu,200000,<0.01%,91.31%,Reported
 715,Ding,diz,200000,<0.01%,91.31%,Reported
 716,Western Dani,dnw,200000,<0.01%,91.31%,Reported
@@ -1314,7 +1314,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 1313,Keley-i Kallahan,ify,55000,<0.01%,92.13%,Midpoint
 1314,Ignaciano,ign,55000,<0.01%,92.13%,Midpoint
 1315,Ika,ikk,55000,<0.01%,92.13%,Midpoint
-1316,Inuktitut,iku,55000,<0.01%,92.13%,Midpoint
+1316,Inuktitut,iku,55000,<0.01%,92.13%,Midpoint (conflict)
 1317,Imbongu,imo,55000,<0.01%,92.13%,Midpoint
 1318,Inoke-Yate,ino,55000,<0.01%,92.13%,Midpoint
 1319,Ipili,ipi,55000,<0.01%,92.13%,Midpoint
@@ -1579,7 +1579,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 1578,Nauete,nxa,55000,<0.01%,92.31%,Midpoint
 1579,Ama (Sudan),nyi,55000,<0.01%,92.31%,Midpoint
 1580,Obo Manobo,obo,55000,<0.01%,92.31%,Midpoint
-1581,Ojibwe,oji,55000,<0.01%,92.31%,Midpoint
+1581,Ojibwe,oji,55000,<0.01%,92.31%,Midpoint (conflict)
 1582,Okpe (Southwestern Edo),oke,55000,<0.01%,92.31%,Midpoint
 1583,Oku,oku,55000,<0.01%,92.31%,Midpoint
 1584,Orokaiva,okv,55000,<0.01%,92.31%,Midpoint
@@ -2063,7 +2063,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 2062,Guarayu,gyr,5000,<0.01%,92.47%,Midpoint
 2063,Han,haa,5000,<0.01%,92.47%,Midpoint
 2064,Hanga,hag,5000,<0.01%,92.47%,Midpoint
-2065,Haida,hai,5000,<0.01%,92.47%,Midpoint
+2065,Haida,hai,5000,<0.01%,92.47%,Midpoint (conflict)
 2066,Hewa,ham,5000,<0.01%,92.47%,Midpoint
 2067,Haisla,has,5000,<0.01%,92.47%,Midpoint
 2068,Hoyahoya-Matakaia,hhy,5000,<0.01%,92.47%,Midpoint
@@ -2089,7 +2089,7 @@ Priority by size,Language or group,ISO 639-3,Estimated native speakers,World sha
 2088,Ili Turki,ili,5000,<0.01%,92.47%,Midpoint
 2089,Interlingua (International Auxiliary Language Association),ina,5000,<0.01%,92.47%,Midpoint
 2090,Tuma-Irumu,iou,5000,<0.01%,92.47%,Midpoint
-2091,Alaskan Inupiaq,ipk,5000,<0.01%,92.47%,Midpoint
+2091,Alaskan Inupiaq,ipk,5000,<0.01%,92.47%,Midpoint (conflict)
 2092,Istriot,ist,5000,<0.01%,92.47%,Midpoint
 2093,Judeo-Italian,itk,5000,<0.01%,92.47%,Midpoint
 2094,West Itelmen,itl,5000,<0.01%,92.47%,Midpoint

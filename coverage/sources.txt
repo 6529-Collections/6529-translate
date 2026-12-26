@@ -27,6 +27,12 @@ only a band. Rows marked Midpoint use 5,000 for fewer than 10,000 and
 55,000 for 10,000 to 100,000. They are rough planning figures. Ties are
 ordered by ISO code. The order within a tie has no special significance.
 
+The 13 rows marked conflict have a group estimate smaller than the sum
+of the available estimates for its members. For example, the source gives
+Marwari 8 million and its six members a combined 34.2 million. We keep the
+published group estimate for consistency. Treat these ranks with care.
+The percentages sum estimates. They cannot count unique people precisely.
+
 The Translate options column gives the menu codes we matched. None means
 there is no direct match in our mapping. Both English options count once.
 We matched both written Chinese options to Mandarin. The source groups

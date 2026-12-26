@@ -36,7 +36,7 @@ test("Language rankings count each group once and use the world population for e
     groups.add(iso);
     assert(Number.isSafeInteger(+count) && +count > 0);
     assert.equal(fraction, share(+count));
-    assert(["Midpoint", "Reported"].includes(method));
+    assert.match(method, /^(Midpoint|Reported)( \(conflict\))?$/);
     if (i) {
       const prev = all[i - 1];
       assert(+prev[3] > +count || (+prev[3] === +count && prev[2] < iso), iso);
