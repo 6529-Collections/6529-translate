@@ -1073,10 +1073,10 @@ export function render({
       anchor("/docs/corrections", "guide") +
       "</div>" +
       '<details class="brief feedback"><summary>' +
-      t("alternative") +
+      t(m.corrections && evidence(id)!=="hold" ? "alternative" : "draftTitle") +
       "</summary>" +
       '<p id="mail-help">' +
-      t("fieldsHelp") +
+      t(m.corrections && evidence(id)!=="hold" ? "fieldsHelp" : "mailHelp") +
       '</p><div hidden id="editor">' +
       (!m.corrections || evidence(id) === "hold"
         ? ""
@@ -1107,9 +1107,9 @@ export function render({
                 "</option>",
             )
             .join("") +
-          "</select></label><div>" +
+          "</select></label><div id="original-caption">" +
           t("originalText") +
-          '</div><blockquote id="original" dir="auto"></blockquote>') +
+          '</div><blockquote aria-labelledby="original-caption" id="original" dir="auto"></blockquote>') +
       '<label for="comment">' +
       t("proposal") +
       '</label><textarea autocomplete="off" dir="auto" maxlength="1000" rows="4" id="comment" aria-describedby="mail-help"></textarea>' +
@@ -1145,7 +1145,7 @@ export function render({
           t("publicConsent") +
           '</label><button type="button" disabled id="submit-correction">' +
           t("sendPublic") +
-          '</button><p role="status" id="result"></p><button type="button" hidden id="check-receipt">' +
+          '</button><p role="status" tabindex="-1" id="result"></p><button type="button" hidden id="check-receipt">' +
           t("statusCheck") +
           "</button></div>") +
       "</details></section>";

@@ -37,3 +37,16 @@ class Feedback(unittest.TestCase):
         self.assertIn("    line\n    * item", result["body"])
         self.assertIn("https://example.org/term/g00011?lang=az-Latn-AZ", result["body"])
         self.assertNotIn("Müqavilə", result["title"])
+
+    def test_quotas(self):
+        from intake import quota_key, submit
+        self.assertEqual(quota_key("192.0.2.1, 192.0.2.2", 1), quota_key("192.0.2.2", 1))
+        self.assertNotEqual(quota_key("192.0.2.2", 1), quota_key("192.0.2.2", 90000))
+        self.assertEqual(quota_key("2001:db8::3", 1), quota_key("2001:db8::2", 1))
+        with patch.dict("os.environ", TABLE="fixture", QUEUE="fixture", ENABLED="yes"), \
+                patch("intake.original", return_value="Original"), patch("intake.boto3.client") as client:
+            self.assertEqual(submit(dict(self.sample), 1, "192.0.2.1")["statusCode"], 202)
+            rows=client.return_value.transact_write_items.call_args.kwargs["TransactItems"]
+            self.assertEqual([r["Update"]["ExpressionAttributeValues"][":limit"]["N"]
+                              for r in rows[2:]], ["3","40"])
+            self.assertNotIn("192.0.2.1", str(rows))

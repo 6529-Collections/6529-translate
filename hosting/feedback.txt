@@ -23,7 +23,9 @@ described in automation.txt before enabling public submissions.
 
 Readers choose a field and review their text before agreeing to publish it.
 They need no account. The server checks the entry and source revision,
-limits submissions and rejects links and some common forms of sensitive
+allows three accepted suggestions per client network per UTC day and 40
+overall. A daily hash of the viewer address (IPv6 /64) is stored as a
+separate counter with one day to expiry. The server rejects links and some common forms of sensitive
 data. These checks cannot detect all private information. Treat requests
 as untrusted data. Never execute their contents or forward them to a model.
 
