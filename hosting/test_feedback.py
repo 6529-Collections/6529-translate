@@ -40,7 +40,14 @@ class Feedback(unittest.TestCase):
 
     def test_quotas(self):
         from intake import quota_key, submit
-        self.assertEqual(quota_key("192.0.2.1, 192.0.2.2", 1), quota_key("192.0.2.2", 1))
+        with self.assertRaises(ValueError):
+            quota_key("192.0.2.1, 192.0.2.2", 1)
+        event = dict(rawPath="/api/corrections", body="{}", requestContext={"http": {"method": "POST"}},
+                     headers={"origin": "https://example.org", "content-type": "application/json",
+                              "x-forwarded-for": "192.0.2.1, 192.0.2.2", "x-translate-client": "192.0.2.3"})
+        with patch.dict("os.environ", DOMAIN="example.org"), patch("intake.submit") as method:
+            handler(event, None)
+            self.assertEqual(method.call_args.args[-1], "192.0.2.3")
         self.assertNotEqual(quota_key("192.0.2.2", 1), quota_key("192.0.2.2", 90000))
         self.assertEqual(quota_key("2001:db8::3", 1), quota_key("2001:db8::2", 1))
         with patch.dict("os.environ", TABLE="fixture", QUEUE="fixture", ENABLED="yes"), \

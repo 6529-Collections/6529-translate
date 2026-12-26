@@ -258,7 +258,7 @@
   "publicIssue": "Herkese açık sorunu görüntüle",
   "pendingIssue": "İnceleme veya yayın bekleniyor.",
   "retention": "Özel gönderim kayıtlarını en fazla 30 gün saklarız. Herkese açık sorunlar süresiz olarak çevrimiçi kalabilir.",
-  "alternative": "Hesap olmadan düzeltme önerin",
+  "alternative": "Hesap olmadan düzeltme öner",
   "fieldsHelp": "Düz metin kullan. Bağlantı, kod, kişisel bilgi veya cüzdan bilgisi ekleme.",
   "copyReason": "Neden",
   "publicNote": "Herkese açık GitHub sorunlarını herkes okuyabilir. Önerin orada yayımlanabilir. Hesap gerekmez.",
