@@ -49,6 +49,10 @@ use it too.
 
 ## Crypto glossary
 
+[Search the dictionary](https://translate.6529.io/) in English or in your
+own language. You can [compare two translations](https://translate.6529.io/term/g00124?lang=es-ES&compare=en-US)
+and suggest a correction on the same page.
+
 The [glossary](glossary/reference/README.md) covers 15,000 concepts in
 75 languages and regional variants. Each entry defines a term, gives an
 example of its use and explains how it differs from a related concept.

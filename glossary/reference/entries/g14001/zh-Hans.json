@@ -242,7 +242,7 @@
   "g14241": {"term":"版税百分比","definition":"创作者或权利持有人被指定在代币化资产易手时获得的二级销售价格的规定比例。","example":"一个以 5% 版税百分比上架 NFT 的市场会将销售价格乘以 0.05 计算为创作者金额。","distinction":"与强制执行的付款不同，版税百分比只是一种声明的费率，除非市场或合约实际转移资金。"},
   "g14242": {"term":"BandChain 预言机","definition":"一种去中心化数据馈送服务，收集外部信息并将其发布到链上供智能合约使用。","example":"借贷协议可能会查询 BandChain 预言机以获取资产的当前价格，然后才允许借款。","distinction":"与由单个服务器应答的链下 API 不同，BandChain 预言机在发布前聚合来自多个验证者的响应。"},
   "g14243": {"term":"Spark Savings","definition":"SparkLend 生态系统中一种生息存款功能，允许用户提供资产并接收代表其头寸的代币。","example":"将 DAI 存入 Spark Savings 的用户会收到一个储蓄代币，该代币随着利息的赚取而增值。","distinction":"与定期存款不同，Spark Savings 通常允许通过储蓄代币赎回底层头寸，而无需预设到期日。"},
-  "g14244": {"term":"shannon","definition":"Stacks 生态系统中的最小记账单位，等于单个 STX 的一亿分之一。","example":"250,000 shannons 的费用等于 0.0025 STX，因为 1 STX 是 100,000,000 shannons。","distinction":"与作为比特币最小单位的 satoshi 不同，shannon 是 STX 的最小单位。"},
+  "g14244": {"term":"shannon（Ethereum）","definition":"gwei 的旧称，一个等于十亿分之一 ether 的单位。","example":"一个较旧的费用计算器显示每单位 gas 5 shannon。这意味着每单位 gas 5 gwei。","distinction":"Shannon 和 gwei 表示相同数量的 ether。Wei 是比 ether 小得多的单位。"},
   "g14245": {"term":"自治系统归属","definition":"一种将网络活动归属于广泛路由域（例如互联网服务提供商或云运营商）而非精确位置的方法。","example":"分析师可能会将节点的流量归属于某个特定自治系统，并仅推断它可能在该提供商的网络内运行。","distinction":"与试图识别物理位置的地理定位不同，自治系统归属识别处理流量的路由组织。"},
   "g14246": {"term":"NeoFS","definition":"与 NEO 生态系统相关的去中心化对象存储系统，将文件存储在一组存储节点网络中。","example":"开发者可以将文档存储在 NeoFS 中，之后使用内容标识符而非固定服务器地址来检索它。","distinction":"与记录交易的区块链账本不同，NeoFS 存储任意文件数据，并专为较大的对象而设计。"},
   "g14247": {"term":"PoX-2","definition":"Stacks 转移证明系统的一个历史版本，其合约记录了为参与奖励周期而提交的 STX 承诺。","example":"研究人员通过读取相应 PoX-2 合约中的记录来检查较早的奖励周期。","distinction":"Stackers 锁定 STX 以参与奖励周期。矿工提交 BTC 以竞争出块机会。"},
