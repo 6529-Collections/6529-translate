@@ -34,6 +34,9 @@ function namedEntries(name, terms) {
   return Object.keys(terms).filter((id) => {
     const title = terms[id].term;
     if (!match.test(title)) return false;
+    // These concepts describe a cognitive bias and social graph migration.
+    if (name === "Optimism" && id === "g12148") return false;
+    if (name === "Move" && id === "g09724") return false;
     if (name === "Safe")
       return (
         /^Safe(?: |$)/.test(title) && !/^Safe (batch )?transfer/i.test(title)
