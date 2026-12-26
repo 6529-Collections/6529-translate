@@ -42,9 +42,10 @@ function assetAmounts(text) {
 
 // Some locales name a product term in their own words. Brazilian Portuguese
 // calls a post a postagem, to drop is postar, and Drop stays for the release
-// of a Meme Card.
+// of a Meme Card. Slovenian declines Wave and drops its silent e: Wava, Wavu, Wavi.
 const localizedProductNames = {
   "pt-BR": { Drop: /(?<![A-Za-z])(?:Drops?|[Pp]ostage(?:m|ns)|[Pp]ostar)(?![A-Za-z])/gu },
+  "sl-SI": { Wave: /(?<![A-Za-z])(?:Waves?|Wav(?:a|u|oma?|i|ov|ih))(?![A-Za-z])/gu },
 };
 
 function productTermCount(value, term, locale) {
