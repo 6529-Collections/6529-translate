@@ -19461,7 +19461,7 @@
   "transactions.record.to": "Pre",
   "transactions.record.unanswered": "Sieť 6529 neodpovedala. Táto stránka sa o pár sekúnd opýta znova.",
   "transactions.record.walletOf": "{wallet}, peňaženka @{handle}",
-  "transactions.records.ACCOUNT_CONTROL_CHANGE.ask": "zmeniť jeho hlavnú peňaženku alebo ktoré peňaženky môžu míňať",
+  "transactions.records.ACCOUNT_CONTROL_CHANGE.ask": "zmeniť svoju hlavnú peňaženku alebo ktoré peňaženky môžu míňať",
   "transactions.records.ACCOUNT_CONTROL_CHANGE.did": "zmenila svoju hlavnú peňaženku alebo ktoré peňaženky môžu míňať",
   "transactions.records.ACCOUNT_CONTROL_CHANGE.label": "Hlavná peňaženka",
   "transactions.records.ASSET_BURN.ask": "spáliť časť tokenu",

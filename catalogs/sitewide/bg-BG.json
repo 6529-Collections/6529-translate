@@ -19461,7 +19461,7 @@
   "transactions.record.to": "До",
   "transactions.record.unanswered": "Мрежата 6529 не отговори. Тази страница ще попита отново след няколко секунди.",
   "transactions.record.walletOf": "{wallet}, портфейл на @{handle}",
-  "transactions.records.ACCOUNT_CONTROL_CHANGE.ask": "сменя основния си портфейл или кои портфейли могат да харчат",
+  "transactions.records.ACCOUNT_CONTROL_CHANGE.ask": "смени основния си портфейл или кои портфейли могат да харчат",
   "transactions.records.ACCOUNT_CONTROL_CHANGE.did": "смени основния си портфейл или кои портфейли могат да харчат",
   "transactions.records.ACCOUNT_CONTROL_CHANGE.label": "Основен портфейл",
   "transactions.records.ASSET_BURN.ask": "изгори част от токен",
