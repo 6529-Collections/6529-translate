@@ -15,20 +15,16 @@ account or API key is needed.
 
 ```sh
 node tools/reference.mjs --locales
+# A known stable ID: read one part without a text search.
+node tools/reference.mjs --id ja-JP g00124
 node tools/reference.mjs de-DE wallet
 node tools/reference.mjs ja-JP g00001
-node tools/reference.mjs --id ja-JP g00001
 node tools/reference.mjs pt-BR wallets
 ```
 
 Search returns one JSON object per line. A query matches a complete ID, a
 topic code or part of the English or localized term. Unknown locales fail
 explicitly. There is no fallback to another language.
-Use `--id` when the exact stable ID is already known: it reads only that
-concept's part and returns the same JSON entry without a text search. A
-well-formed ID outside the declared range returns no entry (exit 1); an
-invalid ID, locale or argument count exits 2. Existing text searches are
-unchanged. The module also exports `lookup(locale, id)`.
 
 ## Read the files in an application
 
