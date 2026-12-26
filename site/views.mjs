@@ -545,7 +545,7 @@ export function render({
           subjectUrl(x) +
           '"><span><bdi>' +
           esc(productName(x)) +
-          "</bdi><small>" +
+          "</bdi> <small>" +
           (productName(x) !== x.term
             ? '<bdi lang="en">' + esc(x.term) + "</bdi> · "
             : "") +
@@ -592,7 +592,7 @@ export function render({
               libraryUrl({ group: kind }) +
               '"><span>' +
               t(kind) +
-              "<small>" +
+              " <small>" +
               num(m.messages[kind]) +
               "</small></span>" +
               icon("arrow") +
@@ -689,12 +689,10 @@ export function render({
           : "catalogs/" + item.catalog + "/" + sourceKey + ".json";
       return (
         anchor("/search", "catalogs") +
-        title(t(item.kind)) +
-        "<p>" +
-        t("messageKey") +
-        ' · <bdi dir="ltr">' +
-        esc(item.token) +
-        "</bdi></p>" +
+        title(
+          t("messageKey") + ' · <bdi dir="ltr">' + esc(item.token) + "</bdi>",
+          t(item.kind),
+        ) +
         "<p>" +
         t("keyHelp") +
         "</p>" +
@@ -787,7 +785,7 @@ export function render({
                 libraryUrl({ group, area: name }) +
                 '"><span><bdi>' +
                 esc(name.replace(/([a-z])([A-Z])/g, "$1 $2")) +
-                "</bdi><small>" +
+                "</bdi> <small>" +
                 num(n) +
                 "</small></span>" +
                 icon("arrow") +

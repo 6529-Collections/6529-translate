@@ -266,16 +266,16 @@
   "protocolTerms": "6529 Protokoli tushunchalari",
   "sharedUI": "Umumiy veb-sayt matni",
   "siteUI": "6529.io interfeys matni",
-  "searchGuide": "Lug‘at kripto va 6529 Protokoli tushunchalarini tushuntiradi. Tarjimalar kutubxonasi 6529.io saytida ishlatiladigan aniq so‘zlarni, oddiy tugmalardan tortib Waves va to‘plamlar haqidagi xabarlargacha ko‘rsatadi.",
-  "moreMessages": "Ko‘proq mos xabarlar",
+  "searchGuide": "Lugʻat kripto va 6529 Protokoli tushunchalarini tushuntiradi. Tarjimalar kutubxonasi 6529.io saytida ishlatiladigan aniq soʻzlarni, oddiy tugmalardan tortib Waves va toʻplamlar haqidagi xabarlargacha koʻrsatadi.",
+  "moreMessages": "Koʻproq mos xabarlar",
   "messageKey": "Xabar kaliti",
   "messageText": "Veb-sayt matni",
-  "messageLoadError": "Veb-sayt xabarlarini yuklab bo‘lmadi. Lug‘at qidiruvi hali ham mavjud.",
+  "messageLoadError": "Veb-sayt xabarlarini yuklab boʻlmadi. Lugʻat qidiruvi hali ham mavjud.",
   "ecosystem": "6529 Ekotizimi",
   "websiteKeys": "6529.io kalitlari",
   "translateKeys": "6529 Translate kalitlari",
   "allKeys": "Barcha xabar kalitlari",
-  "showSiteText": "6529 ilovalarida ishlatiladigan so‘zlarni ko‘rib chiqing. Har bir kalit tillar bo‘ylab bitta xabarni belgilaydi.",
+  "showSiteText": "6529 ilovalarida ishlatiladigan soʻzlarni koʻrib chiqing. Har bir kalit tillar boʻylab bitta xabarni belgilaydi.",
   "nameIndex": "Nomlar va atamalar",
-  "keyHelp": "Kalit ilovadagi xabarni belgilaydi. U har bir tilda bir xil bo‘lib qoladi."
+  "keyHelp": "Kalit ilovadagi xabarni belgilaydi. U har bir tilda bir xil boʻlib qoladi."
 }

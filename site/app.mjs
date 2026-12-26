@@ -498,12 +498,19 @@ async function start() {
         word.textContent = term ? names[i] : item.value;
         const context = document.createElement("small");
         context.textContent = term
-          ? m.protocols["6529"].ids.includes(item)
+          ? m.protocols["6529"]?.ids.includes(item)
             ? strings.protocolTerms
             : localized
               ? en[i]
               : strings["topic." + m.codes[i]]
-          : strings[item.kind] + " · " + item.id;
+          : strings[item.kind] + " · ";
+        if (!term) {
+          const identifier = document.createElement("span");
+          identifier.dir = "ltr";
+          identifier.textContent = item.id;
+          context.append(identifier);
+          opt.title = item.value;
+        }
         context.dir = "auto";
         if (localized && term && context.textContent === en[i])
           context.lang = "en";
@@ -525,7 +532,7 @@ async function start() {
   input.addEventListener("keydown", (event) => {
     if (event.isComposing) return;
     if (event.key === "Escape") {
-      event.preventDefault();
+      if (!box.hidden) event.preventDefault();
       close();
       return;
     }

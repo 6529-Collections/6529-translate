@@ -837,8 +837,7 @@ footer p {
   overflow-wrap: anywhere;
   min-width: 0;
 }
-.matches bdi,
-.matches small {
+.matches bdi {
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;

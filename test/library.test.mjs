@@ -48,3 +48,14 @@ test("The 6529 name index reuses the actual messages and distinguishes concepts 
   );
   assert.equal(new Set(products.flatMap((x) => x.positions)).size, linkedKeys);
 });
+
+test("An exact key outranks a partial text match and UK English inherits missing wording", () => {
+  const matches = messageIndex([
+    ["translate", "other", "Choose wallet", "translateKeys"],
+    ["translate", "wallet", "Account", "translateKeys"],
+  ]);
+  assert.equal(findMessages(matches, "wallet")[0].id, "wallet");
+  const gb = values("en-GB");
+  const i = rows.findIndex(([name]) => name === "translate");
+  assert.equal(gb[i], rows[i][2]);
+});

@@ -274,8 +274,8 @@
   "ecosystem": "Hệ sinh thái 6529",
   "websiteKeys": "Khóa 6529.io",
   "translateKeys": "Khóa 6529 Translate",
-  "allKeys": "Tất cả khóa thông điệp",
-  "showSiteText": "Khám phá các từ được dùng trong các ứng dụng 6529. Mỗi khóa xác định một thông điệp xuyên suốt các ngôn ngữ.",
+  "allKeys": "Tất cả khóa tin nhắn",
+  "showSiteText": "Khám phá các từ được dùng trong các ứng dụng 6529. Mỗi khóa xác định một tin nhắn xuyên suốt các ngôn ngữ.",
   "nameIndex": "Tên và thuật ngữ",
-  "keyHelp": "Một khóa xác định một thông điệp trong ứng dụng. Khóa này giữ nguyên trong mọi ngôn ngữ."
+  "keyHelp": "Một khóa xác định một tin nhắn trong ứng dụng. Khóa này giữ nguyên trong mọi ngôn ngữ."
 }
