@@ -19486,7 +19486,7 @@
   "transactions.records.ASSET_MINT.refused.NOT_FOUND": "6529 Network желісінде бұл ID бар токен жоқ.",
   "transactions.records.ASSET_MINT.refused.SUPPLY_CAP": "Бұл токеннің шегі бойынша шығаруға қалған мөлшерден артық.",
   "transactions.records.ASSET_MINT.refused.TEST_ASSET": "Бұл токен 6529 Network $6529-ға көшкенге дейін жасалған. Енді оны тек өртеуге болады.",
-  "transactions.records.AWARD_CLAIM.ask": "өзінің төрелік шешімдерін алу",
+  "transactions.records.AWARD_CLAIM.ask": "өзінің сыйлықтарын алу",
   "transactions.records.AWARD_CLAIM.did": "оның сыйлықтарын талап етті",
   "transactions.records.AWARD_CLAIM.label": "Төрелік шешімдер",
   "transactions.records.AWARD_DELIVERY_SET.ask": "оның сыйлықтарының төлену тәсілін таңдау",
