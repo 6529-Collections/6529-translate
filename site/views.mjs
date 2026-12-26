@@ -1559,7 +1559,15 @@ export function render({
               esc(langs[actual].native) +
               "</span>"
             : "") +
-          '<h2 class="field">' +
+          '<h2 class="field"' +
+          (paired
+            ? ' aria-label="' +
+              heading(k) +
+              " · " +
+              esc(langs[actual].native) +
+              '"'
+            : "") +
+          ">" +
           heading(k) +
           "</h2>" +
           '<p lang="' +

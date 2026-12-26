@@ -262,14 +262,22 @@ test("Comparison headings follow their own language and duplicate names are show
   const html = render(p);
   const fields = [
     ...html.matchAll(
-      /<div class="pairField" lang="([^"]+)"[^>]*>.*?<h2 class="field">([^<]+)<\/h2>/g,
+      /<div class="pairField" lang="([^"]+)"[^>]*>.*?<h2 class="field" aria-label="([^"]+)">([^<]+)<\/h2>/g,
     ),
   ];
   assert.deepEqual(
-    fields.map(([, lang, heading]) => [lang, heading]),
+    fields.map(([, lang, name, heading]) => [lang, name, heading]),
     ["definition", "example", "distinction"].flatMap((k) => [
-      [p.locale, p.strings[k]],
-      [p.compare, strings[k]],
+      [
+        p.locale,
+        p.strings[k] + " · " + meta.languages[p.locale].native,
+        p.strings[k],
+      ],
+      [
+        p.compare,
+        strings[k] + " · " + meta.languages[p.compare].native,
+        strings[k],
+      ],
     ]),
   );
   assert(!html.includes("English (UK) · English (UK)"));
