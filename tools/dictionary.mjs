@@ -32,6 +32,7 @@ export function build({ sample = false } = {}) {
     if (item.id) assert(m.protocols["6529"].ids.includes(item.id));
   }
   m.origin = host;
+  m.reader = 1;
   if (process.env.ENABLE_CORRECTIONS === "yes") {
     m.corrections = true;
     m.repository = "https://github.com/6529-Collections/6529-translate";
@@ -60,6 +61,11 @@ export function build({ sample = false } = {}) {
   };
   const asset = "/assets/" + (sample ? "sample" : commit);
   const publish = (path, value) => put(asset.slice(1) + "/" + path, value);
+  // Term HTML is reusable. The current release supplies the reader and its
+  // pinned imports, so a wording-only change does not rewrite 15,000 pages.
+  for (const file of ["style.css", "6529.svg", "montserrat.woff2"])
+    put("reader/" + file, readFileSync(new URL("site/" + file, root)));
+  put("reader/app.mjs", 'import "' + asset + '/app.mjs";');
   const en = ids.map((i) => terms[i].term);
   m.codes = ids.map((i) => terms[i].topic);
   m.queue = {};
@@ -169,7 +175,8 @@ export function build({ sample = false } = {}) {
     const markup = render({
       meta: m,
       manual,
-      asset,
+      asset: term ? "/reader" : asset,
+      staticTerm: !!term,
       locale: lang,
       compare: "",
       strings,
@@ -184,6 +191,7 @@ export function build({ sample = false } = {}) {
     const crawl = path !== "/404" && path !== "/search" && !held;
     const canonical = host + path;
     if (crawl) sitemap.push(canonical);
+    const media = term ? "/reader" : asset;
     const head =
       '<!doctype html><html lang="' +
       tag +
@@ -197,7 +205,7 @@ export function build({ sample = false } = {}) {
       esc(desc) +
       '"><meta name="referrer" content="no-referrer">' +
       '<meta name="release" content="' +
-      commit +
+      (term ? "reader" : commit) +
       '">' +
       (crawl
         ? '<link rel="canonical" href="' + canonical + '">'
@@ -208,18 +216,18 @@ export function build({ sample = false } = {}) {
       esc(desc) +
       '">' +
       '<link rel="icon" href="' +
-      asset +
+      media +
       '/6529.svg"><link rel="preload" href="' +
-      asset +
+      media +
       '/montserrat.woff2" as="font" type="font/woff2" crossorigin>' +
       '<link rel="alternate" type="application/json" href="/agents.json" title="Dictionary data and contribution guide">' +
       '<link rel="help" type="text/plain" href="/llms.txt">' +
       '<link rel="alternate" type="application/json" href="/tasks.json" title="Review tasks">' +
       '<link href="' +
-      asset +
+      media +
       '/style.css" rel="stylesheet">' +
       '<script type="module" src="' +
-      asset +
+      media +
       '/app.mjs"></script></head>';
     const html =
       head + '<body><div id="site">' + markup + "</div></body></html>";

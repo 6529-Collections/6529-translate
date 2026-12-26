@@ -1,0 +1,18 @@
+Alarm delivery
+
+Use notifications.alarms on a copy of the site template after adding the
+edge rules and reader corrections. Supply the site stack name, an existing
+standard SNS topic in us-east-1, and the Inbox and Dead queue names from
+the feedback stack. Use queue names rather than the full queue URLs.
+
+Allow cloudwatch.amazonaws.com to publish to that topic. Restrict
+aws:SourceAccount to the site account and aws:SourceArn to the exact six
+alarm ARNs. Retain all unrelated policies, actions and subscriptions.
+Apply the site template with the current ReleaseId and confirm all six
+alarms have actions enabled for both ALARM and OK transitions.
+
+Check blocked traffic and origin errors on CloudFront, function errors
+for intake and promotion, the oldest queued correction and messages in
+the dead-letter queue. Investigate aged or failed corrections using the
+receipt and the GitHub issue marker before redriving. Keep reader text
+out of notifications.

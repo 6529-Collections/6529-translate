@@ -86,6 +86,7 @@ async function start() {
         return null;
       }));
   }
+  let catalogRequest;
   if (
     m.messages &&
     ((page === "protocol" && id === "6529" && locale !== "en-US") ||
@@ -97,8 +98,10 @@ async function start() {
             params.get("group"),
           ))))
   ) {
-    options.messages = (await catalog()) ?? undefined;
-    options.messageError = !options.messages;
+    catalogRequest = catalog().then((items) => {
+      options.messages = items ?? undefined;
+      options.messageError = !items;
+    });
   }
   const list = async (tag) => data("names/" + tag + ".json");
   const localized = locale !== "en-US";
@@ -118,6 +121,7 @@ async function start() {
     data("strings/" + locale + ".json"),
     list("en-US"),
     localized ? list(locale) : null,
+    catalogRequest,
     ...(page === "term" && compare
       ? [
           data("strings/" + compare + ".json").then((labels) => {
@@ -153,7 +157,13 @@ async function start() {
     (byTopic[k] ??= []).push(key(i + 1));
   }
   m.topicOf = Object.fromEntries(m.codes.map((k, i) => [key(i + 1), k]));
+  const usingReader =
+    page === "term" &&
+    document.querySelector('meta[name="release"]')?.content === "reader";
+  if (usingReader)
+    document.querySelector('meta[name="release"]').content = m.commit;
   const renderNow =
+    usingReader ||
     localized ||
     compare ||
     params.has("lang") ||

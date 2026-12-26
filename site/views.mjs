@@ -185,6 +185,7 @@ export function render({
   records,
   manual,
   asset,
+  staticTerm = false,
 }) {
   const [page, id] = route(path, m),
     langs = m.languages,
@@ -1105,6 +1106,7 @@ export function render({
       const links = contributionLinks({
         id,
         locale: tag,
+        staticTerm,
         commit: m.commit,
         partSize: m.partSize,
       });
@@ -1122,6 +1124,7 @@ export function render({
     const work = contributionLinks({
       id,
       locale: l,
+      staticTerm,
       commit: m.commit,
       partSize: m.partSize,
     });
@@ -1317,7 +1320,7 @@ export function render({
       " · " +
       l +
       " · " +
-      m.commit.slice(0, 8) +
+      (staticTerm ? "6529 Translate" : m.commit.slice(0, 8)) +
       "</small>" +
       (!m.corrections || evidence(id) === "hold"
         ? ""

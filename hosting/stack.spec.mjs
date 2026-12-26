@@ -59,10 +59,9 @@ for (const domain of ["", "example.org"])
   });
 
 test("Clean links select the release while existing versioned assets stay available", () => {
-  const code = readFileSync(
-    new URL("viewer.js", import.meta.url),
-    "utf8",
-  ).replace("${ReleaseId}", "build");
+  const code = readFileSync(new URL("viewer.js", import.meta.url), "utf8")
+    .replace("${ReleaseId}", "build")
+    .replace("${TermRoutes}", "none");
   const handler = runInNewContext(code + ";handler");
   for (const [uri, path] of Object.entries({
     "/": "index.html",
@@ -114,4 +113,31 @@ test("Protection changes only the distribution ACL and adds scoped metrics and a
     () => synth({ outdir, protection: "invalid" }),
     /EDGE_PROTECTION/,
   );
+});
+
+test("The edge selects only the exact changed term IDs", () => {
+  const base = "1".repeat(40),
+    update = "2".repeat(40),
+    current = "3".repeat(40);
+  const code = readFileSync(new URL("viewer.js", import.meta.url), "utf8")
+    .replace("${ReleaseId}", current)
+    .replace(
+      "${TermRoutes}",
+      base + ";" + update + ":00001,00013;" + current + ":00002",
+    );
+  const handler = runInNewContext(code + ";handler");
+  for (const [path, sha] of [
+    ["term/g00001", update],
+    ["term/g00013", update],
+    ["term/g00002", current],
+    ["term/g00003", base],
+    ["term/g00010", base],
+    ["term/g00130", base],
+    ["index", current],
+  ]) {
+    assert.equal(
+      handler({ request: { uri: "/" + path } }).uri,
+      "/releases/" + sha + "/" + path + ".html",
+    );
+  }
 });

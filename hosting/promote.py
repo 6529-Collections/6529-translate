@@ -18,7 +18,12 @@ def public(domain, commit):
             else:
                 require(data["commit"] == commit, "Served a different release")
         else:
-            require(f'name="release" content="{commit}"'.encode() in body, "Stale HTML")
+            if path.startswith("term/") and b'name="release" content="reader"' in body:
+                require(b'src="/reader/app.mjs"' in body, "Missing active reader")
+                with urllib.request.urlopen(f"https://{domain}/reader/app.mjs",timeout=7) as script:
+                    require(script.read(300)==f'import "/assets/{commit}/app.mjs";'.encode(), "Stale reader")
+            else:
+                require(f'name="release" content="{commit}"'.encode() in body, "Stale HTML")
 
 
 def verify_public(domain, commit):
