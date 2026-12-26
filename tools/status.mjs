@@ -11,8 +11,8 @@ const catalogs = readdirSync(new URL("../catalogs/", import.meta.url), {
 // Validate every catalog before printing a report that might be quoted in a PR.
 const reports = catalogs.map((catalog) => [catalog, checkCatalog(catalog)]);
 const lines = [
-  "| Catalog | Locale | File entries | Source IDs | From US fallback | Review |",
-  "| --- | --- | ---: | ---: | ---: | --- |",
+  "| Catalog | Locale | File entries | Source IDs | From US fallback | Review | Inherited US text |",
+  "| --- | --- | ---: | ---: | ---: | --- | ---: |",
 ];
 
 for (const [catalog, { counts, messages, reviews }] of reports) {
@@ -23,8 +23,12 @@ for (const [catalog, { counts, messages, reviews }] of reports) {
     const { inherits, status } = manifest.locales[locale];
     const fallback =
       inherits === "en-US" || status === "inherited" ? messages - count : 0;
+    // Full copies in inherited catalogs are still US wording. Validation
+    // already requires those copies to match the source exactly. Sparse
+    // overrides and draft entries are explicit, even if identical to US.
+    const copied = status === "inherited" && catalog !== "header-search" ? count : 0;
     lines.push(
-      `| ${catalog} | ${locale} | ${count} | ${messages} | ${fallback} | ${reviews[locale]} |`,
+      `| ${catalog} | ${locale} | ${count} | ${messages} | ${fallback} | ${reviews[locale]} | ${fallback + copied} |`,
     );
   }
 }
