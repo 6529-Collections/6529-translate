@@ -121,6 +121,7 @@ export function render({
   locale: l,
   compare: c,
   strings,
+  comparisonStrings,
   path,
   params,
   en,
@@ -176,11 +177,28 @@ export function render({
           (tag === selected ? " selected" : "") +
           ' dir="auto">' +
           esc(lang.native) +
-          " · " +
-          esc(lang.english) +
+          (lang.native === lang.english ? "" : " · " + esc(lang.english)) +
           "</option>",
       )
       .join("");
+  const languageName = (x) =>
+    esc(x.native) + (x.native === x.english ? "" : " · " + esc(x.english));
+  const coverage = (tag) => {
+    const held = new Set(m.holds || []);
+    const missing = new Set([
+      ...held,
+      ...m.pending.filter((e) => e.locales.includes(tag)).map((e) => e.id),
+    ]);
+    return (
+      t("entriesTotal") +
+      " · " +
+      num(m.count) +
+      "<br>" +
+      t("entriesShown") +
+      " · " +
+      num(m.count - missing.size)
+    );
+  };
   const options = ["home", "topics", "protocols", "languages", "review"];
   const icons = ["book", "settlement", "services", "globe", "governance"];
   const nav = options
@@ -561,7 +579,14 @@ export function render({
   } else if (page === "languages" || page === "review") {
     main =
       page === "languages"
-        ? title(t("languages"), t("languageHelp"))
+        ? title(t("languages"), t("languageHelp")) +
+          "<p>" +
+          t("entriesHold") +
+          " · " +
+          num((m.holds || []).length) +
+          ". " +
+          t("legendCounts") +
+          "</p>"
         : title(t("help"), t("helpText")) +
           agentLink +
           '<div class="note">' +
@@ -594,15 +619,19 @@ export function render({
             tag +
             '">' +
             esc(x.native) +
-            "</bdi> · " +
-            esc(x.english),
+            "</bdi>" +
+            (x.native === x.english ? "" : " · " + esc(x.english)),
+          page === "languages" ? coverage(tag) : "",
         ),
       ),
     );
   } else if (page === "language") {
     main =
       anchor("/languages", "allLanguages") +
-      title(esc(langs[id].native), esc(langs[id].english) + " · " + id) +
+      title(languageName(langs[id]), id) +
+      "<p>" +
+      coverage(id) +
+      "</p>" +
       '<div class="actions">' +
       anchor("/topics", "browse") +
       anchor("/protocols", "protocols") +
@@ -679,13 +708,19 @@ export function render({
       partSize: m.partSize,
     });
     const explain = (tag) => {
+      const heading = (k) =>
+        esc((tag === l ? strings : comparisonStrings)?.[k] ?? strings[k]);
       const rec = records[tag],
         missing = !rec;
       const values = rec || records[source],
         actual = missing ? source : tag;
       const info = missing ? '<p class="note">' + t("stale") + "</p>" : "";
       return (
-        "<article>" +
+        '<article lang="' +
+        tag +
+        '" dir="' +
+        direction(tag) +
+        '">' +
         info +
         '<div class="kicker" lang="' +
         actual +
@@ -701,12 +736,12 @@ export function render({
         esc(values.term) +
         (tag === l ? "</h1>" : "</h2>") +
         (evidence(id) === "hold"
-          ? '<p class="note">' + t("held") + "</p>"
+          ? '<p class="note">' + heading("held") + "</p>"
           : ["definition", "example", "distinction"]
               .map(
                 (k) =>
                   (tag === l ? '<h2 class="field">' : '<h3 class="field">') +
-                  t(k) +
+                  heading(k) +
                   (tag === l ? "</h2>" : "</h3>") +
                   '<p lang="' +
                   actual +

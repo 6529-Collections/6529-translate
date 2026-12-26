@@ -236,5 +236,9 @@
   "draftTitle": "Ipprepara korrezzjoni",
   "directFix": "Editja d-dħul u pproponi pull request, jew iftaħ issue bil-kliem li tissuġġerixxi.",
   "reviewLink": "Iċċekkja pull requests eżistenti",
-  "availability": "Disponibbli f'{count} lingwi u varjanti reġjonali"
+  "availability": "Disponibbli f'{count} lingwi u varjanti reġjonali",
+  "entriesTotal": "Entrati fil-katalgu",
+  "entriesShown": "Definizzjonijiet disponibbli",
+  "entriesHold": "Miżmuma għal reviżjoni",
+  "legendCounts": "Entrata tista' tkun fil-katalgu waqt li d-definizzjoni tagħha tkun qed tiġi vverifikata. Il-għadd disponibbli jeskludi definizzjonijiet miżmuma u traduzzjonijiet li jaqgħu lura għall-Ingliż."
 }

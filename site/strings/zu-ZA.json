@@ -236,5 +236,9 @@
   "draftTitle": "Lungiselela ukulungiswa",
   "directFix": "Hlela okufakiwe bese uthumela isicelo sokudonsa, noma uvule inkinga ngamagama osikisela wona.",
   "reviewLink": "Hlola izicelo zokudonsa ezikhona",
-  "availability": "Itholakala ngezilimi ezingu-{count} nezinhlobonhlobo zezifunda"
+  "availability": "Itholakala ngezilimi ezingu-{count} nezinhlobonhlobo zezifunda",
+  "entriesTotal": "Ama-akhawunti ekhathalogi",
+  "entriesShown": "Izincazelo ezitholakalayo",
+  "entriesHold": "Kugcinwe ukuba kubuyekezwe",
+  "legendCounts": "I-akhawunti ingaba sekhathalogi ngenkathi incazelo yayo ihlolwa. Inani elitholakalayo alifaki izincazelo ezigciniwe kanye nezinguqulo ezibuyela esiNgisini."
 }

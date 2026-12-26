@@ -236,5 +236,9 @@
   "draftTitle": "準備更正",
   "directFix": "編輯此條目並提出 pull request，或以你建議的措辭開啟 issue。",
   "reviewLink": "查看現有的 pull request",
-  "availability": "提供 {count} 種語言與地區版本"
+  "availability": "提供 {count} 種語言與地區版本",
+  "entriesTotal": "目錄條目",
+  "entriesShown": "可用定義",
+  "entriesHold": "待審核而暫緩",
+  "legendCounts": "條目可以已收錄於目錄，而其定義仍在審核中。可用數量不包含暫緩的定義，以及退回使用英文的翻譯。"
 }

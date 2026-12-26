@@ -236,5 +236,9 @@
   "draftTitle": "Bir düzeltme hazırla",
   "directFix": "Girdiyi düzenleyip bir pull request önerin veya önerdiğiniz ifadeyle bir issue açın.",
   "reviewLink": "Mevcut pull request'leri kontrol edin",
-  "availability": "{count} dil ve bölgesel varyantta mevcut"
+  "availability": "{count} dil ve bölgesel varyantta mevcut",
+  "entriesTotal": "Katalog kayıtları",
+  "entriesShown": "Kullanılabilir tanımlar",
+  "entriesHold": "İnceleme için bekletilenler",
+  "legendCounts": "Bir kayıt, tanımı kontrol edilirken katalogda yer alabilir. Kullanılabilir sayı, bekletilen tanımları ve İngilizceye geri dönen çevirileri hariç tutar."
 }

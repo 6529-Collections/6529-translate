@@ -236,5 +236,9 @@
   "draftTitle": "Undirbúa leiðréttingu",
   "directFix": "Breyttu færslunni og sendu pull request, eða opnaðu issue með tillögu að orðalagi.",
   "reviewLink": "Skoðaðu fyrirliggjandi pull requests",
-  "availability": "Í boði á {count} tungumálum og svæðisafbrigðum"
+  "availability": "Í boði á {count} tungumálum og svæðisafbrigðum",
+  "entriesTotal": "Færslur í skrá",
+  "entriesShown": "Tiltækar skilgreiningar",
+  "entriesHold": "Haldið eftir til yfirferðar",
+  "legendCounts": "Færsla getur verið í skránni á meðan skilgreining hennar er yfirfarin. Tiltæki fjöldinn útilokar skilgreiningar sem haldið er eftir og þýðingar sem falla til baka á ensku."
 }

@@ -236,5 +236,9 @@
   "draftTitle": "Valmista parandus ette",
   "directFix": "Muuda kirjet ja tee pull request või ava issue soovitatud sõnastusega.",
   "reviewLink": "Vaata olemasolevaid pull requeste",
-  "availability": "Saadaval {count} keeles ja piirkondlikus variandis"
+  "availability": "Saadaval {count} keeles ja piirkondlikus variandis",
+  "entriesTotal": "Kataloogikirjed",
+  "entriesShown": "Saadaval olevad määratlused",
+  "entriesHold": "Ülevaatamiseks kinni peetud",
+  "legendCounts": "Kirje võib olla kataloogis ka siis, kui selle määratlust kontrollitakse. Saadaval olev arv ei sisalda kinni peetud määratlusi ega tõlkeid, mis langevad tagasi inglise keelele."
 }

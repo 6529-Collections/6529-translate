@@ -236,5 +236,9 @@
   "draftTitle": "Siapake koreksi",
   "directFix": "Sunting entri lan usulake pull request, utawa bukak issue kanthi tembung sing disaranake.",
   "reviewLink": "Priksa pull request sing wis ana",
-  "availability": "Kasedhiya ing {count} basa lan varian regional"
+  "availability": "Kasedhiya ing {count} basa lan varian regional",
+  "entriesTotal": "Entri katalog",
+  "entriesShown": "Definisi sing kasedhiya",
+  "entriesHold": "Ditahan kanggo ditinjau",
+  "legendCounts": "Sawijining entri bisa ana ing katalog nalika definisine lagi dipriksa. Cacah sing kasedhiya ora kalebu definisi sing ditahan lan terjemahan sing bali menyang basa Inggris."
 }

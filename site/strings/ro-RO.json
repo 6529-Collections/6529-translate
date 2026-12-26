@@ -236,5 +236,9 @@
   "draftTitle": "Pregătește o corectură",
   "directFix": "Editează intrarea și propune un pull request sau deschide un issue cu formularea sugerată.",
   "reviewLink": "Verifică pull request-urile existente",
-  "availability": "Disponibil în {count} limbi și variante regionale"
+  "availability": "Disponibil în {count} limbi și variante regionale",
+  "entriesTotal": "Intrări în catalog",
+  "entriesShown": "Definiții disponibile",
+  "entriesHold": "Reținute pentru verificare",
+  "legendCounts": "O intrare poate fi în catalog în timp ce definiția ei este verificată. Numărul celor disponibile exclude definițiile reținute și traducerile care revin la engleză."
 }

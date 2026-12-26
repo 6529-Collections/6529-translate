@@ -236,5 +236,9 @@
   "draftTitle": "Chuẩn bị bản chỉnh sửa",
   "directFix": "Chỉnh sửa mục này và đề xuất pull request, hoặc mở issue với cách diễn đạt bạn đề xuất.",
   "reviewLink": "Xem các pull request hiện có",
-  "availability": "Có sẵn trong {count} ngôn ngữ và biến thể khu vực"
+  "availability": "Có sẵn trong {count} ngôn ngữ và biến thể khu vực",
+  "entriesTotal": "Tổng số mục trong danh mục",
+  "entriesShown": "Định nghĩa hiện có",
+  "entriesHold": "Tạm giữ để xem xét",
+  "legendCounts": "Một mục có thể nằm trong danh mục trong khi định nghĩa của nó đang được kiểm tra. Số lượng hiện có không bao gồm các định nghĩa bị tạm giữ và các bản dịch phải dùng tiếng Anh thay thế."
 }

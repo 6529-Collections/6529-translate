@@ -26,9 +26,8 @@ and [how we handle changes to the English text](../glossary/reference/INTEGRITY.
 
 ## Prepare a correction
 
-Use Edit on GitHub to propose a pull request or open an issue from the entry.
-Check for existing work first. You can also copy a suggestion without an account.
-Copying keeps the text on your device.
+Each entry links to its file on GitHub. Check for existing work first.
+You can propose an edit or open an issue directly from the entry.
 
 ## Read the documentation
 

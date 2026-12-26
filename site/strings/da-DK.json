@@ -236,5 +236,9 @@
   "draftTitle": "Forbered en rettelse",
   "directFix": "Rediger opslagsordet og foreslå en pull request, eller opret en issue med den formulering, du foreslår.",
   "reviewLink": "Tjek eksisterende pull requests",
-  "availability": "Tilgængelig på {count} sprog og regionale varianter"
+  "availability": "Tilgængelig på {count} sprog og regionale varianter",
+  "entriesTotal": "Katalogposter",
+  "entriesShown": "Tilgængelige definitioner",
+  "entriesHold": "Tilbageholdt til gennemgang",
+  "legendCounts": "En post kan være i kataloget, mens dens definition bliver kontrolleret. Antallet af tilgængelige definitioner udelader tilbageholdte definitioner og oversættelser, der falder tilbage til engelsk."
 }

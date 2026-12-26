@@ -3,7 +3,9 @@
 ## Report a vulnerability
 
 Please use [GitHub’s private reporting form](https://github.com/6529-Collections/6529-translate/security/advisories/new)
-for security issues. Use public issues or pull requests for ordinary wording changes, including translations of financial terms.
+for security issues. This includes a live confirmation screen that could cause
+someone to authorize an unintended action. Ordinary vocabulary and dictionary
+corrections belong in public issues or pull requests.
 
 If the form is unavailable, send a private message to
 [the owner on 6529.io](https://6529.io/punk6529). Keep the report out

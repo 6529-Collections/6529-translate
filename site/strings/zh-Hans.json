@@ -236,5 +236,9 @@
   "draftTitle": "准备更正",
   "directFix": "编辑该条目并提交拉取请求，或创建一个 issue 说明你建议的措辞。",
   "reviewLink": "查看现有拉取请求",
-  "availability": "提供 {count} 种语言和地区变体"
+  "availability": "提供 {count} 种语言和地区变体",
+  "entriesTotal": "词条总数",
+  "entriesShown": "可用释义",
+  "entriesHold": "待审核暂缓",
+  "legendCounts": "词条可已收录，而其释义仍在核查中。可用数量不包括暂缓的释义以及回退为英文的译文。"
 }

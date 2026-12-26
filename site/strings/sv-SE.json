@@ -236,5 +236,9 @@
   "draftTitle": "Förbered en rättelse",
   "directFix": "Redigera posten och föreslå en pull request, eller öppna ett ärende med formuleringen du föreslår.",
   "reviewLink": "Kontrollera befintliga pull requests",
-  "availability": "Tillgängligt på {count} språk och regionala varianter"
+  "availability": "Tillgängligt på {count} språk och regionala varianter",
+  "entriesTotal": "Katalogposter",
+  "entriesShown": "Tillgängliga definitioner",
+  "entriesHold": "Undanhållna för granskning",
+  "legendCounts": "En post kan finnas i katalogen medan dess definition granskas. Antalet tillgängliga utesluter undanhållna definitioner och översättningar som faller tillbaka till engelska."
 }

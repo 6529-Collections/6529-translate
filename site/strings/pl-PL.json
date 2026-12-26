@@ -236,5 +236,9 @@
   "draftTitle": "Przygotuj poprawkę",
   "directFix": "Edytuj wpis i zaproponuj pull request lub otwórz issue z sugerowanym sformułowaniem.",
   "reviewLink": "Sprawdź istniejące pull requesty",
-  "availability": "Dostępne w {count} językach i wariantach regionalnych"
+  "availability": "Dostępne w {count} językach i wariantach regionalnych",
+  "entriesTotal": "Wpisy w katalogu",
+  "entriesShown": "Dostępne definicje",
+  "entriesHold": "Wstrzymane do weryfikacji",
+  "legendCounts": "Wpis może znajdować się w katalogu, nawet gdy jego definicja jest sprawdzana. Liczba dostępnych definicji nie obejmuje wstrzymanych definicji ani tłumaczeń, które zostały zastąpione wersją angielską."
 }

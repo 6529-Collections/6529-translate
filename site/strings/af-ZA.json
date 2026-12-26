@@ -236,5 +236,9 @@
   "draftTitle": "Berei ’n regstelling voor",
   "directFix": "Wysig die inskrywing en stel 'n pull request voor, of open 'n issue met die bewoording wat jy voorstel.",
   "reviewLink": "Kyk na bestaande pull requests",
-  "availability": "Beskikbaar in {count} tale en streeksvariante"
+  "availability": "Beskikbaar in {count} tale en streeksvariante",
+  "entriesTotal": "Katalogusinskrywings",
+  "entriesShown": "Beskikbare definisies",
+  "entriesHold": "Teruggehou vir hersiening",
+  "legendCounts": "'n Inskrywing kan in die katalogus wees terwyl sy definisie nagegaan word. Die beskikbare telling sluit teruggehoude definisies en vertalings wat na Engels terugval, uit."
 }

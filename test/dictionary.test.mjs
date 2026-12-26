@@ -235,3 +235,34 @@ test("Home presents the invitation and actual counts. Entries have no email acti
   assert(!term.includes(strings.useGitHub));
   assert(term.includes(strings.edit) && term.includes(strings.suggest));
 });
+
+test("Comparison headings follow their own language and duplicate names are shown once", () => {
+  const p = entry("g00230");
+  p.locale = "az-Latn-AZ";
+  p.strings = json("site/strings/az-Latn-AZ.json");
+  p.compare = "en-GB";
+  p.comparisonStrings = strings;
+  p.records[p.locale] = p.records["en-US"];
+  p.records[p.compare] = p.records["en-US"];
+  const html = render(p);
+  const parts = html.split("<article ");
+  assert(parts[1].includes(">Tərif<"));
+  assert(parts[2].includes(">Definition<") && !parts[2].includes(">Tərif<"));
+  assert(!html.includes("English (UK) · English (UK)"));
+});
+test("Language totals exclude holds and unavailable translations once", () => {
+  const page = entry("g00001");
+  page.path = "/languages";
+  page.meta = {
+    ...meta,
+    holds: ["g00001"],
+    pending: [
+      { id: "g00001", locales: ["en-GB"] },
+      { id: "g00002", locales: ["en-GB"] },
+    ],
+  };
+  const html = render(page);
+  assert(html.includes("Catalog entries · 15,000"));
+  assert(html.includes("Available definitions · 14,998"));
+  assert(html.includes("Available definitions · 14,999"));
+});

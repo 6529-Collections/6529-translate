@@ -69,6 +69,13 @@ async function start() {
     data("strings/" + locale + ".json"),
     list("en-US"),
     localized ? list(locale) : null,
+    ...(page === "term" && compare
+      ? [
+          data("strings/" + compare + ".json").then((labels) => {
+            options.comparisonStrings = labels;
+          }),
+        ]
+      : []),
     ...(["docs", "about", "license"].includes(page)
       ? [
           data("manual/" + locale + ".json").then((x) => {

@@ -236,5 +236,9 @@
   "draftTitle": "Sediakan pembetulan",
   "directFix": "Sunting entri dan cadangkan pull request, atau buka isu dengan perkataan yang anda cadangkan.",
   "reviewLink": "Semak pull request sedia ada",
-  "availability": "Tersedia dalam {count} bahasa dan varian serantau"
+  "availability": "Tersedia dalam {count} bahasa dan varian serantau",
+  "entriesTotal": "Jumlah entri katalog",
+  "entriesShown": "Definisi tersedia",
+  "entriesHold": "Ditahan untuk semakan",
+  "legendCounts": "Sesuatu entri boleh berada dalam katalog sementara definisinya sedang disemak. Kiraan tersedia tidak termasuk definisi yang ditahan dan terjemahan yang berpatah balik kepada bahasa Inggeris."
 }

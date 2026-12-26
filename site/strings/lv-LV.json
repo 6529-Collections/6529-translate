@@ -236,5 +236,9 @@
   "draftTitle": "Sagatavot labojumu",
   "directFix": "Rediģē ierakstu un ierosini pull request, vai atver issue ar ieteikto formulējumu.",
   "reviewLink": "Pārbaudi esošos pull requestus",
-  "availability": "Pieejams {count} valodās un reģionālajos variantos"
+  "availability": "Pieejams {count} valodās un reģionālajos variantos",
+  "entriesTotal": "Kataloga ieraksti",
+  "entriesShown": "Pieejamās definīcijas",
+  "entriesHold": "Aizturēti pārbaudei",
+  "legendCounts": "Ieraksts var būt katalogā, kamēr tā definīcija tiek pārbaudīta. Pieejamajā skaitā nav iekļautas aizturētās definīcijas un tulkojumi, kas atkāpjas uz angļu valodu."
 }

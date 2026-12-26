@@ -236,5 +236,9 @@
   "draftTitle": "Preparar uma correção",
   "directFix": "Edite a entrada e proponha um pull request, ou abra uma issue com o texto que você sugere.",
   "reviewLink": "Ver pull requests existentes",
-  "availability": "Disponível em {count} idiomas e variantes regionais"
+  "availability": "Disponível em {count} idiomas e variantes regionais",
+  "entriesTotal": "Entradas no catálogo",
+  "entriesShown": "Definições disponíveis",
+  "entriesHold": "Retidas para revisão",
+  "legendCounts": "Uma entrada pode estar no catálogo enquanto sua definição está sendo verificada. A contagem de disponíveis exclui definições retidas e traduções que recorrem ao inglês."
 }
