@@ -232,8 +232,8 @@
   "mailHelp": "Chaza iphutha bese uphakamisa amagama angcono. Ungafaki imininingwane yomuntu siqu nemininingwane yekhasi lokusebenza.",
   "draft": "Vula uhlaka lwe-imeyili",
   "copyDraft": "Kopisha isiphakamiso",
-  "sendHelp": "Buyekeza uhlaka kuhlelo lwakho lwe-imeyili ngaphambi kokuluthumela. Ungakwazi futhi ukukopisha isiphakamiso sakho bese usithumela nge-imeyili ku-",
+  "sendHelp": "Buyekeza umlayezo kuhlelo lwakho lwe-imeyili ngaphambi kokuwuthumela. Uma okusalungiswa kungavuleki, kopisha isiphakamiso sakho bese usithumela ku-imeyili ekheli elingezansi.",
   "copiedDraft": "Isiphakamiso sikopishiwe",
   "manual": "Khetha bese ukopisha umbhalo ongezansi.",
-  "emailHelp": "Vula igama ngolimi lwakho bese ukhetha “Phakamisa isilungiso ngaphandle kwe-GitHub” ukuze uthumele impendulo yakho nge-imeyili."
+  "emailHelp": "Ukuphakamisa ukulungiswa nge-imeyili, vula ithemu ngolimi lwakho bese usebenzisa ifomu elingaphansi komqondo."
 }

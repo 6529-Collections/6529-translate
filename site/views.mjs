@@ -797,7 +797,7 @@ export function render({
       '"></textarea></div>' +
       "<p>" +
       t("sendHelp") +
-      ' <bdi>support@6529.io</bdi></p><small dir="ltr">' +
+      '<br><bdi>support@6529.io</bdi></p><small dir="ltr">' +
       id +
       " · " +
       l +

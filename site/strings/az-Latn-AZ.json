@@ -232,8 +232,8 @@
   "mailHelp": "Səhvi təsvir edin və daha yaxşı ifadə təklif edin. Şəxsi məlumatları və pul kisəsi detallarını qeyd etməyin.",
   "draft": "E-poçt qaralamasını açın",
   "copyDraft": "Təklifi kopyalayın",
-  "sendHelp": "Göndərməzdən əvvəl qaralamanı e-poçt tətbiqinizdə nəzərdən keçirin. Təklifinizi kopyalayıb bu ünvana da göndərə bilərsiniz",
+  "sendHelp": "Mesajı göndərməzdən əvvəl e-poçt tətbiqinizdə yoxlayın. Qaralama açılmırsa, təklifinizi kopyalayıb aşağıdakı ünvana e-poçtla göndərin.",
   "copiedDraft": "Təklif kopyalandı",
   "manual": "Aşağıdakı mətni seçin və kopyalayın.",
-  "emailHelp": "Termini öz dilinizdə açın və rəyinizi e-poçtla göndərmək üçün “GitHub olmadan düzəliş təklif edin” seçimini edin."
+  "emailHelp": "Düzəlişi e-poçtla təklif etmək üçün öz dilinizdə bir termini açın və girişin altındakı formadan istifadə edin."
 }

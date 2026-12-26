@@ -232,8 +232,8 @@
   "mailHelp": "Beschreibe den Fehler und schlage eine bessere Formulierung vor. Lass persönliche Informationen und Wallet-Details weg.",
   "draft": "E-Mail-Entwurf öffnen",
   "copyDraft": "Vorschlag kopieren",
-  "sendHelp": "Prüfe den Entwurf in deiner E-Mail-App, bevor du ihn sendest. Du kannst deinen Vorschlag auch kopieren und per E-Mail senden an",
+  "sendHelp": "Prüfen Sie die Nachricht in Ihrer E-Mail-App, bevor Sie sie senden. Wenn sich der Entwurf nicht öffnet, kopieren Sie Ihren Vorschlag und senden Sie ihn per E-Mail an die unten stehende Adresse.",
   "copiedDraft": "Vorschlag kopiert",
   "manual": "Wähle den Text unten aus und kopiere ihn.",
-  "emailHelp": "Öffne einen Begriff in deiner Sprache und wähle „Korrektur ohne GitHub vorschlagen“, um dein Feedback per E-Mail zu senden."
+  "emailHelp": "Um eine Korrektur per E-Mail vorzuschlagen, öffnen Sie einen Begriff in Ihrer Sprache und verwenden Sie das Formular unter dem Eintrag."
 }

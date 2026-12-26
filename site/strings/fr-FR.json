@@ -232,8 +232,8 @@
   "mailHelp": "Décrivez l'erreur et proposez une meilleure formulation. N'indiquez pas d'informations personnelles ni de détails de portefeuille.",
   "draft": "Ouvrir le brouillon d'e-mail",
   "copyDraft": "Copier la suggestion",
-  "sendHelp": "Relisez le brouillon dans votre application d'e-mail avant de l'envoyer. Vous pouvez aussi copier votre suggestion et l'envoyer par e-mail à",
+  "sendHelp": "Relisez le message dans votre application de messagerie avant de l'envoyer. Si le brouillon ne s'ouvre pas, copiez votre suggestion et envoyez-la par e-mail à l'adresse ci-dessous.",
   "copiedDraft": "Suggestion copiée",
   "manual": "Sélectionnez et copiez le texte ci-dessous.",
-  "emailHelp": "Ouvrez un terme dans votre langue et choisissez « Proposer une correction sans GitHub » pour envoyer votre retour par e-mail."
+  "emailHelp": "Pour proposer une correction par e-mail, ouvrez un terme dans votre langue et utilisez le formulaire situé sous l'entrée."
 }

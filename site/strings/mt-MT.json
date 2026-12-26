@@ -232,8 +232,8 @@
   "mailHelp": "Iddeskrivi l-iżball u ssuġġerixxi kliem aħjar. Ħalli barra informazzjoni personali u dettalji tal-wallet.",
   "draft": "Iftaħ abbozz tal-email",
   "copyDraft": "Ikkopja s-suġġeriment",
-  "sendHelp": "Irrevedi l-abbozz fl-app tal-email tiegħek qabel tibgħatu. Tista' wkoll tikkopja s-suġġeriment tiegħek u tibgħatu bl-email lil",
+  "sendHelp": "Iċċekkja l-messaġġ fl-app tal-email tiegħek qabel ma tibgħatu. Jekk l-abbozz ma jinfetaħx, ikkopja s-suġġeriment tiegħek u ibgħatu bl-email lill-indirizz hawn taħt.",
   "copiedDraft": "Suġġeriment ikkupjat",
   "manual": "Agħżel u kkopja t-test hawn taħt.",
-  "emailHelp": "Iftaħ terminu bil-lingwa tiegħek u agħżel “Issuġġerixxi korrezzjoni mingħajr GitHub” biex tibgħat il-feedback tiegħek bl-email."
+  "emailHelp": "Biex tissuġġerixxi korrezzjoni bl-email, iftaħ terminu bil-lingwa tiegħek u uża l-formola taħt id-dħul."
 }

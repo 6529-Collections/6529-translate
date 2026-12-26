@@ -232,8 +232,8 @@
   "mailHelp": "Descreva o erro e sugira uma redação melhor. Não inclua informações pessoais nem dados de carteira.",
   "draft": "Abrir rascunho de e-mail",
   "copyDraft": "Copiar sugestão",
-  "sendHelp": "Revise o rascunho no seu aplicativo de e-mail antes de enviá-lo. Você também pode copiar sua sugestão e enviá-la por e-mail para",
+  "sendHelp": "Revise a mensagem no seu aplicativo de e-mail antes de enviá-la. Se o rascunho não abrir, copie sua sugestão e envie por e-mail para o endereço abaixo.",
   "copiedDraft": "Sugestão copiada",
   "manual": "Selecione e copie o texto abaixo.",
-  "emailHelp": "Abra um termo no seu idioma e escolha “Sugerir uma correção sem GitHub” para enviar seu feedback por e-mail."
+  "emailHelp": "Para sugerir uma correção por e-mail, abra um termo no seu idioma e use o formulário abaixo da entrada."
 }

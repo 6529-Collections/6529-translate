@@ -232,8 +232,8 @@
   "mailHelp": "Opíšte chybu a navrhnite lepšie znenie. Neuvádzajte osobné údaje ani údaje o peňaženke.",
   "draft": "Otvoriť koncept e-mailu",
   "copyDraft": "Kopírovať návrh",
-  "sendHelp": "Pred odoslaním si skontrolujte koncept v e-mailovej aplikácii. Návrh môžete aj skopírovať a poslať e-mailom na adresu",
+  "sendHelp": "Pred odoslaním skontrolujte správu vo svojej e-mailovej aplikácii. Ak sa koncept neotvorí, skopírujte svoj návrh a pošlite ho e-mailom na adresu nižšie.",
   "copiedDraft": "Návrh skopírovaný",
   "manual": "Vyberte a skopírujte text nižšie.",
-  "emailHelp": "Otvorte pojem vo svojom jazyku a vyberte „Navrhnite opravu bez GitHubu“, aby ste poslali spätnú väzbu e-mailom."
+  "emailHelp": "Ak chcete navrhnúť opravu e-mailom, otvorte výraz vo svojom jazyku a použite formulár pod heslom."
 }

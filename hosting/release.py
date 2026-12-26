@@ -105,7 +105,8 @@ def upload(client, bucket, commit, paths, workers):
         raw = file.read_bytes()
         if file.suffix == ".html":
             require(f'name="release" content="{commit}"'.encode() in raw, "Stale page " + key)
-        body = gzip.compress(raw, compresslevel=5, mtime=0)
+        # CloudFront negotiates gzip or Brotli with the reader. Keep identity available.
+        body = raw
         digest = hashlib.md5(body, usedforsecurity=False).digest()
         if key in prior:
             require(prior[key] == digest.hex(), "Conflicting object " + key)
@@ -116,7 +117,7 @@ def upload(client, bucket, commit, paths, workers):
             cache = ("public, max-age=31536000, immutable" if key.startswith("assets/")
                      else "public, max-age=0, s-maxage=3600, must-revalidate")
             reply = client.put_object(Bucket=bucket, Key=key, Body=body, ContentType=kind,
-                                      ContentEncoding="gzip", ServerSideEncryption="AES256",
+                                      ServerSideEncryption="AES256",
                                       ContentMD5=base64.b64encode(digest).decode(),
                                       CacheControl=cache, IfNoneMatch="*")
             require(reply["ETag"].strip('"') == digest.hex() and
@@ -181,7 +182,8 @@ def main():
     assets = f"assets/{args.commit}/"
     release = f"releases/{args.commit}/"
     response = s3.get_object(Bucket=bucket, Key=assets + "index.json")
-    index = json.loads(gzip.decompress(response["Body"].read()))
+    payload = response["Body"].read()
+    index = json.loads(gzip.decompress(payload) if response.get("ContentEncoding") == "gzip" else payload)
     require(index["commit"] == args.commit, "Wrong asset release")
     expected = {k if k.startswith(assets) else release + k for k in names(index, assets)}
     pages = s3.get_paginator("list_objects_v2")

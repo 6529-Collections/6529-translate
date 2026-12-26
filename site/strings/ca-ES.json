@@ -232,8 +232,8 @@
   "mailHelp": "Descriu l'error i suggereix una redacció millor. No hi incloguis informació personal ni dades de cartera.",
   "draft": "Obre l'esborrany de correu",
   "copyDraft": "Copia el suggeriment",
-  "sendHelp": "Revisa l'esborrany a la teva aplicació de correu abans d'enviar-lo. També pots copiar el suggeriment i enviar-lo per correu a",
+  "sendHelp": "Revisa el missatge a l'aplicació de correu abans d'enviar-lo. Si l'esborrany no s'obre, copia el teu suggeriment i envia'l per correu electrònic a l'adreça següent.",
   "copiedDraft": "Suggeriment copiat",
   "manual": "Selecciona i copia el text següent.",
-  "emailHelp": "Obre un terme en el teu idioma i tria «Suggereix una correcció sense GitHub» per enviar els teus comentaris per correu electrònic."
+  "emailHelp": "Per suggerir una correcció per correu electrònic, obre un terme en la teva llengua i utilitza el formulari que hi ha sota l'entrada."
 }

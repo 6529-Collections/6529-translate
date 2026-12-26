@@ -127,8 +127,19 @@ async function start() {
     expand(open);
     if (open) nav.querySelector("a").focus();
   });
+  for (const link of nav.querySelectorAll("a")) {
+    const show = () => link.classList.remove("dismissed");
+    link.addEventListener("pointerenter", show);
+    link.addEventListener("focus", show);
+  }
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    if (e.key !== "Escape") return;
+    for (const link of nav.querySelectorAll("a:hover, a:focus-visible"))
+      link.classList.add("dismissed");
+    if (
+      (nav.contains(e.target) || menu.contains(e.target)) &&
+      menu.getAttribute("aria-expanded") === "true"
+    ) {
       expand(false);
       menu.focus();
     }

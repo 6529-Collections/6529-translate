@@ -232,8 +232,8 @@
   "mailHelp": "Përshkruani gabimin dhe sugjeroni formulim më të mirë. Mos jepni informacione personale ose detaje të portofolit.",
   "draft": "Hapni draftin e emailit",
   "copyDraft": "Kopjoni sugjerimin",
-  "sendHelp": "Rishikoni draftin në aplikacionin tuaj të emailit përpara se ta dërgoni. Mund të kopjoni gjithashtu sugjerimin tuaj dhe t'ia dërgoni me email",
+  "sendHelp": "Rishiko mesazhin në aplikacionin tënd të emailit përpara se ta dërgosh. Nëse drafti nuk hapet, kopjo sugjerimin tënd dhe dërgoje me email në adresën më poshtë.",
   "copiedDraft": "Sugjerimi u kopjua",
   "manual": "Zgjidhni dhe kopjoni tekstin më poshtë.",
-  "emailHelp": "Hapni një term në gjuhën tuaj dhe zgjidhni “Sugjeroni një korrigjim pa GitHub” për të dërguar komentet tuaja me email."
+  "emailHelp": "Për të sugjeruar një korrigjim me email, hap një term në gjuhën tënde dhe përdor formularin poshtë zërit."
 }

@@ -232,8 +232,8 @@
   "mailHelp": "Kirjelda viga ja soovita paremat sõnastust. Ära lisa isikuandmeid ega rahakoti andmeid.",
   "draft": "Ava e-kirja mustand",
   "copyDraft": "Kopeeri soovitus",
-  "sendHelp": "Enne saatmist vaata mustand oma e-posti rakenduses üle. Võid ka soovituse kopeerida ja saata e-postiga aadressile",
+  "sendHelp": "Enne saatmist vaata sõnum oma e-posti rakenduses üle. Kui mustand ei avane, kopeeri oma ettepanek ja saada see allpool olevale aadressile.",
   "copiedDraft": "Soovitus kopeeritud",
   "manual": "Vali ja kopeeri allolev tekst.",
-  "emailHelp": "Ava termin oma keeles ja vali „Soovita parandust ilma GitHubita“, et saata tagasiside e-postiga."
+  "emailHelp": "Paranduse e-posti teel esitamiseks ava oma keeles mõiste ja kasuta kirje all olevat vormi."
 }

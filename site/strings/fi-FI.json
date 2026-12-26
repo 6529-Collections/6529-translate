@@ -232,8 +232,8 @@
   "mailHelp": "Kuvaile virhe ja ehdota parempaa sanamuotoa. Älä sisällytä henkilötietoja tai lompakon tietoja.",
   "draft": "Avaa sähköpostiluonnos",
   "copyDraft": "Kopioi ehdotus",
-  "sendHelp": "Tarkista luonnos sähköpostisovelluksessasi ennen lähettämistä. Voit myös kopioida ehdotuksesi ja lähettää sen sähköpostitse osoitteeseen",
+  "sendHelp": "Tarkista viesti sähköpostisovelluksessasi ennen sen lähettämistä. Jos luonnosta ei avaudu, kopioi ehdotuksesi ja lähetä se sähköpostitse alla olevaan osoitteeseen.",
   "copiedDraft": "Ehdotus kopioitu",
   "manual": "Valitse ja kopioi alla oleva teksti.",
-  "emailHelp": "Avaa termi omalla kielelläsi ja valitse ”Ehdota korjausta ilman GitHubia” lähettääksesi palautteesi sähköpostitse."
+  "emailHelp": "Jos haluat ehdottaa korjausta sähköpostitse, avaa termi omalla kielelläsi ja käytä merkinnän alla olevaa lomaketta."
 }

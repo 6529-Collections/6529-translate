@@ -232,8 +232,8 @@
   "mailHelp": "Descrivi l'errore e proponi una formulazione migliore. Non inserire informazioni personali né dettagli del wallet.",
   "draft": "Apri bozza email",
   "copyDraft": "Copia suggerimento",
-  "sendHelp": "Controlla la bozza nella tua app di posta prima di inviarla. Puoi anche copiare il suggerimento e inviarlo via email a",
+  "sendHelp": "Controlla il messaggio nella tua app di posta elettronica prima di inviarlo. Se la bozza non si apre, copia il tuo suggerimento e invialo via email all'indirizzo indicato di seguito.",
   "copiedDraft": "Suggerimento copiato",
   "manual": "Seleziona e copia il testo qui sotto.",
-  "emailHelp": "Apri un termine nella tua lingua e scegli “Suggerisci una correzione senza GitHub” per inviare il tuo feedback via email."
+  "emailHelp": "Per suggerire una correzione via email, apri un termine nella tua lingua e utilizza il modulo sotto la voce."
 }

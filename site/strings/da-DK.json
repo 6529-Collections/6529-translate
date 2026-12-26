@@ -232,8 +232,8 @@
   "mailHelp": "Beskriv fejlen, og foreslå en bedre formulering. Undlad personlige oplysninger og oplysninger om din tegnebog.",
   "draft": "Åbn e-mailkladde",
   "copyDraft": "Kopiér forslag",
-  "sendHelp": "Gennemgå kladden i din e-mailapp, før du sender den. Du kan også kopiere dit forslag og sende det pr. e-mail til",
+  "sendHelp": "Gennemgå beskeden i din e-mailapp, før du sender den. Hvis kladden ikke åbner, skal du kopiere dit forslag og sende det pr. e-mail til adressen nedenfor.",
   "copiedDraft": "Forslag kopieret",
   "manual": "Markér og kopiér teksten nedenfor.",
-  "emailHelp": "Åbn et begreb på dit sprog, og vælg “Foreslå en rettelse uden GitHub” for at sende din feedback pr. e-mail."
+  "emailHelp": "Hvis du vil foreslå en rettelse pr. e-mail, skal du åbne et udtryk på dit sprog og bruge formularen under opslaget."
 }

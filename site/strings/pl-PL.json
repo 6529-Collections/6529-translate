@@ -232,8 +232,8 @@
   "mailHelp": "Opisz błąd i zaproponuj lepsze sformułowanie. Nie podawaj danych osobowych ani szczegółów portfela.",
   "draft": "Otwórz szkic e-maila",
   "copyDraft": "Skopiuj sugestię",
-  "sendHelp": "Sprawdź szkic w aplikacji e-mail przed wysłaniem. Możesz też skopiować swoją sugestię i wysłać ją e-mailem na adres",
+  "sendHelp": "Przejrzyj wiadomość w aplikacji pocztowej przed jej wysłaniem. Jeśli wersja robocza się nie otworzy, skopiuj swoją sugestię i wyślij ją na adres podany poniżej.",
   "copiedDraft": "Sugestia skopiowana",
   "manual": "Zaznacz i skopiuj tekst poniżej.",
-  "emailHelp": "Otwórz termin w swoim języku i wybierz „Zaproponuj poprawkę bez GitHuba”, aby przesłać opinię e-mailem."
+  "emailHelp": "Aby zasugerować poprawkę e-mailem, otwórz termin w swoim języku i skorzystaj z formularza pod hasłem."
 }

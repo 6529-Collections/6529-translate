@@ -232,8 +232,8 @@
   "mailHelp": "Jelasake kesalahane lan usulake tembung sing luwih apik. Aja nyantumake informasi pribadi lan rincian dompet.",
   "draft": "Bukak draf email",
   "copyDraft": "Salin usulan",
-  "sendHelp": "Priksa draf ing aplikasi email sadurunge ngirim. Sampeyan uga bisa nyalin usulan lan ngirim email menyang",
+  "sendHelp": "Delengen pesen ing aplikasi email sampeyan sadurunge ngirim. Yen draf ora mbukak, salin saran sampeyan banjur kirim menyang alamat ing ngisor iki.",
   "copiedDraft": "Usulan wis disalin",
   "manual": "Pilih lan salin teks ing ngisor iki.",
-  "emailHelp": "Bukak istilah ing basamu banjur pilih “Usulake koreksi tanpa GitHub” kanggo ngirim umpan balik liwat email."
+  "emailHelp": "Kanggo menehi saran koreksi liwat email, bukak istilah ing basa sampeyan banjur gunakake formulir ing ngisor entri kasebut."
 }

@@ -232,8 +232,8 @@
   "mailHelp": "Terangkan kesilapan dan cadangkan perkataan yang lebih baik. Jangan sertakan maklumat peribadi dan butiran dompet.",
   "draft": "Buka draf e-mel",
   "copyDraft": "Salin cadangan",
-  "sendHelp": "Semak draf dalam aplikasi e-mel anda sebelum menghantarnya. Anda juga boleh menyalin cadangan anda dan menghantarnya melalui e-mel kepada",
+  "sendHelp": "Semak mesej dalam aplikasi e-mel anda sebelum menghantarnya. Jika draf tidak dibuka, salin cadangan anda dan hantarkannya melalui e-mel ke alamat di bawah.",
   "copiedDraft": "Cadangan disalin",
   "manual": "Pilih dan salin teks di bawah.",
-  "emailHelp": "Buka istilah dalam bahasa anda dan pilih “Cadangkan pembetulan tanpa GitHub” untuk menghantar maklum balas melalui e-mel."
+  "emailHelp": "Untuk mencadangkan pembetulan melalui e-mel, buka istilah dalam bahasa anda dan gunakan borang di bawah entri."
 }

@@ -232,8 +232,8 @@
   "mailHelp": "Hatayı açıklayın ve daha iyi bir ifade önerin. Kişisel bilgileri ve cüzdan ayrıntılarını eklemeyin.",
   "draft": "E-posta taslağını aç",
   "copyDraft": "Öneriyi kopyala",
-  "sendHelp": "Göndermeden önce taslağı e-posta uygulamanızda gözden geçirin. Önerinizi kopyalayıp şu adrese de e-posta ile gönderebilirsiniz:",
+  "sendHelp": "Göndermeden önce mesajı e-posta uygulamanızda gözden geçirin. Taslak açılmazsa önerinizi kopyalayıp aşağıdaki adrese e-posta ile gönderin.",
   "copiedDraft": "Öneri kopyalandı",
   "manual": "Aşağıdaki metni seçip kopyalayın.",
-  "emailHelp": "Kendi dilinizde bir terim açın ve geri bildiriminizi e-posta ile göndermek için “GitHub olmadan düzeltme öner” seçeneğini seçin."
+  "emailHelp": "E-posta ile düzeltme önermek için kendi dilinizde bir terim açın ve girişin altındaki formu kullanın."
 }

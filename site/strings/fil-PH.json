@@ -232,8 +232,8 @@
   "mailHelp": "Ilarawan ang pagkakamali at magmungkahi ng mas angkop na pananalita. Huwag isama ang personal na impormasyon at mga detalye ng wallet.",
   "draft": "Buksan ang email draft",
   "copyDraft": "Kopyahin ang mungkahi",
-  "sendHelp": "Suriin ang draft sa iyong email app bago ito ipadala. Maaari mo ring kopyahin ang iyong mungkahi at ipadala ito sa",
+  "sendHelp": "Suriin ang mensahe sa iyong email app bago ito ipadala. Kung hindi bumubukas ang draft, kopyahin ang iyong suhestiyon at ipadala ito sa email address sa ibaba.",
   "copiedDraft": "Nakopya ang mungkahi",
   "manual": "Piliin at kopyahin ang teksto sa ibaba.",
-  "emailHelp": "Buksan ang isang termino sa iyong wika at piliin ang “Magmungkahi ng pagwawasto nang walang GitHub” upang ipadala ang iyong feedback sa pamamagitan ng email."
+  "emailHelp": "Upang magmungkahi ng pagwawasto sa pamamagitan ng email, buksan ang isang termino sa iyong wika at gamitin ang form sa ibaba ng entry."
 }

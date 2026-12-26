@@ -232,8 +232,8 @@
   "mailHelp": "Eleza kosa na pendekeza maneno bora. Usiweke taarifa binafsi wala maelezo ya pochi.",
   "draft": "Fungua rasimu ya barua pepe",
   "copyDraft": "Nakili pendekezo",
-  "sendHelp": "Kagua rasimu katika programu yako ya barua pepe kabla ya kuituma. Unaweza pia kunakili pendekezo lako na kulituma kwa barua pepe kwa",
+  "sendHelp": "Kagua ujumbe kwenye programu yako ya barua pepe kabla ya kuutuma. Ikiwa rasimu haifunguki, nakili pendekezo lako na ulitume kwa barua pepe kwa anwani iliyo hapa chini.",
   "copiedDraft": "Pendekezo limenakiliwa",
   "manual": "Chagua na nakili maandishi hapa chini.",
-  "emailHelp": "Fungua neno katika lugha yako na uchague “Pendekeza marekebisho bila GitHub” ili kutuma maoni yako kwa barua pepe."
+  "emailHelp": "Ili kupendekeza marekebisho kwa barua pepe, fungua neno katika lugha yako na utumie fomu iliyo chini ya kiingilio."
 }

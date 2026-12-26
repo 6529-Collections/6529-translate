@@ -39,7 +39,6 @@ export function synth({
     stackName: name,
     description: "Dedicated static dictionary for " + label,
     synthesizer: new BootstraplessSynthesizer(),
-    terminationProtection: true,
   });
   stack.templateOptions.templateFormatVersion = "2010-09-09";
   new CfnParameter(stack, "ReleaseId", {

@@ -232,8 +232,8 @@
   "mailHelp": "Describe o erro e suxire unha redacción mellor. Non inclúas información persoal nin datos da carteira.",
   "draft": "Abrir borrador de correo",
   "copyDraft": "Copiar suxestión",
-  "sendHelp": "Revisa o borrador na túa aplicación de correo antes de envialo. Tamén podes copiar a túa suxestión e enviala por correo a",
+  "sendHelp": "Revisa a mensaxe na túa aplicación de correo antes de enviala. Se o borrador non se abre, copia a túa suxestión e envíaa por correo ao enderezo que aparece a continuación.",
   "copiedDraft": "Suxestión copiada",
   "manual": "Selecciona e copia o texto de abaixo.",
-  "emailHelp": "Abre un termo na túa lingua e escolle «Suxire unha corrección sen GitHub» para enviar os teus comentarios por correo."
+  "emailHelp": "Para suxerir unha corrección por correo electrónico, abre un termo na túa lingua e usa o formulario que aparece debaixo da entrada."
 }

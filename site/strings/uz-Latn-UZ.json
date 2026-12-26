@@ -232,8 +232,8 @@
   "mailHelp": "Xatoni tavsiflang va yaxshiroq ifoda taklif qiling. Shaxsiy ma’lumotlar va hamyon tafsilotlarini qoldirmang.",
   "draft": "Email qoralamasini ochish",
   "copyDraft": "Taklifni nusxalash",
-  "sendHelp": "Yuborishdan oldin qoralamani email ilovangizda ko‘rib chiqing. Taklifingizni nusxalab, quyidagi manzilga ham yuborishingiz mumkin",
+  "sendHelp": "Xabarni yuborishdan oldin elektron pochta ilovangizdagi xabarni ko'rib chiqing. Agar qoralama ochilmasa, taklifingizni nusxalab, quyidagi manzilga elektron pochta orqali yuboring.",
   "copiedDraft": "Taklif nusxalandi",
   "manual": "Quyidagi matnni belgilab, nusxalang.",
-  "emailHelp": "Atamani o‘z tilingizda oching va fikringizni email orqali yuborish uchun “GitHub’siz tuzatish taklif qilish”ni tanlang."
+  "emailHelp": "Tuzatishni elektron pochta orqali taklif qilish uchun o'z tilingizdagi atamani oching va yozuv ostidagi shakldan foydalaning."
 }

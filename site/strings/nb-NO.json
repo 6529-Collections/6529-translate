@@ -232,8 +232,8 @@
   "mailHelp": "Beskriv feilen og foreslå bedre ordlyd. Utelat personopplysninger og lommebokdetaljer.",
   "draft": "Åpne e-postutkast",
   "copyDraft": "Kopier forslag",
-  "sendHelp": "Se gjennom utkastet i e-postappen din før du sender det. Du kan også kopiere forslaget ditt og sende det på e-post til",
+  "sendHelp": "Se gjennom meldingen i e-postappen din før du sender den. Hvis utkastet ikke åpnes, kopier forslaget ditt og send det på e-post til adressen nedenfor.",
   "copiedDraft": "Forslaget er kopiert",
   "manual": "Merk og kopier teksten nedenfor.",
-  "emailHelp": "Åpne et begrep på ditt språk og velg «Foreslå en rettelse uten GitHub» for å sende tilbakemeldingen din på e-post."
+  "emailHelp": "For å foreslå en rettelse på e-post, åpne et begrep på ditt språk og bruk skjemaet under oppføringen."
 }

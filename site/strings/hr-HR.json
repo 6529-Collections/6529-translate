@@ -232,8 +232,8 @@
   "mailHelp": "Opišite pogrešku i predložite bolji tekst. Nemojte navoditi osobne podatke ni podatke o novčaniku.",
   "draft": "Otvori nacrt e-pošte",
   "copyDraft": "Kopiraj prijedlog",
-  "sendHelp": "Pregledajte nacrt u aplikaciji za e-poštu prije slanja. Možete i kopirati svoj prijedlog i poslati ga e-poštom na",
+  "sendHelp": "Pregledajte poruku u svojoj aplikaciji za e-poštu prije nego što je pošaljete. Ako se nacrt ne otvori, kopirajte svoj prijedlog i pošaljite ga e-poštom na adresu u nastavku.",
   "copiedDraft": "Prijedlog kopiran",
   "manual": "Odaberite i kopirajte tekst u nastavku.",
-  "emailHelp": "Otvorite pojam na svom jeziku i odaberite „Predložite ispravak bez GitHuba” kako biste poslali povratne informacije e-poštom."
+  "emailHelp": "Kako biste predložili ispravak e-poštom, otvorite pojam na svom jeziku i upotrijebite obrazac ispod unosa."
 }

@@ -232,8 +232,8 @@
   "mailHelp": "Mô tả lỗi và đề xuất cách diễn đạt tốt hơn. Không đưa thông tin cá nhân và chi tiết ví.",
   "draft": "Mở bản nháp email",
   "copyDraft": "Sao chép đề xuất",
-  "sendHelp": "Xem lại bản nháp trong ứng dụng email trước khi gửi. Bạn cũng có thể sao chép đề xuất và gửi email đến",
+  "sendHelp": "Hãy xem lại tin nhắn trong ứng dụng email của bạn trước khi gửi. Nếu bản nháp không mở được, hãy sao chép đề xuất của bạn và gửi email đến địa chỉ bên dưới.",
   "copiedDraft": "Đã sao chép đề xuất",
   "manual": "Chọn và sao chép văn bản bên dưới.",
-  "emailHelp": "Mở một thuật ngữ bằng ngôn ngữ của bạn và chọn “Đề xuất chỉnh sửa không cần GitHub” để gửi phản hồi qua email."
+  "emailHelp": "Để đề xuất chỉnh sửa qua email, hãy mở một thuật ngữ bằng ngôn ngữ của bạn và sử dụng biểu mẫu bên dưới mục nhập."
 }

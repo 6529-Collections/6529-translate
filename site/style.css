@@ -204,8 +204,8 @@ h2,
   max-width: 220px;
   visibility: hidden;
 }
-.bar nav a:hover span,
-.bar nav a:focus-visible span {
+.bar nav a:hover:not(.dismissed) span,
+.bar nav a:focus-visible:not(.dismissed) span {
   visibility: visible;
 }
 

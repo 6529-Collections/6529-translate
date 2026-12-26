@@ -232,8 +232,8 @@
   "mailHelp": "Beskriv felet och föreslå bättre formulering. Utelämna personuppgifter och plånboksuppgifter.",
   "draft": "Öppna e-postutkast",
   "copyDraft": "Kopiera förslag",
-  "sendHelp": "Granska utkastet i din e-postapp innan du skickar det. Du kan också kopiera ditt förslag och skicka det via e-post till",
+  "sendHelp": "Granska meddelandet i din e-postapp innan du skickar det. Om utkastet inte öppnas kan du kopiera ditt förslag och skicka det med e-post till adressen nedan.",
   "copiedDraft": "Förslaget har kopierats",
   "manual": "Markera och kopiera texten nedan.",
-  "emailHelp": "Öppna en term på ditt språk och välj ”Föreslå en rättelse utan GitHub” för att skicka din feedback via e-post."
+  "emailHelp": "För att föreslå en rättelse via e-post öppnar du en term på ditt språk och använder formuläret under posten."
 }

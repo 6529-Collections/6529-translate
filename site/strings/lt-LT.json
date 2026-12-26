@@ -232,8 +232,8 @@
   "mailHelp": "Aprašykite klaidą ir pasiūlykite geresnę formuluotę. Nenurodykite asmeninės informacijos ir piniginės duomenų.",
   "draft": "Atidaryti el. laiško juodraštį",
   "copyDraft": "Kopijuoti pasiūlymą",
-  "sendHelp": "Prieš siųsdami peržiūrėkite juodraštį savo el. pašto programoje. Taip pat galite nukopijuoti pasiūlymą ir išsiųsti jį el. paštu",
+  "sendHelp": "Prieš siųsdami peržiūrėkite žinutę savo el. pašto programoje. Jei juodraštis neatsidaro, nukopijuokite savo pasiūlymą ir išsiųskite jį el. paštu toliau nurodytu adresu.",
   "copiedDraft": "Pasiūlymas nukopijuotas",
   "manual": "Pažymėkite ir nukopijuokite toliau pateiktą tekstą.",
-  "emailHelp": "Atidarykite terminą savo kalba ir pasirinkite „Pasiūlyti pataisą be GitHub“, kad atsiųstumėte atsiliepimą el. paštu."
+  "emailHelp": "Norėdami pasiūlyti pataisymą el. paštu, atidarykite terminą savo kalba ir naudokite formą po įrašu."
 }

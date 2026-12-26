@@ -232,8 +232,8 @@
   "mailHelp": "Beskryf die fout en stel beter bewoording voor. Laat persoonlike inligting en beursiebesonderhede weg.",
   "draft": "Maak e-poskonsep oop",
   "copyDraft": "Kopieer voorstel",
-  "sendHelp": "Kyk die konsep in jou e-posprogram na voordat jy dit stuur. Jy kan ook jou voorstel kopieer en dit per e-pos stuur na",
+  "sendHelp": "Gaan die boodskap in jou e-posprogram na voordat jy dit stuur. As die konsep nie oopmaak nie, kopieer jou voorstel en e-pos dit na die adres hieronder.",
   "copiedDraft": "Voorstel gekopieer",
   "manual": "Kies en kopieer die teks hieronder.",
-  "emailHelp": "Maak 'n term in jou taal oop en kies “Stel 'n regstelling voor sonder GitHub” om jou terugvoer per e-pos te stuur."
+  "emailHelp": "Om 'n regstelling per e-pos voor te stel, maak 'n term in jou taal oop en gebruik die vorm onder die inskrywing."
 }

@@ -89,7 +89,8 @@ STACK=TranslateClone
 test "$(aws sts get-caller-identity --query Account --output text)" = "$ACCOUNT" || exit 1
 aws cloudformation deploy --stack-name "$STACK" \
   --template-file hosting/cdk.out/TranslateClone.template.json
-aws cloudformation describe-stacks --stack-name "$STACK" --query 'Stacks[0].Outputs'
+aws cloudformation update-termination-protection --enable-termination-protection --stack-name "$STACK"
+aws cloudformation describe-stacks --stack-name "$STACK" --query 'Stacks[0].[EnableTerminationProtection,Outputs]'
 ```
 
 Copy the **DistributionDomainName** output into `DOMAIN` below. The
@@ -120,8 +121,9 @@ python hosting/release.py check "$SHA" --domain "$DOMAIN"
 python hosting/release.py upload "$SHA" --domain "$DOMAIN" --stack "$STACK" --account "$ACCOUNT"
 ```
 
-The tool checks the expected paths and commit, compresses each object,
-checks the upload and compares the remote inventory. It refuses conflicting
+The tool checks the expected paths and commit, verifies each upload and
+compares the remote inventory. CloudFront handles compression for clients
+that accept it. The tool refuses conflicting
 objects. An interrupted upload can resume from the same build. Never upload
 a checkout or a local environment file.
 
@@ -147,6 +149,7 @@ and served version before doing anything else. To roll back, select the
 previous verified commit using its matching release tool. Set
 `--expected` to the current release. Never roll back to an empty preview.
 
-When retiring a clone, remove custom DNS records first. Delete only your own
+When retiring a clone, remove custom DNS records first. Check your account,
+stack and domain before disabling termination protection. Delete only your own
 stack and check for retained resources. The content bucket is retained
 after stack deletion and can still incur storage charges.

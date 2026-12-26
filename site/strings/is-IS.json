@@ -232,8 +232,8 @@
   "mailHelp": "Lýstu villunni og leggðu til betri orðalag. Slepptu persónuupplýsingum og veskiupplýsingum.",
   "draft": "Opna tölvupóstdrög",
   "copyDraft": "Afrita tillögu",
-  "sendHelp": "Farðu yfir drögin í tölvupóstforritinu þínu áður en þú sendir þau. Þú getur líka afritað tillöguna þína og sent hana í tölvupósti á",
+  "sendHelp": "Farðu yfir skilaboðin í tölvupóstforritinu þínu áður en þú sendir þau. Ef dröginn opnast ekki skaltu afrita tillögu þína og senda hana í tölvupósti á netfangið hér fyrir neðan.",
   "copiedDraft": "Tillaga afrituð",
   "manual": "Veldu og afritaðu textann hér fyrir neðan.",
-  "emailHelp": "Opnaðu hugtak á þínu tungumáli og veldu „Leggðu til leiðréttingu án GitHub“ til að senda athugasemd þína í tölvupósti."
+  "emailHelp": "Til að leggja til leiðréttingu í tölvupósti skaltu opna hugtak á þínu tungumáli og nota eyðublaðið fyrir neðan færsluna."
 }

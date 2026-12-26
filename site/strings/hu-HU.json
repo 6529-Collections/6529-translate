@@ -232,8 +232,8 @@
   "mailHelp": "Írja le a hibát, és javasoljon jobb megfogalmazást. Ne adjon meg személyes adatokat és tárcsaadatokat.",
   "draft": "E-mail-piszkozat megnyitása",
   "copyDraft": "Javaslat másolása",
-  "sendHelp": "Küldés előtt ellenőrizze a piszkozatot az e-mail-alkalmazásában. A javaslatát másolhatja is, és elküldheti e-mailben a következő címre:",
+  "sendHelp": "Küldés előtt ellenőrizze az üzenetet az e-mail alkalmazásában. Ha a piszkozat nem nyílik meg, másolja ki a javaslatát, és küldje el e-mailben az alábbi címre.",
   "copiedDraft": "Javaslat másolva",
   "manual": "Jelölje ki és másolja ki az alábbi szöveget.",
-  "emailHelp": "Nyisson meg egy kifejezést a saját nyelvén, és válassza a „Javítás javaslása GitHub nélkül” lehetőséget, hogy e-mailben küldje el visszajelzését."
+  "emailHelp": "Ha e-mailben szeretne javítást javasolni, nyisson meg egy kifejezést a saját nyelvén, és használja a szócikk alatti űrlapot."
 }

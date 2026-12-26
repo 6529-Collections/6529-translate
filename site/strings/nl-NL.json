@@ -232,8 +232,8 @@
   "mailHelp": "Beschrijf de fout en stel een betere formulering voor. Laat persoonlijke gegevens en walletgegevens weg.",
   "draft": "E-mailconcept openen",
   "copyDraft": "Suggestie kopiëren",
-  "sendHelp": "Controleer het concept in je e-mailapp voordat je het verstuurt. Je kunt je suggestie ook kopiëren en e-mailen naar",
+  "sendHelp": "Controleer het bericht in je e-mailapp voordat je het verzendt. Als het concept niet opent, kopieer je suggestie en e-mail deze naar het onderstaande adres.",
   "copiedDraft": "Suggestie gekopieerd",
   "manual": "Selecteer en kopieer de tekst hieronder.",
-  "emailHelp": "Open een term in jouw taal en kies “Correctie voorstellen zonder GitHub” om je feedback per e-mail te versturen."
+  "emailHelp": "Om een correctie per e-mail voor te stellen, open je een term in jouw taal en gebruik je het formulier onder de vermelding."
 }
