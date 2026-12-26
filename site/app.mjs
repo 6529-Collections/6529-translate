@@ -155,7 +155,7 @@ function setupDirectory(locale, strings) {
   apply();
 }
 
-async function previewDefinition(m, locale) {
+async function previewDefinition(m, locale, strings) {
   const el = document.querySelector(".definitionPreview");
   if (!el) return;
   const id = el.dataset.entry;
@@ -169,9 +169,19 @@ async function previewDefinition(m, locale) {
   );
   try {
     const sources = await data("sources/" + folder + ".json");
-    if (sources[id]?.status !== "support") return;
+    if (sources[id]?.status === "hold") return;
     const rows = await data("data/" + folder + "/" + locale + ".json");
-    if (rows[id]?.definition) el.textContent = rows[id].definition;
+    if (rows[id]?.definition) {
+      el.textContent = rows[id].definition;
+      const status = document.createElement("small");
+      status.textContent =
+        strings.ai +
+        " · " +
+        (sources[id]?.status === "support"
+          ? strings.sourceCheck
+          : strings.pending);
+      el.append(status);
+    }
   } catch {
     /* The term link remains usable when the preview is unavailable. */
   }
@@ -359,7 +369,7 @@ async function start() {
   }
   setupDirectory(locale, strings);
   if (page === "search") {
-    const preview = previewDefinition(m, locale);
+    const preview = previewDefinition(m, locale, strings);
     // App results use fragments so a query stays in the browser. Their DOM
     // is built asynchronously, after native back navigation restores scroll.
     const results = document.getElementById("main");
@@ -480,6 +490,16 @@ async function start() {
     }
   });
   if (page === "term") {
+    const alternative = document.querySelector("button.alternative");
+    if (alternative) {
+      alternative.hidden = false;
+      alternative.addEventListener("click", () => {
+        const form = document.querySelector("details.feedback");
+        form.open = true;
+        form.querySelector("summary").focus({ preventScroll: true });
+        form.scrollIntoView();
+      });
+    }
     const field = document.getElementById("comment");
     const copy = document.getElementById("copy-draft");
 
@@ -718,6 +738,19 @@ async function start() {
     }
   });
   const input = document.querySelector("input[type=search]");
+  // Keep the full accessible label even where a long hint cannot fit.
+  const compactHint = () => {
+    const style = getComputedStyle(input);
+    const canvas = document.createElement("canvas").getContext("2d");
+    if (!canvas) return;
+    canvas.font = style.fontSize + " " + style.fontFamily;
+    input.placeholder =
+      canvas.measureText(strings.searchBox).width + 24 < input.clientWidth
+        ? strings.searchBox
+        : strings.searchButton;
+  };
+  new ResizeObserver(compactHint).observe(input);
+  void document.fonts.ready.then(compactHint);
   const box = document.createElement("div");
   box.className = "matches";
   box.id = "matches";
@@ -811,6 +844,17 @@ async function start() {
         box.append(opt);
       }
       box.hidden = false;
+      // End the menu at a complete option. Keyboard and touch users can
+      // reach further options by scrolling the same list.
+      box.style.maxHeight = "";
+      const lastVisible = [...box.children]
+        .filter(
+          (item) => item.offsetTop + item.offsetHeight + 6 <= box.clientHeight,
+        )
+        .at(-1);
+      if (lastVisible && lastVisible !== box.lastElementChild)
+        box.style.maxHeight =
+          lastVisible.offsetTop + lastVisible.offsetHeight + 8 + "px";
       input.setAttribute("aria-expanded", "true");
     };
     show(null);

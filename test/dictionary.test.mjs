@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readData, json, base, concept, text } from "../site/data.mjs";
 import {
+  areaName,
   messageExcerpt,
   direction,
   catalogTotals,
@@ -275,9 +276,19 @@ test("Language totals exclude holds and unavailable translations once", () => {
     ],
   };
   const html = render(page);
-  assert(html.includes("Catalog entries · 15,000"));
-  assert(html.includes("Available definitions · 14,998"));
-  assert(html.includes("Available definitions · 14,999"));
+  assert.equal(html.split("15,000 Keys").length - 1, 75);
+  assert(!html.includes("Available definitions"));
+  for (const [tag, total] of [
+    ["en-GB", "14,998"],
+    ["en-US", "14,999"],
+  ]) {
+    const details = render({
+      ...page,
+      path: "/language/" + tag,
+      meta: { ...page.meta, queue: { [tag]: [] } },
+    });
+    assert(details.includes("Available definitions · " + total));
+  }
 });
 
 test("Counts include both apps exactly once and exclude unavailable versions", () => {
@@ -297,15 +308,37 @@ test("Counts include both apps exactly once and exclude unavailable versions", (
   const html = render({
     ...entry("g00001"),
     path: "/languages",
-    meta: { ...meta, messages: m.messages, totals },
+    meta: { ...meta, messages: m.messages, totals: { ...totals, keys: 15025 } },
   });
-  for (const field of [
-    "Catalog entries · 15,025",
-    "6529.io keys · 20",
-    "6529 Translate keys · 5",
-    "<dd>60</dd>",
-  ])
-    assert(html.includes(field));
+  assert.equal(html.split("15,025 Keys").length - 1, 75);
+  assert(!html.includes(strings.entriesShown));
+  assert(html.includes("<dd>60</dd>"));
+  const detail = render({
+    ...entry("g00001"),
+    path: "/language/en-US",
+    meta: {
+      ...meta,
+      messages: m.messages,
+      totals: { ...totals, keys: 15025 },
+      queue: { "en-US": [] },
+    },
+  });
+  for (const [label, n] of [
+    ["Dictionary", "15,000"],
+    ["6529.io keys", "20"],
+    ["6529 Translate keys", "5"],
+    ["Total entries", "15,025"],
+  ]) {
+    assert(
+      detail.includes(
+        label +
+          (label === "Total entries" ? "" : "</a>") +
+          "</dt><dd>" +
+          n +
+          "</dd>",
+      ),
+    );
+  }
 });
 test("Every locale has one flag and an independent text label", () => {
   const flags = [
@@ -381,4 +414,10 @@ test("Empty results offer local ways forward and exact terms keep their source l
   const results = render(search);
   assert(results.includes('data-entry="g00011"'));
   assert(results.includes("/term/g00011"));
+});
+
+test("Catalog groups use readable labels without changing the keys", () => {
+  assert.equal(areaName("acceptConnection"), "Accept Connection");
+  assert.equal(areaName("ai"), "AI");
+  assert.equal(areaName("nftOwnership"), "NFT Ownership");
 });

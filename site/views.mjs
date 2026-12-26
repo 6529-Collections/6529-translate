@@ -165,6 +165,17 @@ export function messageExcerpt(value, query) {
     (text.length > right ? "…" : "")
   );
 }
+export function areaName(key) {
+  return key
+    .replace(/[-_]/g, " ")
+    .replace(/([a-z\d])([A-Z])/g, "$1 $2")
+    .replace(/([A-Z])([A-Z][a-z])/g, "$1 $2")
+    .replace(
+      /\b(ai|api|nft|tdh|xtdh|ens|qr|ipfs|url|id|ui|faq|nfts)\b/gi,
+      (s) => (s.toLowerCase() === "nfts" ? "NFTs" : s.toUpperCase()),
+    )
+    .replace(/^./, (s) => s.toUpperCase());
+}
 export function route(pathname, m) {
   const [, p = "", id = "", extra] = pathname.split("/");
   if (
@@ -310,40 +321,52 @@ export function render({
       ]
         .map(
           ([label, count]) =>
-            "<div><dt>" + t(label) + "</dt><dd>" + num(count) + "</dd></div>",
+            "<div><dt>" +
+            (label === "keysTotal"
+              ? '<a href="' +
+                url("/language/" + l) +
+                '#breakdown">' +
+                t(label) +
+                "</a>"
+              : t(label)) +
+            "</dt><dd>" +
+            num(count) +
+            "</dd></div>",
         )
         .join("") +
       "</dl>"
     : "";
-  const coverage = (tag) => {
-    return (
-      t("entriesTotal") +
-      " · " +
-      num(
-        m.count +
-          (m.messages?.websiteKeys ?? 0) +
-          (m.messages?.translateKeys ?? 0),
-      ) +
-      (m.messages
-        ? "<br>" +
-          t("home") +
-          " · " +
-          num(m.count) +
-          "<br>" +
-          t("websiteKeys") +
-          " · " +
-          num(m.messages.websiteKeys) +
-          "<br>" +
-          t("translateKeys") +
-          " · " +
-          num(m.messages.translateKeys)
-        : "") +
-      "<br>" +
-      t("entriesShown") +
-      " · " +
-      num(availableDefinitions(m, tag))
-    );
-  };
+  const totalKeys =
+    m.totals?.keys ??
+    m.count + (m.messages?.websiteKeys ?? 0) + (m.messages?.translateKeys ?? 0);
+  const breakdown = [
+    ["home", m.count, "/topics"],
+    ...(m.messages
+      ? [
+          ["websiteKeys", m.messages.websiteKeys, "websiteKeys"],
+          ["translateKeys", m.messages.translateKeys, "translateKeys"],
+        ]
+      : []),
+  ];
+  const keySummary = () =>
+    '<dl class="breakdown" id="breakdown">' +
+    breakdown
+      .map(
+        ([label, count, to]) =>
+          '<div><dt><a href="' +
+          (to.startsWith("/") ? url(to) : libraryUrl({ group: to })) +
+          '">' +
+          t(label) +
+          "</a></dt><dd>" +
+          num(count) +
+          "</dd></div>",
+      )
+      .join("") +
+    "<div><dt>" +
+    t("total") +
+    "</dt><dd>" +
+    num(totalKeys) +
+    "</dd></div></dl>";
   const options = [
     "home",
     "catalogs",
@@ -370,7 +393,7 @@ export function render({
         '"' +
         (k === page ||
         (k === "home" && page === "term") ||
-        (k === "catalogs" && page === "search") ||
+        (k === "catalogs" && page === "search" && !params.get("q")) ||
         (["protocols", "topics", "languages"].includes(k) &&
           k.slice(0, -1) === page)
           ? ' aria-current="page"'
@@ -442,7 +465,7 @@ export function render({
     '<input name="q" type="search" maxlength="150" aria-label="' +
     t("search") +
     '" placeholder="' +
-    t("searchButton") +
+    t("searchBox") +
     '" value="' +
     esc(query) +
     '" autocomplete="off" required>' +
@@ -572,18 +595,25 @@ export function render({
           ) +
           "</p>") +
       dirList(
-        all.slice((p - 1) * n, p * n).map((i) => {
+        all.slice((p - 1) * n, p * n).map((i, index) => {
           const origin = ["topic", "protocol"].includes(page)
             ? { from: page + "/" + id }
             : {};
           if (typeof i !== "string")
             return (
+              (index === 0 || typeof all[(p - 1) * n + index - 1] === "string"
+                ? '<h2 class="category">' +
+                  t("catalogs") +
+                  " · " +
+                  num(all.filter((v) => typeof v !== "string").length) +
+                  "</h2>"
+                : "") +
               '<a class="row" href="' +
               libraryUrl({ subject: i.term, ...origin }) +
               '"><span><bdi>' +
               esc(productName(i)) +
               "</bdi><small>" +
-              t("catalogs") +
+              t("keysTotal") +
               " · " +
               num(i.positions.length) +
               "</small></span>" +
@@ -591,17 +621,34 @@ export function render({
               "</a>"
             );
           return (
+            (index === 0 && all.some((v) => typeof v !== "string")
+              ? '<h2 class="category">' +
+                t("home") +
+                " · " +
+                num(all.filter((v) => typeof v === "string").length) +
+                "</h2>"
+              : "") +
             '<a class="row" href="' +
             url("/term/" + i, origin) +
             '"><span>' +
             label(i) +
             (query &&
-            [en, local].some(
+            ([en, local].some(
               (names) => fold(names[+i.slice(1) - 1]) === fold(query),
-            )
+            ) ||
+              products.some(
+                (x) =>
+                  x.id === i &&
+                  [x.term, ...x.aliases].some(
+                    (term) => fold(term) === fold(query),
+                  ),
+              ))
               ? '<span class="definitionPreview" data-entry="' + i + '"></span>'
               : "") +
             "<small>" +
+            (page === "protocol" || params.get("group") === "protocolTerms"
+              ? t("definition") + " · "
+              : "") +
             (l === source ? t("topic." + m.topicOf[i]) : label(i, source)) +
             "</small></span>" +
             icon("arrow") +
@@ -979,11 +1026,13 @@ export function render({
             .sort(([a], [b]) => a.localeCompare(b, "en"))
             .map(
               ([name, n]) =>
-                '<a class="row" href="' +
+                '<a class="row areaRow" href="' +
                 libraryUrl({ group, area: name }) +
                 '"><span><bdi>' +
-                esc(name.replace(/([a-z])([A-Z])/g, "$1 $2")) +
+                esc(areaName(name)) +
                 "</bdi> <small>" +
+                t("keysTotal") +
+                " · " +
                 num(n) +
                 "</small></span>" +
                 icon("arrow") +
@@ -1094,7 +1143,7 @@ export function render({
       (searching
         ? title(t("results"))
         : group === "translateKeys"
-          ? title(t("ecosystem"), t("keyHelp"))
+          ? title(t("translateKeys"), t("keyHelp"))
           : '<a href="' +
             libraryUrl({ group }) +
             '">' +
@@ -1194,7 +1243,9 @@ export function render({
       "</p><p>" +
       t("purpose") +
       "</p><strong>" +
-      anchor("/review", "invitation") +
+      t("invitation") +
+      " " +
+      anchor("/review", "review") +
       "</strong></section>";
   } else if (page === "topics")
     main =
@@ -1245,19 +1296,12 @@ export function render({
           '<details class="counts"><summary>' +
           t("details") +
           "</summary><p>" +
-          coverage(l).split("<br>").slice(0, -1).join("<br>") +
-          "</p><p>" +
           t("countMethod") +
           "</p>" +
-          "<p>" +
-          t("entriesHold") +
-          " · " +
-          num((m.holds || []).length) +
-          ". " +
-          t("legendCounts") +
-          "</p></details>"
+          anchor("/language/" + l, "entriesTotal") +
+          "</details>"
         : title(t("help"), t("helpText")) +
-          '<a class="reviewNow" href="' +
+          '<div class="actions"><a class="reviewNow" href="' +
           url("/language/" + l) +
           '#review-tasks">' +
           flag(l) +
@@ -1266,13 +1310,15 @@ export function render({
           t("reviewTask") +
           icon("arrow") +
           "</a>" +
-          agentLink +
+          anchor("/protocols", "allProtocols") +
+          "</div>" +
           '<div class="note">' +
           t("caution") +
           " " +
           external(repo + "/security/advisories/new", "private") +
           '</div><div class="actions">' +
           anchor("/docs/corrections", "guide") +
+          agentLink +
           anchor("/docs/agents", "developers") +
           external(repo + "/issues/111", "publicIndex") +
           "</div><h2>" +
@@ -1296,15 +1342,14 @@ export function render({
           row(
             "/language/" + tag,
             flag(tag) +
-              '<bdi lang="' +
+              '<span class="languageName"><bdi lang="' +
               tag +
               '">' +
               esc(x.native) +
               "</bdi>" +
-              (x.native === x.english ? "" : " · " + esc(x.english)),
-            page === "languages"
-              ? t("entriesShown") + " · " + num(availableDefinitions(m, tag))
-              : "",
+              (x.native === x.english ? "" : " · " + esc(x.english)) +
+              "</span>",
+            page === "languages" ? num(totalKeys) + " " + t("keysTotal") : "",
           ),
         ),
       );
@@ -1312,12 +1357,16 @@ export function render({
     main =
       anchor("/languages", "allLanguages") +
       title(flag(id) + languageName(langs[id]), id) +
-      "<p>" +
-      coverage(id) +
-      "</p><p>" +
+      keySummary() +
+      '<details class="counts"><summary>' +
+      t("details") +
+      "</summary><p>" +
       t("legendCounts") +
-      "</p>" +
-      shelves() +
+      "</p><p>" +
+      t("entriesShown") +
+      " · " +
+      num(availableDefinitions(m, id)) +
+      "</p></details>" +
       '<div class="actions">' +
       anchor("/topics", "browse") +
       anchor("/protocols", "protocols") +
@@ -1455,6 +1504,16 @@ export function render({
         actual +
         '" dir="auto">' +
         esc(langs[actual].native) +
+        (c &&
+        tag === l &&
+        records[c]?.term === records[l]?.term &&
+        evidence(id) !== "hold"
+          ? '<span class="alsoLanguage" lang="' +
+            c +
+            '"> · <bdi>' +
+            esc(langs[c].native) +
+            "</bdi></span>"
+          : "") +
         "</div>" +
         (tag === l ? "<h1" : "<h2") +
         ' lang="' +
@@ -1520,7 +1579,14 @@ export function render({
       (evidence(id) === "review"
         ? '<p class="note">' + t("notice") + "</p>"
         : "") +
-      '<div class="entries">' +
+      '<div class="entries"' +
+      (c &&
+      records[c] &&
+      records[c].term === records[l]?.term &&
+      evidence(id) !== "hold"
+        ? ' data-shared-title="true"'
+        : "") +
+      ">" +
       explain(l) +
       (c ? explain(c) : "") +
       '</div><div class="actions share">' +
@@ -1572,7 +1638,14 @@ export function render({
       "</div></section>" +
       "<section><h2>" +
       t("correctTitle") +
-      "</h2><p>" +
+      "</h2>" +
+      (m.corrections && evidence(id) !== "hold"
+        ? '<button type="button" hidden class="alternative">' +
+          t("alternative") +
+          icon("arrow") +
+          "</button>"
+        : "") +
+      "<p>" +
       t("directFix") +
       "</p>" +
       actions(l) +

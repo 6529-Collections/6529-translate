@@ -202,6 +202,29 @@ export function manualBuilder(commit) {
           continue;
         }
         const parts = b.parts.map(inline);
+        if (
+          key === "languages" &&
+          parts.length === 8 &&
+          ["th", "td"].includes(kind)
+        ) {
+          if (kind === "th") section += '<div class="fileList">';
+          else {
+            section +=
+              "<details><summary><bdi>" +
+              parts[1] +
+              "</bdi> · " +
+              parts[0] +
+              " " +
+              parts[2] +
+              " <span>" +
+              esc(strings.files) +
+              '</span></summary><div class="actions">' +
+              parts.slice(3).join("") +
+              "</div></details>";
+          }
+          if (next !== "td") section += "</div>";
+          continue;
+        }
         if (key === "languages" && kind === "td" && parts.length === 3) {
           const [, count, share] = parts;
           if (/^\d{1,3}(,\d{3})+$/.test(count) && /^\d+\.\d%$/.test(share)) {
