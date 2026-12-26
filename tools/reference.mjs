@@ -118,8 +118,11 @@ export function* search(locale, query) {
   const m = manifest();
   if (!m.locales.includes(locale)) throw new Error("Unknown locale");
   if (!query?.trim()) throw new Error("Supply an ID, topic or term");
-  const fold = (text) => text.normalize("NFKC").toLocaleLowerCase(locale);
-  const q = fold(query.trim());
+  // English labels and the stable ID/topic codes must not use the target
+  // locale's case rules (for example, Turkish I versus İ).
+  const fold = (text, language) => text.normalize("NFKC").toLocaleLowerCase(language);
+  const englishQuery = fold(query.trim(), m.source);
+  const localQuery = fold(query.trim(), locale);
   for (const { name, keys } of parts(m)) {
     const folder = "entries/" + name + "/";
     const entries = json(folder + locale + ".json");
@@ -127,7 +130,9 @@ export function* search(locale, query) {
     const index = json(folder + "index.json");
     for (const id of keys) {
       const { topic } = index[id];
-      if (id === q || topic === q || fold(en[id].term).includes(q) || fold(entries[id].term).includes(q)) {
+      if (id === englishQuery || topic === englishQuery ||
+          fold(en[id].term, m.source).includes(englishQuery) ||
+          fold(entries[id].term, locale).includes(localQuery)) {
         yield { id, topic, locale, english: en[id].term, ...entries[id] };
       }
     }

@@ -45,3 +45,28 @@ test("find a stable ID using either label or a subject", () => {
   assert.throws(() => [...search("../", "wallet")], /Unknown locale/);
   assert.throws(() => [...search("de-DE", " ")], /Supply/);
 });
+
+test("English terms and topic codes use English casing independently of Turkish terms", () => {
+  const locale = "tr-TR";
+  const ids = (rows) => rows.map(({ id }) => id);
+  const englishIds = ids([...search("en-US", "identity")].filter(({ english }) =>
+    english.toLocaleLowerCase("en-US").includes("identity")));
+  assert(englishIds.length > 0);
+  for (const query of ["identity", "Identity", "IDENTITY"]) {
+    const result = [...search(locale, query)];
+    assert.deepEqual(ids(result.filter(({ english }) =>
+      english.toLocaleLowerCase("en-US").includes("identity"))), englishIds);
+  }
+  const topicIds = (query) => ids([...search(locale, query)].filter(({ topic }) => topic === "finality"));
+  assert(topicIds("finality").length > 0);
+  assert.deepEqual(topicIds("FINALITY"), topicIds("finality"));
+
+  const localizedIds = (query, part) => ids([...search(locale, query)].filter(({ term }) =>
+    term.toLocaleLowerCase(locale).includes(part)));
+  assert(localizedIds("kimlik", "kimlik").length > 0);
+  assert.deepEqual(localizedIds("KİMLİK", "kimlik"), localizedIds("kimlik", "kimlik"));
+  const dotless = search(locale, "g00084").next().value;
+  assert(dotless.term.toLocaleLowerCase(locale).includes("saklamalı"));
+  assert(localizedIds("SAKLAMALI", "saklamalı").includes(dotless.id));
+  assert(!localizedIds("saklamali", "saklamalı").includes(dotless.id));
+});
