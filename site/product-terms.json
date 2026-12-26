@@ -1,6 +1,7 @@
 [
   {
     "term": "$fake6529",
+    "id": "g15001",
     "labelKey": "identityPage.wallets.balance",
     "descriptionKey": "validatorGuide.reading.prose.words.networkTestCurrencyFeesArePaid",
     "aliases": [
@@ -143,6 +144,7 @@
   },
   {
     "term": "24-Hour Vote",
+    "id": "g15002",
     "aliases": [
       "24HV"
     ],
@@ -158,6 +160,7 @@
   },
   {
     "term": "6529 AI",
+    "id": "g15003",
     "labelKey": "apps.ai.title",
     "descriptionKey": "apps.ai.description",
     "aliases": [],
@@ -229,6 +232,7 @@
   },
   {
     "term": "6529 Approvals",
+    "id": "g15004",
     "labelKey": "about.contents.pages.approvals",
     "descriptionKey": "approvals.flow.record.body",
     "aliases": [],
@@ -241,6 +245,7 @@
   },
   {
     "term": "6529 Apps",
+    "id": "g15005",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.pages.apps",
@@ -250,6 +255,7 @@
   },
   {
     "term": "6529 coordination layer",
+    "id": "g15006",
     "aliases": [],
     "keys": [
       "sitewide:about.faq.wavesDescription"
@@ -257,6 +263,7 @@
   },
   {
     "term": "6529 delegation contract",
+    "id": "g15122",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.tx.contract.delegation"
@@ -264,6 +271,7 @@
   },
   {
     "term": "6529 Desktop",
+    "id": "g15007",
     "labelKey": "apps.newDesktop.title",
     "descriptionKey": "desktopPage.about.facts.shows.value",
     "aliases": [
@@ -399,6 +407,7 @@
   },
   {
     "term": "6529 Desktop Classic",
+    "id": "g15008",
     "labelKey": "apps.desktop.title",
     "aliases": [
       "Desktop Classic"
@@ -420,6 +429,7 @@
   },
   {
     "term": "6529 Device Grant",
+    "id": "g15009",
     "aliases": [],
     "keys": [
       "sitewide:tools.botGrant.walletShows"
@@ -427,6 +437,7 @@
   },
   {
     "term": "6529 Gradient",
+    "id": "g15010",
     "labelKey": "navigation.nfts.gradient",
     "descriptionKey": "about.gradient.overview.intro",
     "aliases": [
@@ -503,6 +514,7 @@
   },
   {
     "term": "6529 Independent Stream",
+    "id": "g15011",
     "labelKey": "stream.about.independentTitle",
     "descriptionKey": "stream.about.independent1",
     "aliases": [
@@ -538,6 +550,7 @@
   },
   {
     "term": "6529 Independent Stream Editions",
+    "id": "g15012",
     "aliases": [],
     "keys": [
       "sitewide:streamSepolia.product.independentEditions"
@@ -545,6 +558,7 @@
   },
   {
     "term": "6529 Mobile",
+    "id": "g15013",
     "labelKey": "apps.mobile.title",
     "descriptionKey": "apps.mobile.description",
     "aliases": [
@@ -574,6 +588,7 @@
   },
   {
     "term": "6529 Museum",
+    "id": "g15014",
     "aliases": [],
     "keys": [
       "sitewide:about.gradient.museum.held",
@@ -594,6 +609,7 @@
   },
   {
     "term": "6529 Museum Permanent Collection",
+    "id": "g15015",
     "aliases": [],
     "keys": [
       "sitewide:about.gradient.museum.permanent"
@@ -601,6 +617,7 @@
   },
   {
     "term": "6529 Network",
+    "id": "g15016",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.descriptions.approvals",
@@ -1115,6 +1132,7 @@
   },
   {
     "term": "6529 Network identity",
+    "id": "g15017",
     "labelKey": "identityPage.completed.title",
     "descriptionKey": "validatorGuide.reading.prose.words.walletsJoinedAsOneNetworkTdh",
     "aliases": [
@@ -1129,6 +1147,7 @@
   },
   {
     "term": "6529 Network Museum",
+    "id": "g15018",
     "labelKey": "museum.catalogue.home.title",
     "descriptionKey": "museum.catalogue.home.metaDescription",
     "aliases": [
@@ -1212,6 +1231,7 @@
   },
   {
     "term": "6529 Network Museum catalog registry",
+    "id": "g15019",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.safeTx.registry.museumCatalog"
@@ -1219,6 +1239,7 @@
   },
   {
     "term": "6529 Network Museum Wave",
+    "id": "g15020",
     "aliases": [],
     "keys": [
       "sitewide:museum.catalogue.about.page.takePart.links.wave",
@@ -1228,6 +1249,7 @@
   },
   {
     "term": "6529 NFT",
+    "id": "g15021",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.tx.contract.nft",
@@ -1247,6 +1269,7 @@
   },
   {
     "term": "6529 Open Data",
+    "id": "g15022",
     "aliases": [],
     "keys": [
       "sitewide:about.minting.reference.resources.openData",
@@ -1255,6 +1278,7 @@
   },
   {
     "term": "6529 Provenance",
+    "id": "g15023",
     "labelKey": "apps.provenance.title",
     "descriptionKey": "apps.provenance.description",
     "aliases": [],
@@ -1326,6 +1350,7 @@
   },
   {
     "term": "6529 Provenance profile",
+    "id": "g15024",
     "aliases": [],
     "keys": [
       "sitewide:provenance.governance.profile.body",
@@ -1336,6 +1361,7 @@
   },
   {
     "term": "6529 Provenance registry",
+    "id": "g15025",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.tx.contract.provenance",
@@ -1363,6 +1389,7 @@
   },
   {
     "term": "6529 Provenance toolkit",
+    "id": "g15026",
     "aliases": [],
     "keys": [
       "sitewide:museum.catalogue.about.page.check.p1",
@@ -1376,6 +1403,7 @@
   },
   {
     "term": "6529 Stream",
+    "id": "g15027",
     "labelKey": "navigation.nfts.stream",
     "descriptionKey": "streamSepolia.faq.difference.stream",
     "aliases": [],
@@ -1443,6 +1471,7 @@
   },
   {
     "term": "6529 Stream Editions",
+    "id": "g15028",
     "aliases": [],
     "keys": [
       "sitewide:streamSepolia.faq.grid.streamEditionsTitle",
@@ -1453,6 +1482,7 @@
   },
   {
     "term": "6529 Stream on Sepolia",
+    "id": "g15029",
     "aliases": [],
     "keys": [
       "sitewide:streamSepolia.meta.contract",
@@ -1469,6 +1499,7 @@
   },
   {
     "term": "6529 subscriptions wallet",
+    "id": "g15030",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.tx.contract.subscriptions"
@@ -1476,6 +1507,7 @@
   },
   {
     "term": "6529 Tools",
+    "id": "g15031",
     "aliases": [],
     "keys": [
       "sitewide:tools.index.metadata.description",
@@ -1484,6 +1516,7 @@
   },
   {
     "term": "6529 Validator",
+    "id": "g15032",
     "labelKey": "apps.validator.title",
     "descriptionKey": "validatorGuide.reading.intro",
     "aliases": [
@@ -1737,6 +1770,7 @@
   },
   {
     "term": "6529.io",
+    "id": "g15033",
     "aliases": [],
     "keys": [
       "header-search:headerSearch.idle",
@@ -1903,6 +1937,7 @@
   },
   {
     "term": "6529bot",
+    "id": "g15034",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.descriptions.6529botData",
@@ -1927,6 +1962,7 @@
   },
   {
     "term": "@help6529",
+    "id": "g15035",
     "aliases": [],
     "keys": [
       "sitewide:join6529.todo.help.body",
@@ -1935,6 +1971,7 @@
   },
   {
     "term": "AB5D",
+    "id": "g15036",
     "aliases": [],
     "keys": [
       "sitewide:provenance.explorer.independent.ab5d.name",
@@ -1943,6 +1980,7 @@
   },
   {
     "term": "Additional Set Boost",
+    "id": "g15037",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.current.categoryA.formulaAria",
@@ -1951,6 +1989,7 @@
   },
   {
     "term": "AI Champion",
+    "id": "g15038",
     "aliases": [],
     "keys": [
       "sitewide:transactions.rows.ai.champion.line"
@@ -1958,6 +1997,7 @@
   },
   {
     "term": "Airdrop Delegation",
+    "id": "g15039",
     "aliases": [],
     "keys": [
       "sitewide:delegation.tapGuide.platform.technical",
@@ -1966,6 +2006,7 @@
   },
   {
     "term": "Airdrops Delegation",
+    "id": "g15039",
     "aliases": [],
     "keys": [
       "sitewide:safeCollecting.setup.fresh.airdrops.body",
@@ -1977,6 +2018,7 @@
   },
   {
     "term": "All Cards Rank",
+    "id": "g15040",
     "aliases": [],
     "keys": [
       "sitewide:profileDisplay.address.allCardsRank"
@@ -1984,6 +2026,7 @@
   },
   {
     "term": "Approval threshold",
+    "id": "g15041",
     "labelKey": "waves.creationSettings.vote.approvalThresholdLabel",
     "descriptionKey": "waveCreationSettings.approvalThresholdExplanation",
     "aliases": [],
@@ -1997,6 +2040,7 @@
   },
   {
     "term": "Approved Drop",
+    "id": "g15042",
     "aliases": [],
     "keys": [
       "sitewide:waves.create.review.perApprovedDrop"
@@ -2004,6 +2048,7 @@
   },
   {
     "term": "Artist Airdrop",
+    "id": "g15043",
     "aliases": [],
     "keys": [
       "sitewide:emma.review.replaceArtist"
@@ -2011,6 +2056,7 @@
   },
   {
     "term": "Artwork Documentation",
+    "id": "g15044",
     "aliases": [],
     "keys": [
       "sitewide:artworkDocumentation.back",
@@ -2023,6 +2069,7 @@
   },
   {
     "term": "Base Hotness",
+    "id": "g15045",
     "aliases": [],
     "keys": [
       "sitewide:waveDiscoveryScore.labels.baseHotness"
@@ -2030,6 +2077,7 @@
   },
   {
     "term": "Base Quality",
+    "id": "g15046",
     "aliases": [],
     "keys": [
       "sitewide:waves.discoveryScore.results.baseQualityLabel"
@@ -2037,6 +2085,7 @@
   },
   {
     "term": "Base TDH",
+    "id": "g15047",
     "labelKey": "network.tdh.profile.tokenBase",
     "descriptionKey": "network.definitions.terms.tdhUnboosted.description",
     "aliases": [
@@ -2073,6 +2122,7 @@
   },
   {
     "term": "Block Finder",
+    "id": "g15048",
     "labelKey": "about.contents.pages.blockFinder",
     "descriptionKey": "about.contents.descriptions.blockFinder",
     "aliases": [],
@@ -2086,6 +2136,7 @@
   },
   {
     "term": "Boosted Drop",
+    "id": "g15049",
     "aliases": [],
     "keys": [
       "sitewide:home.boostedDrop.badge",
@@ -2094,6 +2145,7 @@
   },
   {
     "term": "Budget Skip Rate",
+    "id": "g15050",
     "aliases": [],
     "keys": [
       "sitewide:reviewbotUsage.analysis.budgetSkipRate"
@@ -2101,6 +2153,7 @@
   },
   {
     "term": "Card Set TDH",
+    "id": "g15051",
     "aliases": [],
     "keys": [
       "sitewide:competitions.credit.CARD_SET_TDH",
@@ -2109,6 +2162,7 @@
   },
   {
     "term": "Cards Collected",
+    "id": "g15052",
     "labelKey": "networkBrowse.leaderboard.cardsCollected",
     "descriptionKey": "network.definitions.terms.cardsCollected.description",
     "aliases": [],
@@ -2122,6 +2176,7 @@
   },
   {
     "term": "Chat Wave",
+    "id": "g15053",
     "aliases": [],
     "keys": [
       "sitewide:waves.create.quick.title"
@@ -2129,6 +2184,7 @@
   },
   {
     "term": "CIC",
+    "id": "g15123",
     "aliases": [],
     "keys": [
       "sitewide:delegation.consolidationBuilder.warnings.merge",
@@ -2139,6 +2195,7 @@
   },
   {
     "term": "Claims Builder",
+    "id": "g15054",
     "aliases": [],
     "keys": [
       "sitewide:memes.collaborations.forge"
@@ -2146,6 +2203,7 @@
   },
   {
     "term": "Collecting DAO",
+    "id": "g15055",
     "aliases": [],
     "keys": [
       "sitewide:profileCms.studio.dao",
@@ -2154,6 +2212,7 @@
   },
   {
     "term": "Collecting Rule",
+    "id": "g15056",
     "aliases": [],
     "keys": [
       "sitewide:collect.rules.saved"
@@ -2161,6 +2220,7 @@
   },
   {
     "term": "Collection multiplier",
+    "id": "g15057",
     "labelKey": "network.tdh.profile.boost",
     "descriptionKey": "network.tdh.explainer.step.boost.body",
     "aliases": [
@@ -2178,6 +2238,7 @@
   },
   {
     "term": "Collection Plan",
+    "id": "g15058",
     "aliases": [],
     "keys": [
       "sitewide:collect.plan.basket"
@@ -2185,6 +2246,7 @@
   },
   {
     "term": "Consolidated Network Metrics",
+    "id": "g15059",
     "aliases": [],
     "keys": [
       "sitewide:networkBrowse.headingConsolidatedNetworkMetrics",
@@ -2193,6 +2255,7 @@
   },
   {
     "term": "Consolidation group",
+    "id": "g15060",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.explainer.exact.days.body"
@@ -2200,6 +2263,7 @@
   },
   {
     "term": "Consolidation Mapping Tool",
+    "id": "g15061",
     "aliases": [],
     "keys": [
       "sitewide:networkBrowse.consolidationMappingTool",
@@ -2208,6 +2272,7 @@
   },
   {
     "term": "Created Boosted TDH",
+    "id": "g15062",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.createdBoosted",
@@ -2216,6 +2281,7 @@
   },
   {
     "term": "Created Unboosted TDH",
+    "id": "g15063",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.createdUnboosted"
@@ -2223,6 +2289,7 @@
   },
   {
     "term": "Created Unweighted TDH",
+    "id": "g15064",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.createdUnweighted"
@@ -2230,6 +2297,7 @@
   },
   {
     "term": "Creator Score",
+    "id": "g15065",
     "aliases": [],
     "keys": [
       "sitewide:waveDiscoveryScore.labels.creatorScore"
@@ -2237,6 +2305,7 @@
   },
   {
     "term": "Creator TDH Level",
+    "id": "g15164",
     "aliases": [],
     "keys": [
       "sitewide:waveDiscoveryScore.labels.creatorDescription"
@@ -2244,6 +2313,7 @@
   },
   {
     "term": "Cross-post Penalty",
+    "id": "g15066",
     "aliases": [],
     "keys": [
       "sitewide:waves.discoveryScore.penalties.crossPostPenaltyLabel"
@@ -2251,6 +2321,7 @@
   },
   {
     "term": "Cross-post Pressure",
+    "id": "g15067",
     "aliases": [],
     "keys": [
       "sitewide:waves.discoveryScore.penalties.crossPostPressureLabel",
@@ -2260,6 +2331,7 @@
   },
   {
     "term": "Curated Drop",
+    "id": "g15068",
     "aliases": [],
     "keys": [
       "sitewide:waves.resultsPanel.empty.dropsPrompt"
@@ -2267,6 +2339,7 @@
   },
   {
     "term": "Daily TDH",
+    "id": "g15069",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.network.after.PtdhGrant",
@@ -2291,6 +2364,7 @@
   },
   {
     "term": "Delegation",
+    "id": "g15070",
     "labelKey": "safeCollecting.tools.delegations.action",
     "descriptionKey": "validatorGuide.reading.prose.words.walletPermissionAnotherWalletActWallet",
     "aliases": [],
@@ -2484,6 +2558,7 @@
   },
   {
     "term": "Delegation Center",
+    "id": "g15147",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.network.after.DelegationSet",
@@ -2493,6 +2568,7 @@
   },
   {
     "term": "Delegation Manager",
+    "id": "g15071",
     "labelKey": "safeCollecting.tools.management.action",
     "descriptionKey": "safeCollecting.tools.management.detailMaintain",
     "aliases": [],
@@ -2554,6 +2630,7 @@
   },
   {
     "term": "Destroyed Boosted TDH",
+    "id": "g15072",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.destroyedBoosted",
@@ -2562,6 +2639,7 @@
   },
   {
     "term": "Destroyed Unboosted TDH",
+    "id": "g15073",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.destroyedUnboosted"
@@ -2569,6 +2647,7 @@
   },
   {
     "term": "Destroyed Unweighted TDH",
+    "id": "g15074",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.destroyedUnweighted"
@@ -2576,6 +2655,7 @@
   },
   {
     "term": "Discovery Score",
+    "id": "g15187",
     "aliases": [],
     "keys": [
       "sitewide:waveDiscoveryScore.labels.visibilityExplanation"
@@ -2771,6 +2851,7 @@
   },
   {
     "term": "Drop Forge",
+    "id": "g15075",
     "aliases": [
       "DropForge"
     ],
@@ -2790,6 +2871,7 @@
   },
   {
     "term": "Drop REP",
+    "id": "g15076",
     "aliases": [],
     "keys": [
       "sitewide:controlsFeedback.rating.drop.allowance",
@@ -2802,6 +2884,7 @@
   },
   {
     "term": "Edition Weight",
+    "id": "g15077",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.explainer.step.weight.title"
@@ -2809,6 +2892,7 @@
   },
   {
     "term": "Edition-Size Floor",
+    "id": "g15078",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.explainer.exact.weights.burns",
@@ -2817,6 +2901,7 @@
   },
   {
     "term": "Effective Meme Edition",
+    "id": "g15079",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.explainer.reference.weight"
@@ -2824,6 +2909,7 @@
   },
   {
     "term": "Eligible Meme Edition",
+    "id": "g15080",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.explainer.exact.weights.body"
@@ -2831,6 +2917,7 @@
   },
   {
     "term": "EMMA",
+    "id": "g15081",
     "labelKey": "about.contents.pages.emma",
     "descriptionKey": "emma.metadata.description",
     "aliases": [
@@ -2863,6 +2950,7 @@
   },
   {
     "term": "EMMA allowlist",
+    "id": "g15082",
     "aliases": [],
     "keys": [
       "sitewide:waves.create.groups.inlineIdentities.sources.emma.remove"
@@ -2870,6 +2958,7 @@
   },
   {
     "term": "Encrypted DMs",
+    "id": "g15083",
     "labelKey": "e2ee.enroll.encryptionSection",
     "descriptionKey": "e2ee.enroll.intro",
     "aliases": [
@@ -2961,6 +3050,7 @@
   },
   {
     "term": "FirstGM",
+    "id": "g15084",
     "aliases": [],
     "keys": [
       "sitewide:network.definitions.terms.tdhUnboosted.description",
@@ -2975,6 +3065,7 @@
   },
   {
     "term": "Full Setter",
+    "id": "g15085",
     "aliases": [],
     "keys": [
       "sitewide:user.collected.empty.fullSetter",
@@ -2987,6 +3078,7 @@
   },
   {
     "term": "GDRC",
+    "id": "g15086",
     "labelKey": "about.contents.pages.gdrc",
     "aliases": [
       "Global Digital Rights Charter",
@@ -3002,6 +3094,7 @@
   },
   {
     "term": "Genesis Set",
+    "id": "g15087",
     "labelKey": "user.collected.stats.boostBreakdown.rows.genesisSet",
     "descriptionKey": "network.definitions.terms.genesisSets.description",
     "aliases": [
@@ -3019,6 +3112,7 @@
   },
   {
     "term": "Global REP",
+    "id": "g15088",
     "aliases": [],
     "keys": [
       "sitewide:ratingDisplay.category.noRowsMessage",
@@ -3029,6 +3123,7 @@
   },
   {
     "term": "Gradient Rank",
+    "id": "g15089",
     "aliases": [],
     "keys": [
       "sitewide:artBrowse.details.gradientRankLabel"
@@ -3036,6 +3131,7 @@
   },
   {
     "term": "Handle",
+    "id": "g15090",
     "labelKey": "chainIdentity.handle.heading",
     "descriptionKey": "validatorGuide.reading.prose.words.identityName",
     "aliases": [
@@ -3156,6 +3252,7 @@
   },
   {
     "term": "Holding Day",
+    "id": "g15091",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.profile.zero"
@@ -3163,6 +3260,7 @@
   },
   {
     "term": "ID Statement",
+    "id": "g15093",
     "aliases": [],
     "keys": [
       "sitewide:user.profile.identity.statements.addErrorTitle",
@@ -3174,6 +3272,7 @@
   },
   {
     "term": "Identity Nomination",
+    "id": "g15092",
     "aliases": [],
     "keys": [
       "sitewide:waves.creationSettings.nominations.completeSettingsError"
@@ -3181,6 +3280,7 @@
   },
   {
     "term": "Identity Statement",
+    "id": "g15093",
     "aliases": [],
     "keys": [
       "sitewide:user.profile.identity.statements.add.dialogTitle"
@@ -3188,6 +3288,7 @@
   },
   {
     "term": "Launch Automation",
+    "id": "g15094",
     "aliases": [],
     "keys": [
       "sitewide:dropForge.settings.helpTitle",
@@ -3197,6 +3298,7 @@
   },
   {
     "term": "Levels",
+    "id": "g15095",
     "labelKey": "network.levels.hero.title",
     "descriptionKey": "network.levels.trust",
     "aliases": [
@@ -3222,6 +3324,7 @@
   },
   {
     "term": "Meme Accounting",
+    "id": "g15096",
     "aliases": [],
     "keys": [
       "sitewide:memeData.heading.accounting",
@@ -3357,6 +3460,7 @@
   },
   {
     "term": "Meme Card TDH",
+    "id": "g15051",
     "aliases": [],
     "keys": [
       "sitewide:waves.creationSettings.memeCard.tdhLabel",
@@ -3365,6 +3469,7 @@
   },
   {
     "term": "Meme Lab",
+    "id": "g15097",
     "labelKey": "navigation.nfts.memeLab",
     "descriptionKey": "about.faq.memeLabContractDescription",
     "aliases": [
@@ -3433,6 +3538,7 @@
   },
   {
     "term": "Meme Lab Card",
+    "id": "g15098",
     "aliases": [
       "Meme Lab Cards"
     ],
@@ -3447,6 +3553,7 @@
   },
   {
     "term": "Meme Lab Collections",
+    "id": "g15099",
     "aliases": [],
     "keys": [
       "sitewide:memeLab.collections.documentTitle",
@@ -3455,6 +3562,7 @@
   },
   {
     "term": "Meme Rank",
+    "id": "g15100",
     "aliases": [],
     "keys": [
       "sitewide:theMemes.detail.art.fields.memeRank"
@@ -3462,6 +3570,7 @@
   },
   {
     "term": "Meme Sets",
+    "id": "g15101",
     "labelKey": "user.collected.stats.metrics.memeSets",
     "descriptionKey": "network.definitions.terms.memeSets.description",
     "aliases": [
@@ -3476,6 +3585,7 @@
   },
   {
     "term": "Memes Calendar",
+    "id": "g15102",
     "labelKey": "navigation.nfts.memesCalendar",
     "aliases": [
       "Memes minting calendar",
@@ -3492,6 +3602,7 @@
   },
   {
     "term": "Memes Gas",
+    "id": "g15103",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.pages.memesGas"
@@ -3499,6 +3610,7 @@
   },
   {
     "term": "Memes TDH",
+    "id": "g15104",
     "aliases": [],
     "keys": [
       "sitewide:chainIdentity.waves.decision.notYet",
@@ -3508,6 +3620,7 @@
   },
   {
     "term": "MemesNominee REP",
+    "id": "g15105",
     "aliases": [],
     "keys": [
       "sitewide:about.apply.communityMembersNominateWithRep",
@@ -3520,6 +3633,7 @@
   },
   {
     "term": "Ministry of Validation",
+    "id": "g15106",
     "aliases": [],
     "keys": [
       "sitewide:approvals.waveLink",
@@ -3531,6 +3645,7 @@
   },
   {
     "term": "Mint Watch",
+    "id": "g15107",
     "aliases": [],
     "keys": [
       "sitewide:dropForge.settings.helpOpsTitle",
@@ -3541,6 +3656,7 @@
   },
   {
     "term": "Nakamoto Threshold",
+    "id": "g15108",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.pages.nakamotoThreshold",
@@ -3555,6 +3671,7 @@
   },
   {
     "term": "Net Boosted TDH",
+    "id": "g15109",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.netBoosted",
@@ -3563,6 +3680,7 @@
   },
   {
     "term": "Net Unboosted TDH",
+    "id": "g15110",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.netUnboosted"
@@ -3570,6 +3688,7 @@
   },
   {
     "term": "Net Unweighted TDH",
+    "id": "g15111",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.netUnweighted"
@@ -3577,6 +3696,7 @@
   },
   {
     "term": "Network Activity",
+    "id": "g15112",
     "labelKey": "networkBrowse.metrics.networkActivityHeading",
     "descriptionKey": "about.contents.descriptions.networkActivity",
     "aliases": [],
@@ -3588,6 +3708,7 @@
   },
   {
     "term": "Network Health",
+    "id": "g15113",
     "labelKey": "about.contents.pages.networkHealth",
     "descriptionKey": "about.contents.descriptions.networkHealth",
     "aliases": [],
@@ -3600,6 +3721,7 @@
   },
   {
     "term": "Network Metrics",
+    "id": "g15059",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.descriptions.networkMetrics",
@@ -3612,6 +3734,7 @@
   },
   {
     "term": "Network Nerd",
+    "id": "g15114",
     "labelKey": "navigation.network.nerd",
     "descriptionKey": "about.contents.descriptions.networkNerd",
     "aliases": [],
@@ -3623,6 +3746,7 @@
   },
   {
     "term": "Network research reserve",
+    "id": "g15115",
     "aliases": [],
     "keys": [
       "sitewide:theMemes.detail.live.edition.researchReserve"
@@ -3630,6 +3754,7 @@
   },
   {
     "term": "Network TDH",
+    "id": "g15176",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.descriptions.networkTdhStats",
@@ -3645,6 +3770,7 @@
   },
   {
     "term": "Network TDH Stats",
+    "id": "g15116",
     "labelKey": "about.contents.pages.networkTdhStats",
     "descriptionKey": "about.contents.descriptions.networkTdhStats",
     "aliases": [],
@@ -3659,6 +3785,7 @@
   },
   {
     "term": "NextGen",
+    "id": "g15117",
     "labelKey": "navigation.nfts.nextGen",
     "descriptionKey": "about.faq.nextGenPlatformOverview",
     "aliases": [],
@@ -3725,6 +3852,7 @@
   },
   {
     "term": "NextGen Admin",
+    "id": "g15118",
     "aliases": [],
     "keys": [
       "sitewide:nextgenActions.admin.form.title"
@@ -3732,6 +3860,7 @@
   },
   {
     "term": "NextGen Collection",
+    "id": "g15119",
     "aliases": [
       "NextGen Collections"
     ],
@@ -3748,6 +3877,7 @@
   },
   {
     "term": "NextGen contract",
+    "id": "g15120",
     "aliases": [],
     "keys": [
       "sitewide:nextgenGallery.nextgenContractStructure",
@@ -3757,6 +3887,7 @@
   },
   {
     "term": "NextGen minter contract",
+    "id": "g15121",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.tx.contract.nextgen"
@@ -3764,6 +3895,7 @@
   },
   {
     "term": "NFTDelegation",
+    "id": "g15122",
     "aliases": [],
     "keys": [
       "sitewide:delegation.tapGuide.platform.technical",
@@ -3805,6 +3937,7 @@
   },
   {
     "term": "NIC",
+    "id": "g15123",
     "labelKey": "identityPage.completed.nic",
     "descriptionKey": "about.faq.identityCheckNetworkRating",
     "aliases": [
@@ -3890,6 +4023,7 @@
   },
   {
     "term": "NIC Rating",
+    "id": "g15124",
     "aliases": [],
     "keys": [
       "sitewide:chainSignCheck.code.nicRating",
@@ -3901,6 +4035,7 @@
   },
   {
     "term": "Nomination Wave",
+    "id": "g15125",
     "aliases": [],
     "keys": [
       "sitewide:waves.resultsPanel.faq.nominationHelp",
@@ -3909,6 +4044,7 @@
   },
   {
     "term": "Offer Plan",
+    "id": "g15126",
     "aliases": [],
     "keys": [
       "sitewide:collect.error.offerQuantity",
@@ -3918,6 +4054,7 @@
   },
   {
     "term": "Paid Channel",
+    "id": "g15127",
     "aliases": [],
     "keys": [
       "sitewide:transactions.fields.channelId",
@@ -3935,6 +4072,7 @@
   },
   {
     "term": "Parent Wave",
+    "id": "g15128",
     "aliases": [],
     "keys": [
       "sitewide:waves.create.groups.networkParent",
@@ -3948,6 +4086,7 @@
   },
   {
     "term": "Pebbles",
+    "id": "g15129",
     "aliases": [],
     "keys": [
       "sitewide:collect.collection.pebbles",
@@ -3972,6 +4111,7 @@
   },
   {
     "term": "Peer-to-peer chat",
+    "id": "g15130",
     "labelKey": "waves.streamControls.peer.title",
     "descriptionKey": "waves.streamControls.peer.description",
     "aliases": [
@@ -3985,6 +4125,7 @@
   },
   {
     "term": "Perpetual Ranking",
+    "id": "g15131",
     "labelKey": "waves.create.rank.mode.perpetualRanking.title",
     "descriptionKey": "waves.create.rank.mode.perpetualRanking.description",
     "aliases": [],
@@ -3997,6 +4138,7 @@
   },
   {
     "term": "Perpetual Wave",
+    "id": "g15131",
     "aliases": [],
     "keys": [
       "sitewide:waves.rules.schedule.outcomesNotAvailable"
@@ -4004,6 +4146,7 @@
   },
   {
     "term": "Primary Address",
+    "id": "g15132",
     "labelKey": "about.contents.pages.primaryAddress",
     "descriptionKey": "chainIdentity.chainDelegations.primaryHint",
     "aliases": [],
@@ -4047,6 +4190,7 @@
   },
   {
     "term": "Private Wave",
+    "id": "g15133",
     "aliases": [],
     "keys": [
       "sitewide:user.brain.sidebar.privateWave"
@@ -4054,6 +4198,7 @@
   },
   {
     "term": "Profile CMS",
+    "id": "g15134",
     "aliases": [],
     "keys": [
       "sitewide:profileCms.builder.issue.primaryRoute",
@@ -4062,6 +4207,7 @@
   },
   {
     "term": "Profile Curation",
+    "id": "g15135",
     "aliases": [],
     "keys": [
       "sitewide:profileCuration.entry.startTitle",
@@ -4078,6 +4224,7 @@
   },
   {
     "term": "Profile TDH",
+    "id": "g15136",
     "aliases": [],
     "keys": [
       "sitewide:collect.recipient.profileTdh",
@@ -4086,6 +4233,7 @@
   },
   {
     "term": "Profile Wave",
+    "id": "g15137",
     "aliases": [],
     "keys": [
       "sitewide:profileDisplay.controls.profileWaveLabel",
@@ -4098,6 +4246,7 @@
   },
   {
     "term": "Proxy TDH",
+    "id": "g15138",
     "labelKey": "about.contents.pages.proxyTdh",
     "descriptionKey": "proxyTdh.network.metadataDescription",
     "aliases": [],
@@ -4236,6 +4385,7 @@
   },
   {
     "term": "Proxy TDH grant",
+    "id": "g15139",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.network.ptdh.grant",
@@ -4245,6 +4395,7 @@
   },
   {
     "term": "ReMemes",
+    "id": "g15140",
     "labelKey": "navigation.nfts.rememes",
     "descriptionKey": "about.faq.reMemesCommunityDerivatives",
     "aliases": [
@@ -4302,6 +4453,7 @@
   },
   {
     "term": "REP",
+    "id": "g15141",
     "labelKey": "identityPage.completed.rep",
     "descriptionKey": "about.faq.reputationReflectsSkills",
     "aliases": [
@@ -4442,6 +4594,7 @@
   },
   {
     "term": "REP allowance",
+    "id": "g15142",
     "aliases": [],
     "keys": [
       "sitewide:rep.categories.edit.loadError",
@@ -4450,6 +4603,7 @@
   },
   {
     "term": "REP Categories",
+    "id": "g15143",
     "labelKey": "about.contents.pages.repCategories",
     "descriptionKey": "about.contents.descriptions.repCategories",
     "aliases": [
@@ -4500,6 +4654,7 @@
   },
   {
     "term": "REP Condition",
+    "id": "g15144",
     "aliases": [],
     "keys": [
       "sitewide:transactions.do.shared.refused.weightFigures"
@@ -4507,6 +4662,7 @@
   },
   {
     "term": "REP Rating",
+    "id": "g15145",
     "aliases": [],
     "keys": [
       "sitewide:chainSignCheck.code.repRating",
@@ -4521,6 +4677,7 @@
   },
   {
     "term": "Research Airdrop",
+    "id": "g15146",
     "aliases": [],
     "keys": [
       "sitewide:dropForge.feedback.noResearch",
@@ -4533,6 +4690,7 @@
   },
   {
     "term": "Safe Collecting",
+    "id": "g15147",
     "labelKey": "safeCollecting.title",
     "descriptionKey": "safeCollecting.metadataDescription",
     "aliases": [],
@@ -4555,6 +4713,7 @@
   },
   {
     "term": "Season bonus",
+    "id": "g15148",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.rules.future.body",
@@ -4563,6 +4722,7 @@
   },
   {
     "term": "Seeking Nomination Wave",
+    "id": "g15125",
     "aliases": [],
     "keys": [
       "sitewide:waves.resultsPanel.faq.nominationHelp"
@@ -4570,6 +4730,7 @@
   },
   {
     "term": "Shared Identity",
+    "id": "g15149",
     "aliases": [],
     "keys": [
       "sitewide:transactions.doScreen.account.shared"
@@ -4577,6 +4738,7 @@
   },
   {
     "term": "Signed Posts",
+    "id": "g15150",
     "labelKey": "e2ee.enroll.signingSection",
     "descriptionKey": "e2ee.enroll.signingCombined",
     "aliases": [],
@@ -4629,6 +4791,7 @@
   },
   {
     "term": "Source Wave",
+    "id": "g15151",
     "aliases": [],
     "keys": [
       "sitewide:profileCuration.disconnect.message",
@@ -4645,6 +4808,7 @@
   },
   {
     "term": "Stream instance",
+    "id": "g15152",
     "aliases": [],
     "keys": [
       "sitewide:stream.instance.other"
@@ -4652,6 +4816,7 @@
   },
   {
     "term": "Subscription Minting",
+    "id": "g15153",
     "labelKey": "about.contents.pages.subscriptions",
     "descriptionKey": "about.minting.start.subscription.description",
     "aliases": [
@@ -4689,6 +4854,7 @@
   },
   {
     "term": "Subscription Saturation",
+    "id": "g15154",
     "aliases": [],
     "keys": [
       "sitewide:waves.discoveryScore.constants.subscriptionSaturationLabel"
@@ -4696,6 +4862,7 @@
   },
   {
     "term": "Subscriptions Report",
+    "id": "g15155",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.pages.subscriptionsReport",
@@ -4707,6 +4874,7 @@
   },
   {
     "term": "Subwave",
+    "id": "g15156",
     "aliases": [],
     "keys": [
       "sitewide:waves.create.actions.newSubwave",
@@ -4724,6 +4892,7 @@
   },
   {
     "term": "SZN",
+    "id": "g15157",
     "labelKey": "memeCalendar.grid.info.szn.label",
     "descriptionKey": "memeCalendar.grid.info.szn.text",
     "aliases": [
@@ -5384,6 +5553,7 @@
   },
   {
     "term": "TDH + REP",
+    "id": "g15158",
     "aliases": [],
     "keys": [
       "sitewide:identityPage.scale.desktopScore",
@@ -5403,6 +5573,7 @@
   },
   {
     "term": "TDH + xTDH",
+    "id": "g15159",
     "aliases": [],
     "keys": [
       "sitewide:chainIdentity.waves.decision.notYet",
@@ -5411,6 +5582,7 @@
   },
   {
     "term": "TDH 1.4",
+    "id": "g15160",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.current.title"
@@ -5418,6 +5590,7 @@
   },
   {
     "term": "TDH Block",
+    "id": "g15161",
     "aliases": [],
     "keys": [
       "sitewide:networkBrowse.leaderboard.tdhBlock"
@@ -5425,6 +5598,7 @@
   },
   {
     "term": "TDH Boost Breakdown",
+    "id": "g15162",
     "aliases": [],
     "keys": [
       "sitewide:user.collected.stats.boostBreakdown.tableCaption"
@@ -5432,6 +5606,7 @@
   },
   {
     "term": "TDH Historic Boosts",
+    "id": "g15163",
     "aliases": [],
     "keys": [
       "sitewide:about.contents.pages.tdhHistoricBoosts",
@@ -5440,6 +5615,7 @@
   },
   {
     "term": "TDH Level",
+    "id": "g15164",
     "aliases": [],
     "keys": [
       "sitewide:waveDiscoveryScore.labels.creatorDescription",
@@ -5448,6 +5624,7 @@
   },
   {
     "term": "TDH Rank",
+    "id": "g15165",
     "aliases": [],
     "keys": [
       "sitewide:profileDisplay.address.tdhRank"
@@ -5455,6 +5632,7 @@
   },
   {
     "term": "TDH Rate",
+    "id": "g15166",
     "aliases": [],
     "keys": [
       "sitewide:artBrowse.details.tdhRateLabel",
@@ -5464,6 +5642,7 @@
   },
   {
     "term": "TDH snapshot",
+    "id": "g15167",
     "aliases": [],
     "keys": [
       "sitewide:network.tdh.example.title",
@@ -5474,6 +5653,7 @@
   },
   {
     "term": "TDH-backed REP credit",
+    "id": "g15168",
     "aliases": [],
     "keys": [
       "sitewide:waves.rep.action.tooltip"
@@ -5481,6 +5661,7 @@
   },
   {
     "term": "TDH-weighted vote",
+    "id": "g15169",
     "aliases": [],
     "keys": [
       "sitewide:museum.catalogue.home.loop.s2.advance",
@@ -5489,6 +5670,7 @@
   },
   {
     "term": "TDH/day",
+    "id": "g15166",
     "aliases": [],
     "keys": [
       "sitewide:collect.tdhBrowse.metricUnit",
@@ -5500,6 +5682,7 @@
   },
   {
     "term": "Team Airdrop",
+    "id": "g15170",
     "aliases": [],
     "keys": [
       "sitewide:dropForge.feedback.loadArtistTeam",
@@ -5509,6 +5692,7 @@
   },
   {
     "term": "The Memes by 6529",
+    "id": "g15171",
     "labelKey": "about.memes.eyebrow",
     "descriptionKey": "about.faq.memesCommunityCuratedCollection",
     "aliases": [
@@ -5669,6 +5853,7 @@
   },
   {
     "term": "The Memes Main Stage",
+    "id": "g15172",
     "labelKey": "identityGettingStarted.mainStage",
     "descriptionKey": "identityGettingStarted.mainStageDescription",
     "aliases": [
@@ -5699,6 +5884,7 @@
   },
   {
     "term": "The Memes References",
+    "id": "g15173",
     "aliases": [],
     "keys": [
       "sitewide:memeLab.detail.references.title",
@@ -5707,6 +5893,7 @@
   },
   {
     "term": "The Three Address Protocol",
+    "id": "g15174",
     "labelKey": "delegation.tapGuide.title",
     "descriptionKey": "delegation.tapGuide.roles.description",
     "aliases": [
@@ -5723,6 +5910,7 @@
   },
   {
     "term": "Time-Weighted Voting",
+    "id": "g15175",
     "labelKey": "waves.create.voting.timeWeighted.title",
     "descriptionKey": "waves.create.voting.timeWeighted.description",
     "aliases": [],
@@ -5735,6 +5923,7 @@
   },
   {
     "term": "Total Boosted TDH",
+    "id": "g15176",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.totalBoosted",
@@ -5743,6 +5932,7 @@
   },
   {
     "term": "Total REP",
+    "id": "g15177",
     "aliases": [],
     "keys": [
       "sitewide:profileDisplay.rep.total",
@@ -5769,6 +5959,7 @@
   },
   {
     "term": "Total Unboosted TDH",
+    "id": "g15178",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.totalUnboosted"
@@ -5776,6 +5967,7 @@
   },
   {
     "term": "Total Unweighted TDH",
+    "id": "g15179",
     "aliases": [],
     "keys": [
       "sitewide:network.stats.charts.totalUnweighted",
@@ -5784,6 +5976,7 @@
   },
   {
     "term": "Trait Explorer",
+    "id": "g15180",
     "aliases": [],
     "keys": [
       "sitewide:museum.squiggle.explorer.namesHint",
@@ -5796,6 +5989,7 @@
   },
   {
     "term": "Unique Memes",
+    "id": "g15181",
     "labelKey": "profileDisplay.uniqueMemes",
     "descriptionKey": "network.definitions.terms.uniqueMemes.description",
     "aliases": [],
@@ -5807,6 +6001,7 @@
   },
   {
     "term": "Unweighted TDH",
+    "id": "g15182",
     "labelKey": "theMemes.detail.art.fields.unweightedTdh",
     "descriptionKey": "network.tdh.explainer.step.days.body",
     "aliases": [
@@ -5831,6 +6026,7 @@
   },
   {
     "term": "Validator authorization",
+    "id": "g15183",
     "aliases": [],
     "keys": [
       "sitewide:validator.authorize.problems.heading"
@@ -5838,6 +6034,7 @@
   },
   {
     "term": "Validator evidence",
+    "id": "g15184",
     "aliases": [],
     "keys": [
       "sitewide:transactions.records.MISBEHAVIOR_SUBMIT.label"
@@ -5845,6 +6042,7 @@
   },
   {
     "term": "Validator key",
+    "id": "g15185",
     "labelKey": "validator.authorize.keyCodes.label",
     "descriptionKey": "validatorGuide.reading.prose.words.secretValidatorMakesKeepsComputerSigns",
     "aliases": [
@@ -5872,6 +6070,7 @@
   },
   {
     "term": "Validator wallet",
+    "id": "g15186",
     "aliases": [],
     "keys": [
       "sitewide:transactions.records.VALIDATOR_SEAT_SET.label"
@@ -5879,6 +6078,7 @@
   },
   {
     "term": "Visibility Score",
+    "id": "g15187",
     "aliases": [],
     "keys": [
       "sitewide:waveDiscoveryScore.labels.resultLoaded",
@@ -5888,6 +6088,7 @@
   },
   {
     "term": "Voting Power Scope",
+    "id": "g15188",
     "aliases": [],
     "keys": [
       "sitewide:waves.create.voting.scope.legend"
@@ -5895,6 +6096,7 @@
   },
   {
     "term": "Wallet Checker",
+    "id": "g15189",
     "labelKey": "about.contents.pages.walletChecker",
     "descriptionKey": "about.contents.descriptions.walletChecker",
     "aliases": [],
@@ -5913,6 +6115,7 @@
   },
   {
     "term": "Wallet Consolidation",
+    "id": "g15190",
     "labelKey": "about.contents.pages.tdhConsolidation",
     "descriptionKey": "network.tdhConsolidation.benefits.tdh.body",
     "aliases": [
@@ -5932,6 +6135,7 @@
   },
   {
     "term": "Wallet TDH",
+    "id": "g15191",
     "aliases": [],
     "keys": [
       "sitewide:collect.recipient.walletTdh",
@@ -5940,6 +6144,7 @@
   },
   {
     "term": "WatchTower",
+    "id": "g15192",
     "aliases": [],
     "keys": [
       "sitewide:contentModeration.moderator.accessError",
@@ -6750,6 +6955,7 @@
   },
   {
     "term": "Wave Controller",
+    "id": "g15193",
     "aliases": [],
     "keys": [
       "sitewide:waves.chainSettings.groupChanges"
@@ -6757,6 +6963,7 @@
   },
   {
     "term": "Wave decision",
+    "id": "g15194",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.network.ptdh.allDecisions",
@@ -6768,6 +6975,7 @@
   },
   {
     "term": "Wave Discovery",
+    "id": "g15195",
     "aliases": [],
     "keys": [
       "sitewide:waves.discovery.label",
@@ -6777,6 +6985,7 @@
   },
   {
     "term": "Wave guidelines",
+    "id": "g15196",
     "aliases": [],
     "keys": [
       "sitewide:waves.chat.guidelinesDialog.loadErrorTitle",
@@ -6787,6 +6996,7 @@
   },
   {
     "term": "Wave manager",
+    "id": "g15197",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.network.after.WavePauseSet",
@@ -6798,6 +7008,7 @@
   },
   {
     "term": "Wave REP",
+    "id": "g15198",
     "labelKey": "waves.rep.details.summary.title",
     "descriptionKey": "waveDiscoveryScore.labels.repDescription",
     "aliases": [
@@ -6879,6 +7090,7 @@
   },
   {
     "term": "Wave safety",
+    "id": "g15199",
     "aliases": [],
     "keys": [
       "sitewide:checks.policy.WAVE_CONTENT",
@@ -6887,6 +7099,7 @@
   },
   {
     "term": "Wave Score",
+    "id": "g15200",
     "labelKey": "about.contents.pages.waveScore",
     "descriptionKey": "about.contents.descriptions.waveScore",
     "aliases": [
@@ -6910,6 +7123,7 @@
   },
   {
     "term": "Wave Type",
+    "id": "g15201",
     "aliases": [],
     "keys": [
       "sitewide:waves.create.overview.type",
@@ -6919,6 +7133,7 @@
   },
   {
     "term": "Wave Version",
+    "id": "g15202",
     "aliases": [],
     "keys": [
       "sitewide:browserConnector.network.wave.adminOnly",
@@ -6927,6 +7142,7 @@
   },
   {
     "term": "xTDH",
+    "id": "g15203",
     "labelKey": "user.statsRow.labels.xtdh",
     "descriptionKey": "xtdh.record.text",
     "aliases": [],
@@ -6957,6 +7173,7 @@
   },
   {
     "term": "xTDH grant",
+    "id": "g15204",
     "aliases": [],
     "keys": [
       "sitewide:groupCriteria.card.grantHint",
@@ -6973,6 +7190,7 @@
   },
   {
     "term": "xTDH record",
+    "id": "g15205",
     "aliases": [],
     "keys": [
       "sitewide:xtdh.record.downloadAction",

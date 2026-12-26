@@ -4,8 +4,8 @@ import assert from "node:assert/strict";
 import { writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { base, concept, root, text } from "../site/data.mjs";
-import { glossaryTotal } from "../site/manual.mjs";
+import { base, concept, json, root, text } from "../site/data.mjs";
+import { compile, countPhrases, countVariant, glossaryTotal } from "../site/manual.mjs";
 import { manifest } from "./reference.mjs";
 import { reader } from "./reviews.mjs";
 
@@ -66,12 +66,42 @@ export function countUpdates() {
   return updates;
 }
 
+function pending(count) {
+  const manual = compile();
+  const missing = [];
+  for (const locale of manifest().locales) {
+    if (locale.startsWith("en-")) continue;
+    const translation = json("site/manual/" + locale + ".json");
+    for (const phrase of countPhrases(manual, locale, count)) {
+      if (Object.hasOwn(translation, phrase.id)) continue;
+      if (!Object.hasOwn(translation, phrase.original)) {
+        const { pluralCategories } = new Intl.PluralRules(locale).resolvedOptions();
+        phrase.previous = pluralCategories
+          .map((form) => countVariant(phrase.original, form))
+          .find((id) => Object.hasOwn(translation, id));
+      }
+      missing.push(phrase);
+    }
+  }
+  return missing;
+}
+
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [mode, ...rest] = process.argv.slice(2);
-  assert(!rest.length && ["--write", "--check"].includes(mode),
-    "Usage: node tools/reference-counts.mjs --write|--check");
-  for (const [file, data] of countUpdates()) {
-    assert(mode === "--write", file + " needs node tools/reference-counts.mjs --write");
-    writeFileSync(new URL(file, root), data);
+  const usage = "Usage: node tools/reference-counts.mjs --write|--check|--pending [COUNT]";
+  if (mode === "--pending") {
+    const count = rest.length ? Number(rest[0]) : manifest().count;
+    assert(rest.length <= 1 && Number.isInteger(count) && count >= 15000 && count <= 99999, usage);
+    console.log(JSON.stringify(pending(count), null, 2));
+  } else {
+    assert(!rest.length && ["--write", "--check"].includes(mode), usage);
+    for (const [file, data] of countUpdates()) {
+      assert(mode === "--write", file + " needs node tools/reference-counts.mjs --write");
+      writeFileSync(new URL(file, root), data);
+    }
+    if (mode === "--check") {
+      assert.equal(pending(manifest().count).length, 0,
+        "Review changed plural forms with node tools/reference-counts.mjs --pending");
+    }
   }
 }

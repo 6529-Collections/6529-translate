@@ -1,6 +1,6 @@
 # Crypto glossary
 
-The glossary explains 15,000 concepts in 75 languages and regional
+The glossary explains 15,411 concepts in 75 languages and regional
 variants. Start with a [topic](TOPICS.md) to explore a subject or use
 the [protocol index](PROTOCOLS.md) to find entries about a particular
 network, project or standard.

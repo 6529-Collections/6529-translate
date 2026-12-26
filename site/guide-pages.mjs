@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { text, json } from "./data.mjs";
-import { compile, documents } from "./manual.mjs";
+import { compile, countPhrases, documents } from "./manual.mjs";
 import { esc } from "./views.mjs";
 
 const pathFor = (k) => (k === "about" ? "/about" : "/docs/" + k);
@@ -59,8 +59,8 @@ function destination(file, href, lang, commit) {
   );
 }
 
-export function manualBuilder(commit) {
-  const { pages, phrases } = compile();
+export function manualBuilder(commit, manual = compile(), read = json) {
+  const { pages, phrases } = manual;
   const licenseNames = {
     apache: "Apache License 2.0",
     notice: "NOTICE",
@@ -84,7 +84,10 @@ export function manualBuilder(commit) {
     .join("");
   return function buildManual(lang, strings) {
     const english = lang.startsWith("en-");
-    const translation = english ? {} : json("site/manual/" + lang + ".json");
+    const translation = english ? {} : read("site/manual/" + lang + ".json");
+    const countIds = new Map(
+      countPhrases(manual, lang).map(({ original, id }) => [original, id]),
+    );
     const html = {},
       titles = {};
     let missing = 0;
@@ -92,6 +95,7 @@ export function manualBuilder(commit) {
       function inline({ id, body, slots, fixed }) {
         if (body === "") return "";
         const convert = !english && !fixed && Object.hasOwn(phrases, id);
+        id = countIds.get(id) ?? id;
         const missingText = convert && !Object.hasOwn(translation, id);
         if (missingText) missing++;
         const value = convert && !missingText ? translation[id] : body;

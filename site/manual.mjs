@@ -31,12 +31,30 @@ export const documents = {
   estimates: "coverage/sources.txt",
   project: ".github/ISSUE_TEMPLATE/translation-project.md",
 };
-export function compile() {
+export const countVariant = (original, category) =>
+  hash([original, category]).slice(0, 16);
+
+// The original translations agree with 15,000. Reuse them for that cardinal
+// form only. A different form needs an independently translated paragraph.
+export function countPhrases({ counts, phrases }, locale, previewCount) {
+  const rules = new Intl.PluralRules(locale);
+  const originalForm = rules.select(15000);
+  return Array.from(counts, ([original, current]) => {
+    const count = previewCount ?? current;
+    const category = rules.select(count);
+    const id =
+      category === originalForm ? original : countVariant(original, category);
+    return { locale, count, category, original, id, body: phrases[original] };
+  });
+}
+
+export function compile(read = text) {
   const phrases = {},
     pages = {};
+  const counts = new Map();
   for (const [key, file] of Object.entries(documents)) {
     const blocks = (pages[key] = []);
-    let raw = text(file).replaceAll("\r", "").trim();
+    let raw = read(file).replaceAll("\r", "").trim();
     if (file.endsWith(".txt")) {
       const [title, ...lines] = raw.split("\n");
       blocks.push(
@@ -76,14 +94,18 @@ export function compile() {
       ) {
         body = body.replace(/\d{1,3}(?:,\d{3})+/g, number);
       }
+      let count;
       if (["about", "glossary", "topics"].includes(key)) {
-        // A count change alone must not invalidate the translated paragraph.
-        body = body.replace(glossaryTotal, number);
+        body = body.replace(glossaryTotal, (value) => {
+          count = Number(value.replaceAll(",", ""));
+          return slot("number", count);
+        });
         source = source.replace(glossaryTotal, "{count}");
         if (key === "topics" && /^\d[\d,]*$/.test(source.replaceAll("**", "")))
           body = body.replace(/(?<!\{)[\d,]+(?!\})/, number);
       }
       const id = hash(source).slice(0, 16);
+      if (count !== undefined) counts.set(id, count);
       if (!fixed && /[a-zA-Z]/.test(body)) phrases[id] = body;
       return { id, body, slots, fixed };
     }
@@ -161,5 +183,5 @@ export function compile() {
         });
     }
   }
-  return { pages, phrases };
+  return { pages, phrases, counts };
 }

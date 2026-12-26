@@ -93,6 +93,16 @@ test("a dry run predicts a cross-part append and a second batch fills the last p
   assert.equal(json(ref + "manifest.json").count, 252);
 });
 
+test("product synonyms reuse one concept and one protocol link", (t) => {
+  const { root, json, run } = fixture(t);
+  const file = "site/product-terms.json";
+  writeFileSync(join(root, file),
+    JSON.stringify([...json(file), { term: "Alias", keys: ["catalog:other"] }], null, 2) + "\n");
+  run([{ ...entry("Brand"), product: "New", productAliases: ["Alias"] }], { write: true });
+  assert.deepEqual(json(file).slice(1).map((x) => x.id), ["g00002", "g00002"]);
+  assert.deepEqual(json("site/protocol-links.json")["6529"], ["g00002"]);
+});
+
 test("reject a bad final entry without changing the first entry or any links", (t) => {
   const { run, read, folder } = fixture(t);
   const before = read(folder + "en-US.json");
@@ -110,6 +120,7 @@ test("reject a bad final entry without changing the first entry or any links", (
     [(x) => { x.product = "new"; }, /unknown product/],
     [(x) => { x.product = "New"; }, /already linked/],
     [(x) => { x.product = "Old"; }, /already linked/],
+    [(x) => { x.productAliases = ["New"]; }, /expected product and alias list/],
     [(x) => { x.nft = "art"; }, /unknown NFT/],
     [(x) => { x.source.date = "2026-02-30"; }, /date/],
     [(x) => { x.source.url = "http://example.org"; }, /URL/],

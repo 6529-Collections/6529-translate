@@ -9,7 +9,7 @@ application across the 6529 ecosystem.
 
 If you’re adding a language to your app or writing a guide for your
 community, you can start with work we’ve already done. The reference
-covers 15,000 concepts in 75 languages and regional variants. You can
+covers 15,411 concepts in 75 languages and regional variants. You can
 reuse a single explanation, compare terminology across languages or
 adapt the interface translations for your own app.
 
@@ -57,7 +57,7 @@ and copy a suggested correction from the same page. You can also
 [Run a copy of the site](hosting/README.md) or
 [choose a review task for an agent](AGENT-GUIDE.md#find-a-dictionary-task).
 
-The [glossary](glossary/reference/README.md) covers 15,000 concepts in
+The [glossary](glossary/reference/README.md) covers 15,411 concepts in
 75 languages and regional variants. Each entry defines a term, gives an
 example of its use and explains how it differs from a related concept.
 

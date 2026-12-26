@@ -126,7 +126,7 @@ export function extendReference(batch, { root = repo, write = false } = {}) {
   for (const [offset, item] of entries.entries()) {
     const n = batch.base + offset + 1;
     const id = concept(n);
-    fields(item, ["topic", "source", "locales"], id, ["product", "nft"]);
+    fields(item, ["topic", "source", "locales"], id, ["product", "productAliases", "nft"]);
     assert(typeof item.topic === "string" && Object.hasOwn(topics, item.topic), id + " unknown topic");
     fields(item.locales, locales, id + " locales");
     const english = ordered(item.locales[source], null, id + " " + source);
@@ -135,12 +135,18 @@ export function extendReference(batch, { root = repo, write = false } = {}) {
     assert(!Object.hasOwn(sources, id), id + " already has a source");
     sources[id] = evidence(item.source, english, id);
 
+    if (Object.hasOwn(item, "productAliases")) {
+      assert(Object.hasOwn(item, "product") && Array.isArray(item.productAliases),
+        id + " expected product and alias list");
+    }
     if (Object.hasOwn(item, "product")) {
-      const index = products.findIndex(({ term }) => term === item.product);
-      assert(index >= 0, id + " unknown product");
-      const { term, ...rest } = products[index];
-      assert(!Object.hasOwn(rest, "id"), id + " product already linked");
-      products[index] = { term, id, ...rest };
+      for (const name of [item.product, ...(item.productAliases ?? [])]) {
+        const index = products.findIndex(({ term }) => term === name);
+        assert(index >= 0, id + " unknown product");
+        const { term, ...rest } = products[index];
+        assert(!Object.hasOwn(rest, "id"), id + " product already linked");
+        products[index] = { term, id, ...rest };
+      }
       (protocols["6529"] ??= []).push(id);
     }
     if (Object.hasOwn(item, "nft")) {

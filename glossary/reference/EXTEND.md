@@ -20,9 +20,10 @@ Each object in `entries` has the following fields.
 | `locales` | One object for every manifest locale, including `en-US` and `en-GB`. Each object contains exactly `term`, `definition`, `example` and `distinction`. |
 | `source` | Evidence that supports the English definition. Supply all five fields described below. |
 | `product` (optional) | The exact `term` of an unlinked [6529 product entry](../../site/product-terms.json). This also adds the ID to the [6529 protocol links](../../site/protocol-links.json). |
+| `productAliases` (optional) | Other existing product labels that refer to this same concept. Supply a list of exact names along with `product`. |
 | `nft` (optional) | One existing key from the [NFT index](../../site/nft-topics.json). This adds another way to find the same concept. |
 
-Use both optional fields when both apply. A product can use its familiar
+Combine these fields when appropriate. A product can use its familiar
 short name while the English glossary term includes a qualifier.
 Keep every digit group in its original field, including repetitions.
 Use the decimal digits customary in each language. Supply complete
@@ -62,10 +63,32 @@ and replaces the manifest last. Keep other writers out of the checkout
 during the import. An interruption can leave a partial set of files.
 Inspect the diff and any new directories before resuming.
 
+## Check the guide translations
+
+Run `node tools/reference-counts.mjs --pending` to list paragraphs that
+need a translation for the new total. You can preview a proposed count
+before importing, for example with `--pending 15003`.
+
+The four glossary summaries use the reader’s number format. When the
+total changes plural category in a language, the site needs a separate
+translation. For example, Russian uses a different noun form for 15,003
+than for 15,000. Until the new translation is ready, readers see that
+paragraph in English.
+
+For each result, read the English `body` with the actual `count`. Check
+the wording and agreement in the target language. In the matching
+[manual file](../../site/manual/), replace the previous paragraph and
+its key with the revised translation under `id`. Keep the numbered
+placeholders, including the one for the total. Use `previous` to locate
+the old key when present. Otherwise look for `original`, the key used for
+15,000.
+
 ## Check the result
 
 ```sh
 node tools/reference.mjs --check
+node tools/reference-counts.mjs --check
+node --test test/manual.test.mjs
 node tools/reference-integrity.mjs --check
 node tools/reference-integrity.mjs --plan
 node --test test/extend-reference.test.mjs test/reference.test.mjs test/reference-integrity.test.mjs
