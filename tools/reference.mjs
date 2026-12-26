@@ -7,6 +7,7 @@ const base = new URL("../glossary/reference/", import.meta.url);
 const read = (path) => readFileSync(new URL(path, base), "utf8");
 const json = (path) => JSON.parse(read(path));
 const fields = ["term", "definition", "example", "distinction"];
+const sortedFields = [...fields].sort();
 const unsafe = /[\u0000-\u001F\u007F\u202A-\u202E\uFFFD<>]/u;
 const number = /\p{Decimal_Number}/u;
 
@@ -24,16 +25,29 @@ function quantities(text) {
     .sort();
 }
 
-export function validateEntry(value, source, at) {
+function checkEntry(value, source, at, sourceGroups) {
   assert(value && typeof value === "object" && !Array.isArray(value), at);
-  assert.deepEqual(Object.keys(value).sort(), [...fields].sort(), at);
+  const keys = Object.keys(value);
+  if (keys.length !== fields.length || keys.some((key) => !fields.includes(key))) {
+    assert.deepEqual(keys.sort(), sortedFields, at);
+  }
   for (const field of fields) {
     const text = value[field];
     assert(typeof text === "string" && text.trim() && !unsafe.test(text), at + " " + field);
     if (source) {
-      assert.deepEqual(quantities(text), quantities(source[field]), at + " " + field + " numbers");
+      const expected = sourceGroups === undefined ? quantities(source[field]) : sourceGroups[field];
+      const actual = quantities(text);
+      // The arrays contain sorted strings. Compare them directly in the
+      // common equal case, retaining the detailed assertion on differences.
+      if (actual.length !== expected.length || actual.some((number, i) => number !== expected[i])) {
+        assert.deepEqual(actual, expected, at + " " + field + " numbers");
+      }
     }
   }
+}
+
+export function validateEntry(value, source, at) {
+  checkEntry(value, source, at);
 }
 
 export function manifest() {
@@ -92,8 +106,12 @@ export function validate() {
     assert.deepEqual(readdirSync(new URL(folder, base)).sort(byName), expected, name);
     const index = records(folder + "index.json", keys);
     const source = records(folder + m.source + ".json", keys);
+    // The English fields are the same for every target locale in this part.
+    // Compute their digit groups once, without caching mutable public inputs.
+    const sourceGroups = Object.create(null);
     for (const id of keys) {
       validateEntry(source[id], null, id);
+      sourceGroups[id] = Object.fromEntries(fields.map((field) => [field, quantities(source[id][field])]));
       const normalized = source[id].term.normalize("NFKC").toLowerCase().trim();
       assert(!names.has(normalized), id + " duplicate English label");
       names.add(normalized);
@@ -104,7 +122,7 @@ export function validate() {
       const rows = records(folder + locale + ".json", keys);
       for (const id of keys) {
         const at = id + " " + locale;
-        validateEntry(rows[id], source[id], at);
+        checkEntry(rows[id], source[id], at, sourceGroups[id]);
         if (!locale.startsWith("en-")) {
           assert(rows[id].definition !== source[id].definition, at + " untranslated definition");
         }

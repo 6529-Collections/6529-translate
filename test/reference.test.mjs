@@ -32,6 +32,25 @@ test("each field retains quantities, including repeated and localized digits", (
   }
 });
 
+test("direct entry validation reads the current source on every call", () => {
+  const source = {
+    term: "Test",
+    definition: "A group of 1000 units.",
+    example: "Combine 2 with 2.",
+    distinction: "Compare with 3.",
+  };
+  const value = { ...source };
+  validateEntry(value, source, "initial");
+  validateEntry({ distinction: value.distinction, example: value.example,
+    definition: value.definition, term: value.term }, source, "reordered");
+  const { term, ...missing } = value;
+  assert.throws(() => validateEntry({ ...missing, extra: term }, source, "wrong keys"), /wrong keys/);
+  source.definition = "A group of 2000 units.";
+  assert.throws(() => validateEntry(value, source, "changed"), /changed definition numbers/);
+  value.definition = source.definition;
+  validateEntry(value, source, "updated");
+});
+
 test("find a stable ID using either label or a subject", () => {
   const byId = [...search("de-DE", "g00001")];
   assert.equal(byId.length, 1);
