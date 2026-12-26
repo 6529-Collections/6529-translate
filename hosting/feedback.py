@@ -45,10 +45,14 @@ def template(site, account, subject):
         "QueryStringsConfig": {"QueryStringBehavior": "none"},
         "HeadersConfig": {"HeaderBehavior": "allExcept",
                           "Headers": ["Host"]}})
+    r["Viewer"] = resource("CloudFront::Function", Name=name+"-Quota", AutoPublish=True,
+        FunctionConfig=dict(Comment="Set the per-network quota input", Runtime="cloudfront-js-2.0"),
+        FunctionCode="function handler(e){e.request.headers['x-translate-client']={value:e.viewer.ip};return e.request;}")
     r["Broker"] = role(github_trust(provider, subject + ":environment:translate-corrections"), [
         grant("dynamodb:GetItem dynamodb:UpdateItem dynamodb:Scan", arn("Receipts")),
         grant("sqs:ReceiveMessage sqs:SendMessage sqs:DeleteMessage", arn("Inbox"))])
     outputs = {"Endpoint": {"Fn::GetAtt": ["Origin", "FunctionUrl"]}, "Role": arn("Broker"),
+               "Viewer": {"Fn::GetAtt": ["Viewer", "FunctionARN"]},
                **{k: {"Ref": k} for k in ("Access", "Forward", "Inbox", "Receipts")}}
     return {"Resources": r, "Outputs": {k: {"Value": v} for k, v in outputs.items()},
             "Parameters": {"Accept": {"Type": "String", "AllowedValues": ["yes", "no"], "Default": "no"}}}
@@ -64,6 +68,7 @@ def attach(site_template, settings):
         CustomOriginConfig=dict(OriginProtocolPolicy="https-only", OriginSSLProtocols=["TLSv1.2"])))
     config["CacheBehaviors"] = [dict(PathPattern="/api/corrections", TargetOriginId="Intake",
         AllowedMethods=["GET", "HEAD", "OPTIONS", "PUT", "PATCH", "POST", "DELETE"],
+        FunctionAssociations=[dict(EventType="viewer-request", FunctionARN=settings["Viewer"])],
         CachedMethods=["GET", "HEAD"], ViewerProtocolPolicy="https-only",
         CachePolicyId="4135ea2d-6df8-44a3-9df3-4b5a84be39ad", OriginRequestPolicyId=settings["Forward"],
         ResponseHeadersPolicyId=config["DefaultCacheBehavior"]["ResponseHeadersPolicyId"])]

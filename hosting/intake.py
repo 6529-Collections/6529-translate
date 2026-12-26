@@ -72,8 +72,8 @@ def response(status, **body):
 
 
 def quota_key(forwarded, now):
-    # CloudFront appends the connecting viewer. Do not use the first, user-supplied hop.
-    addr = ipaddress.ip_address(forwarded.split(",")[-1].strip())
+    # The viewer-request function overwrites this header on every request.
+    addr = ipaddress.ip_address(forwarded)
     subnet = ipaddress.ip_network((addr, 64 if addr.version == 6 else 32), strict=False)
     return "client-" + hashlib.sha256(f"{now // 86400}:{subnet}".encode()).hexdigest()
 
@@ -143,7 +143,9 @@ def handler(event, context):
             raw = base64.b64decode(raw, validate=True)
         if len(raw if isinstance(raw, bytes) else raw.encode()) > 8192:
             return response(413)
-        return submit(json.loads(raw), int(time.time()), headers.get("x-forwarded-for", ""))
+        if not headers.get("x-translate-client"):
+            return response(503)
+        return submit(json.loads(raw), int(time.time()), headers["x-translate-client"])
     except (ValueError, RecursionError):
         return response(400)
     except Exception:

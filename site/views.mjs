@@ -856,7 +856,7 @@ export function render({
                 "</option>",
             )
             .join("") +
-          "</select></label><div id="original-caption">" +
+          '</select></label><div id="original-caption">' +
           t("originalText") +
           '</div><blockquote aria-labelledby="original-caption" id="original" dir="auto"></blockquote>') +
       '<label for="comment">' +
