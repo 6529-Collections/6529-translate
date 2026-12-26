@@ -65,7 +65,7 @@ export function build({ sample = false } = {}) {
   const asset = "/assets/" + (sample ? "sample" : commit);
   const publish = (path, value) => put(asset.slice(1) + "/" + path, value);
   // Term HTML is reusable. The current release supplies the reader and its
-  // pinned imports, so a wording-only change does not rewrite 15,000 pages.
+  // pinned imports, so a wording-only change does not rewrite every term page.
   for (const file of [
     "style.css",
     "6529.svg",

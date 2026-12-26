@@ -1,19 +1,26 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { compile, documents } from "../site/manual.mjs";
+import { compile, countPhrases, documents, glossaryTotal } from "../site/manual.mjs";
 import { json, text } from "../site/data.mjs";
 import { manualBuilder } from "../site/guide-pages.mjs";
 import { esc } from "../site/views.mjs";
 test("Documentation preserves source links, license texts and formatting tokens across locales", () => {
-  const { phrases } = compile();
-  const manual = manualBuilder("1".repeat(40));
-  for (const tag of json("glossary/reference/manifest.json").locales) {
+  const compiled = compile();
+  const manual = manualBuilder("1".repeat(40), compiled);
+  const { locales, count } = json("glossary/reference/manifest.json");
+  for (const tag of locales) {
     const book = manual(
       tag,
       json("site/strings/" + (tag === "en-GB" ? "en-US" : tag) + ".json"),
     );
     assert.equal(book.missing, 0, tag);
     const number = new Intl.NumberFormat(tag);
+    for (const key of ["about", "glossary", "topics"])
+      assert(book.html[key].includes(number.format(count)), tag + " " + key);
+    assert(
+      book.html.topics.includes("<strong>" + number.format(count) + "</strong>"),
+      tag,
+    );
     assert(book.html.languages.includes(number.format(2_652)), tag);
     assert(book.html.languages.includes(number.format(86_000_000)), tag);
     const pct = new Intl.NumberFormat(tag, {
@@ -41,10 +48,56 @@ test("Documentation preserves source links, license texts and formatting tokens 
         tag,
       );
     }
-    if (!tag.startsWith("en-"))
+    if (!tag.startsWith("en-")) {
+      const expected = new Set(Object.keys(compiled.phrases));
+      for (const { original, id } of countPhrases(compiled, tag)) {
+        expected.delete(original);
+        expected.add(id);
+      }
       assert.deepEqual(
         Object.keys(json("site/manual/" + tag + ".json")).sort(),
-        Object.keys(phrases).sort(),
+        [...expected].sort(),
       );
+    }
   }
+});
+
+test("15,003 requires the few form in all four glossary summaries", () => {
+  const compiled = compile((file) => text(file).replace(glossaryTotal, "15,003"));
+  for (const [tag, concepts, entries] of [
+    ["ar", "مفاهيم", "مداخل"],
+    ["ru-RU", "понятия", "записи"],
+    ["pl-PL", "pojęcia", "wpisy"],
+  ]) {
+    const forms = countPhrases(compiled, tag);
+    assert.equal(forms.length, 4);
+    const translation = { ...compiled.phrases };
+    const build = manualBuilder("1".repeat(40), compiled, () => translation);
+    const strings = json("site/strings/" + tag + ".json");
+    for (const { original, id, body, category } of forms) {
+      assert.equal(category, "few", tag);
+      assert.notEqual(id, original);
+      translation[original] = "OLD FORM " + body;
+    }
+    const fallback = build(tag, strings);
+    assert.equal(fallback.missing, 4);
+    for (const page of ["about", "glossary", "topics"]) {
+      assert(!fallback.html[page].includes("OLD FORM"));
+      assert(fallback.html[page].includes('<span lang="en" dir="ltr">'));
+    }
+    for (const { id, body } of forms)
+      translation[id] = body
+        .replace(" concepts in ", " " + concepts + " in ")
+        .replace(" entries in ", " " + entries + " in ");
+    const book = build(tag, strings);
+    assert.equal(book.missing, 0);
+    const number = (15003).toLocaleString(tag);
+    assert.equal(book.html.about.split(number + " " + concepts).length - 1, 2);
+    assert(book.html.glossary.includes(number + " " + concepts));
+    assert(book.html.topics.includes(number + " " + entries));
+    for (const { original, id } of countPhrases(compiled, tag, 15100))
+      assert.equal(id, original);
+  }
+  for (const { original, id } of countPhrases(compiled, "de-DE"))
+    assert.equal(id, original);
 });

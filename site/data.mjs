@@ -34,9 +34,9 @@ function namedEntries(name, terms) {
   return Object.keys(terms).filter((id) => {
     const title = terms[id].term;
     if (!match.test(title)) return false;
-    // Transaction confirmation depth, Bitcoin Cash software and an Ethereum Classic event.
+    // Confirmation depth, the 6529 Safe Collecting guide, Bitcoin Cash software and an Ethereum Classic event.
     if (
-      (name === "Safe" && id === "g08803") ||
+      (name === "Safe" && (id === "g08803" || id === "g15147")) ||
       (name === "Bitcoin" && id === "g04425") ||
       (name === "Ethereum" && id === "g14733")
     )

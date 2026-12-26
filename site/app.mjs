@@ -792,7 +792,7 @@ async function start() {
       seq = request;
     if (!text) return;
 
-    const terms = rank(en, names, text);
+    const terms = rank(en, names, text, m.products);
     const show = (items) => {
       if (seq !== request || document.activeElement !== input || active >= 0)
         return;

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { library } from "../site/messages.mjs";
-import { findMessages, messageIndex } from "../site/views.mjs";
+import { findMessages, messageIndex, rank } from "../site/views.mjs";
 
 const { counts, products, linkedKeys, values } = library();
 const rows = values("en-US");
@@ -40,13 +40,32 @@ test("The 6529 name index reuses the actual messages and distinguishes concepts 
     assert(messages[item.description].other.trim());
   }
   assert.equal(byName.get("Wave").id, "g07500");
-  assert.equal(byName.get("REP").id, undefined);
+  assert.equal(byName.get("REP").id, "g15141");
+  assert.equal(byName.get("Meme Lab").id, "g15097");
+  assert.equal(byName.get("NextGen").id, "g15117");
+  assert.equal(byName.get("CIC").id, byName.get("NIC").id);
+  assert.equal(byName.get("ID Statement").id, byName.get("Identity Statement").id);
   assert(
     !byName
       .get("Drop")
       .positions.some((i) => /drag and drop/i.test(rows[i][2])),
   );
   assert.equal(new Set(products.flatMap((x) => x.positions)).size, linkedKeys);
+});
+
+test("Exact historical names and short forms find their definition once", () => {
+  const names = ["Gradient floor", "6529 Gradient", "Network Identity Check (NIC)"];
+  const links = [
+    { term: "6529 Gradient", aliases: ["Gradient"], id: "g00002" },
+    { term: "NIC", id: "g00003" },
+    { term: "CIC", id: "g00003" },
+    { term: "Unlinked" },
+  ];
+  assert.deepEqual(rank(names, names, "Gradient", links), ["g00002", "g00001"]);
+  for (const term of ["nic", "CIC"]) {
+    assert.deepEqual(rank(names, names, term, links), ["g00003"]);
+  }
+  assert.deepEqual(rank(names, names, "Unlinked", links), []);
 });
 
 test("An exact key outranks a partial text match and UK English inherits missing wording", () => {

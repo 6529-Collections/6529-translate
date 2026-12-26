@@ -1,6 +1,6 @@
 # Crypto glossary
 
-The glossary explains 15,000 concepts in 75 languages and regional
+The glossary explains 15,411 concepts in 75 languages and regional
 variants. Start with a [topic](TOPICS.md) to explore a subject or use
 the [protocol index](PROTOCOLS.md) to find entries about a particular
 network, project or standard.
@@ -66,8 +66,8 @@ that contain those letters. Check your total against the
 
 ## Read the files in an application
 
-The files are organized by concept ID. The 60 directories in
-[entries](entries/) each hold 250 concepts. A directory contains one
+The files are organized by concept ID. Each directory in
+[entries](entries/) holds up to 250 concepts. A directory contains one
 file per language and an index that assigns each concept to one topic.
 Entries about the same network can appear in many directories.
 

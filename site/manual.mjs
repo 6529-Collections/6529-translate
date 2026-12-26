@@ -1,6 +1,9 @@
 // Compile only the repository's own Markdown. Translations supply plain
 // text. All links, code and formatting come from the English source.
 import { hash, text } from "./data.mjs";
+// Only the live summaries in the two READMEs and TOPICS change with the
+// manifest. The review samples and integrity baseline describe fixed editions.
+export const glossaryTotal = /\d{1,3}(?:,\d{3})+(?= (?:concepts|entries) in\s)/g;
 export const documents = {
   about: "README.md",
   dictionary: "site/README.md",
@@ -28,12 +31,30 @@ export const documents = {
   estimates: "coverage/sources.txt",
   project: ".github/ISSUE_TEMPLATE/translation-project.md",
 };
-export function compile() {
+export const countVariant = (original, category) =>
+  hash([original, category]).slice(0, 16);
+
+// The original translations agree with 15,000. Reuse them for that cardinal
+// form only. A different form needs an independently translated paragraph.
+export function countPhrases({ counts, phrases }, locale, previewCount) {
+  const rules = new Intl.PluralRules(locale);
+  const originalForm = rules.select(15000);
+  return Array.from(counts, ([original, current]) => {
+    const count = previewCount ?? current;
+    const category = rules.select(count);
+    const id =
+      category === originalForm ? original : countVariant(original, category);
+    return { locale, count, category, original, id, body: phrases[original] };
+  });
+}
+
+export function compile(read = text) {
   const phrases = {},
     pages = {};
+  const counts = new Map();
   for (const [key, file] of Object.entries(documents)) {
     const blocks = (pages[key] = []);
-    let raw = text(file).replaceAll("\r", "").trim();
+    let raw = read(file).replaceAll("\r", "").trim();
     if (file.endsWith(".txt")) {
       const [title, ...lines] = raw.split("\n");
       blocks.push(
@@ -53,6 +74,7 @@ export function compile() {
     function phrase(source, fixed = false) {
       const slots = [];
       const slot = (kind, value = "") => "{" + slots.push([kind, value]) + "}";
+      const number = (value) => slot("number", Number(value.replaceAll(",", "")));
       let body = fixed
         ? source
         : source.replace(
@@ -70,11 +92,20 @@ export function compile() {
         key === "languages" &&
         source.includes("](coverage/all-languages.csv)")
       ) {
-        body = body.replace(/\d{1,3}(?:,\d{3})+/g, (value) =>
-          slot("number", Number(value.replaceAll(",", ""))),
-        );
+        body = body.replace(/\d{1,3}(?:,\d{3})+/g, number);
+      }
+      let count;
+      if (["about", "glossary", "topics"].includes(key)) {
+        body = body.replace(glossaryTotal, (value) => {
+          count = Number(value.replaceAll(",", ""));
+          return slot("number", count);
+        });
+        source = source.replace(glossaryTotal, "{count}");
+        if (key === "topics" && /^\d[\d,]*$/.test(source.replaceAll("**", "")))
+          body = body.replace(/(?<!\{)[\d,]+(?!\})/, number);
       }
       const id = hash(source).slice(0, 16);
+      if (count !== undefined) counts.set(id, count);
       if (!fixed && /[a-zA-Z]/.test(body)) phrases[id] = body;
       return { id, body, slots, fixed };
     }
@@ -152,5 +183,5 @@ export function compile() {
         });
     }
   }
-  return { pages, phrases };
+  return { pages, phrases, counts };
 }

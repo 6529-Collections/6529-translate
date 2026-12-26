@@ -71,15 +71,20 @@ export function icon(name) {
     '"/></svg>'
   );
 }
-export function rank(en, local, query) {
+export function rank(en, local, query, products = []) {
   const q = fold(query);
   if (!q) return [];
+  const exactNames = new Set(
+    products
+      .filter((x) => x.id && [x.term, ...(x.aliases ?? [])].some((s) => fold(s) === q))
+      .map((x) => x.id),
+  );
   const buckets = [[], [], [], [], []];
   for (let n = 0; n < en.length; n++) {
     const a = fold(en[n]),
       b = local === en ? a : fold(local[n]),
       id = key(n + 1);
-    if (id === q || a === q || b === q) buckets[0].push(id);
+    if (id === q || a === q || b === q || exactNames.has(id)) buckets[0].push(id);
     else if (
       a.startsWith(q + " (") ||
       b.startsWith(q + " (") ||
@@ -1053,7 +1058,7 @@ export function render({
       searching || group === "translateKeys"
         ? collection
         : collection.filter((x) => catalogGroup(x) === area);
-    const concepts = searching ? rank(en, local, query) : [];
+    const concepts = searching ? rank(en, local, query, products) : [];
     const chunk = Math.max(1, Number.parseInt(params.get("batch"), 10) || 1);
     const jump = (batch, k) =>
       '<a href="' +
