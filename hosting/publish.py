@@ -10,6 +10,7 @@ import urllib.request
 import boto3
 from botocore.config import Config
 from release import require
+import history
 
 
 def head():
@@ -38,15 +39,20 @@ def publish():
         return
     stack, domain = os.environ["SITE_STACK"], os.environ["DOMAIN"]
     account = os.environ["ACCOUNT"]
-    def live():
+    def outputs():
         info, = boto3.client("cloudformation").describe_stacks(StackName=stack)["Stacks"]
         require(info["StackStatus"] in ("UPDATE_COMPLETE", "CREATE_COMPLETE", "UPDATE_ROLLBACK_COMPLETE"),
                 "Inspect the stack before proceeding")
-        return next(o["OutputValue"] for o in info["Outputs"] if o["OutputKey"] == "ReleaseId")
+        return {o["OutputKey"]: o["OutputValue"] for o in info["Outputs"]}
+
+    def live():
+        return outputs()["ReleaseId"]
 
     previous = live()
     require(re.fullmatch("[0-9a-f]{40}", previous), "First deployment must be manual")
+    publication = None
     if sha != previous:
+        publication = history.prepare(domain, previous, sha, boto3.client("s3"), outputs()["Bucket"])
         subprocess.run([sys.executable, "-B", "hosting/release.py", "upload", sha,
                         "--domain", domain, "--stack", stack, "--account", account, "--workers", "24"],
                        check=True)
@@ -63,7 +69,14 @@ def publish():
         with urllib.request.urlopen(f"https://{domain}/version.json", timeout=15) as response:
             require(json.load(response)["commit"] == target, "Check public version")
 
-    deploy(sha, previous, invoke, live)
+    def publish_and_record(target, old):
+        invoke(target, old)
+        if publication and target == sha:
+            current = outputs()
+            require(current["ReleaseId"] == sha, "Release changed before recording publication")
+            history.record(boto3.client("s3"), current["Bucket"], *publication)
+
+    deploy(sha, previous, publish_and_record, live)
     Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf8").write(
         f"Verified [production](https://{domain}/version.json) at `{sha}`. Previous release `{previous}`.\n")
 

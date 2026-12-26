@@ -38,6 +38,9 @@ export function discovery(m, host, asset, folders, sample = false) {
     commit,
     sample,
     site: host,
+    ...(m.historyEnabled
+      ? { publications: host + "/assets/publications/" + commit + ".json" }
+      : {}),
     repository: repo,
     instructions: host + "/llms.txt",
     tasks: host + "/tasks.json",
@@ -45,7 +48,11 @@ export function discovery(m, host, asset, folders, sample = false) {
     count,
     partSize,
     locales: Object.keys(languages),
-    topics: Object.keys(topics),
+    totals: m.totals,
+    topics: Object.keys(topics).filter(
+      (k) => !Object.hasOwn(m.nftTopics || {}, k),
+    ),
+    nftCollections: Object.keys(m.nftTopics || {}),
     protocols: Object.keys(protocols),
     ...(m.products
       ? {

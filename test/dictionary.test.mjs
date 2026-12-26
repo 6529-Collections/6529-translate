@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { readData, json, base, concept, text } from "../site/data.mjs";
 import {
   direction,
+  catalogTotals,
   rank,
   route,
   render,
@@ -221,7 +222,8 @@ test("Protocol pages include all named terms alongside curated examples without 
     !meta.protocols.curve.ids.some((id) => /elliptic/i.test(terms[id].term)),
   );
   const html = render({ ...entry("g00001"), path: "/protocol/conflux" });
-  for (const id of ids) assert(html.includes('href="/term/' + id + '"'));
+  for (const id of ids)
+    assert(html.includes('href="/term/' + id + '?from=protocol%2Fconflux"'));
   assert(!html.includes("/search?") && !html.includes("Review progress"));
 });
 test("Home presents the invitation and actual counts. Entries have no email action or individual review labels", () => {
@@ -274,6 +276,51 @@ test("Language totals exclude holds and unavailable translations once", () => {
   assert(html.includes("Available definitions · 14,999"));
 });
 
+test("Counts include both apps exactly once and exclude unavailable versions", () => {
+  const m = {
+    ...meta,
+    count: 10,
+    languages: { "en-US": {}, "en-GB": {}, "lt-LT": {} },
+    messages: { websiteKeys: 20, translateKeys: 5, sharedUI: 8, siteUI: 12 },
+    holds: ["g00001"],
+    pending: [
+      { id: "g00001", locales: ["lt-LT"] },
+      { id: "g00002", locales: ["lt-LT"] },
+    ],
+  };
+  const totals = catalogTotals(m, { "lt-LT": 0, "en-GB": 7 });
+  assert.deepEqual(totals, { keys: 35, languages: 3, translations: 60 });
+  const html = render({
+    ...entry("g00001"),
+    path: "/languages",
+    meta: { ...meta, messages: m.messages, totals },
+  });
+  for (const field of [
+    "Catalog entries · 15,025",
+    "6529.io keys · 20",
+    "6529 Translate keys · 5",
+    "<dd>60</dd>",
+  ])
+    assert(html.includes(field));
+});
+test("Every locale has one flag and an independent text label", () => {
+  const flags = [
+    ...text("site/language-flags.svg").matchAll(/<symbol id="([^"]+)"/g),
+  ].map((x) => x[1]);
+  assert.deepEqual(flags.sort(), Object.keys(meta.languages).sort());
+  const html = render({ ...entry("g00001"), path: "/languages" });
+  for (const tag of flags)
+    assert(html.includes("language-flags.svg#" + tag + '"'));
+});
+test("NFT discovery links to existing definitions without double counting", () => {
+  const topics = Object.keys(meta.topics).filter(
+    (k) => meta.topics[k].domain === "nfts",
+  );
+  assert(topics.length >= 9);
+  const nfts = topics.flatMap((k) => byTopic[k]);
+  assert(nfts.length >= 375);
+  for (const i of nfts) assert(byTopic[terms[i].topic].includes(i));
+});
 test("Only enabled, available entries offer public submission", () => {
   const page = entry("g00230");
   assert(!render(page).includes('id="submit-correction"'));

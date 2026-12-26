@@ -74,6 +74,11 @@ def names(index, assets):
     }
     if index.get("reader")==1:
         expected.update("reader/"+file for file in ("app.mjs","style.css","6529.svg","montserrat.woff2"))
+    if index.get("flags"):
+        expected.add(assets + "language-flags.svg")
+        expected.add("reader/language-flags.svg")
+    if index.get("publications"):
+        expected.add("updates.html")
     if "guides" in index:
         expected.update({"docs.html", "license.html"})
         for page in index["guides"]:

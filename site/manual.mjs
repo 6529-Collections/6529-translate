@@ -21,6 +21,11 @@ export const documents = {
   agents: "AGENT-GUIDE.md",
   instructions: "AGENTS.md",
   hosting: "hosting/README.md",
+  deployment: "hosting/complete.txt",
+  publishing: "hosting/automation.txt",
+  feedback: "hosting/feedback.txt",
+  alarms: "hosting/notifications.txt",
+  estimates: "coverage/sources.txt",
   project: ".github/ISSUE_TEMPLATE/translation-project.md",
 };
 export function compile() {
@@ -29,6 +34,14 @@ export function compile() {
   for (const [key, file] of Object.entries(documents)) {
     const blocks = (pages[key] = []);
     let raw = text(file).replaceAll("\r", "").trim();
+    if (file.endsWith(".txt")) {
+      const [title, ...lines] = raw.split("\n");
+      blocks.push(
+        { kind: "h1", parts: [phrase(title)] },
+        { kind: "pre", text: lines.join("\n").replace(/^=+/, "").trim() },
+      );
+      continue;
+    }
     if (key === "project")
       raw = raw.replace(/^---\nname: (.+)\nabout: (.+)\n---/, "# $1\n\n$2");
     const helper = raw.match(/^\[merge-helper\]: (.+)$/m);
@@ -53,7 +66,10 @@ export function compile() {
                     ? slot("strong")
                     : slot("literal", constant),
           );
-      if (key === "languages" && source.includes("](coverage/all-languages.csv)")) {
+      if (
+        key === "languages" &&
+        source.includes("](coverage/all-languages.csv)")
+      ) {
         body = body.replace(/\d{1,3}(?:,\d{3})+/g, (value) =>
           slot("number", Number(value.replaceAll(",", ""))),
         );

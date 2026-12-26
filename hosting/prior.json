@@ -1,0 +1,58 @@
+{
+  "entries": [
+    {
+      "commit": "740025dba39a2b4b9e5a6937fdaae3bc3822e333",
+      "previous": "e35dbc02a1a27b60c0014f429f564b6290362675",
+      "repository": "6529-Collections/6529-translate",
+      "changes": [
+        "Show language coverage and rank languages by estimated native speakers (#935)"
+      ],
+      "published": "2026-12-26T17:24:37Z"
+    },
+    {
+      "commit": "e35dbc02a1a27b60c0014f429f564b6290362675",
+      "previous": "3493acd42d413c52bf6e4f2d819a30e11a0a7a9f",
+      "repository": "6529-Collections/6529-translate",
+      "changes": [
+        "Reuse unchanged term pages and document Translate alarm delivery (#934)"
+      ],
+      "published": "2026-12-26T17:08:56Z"
+    },
+    {
+      "commit": "3493acd42d413c52bf6e4f2d819a30e11a0a7a9f",
+      "previous": "21e619a95794cbbf176170c36c49958d5d6af8f6",
+      "repository": "6529-Collections/6529-translate",
+      "changes": [
+        "Search every catalog and browse 6529 names and protocol definitions (#929)"
+      ],
+      "published": "2026-12-26T16:49:26Z"
+    },
+    {
+      "commit": "21e619a95794cbbf176170c36c49958d5d6af8f6",
+      "previous": "c33a82c74a2120b671ae3c4b0c32fb07aec46fb2",
+      "repository": "6529-Collections/6529-translate",
+      "changes": [
+        "Let readers suggest public dictionary corrections without a GitHub account (#923)"
+      ],
+      "published": "2026-12-26T16:32:02Z"
+    },
+    {
+      "commit": "c33a82c74a2120b671ae3c4b0c32fb07aec46fb2",
+      "previous": "d1702ea90734e32360c1c0eccdb3674242950968",
+      "repository": "6529-Collections/6529-translate",
+      "changes": [
+        "Show language availability and put GitHub contributions first (#920)"
+      ],
+      "published": "2026-12-26T16:09:58Z"
+    },
+    {
+      "commit": "d1702ea90734e32360c1c0eccdb3674242950968",
+      "previous": "2e54b35d441fed27688026059cfaefb935229f4c",
+      "repository": "6529-Collections/6529-translate",
+      "changes": [
+        "Publish the dictionary automatically after reviewed merges (#919)"
+      ],
+      "published": "2026-12-26T15:56:50Z"
+    }
+  ]
+}

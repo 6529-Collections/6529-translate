@@ -26,12 +26,15 @@ export const areaOrder = [
   "payments",
   "infrastructure",
   "governance",
+  "nfts",
   "culture",
+  "community",
   "public",
   "services",
 ];
 export function icon(name) {
   const paths = {
+    clock: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 7v5l3 2",
     search: "M18 10a8 8 0 1 0-16 0 8 8 0 1 0 16 0M16 16l6 6",
     chevron: "m6 9 6 6 6-6",
     arrow: "M3 12h17m-7-7 7 7-7 7",
@@ -46,6 +49,9 @@ export function icon(name) {
     payments: "M2 7h20l-5-5M22 17H2l5 5",
     infrastructure: "M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1",
     governance: "M2 8l10-6 10 6H2Zm3 3v7m7-7v7m7-7v7M2 21h20",
+    community:
+      "M15 21v-2a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v2M12 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0M16 4a3.5 3.5 0 0 1 0 7M18 14a5 5 0 0 1 4 5v2",
+    nfts: "M12 2l9 5v10l-9 5-9-5V7zM8.5 16V8l7 8V8",
     culture:
       "M2 4h20v16H2zM2 17l7-7 6 6 3-3 4 4M18 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0",
     public: "M12 2v20m-5 0h10M3 7l9-2 9 2M5 7l-4 9h8L5 7Zm14 0-4 9h8l-4-9Z",
@@ -150,6 +156,7 @@ export function route(pathname, m) {
       "search",
       "about",
       "license",
+      "updates",
     ].includes(p)
   )
     return [p || "home", ""];
@@ -169,6 +176,29 @@ export function route(pathname, m) {
     return [p, id];
   return ["404", ""];
 }
+export function availableDefinitions(m, tag) {
+  const missing = new Set(m.holds || []);
+  for (const entry of m.pending)
+    if (entry.locales.includes(tag)) missing.add(entry.id);
+  return m.count - missing.size;
+}
+
+export function catalogTotals(m, inherited) {
+  const tags = Object.keys(m.languages);
+  const keys = m.messages.websiteKeys + m.messages.translateKeys;
+  return {
+    keys: m.count + keys,
+    languages: tags.length,
+    translations: tags.reduce(
+      (n, tag) =>
+        tag === "en-US"
+          ? n
+          : n + availableDefinitions(m, tag) + keys - inherited[tag],
+      0,
+    ),
+  };
+}
+
 export function render({
   meta: m,
   locale: l,
@@ -222,6 +252,12 @@ export function render({
     '">' +
     label(i) +
     "</a>";
+  const flag = (tag) =>
+    '<svg aria-hidden="true" focusable="false" class="langFlag" width="18" height="12" viewBox="0 0 24 16"><use width="24" height="16" href="' +
+    asset +
+    "/language-flags.svg#" +
+    tag +
+    '"></use></svg>';
   const langOptions = (selected, omit = "", excluded = []) =>
     Object.entries(langs)
       .filter(([tag]) => tag !== omit && !excluded.includes(tag))
@@ -239,31 +275,77 @@ export function render({
       .join("");
   const languageName = (x) =>
     esc(x.native) + (x.native === x.english ? "" : " · " + esc(x.english));
+  const stats = m.totals
+    ? '<dl class="stats">' +
+      [
+        ["keysTotal", m.totals.keys],
+        ["languages", m.totals.languages],
+        ["translationsTotal", m.totals.translations],
+      ]
+        .map(
+          ([label, count]) =>
+            "<div><dt>" + t(label) + "</dt><dd>" + num(count) + "</dd></div>",
+        )
+        .join("") +
+      "</dl>"
+    : "";
   const coverage = (tag) => {
-    const held = new Set(m.holds || []);
-    const missing = new Set([
-      ...held,
-      ...m.pending.filter((e) => e.locales.includes(tag)).map((e) => e.id),
-    ]);
     return (
       t("entriesTotal") +
       " · " +
-      num(m.count) +
+      num(
+        m.count +
+          (m.messages?.websiteKeys ?? 0) +
+          (m.messages?.translateKeys ?? 0),
+      ) +
+      (m.messages
+        ? "<br>" +
+          t("home") +
+          " · " +
+          num(m.count) +
+          "<br>" +
+          t("websiteKeys") +
+          " · " +
+          num(m.messages.websiteKeys) +
+          "<br>" +
+          t("translateKeys") +
+          " · " +
+          num(m.messages.translateKeys)
+        : "") +
       "<br>" +
       t("entriesShown") +
       " · " +
-      num(m.count - missing.size)
+      num(availableDefinitions(m, tag))
     );
   };
-  const options = ["home", "topics", "protocols", "languages", "review"];
-  const icons = ["book", "settlement", "services", "globe", "governance"];
+  const options = [
+    "home",
+    "topics",
+    "protocols",
+    "languages",
+    "review",
+    "updates",
+  ];
+  const icons = [
+    "book",
+    "settlement",
+    "services",
+    "globe",
+    "governance",
+    "clock",
+  ];
   const nav = options
     .map(
       (k, i) =>
         '<a href="' +
         url(k === "home" ? "/" : "/" + k) +
         '"' +
-        ([k, k.slice(0, -1)].includes(page) ? ' aria-current="page"' : "") +
+        (k === page ||
+        (k === "home" && ["term", "search"].includes(page)) ||
+        (["protocols", "topics", "languages"].includes(k) &&
+          k.slice(0, -1) === page)
+          ? ' aria-current="page"'
+          : "") +
         ' aria-label="' +
         t(k) +
         '">' +
@@ -280,7 +362,7 @@ export function render({
     asset +
     '/6529.svg" alt="6529"> <span dir="ltr">Translate</span></a>';
   const agentLink =
-    '<a href="/llms.txt" class="agents">' + t("agents") + icon("ext") + "</a>";
+    '<a href="/llms.txt" class="agents">' + t("agents") + "</a>";
   const warning =
     '<aside class="beta">' +
     icon("warning") +
@@ -292,17 +374,23 @@ export function render({
   const header =
     '<a class="skip" href="#main">' +
     t("skip") +
-    '</a><header><div class="bound bar">' +
+    '</a><header><div class="bound bar"><div class="rail">' +
     logo +
+    '<a class="network" href="https://6529.io/">' +
+    t("networkResource").replace(
+      "6529 Network",
+      '<bdi lang="en">6529 Network</bdi>',
+    ) +
+    "</a>" +
     '<nav id="navigation" aria-label="' +
     t("nav") +
     '">' +
     nav +
-    "</nav>" +
+    "</nav></div>" +
     '<div class="utilities">' +
     agentLink +
     '<label class="picker">' +
-    icon("globe") +
+    flag(l) +
     '<bdi lang="' +
     l +
     '">' +
@@ -348,20 +436,35 @@ export function render({
   const footer =
     '<footer><div class="bound"><div>' +
     logo +
+    [
+      ["/about", "about"],
+      ["/review", "review"],
+      ["/llms.txt", "agents"],
+      ["/docs", "guides"],
+      ["/license", "licence"],
+      ["/updates", "updates"],
+    ]
+      .map(
+        ([path, label]) =>
+          '<a href="' +
+          (path === "/llms.txt" ? path : url(path)) +
+          '">' +
+          t(label) +
+          "</a>",
+      )
+      .join("") +
+    '</div><p class="released" hidden></p><p class="rights">' +
     '<a href="' +
-    url("/about") +
-    '">' +
-    t("about") +
-    "</a>" +
+    url("/license") +
+    '#apache">' +
+    t("licenseSoftware") +
+    " · <bdi>Apache 2.0</bdi></a>" +
     '<a href="' +
-    url("/review") +
-    '">' +
-    t("review") +
-    "</a>" +
-    agentLink +
-    anchor("/docs", "guides") +
-    anchor("/license", "licence") +
-    "</div><p>" +
+    url("/license") +
+    '#cc0">' +
+    t("licenseOriginal") +
+    " · <bdi>CC0 1.0</bdi></a>" +
+    "</p><p>" +
     t("hint") +
     "</p></div></footer>";
   const ids = (k) => byTopic[k] || [];
@@ -419,18 +522,43 @@ export function render({
       '<p class="total">' +
       num(all.length) +
       " · " +
-      t("concepts") +
+      t(
+        page === "protocol" || params.get("group") === "protocolTerms"
+          ? "terms"
+          : "concepts",
+      ) +
       "</p>" +
       dirList(
-        all
-          .slice((p - 1) * n, p * n)
-          .map((i) =>
-            row(
-              "/term/" + i,
-              label(i),
-              l === source ? t("topic." + m.topicOf[i]) : label(i, source),
-            ),
-          ),
+        all.slice((p - 1) * n, p * n).map((i) => {
+          const origin = ["topic", "protocol"].includes(page)
+            ? { from: page + "/" + id }
+            : {};
+          if (typeof i !== "string")
+            return (
+              '<a class="row" href="' +
+              libraryUrl({ subject: i.term, ...origin }) +
+              '"><span><bdi>' +
+              esc(productName(i)) +
+              "</bdi><small>" +
+              t("catalogs") +
+              " · " +
+              num(i.positions.length) +
+              "</small></span>" +
+              icon("arrow") +
+              "</a>"
+            );
+          return (
+            '<a class="row" href="' +
+            url("/term/" + i, origin) +
+            '"><span>' +
+            label(i) +
+            "<small>" +
+            (l === source ? t("topic." + m.topicOf[i]) : label(i, source)) +
+            "</small></span>" +
+            icon("arrow") +
+            "</a>"
+          );
+        }),
       ) +
       (all.length > n
         ? '<div class="pager">' +
@@ -536,7 +664,37 @@ export function render({
     url("/search") + "#" + esc(new URLSearchParams(fields).toString());
   const protocol = new Set(m.protocols["6529"]?.ids || []);
   const products = m.products || [];
+  const linkedTerms = (slug) => [
+    ...m.protocols[slug].ids,
+    ...products.filter((x) => (x.protocol || "6529") === slug && !x.id),
+  ];
+  const back = (href, text) =>
+    '<a class="textlink back" href="' +
+    href +
+    '">' +
+    icon("arrow") +
+    "<bdi>" +
+    esc(text) +
+    "</bdi></a>";
   const subjectUrl = (x) => libraryUrl({ subject: x.term });
+  function sourcePage(item) {
+    const from = params.get("from");
+    if (!from) return "";
+    const [kind, slug] = route("/" + from, m);
+    const collection =
+      kind === "protocol"
+        ? linkedTerms(slug)
+        : kind === "topic"
+          ? ids(slug)
+          : [];
+    const offset = collection.indexOf(item);
+    if (offset < 0) return "";
+    const pos = Math.floor(offset / 48) + 1;
+    return back(
+      url("/" + kind + "/" + slug, pos > 1 ? { page: String(pos) } : {}),
+      kind === "protocol" ? m.protocols[slug].name : strings["topic." + slug],
+    );
+  }
   const productName = (x) => messages[x.label]?.value || x.term;
   const productList = (items) =>
     dirList(
@@ -558,27 +716,7 @@ export function render({
           "</a>",
       ),
     );
-  const subjects = () =>
-    products.length
-      ? "<section><h2>" +
-        t("nameIndex") +
-        " · " +
-        num(products.length) +
-        "</h2><p>" +
-        t("allKeys") +
-        " · " +
-        num(m.linkedKeys) +
-        "</p>" +
-        productList(products) +
-        "</section>"
-      : "";
-  const protocolTotals = (k) =>
-    num(m.protocols[k].ids.length) +
-    " · " +
-    t("concepts") +
-    (k === "6529" && products.length
-      ? " · " + t("nameIndex") + " · " + num(products.length)
-      : "");
+  const protocolTotals = (k) => num(linkedTerms(k).length) + " · " + t("terms");
   const shelves = () =>
     m.messages
       ? '<section class="library"><div class="sectionTitle"><h2>' +
@@ -639,9 +777,18 @@ export function render({
         Math.max(1, parseInt(params.get("batch"), 10) || 1),
       );
       const advance = (batch, label) =>
-        '<a href="' + libraryUrl({ subject, batch }) + '">' + t(label) + "</a>";
+        '<a href="' +
+        libraryUrl({
+          subject,
+          batch,
+          ...(sourcePage(entry) ? { from: params.get("from") } : {}),
+        }) +
+        '">' +
+        t(label) +
+        "</a>";
       return (
-        anchor("/protocol/6529", "protocolTerms") +
+        (sourcePage(entry) ||
+          back(url("/protocol/6529"), strings.protocolTerms)) +
         title(
           "<bdi>" + esc(productName(entry)) + "</bdi>",
           productName(entry) !== entry.term ? esc(entry.term) : "",
@@ -732,8 +879,7 @@ export function render({
         .filter((x) => protocol.has(x) === (group === "protocolTerms"));
       return (
         title(t(group)) +
-        list(selected) +
-        (group === "protocolTerms" ? subjects() : "")
+        list(group === "protocolTerms" ? linkedTerms("6529") : selected)
       );
     }
     const searching = !!query;
@@ -902,6 +1048,7 @@ export function render({
       '<p class="lede"><strong>' +
       t("welcome") +
       "</strong></p>" +
+      stats +
       search +
       '<div class="try">' +
       t("popular") +
@@ -961,15 +1108,20 @@ export function render({
       "</section>" +
       shelves();
   } else if (page === "topics")
-    main = title(t("topics")) + areaOrder.map(areaGroup).join("") + shelves();
+    main =
+      back(url("/"), strings.home) +
+      title(t("topics")) +
+      areaOrder.map(areaGroup).join("") +
+      shelves();
   else if (page === "topic") {
     const area = m.topics[id].domain;
     main =
-      anchor("/topics", "allTopics") +
+      back(url("/topics") + "#" + area, strings.allTopics) +
       title(t("topic." + id), t("area." + area)) +
       list(ids(id));
   } else if (page === "protocols") {
     main =
+      back(url("/"), strings.home) +
       title(t("protocols"), t("networkIntro")) +
       m.groups
         .map(
@@ -990,16 +1142,18 @@ export function render({
   } else if (page === "protocol") {
     const p = m.protocols[id];
     main =
-      anchor("/protocols", "allProtocols") +
+      back(url("/protocols"), strings.allProtocols) +
       title(esc(p.name)) +
-      list(p.ids) +
-      (id === "6529" ? subjects() : "") +
-      brief(p.ids, p.name) +
-      (id === "6529" ? shelves() : "");
+      list(linkedTerms(id)) +
+      brief(p.ids, p.name);
   } else if (page === "languages" || page === "review") {
     main =
       page === "languages"
         ? title(t("languages"), t("languageHelp")) +
+          stats +
+          "<p>" +
+          t("countMethod") +
+          "</p>" +
           "<p>" +
           t("entriesHold") +
           " · " +
@@ -1035,7 +1189,8 @@ export function render({
       Object.entries(langs).map(([tag, x]) =>
         row(
           "/language/" + tag,
-          '<bdi lang="' +
+          flag(tag) +
+            '<bdi lang="' +
             tag +
             '">' +
             esc(x.native) +
@@ -1048,10 +1203,13 @@ export function render({
   } else if (page === "language") {
     main =
       anchor("/languages", "allLanguages") +
-      title(languageName(langs[id]), id) +
+      title(flag(id) + languageName(langs[id]), id) +
       "<p>" +
       coverage(id) +
+      "</p><p>" +
+      t("legendCounts") +
       "</p>" +
+      shelves() +
       '<div class="actions">' +
       anchor("/topics", "browse") +
       anchor("/protocols", "protocols") +
@@ -1070,7 +1228,7 @@ export function render({
         anchor("/license", "licence");
     else
       main =
-        anchor("/docs", "guides") +
+        back(url("/docs"), strings.guides) +
         (!l.startsWith("en-") && slug !== "license"
           ? '<p class="note">' +
             t("documentBeta") +
@@ -1090,6 +1248,13 @@ export function render({
             "</div>"
           : "") +
         "</div>";
+  } else if (page === "updates") {
+    main =
+      back(url("/"), strings.home) +
+      title(t("updates"), t("historyIntro")) +
+      '<div id="publications"><p role="status">' +
+      (m.historyEnabled ? t("loading") : t("historyEmpty")) +
+      "</p></div>";
   } else if (page === "404") main = title(t("notFound")) + anchor("/", "home");
   else if (page === "term") {
     const topic = m.topicOf[id],
@@ -1185,7 +1350,8 @@ export function render({
       adjacent.push(...group.slice(0, Math.min(offset, 4 - adjacent.length)));
     main =
       '<div class="breadcrumbs">' +
-      anchor("/topic/" + topic, "topic." + topic) +
+      (sourcePage(id) ||
+        back(url("/topic/" + topic), strings["topic." + topic])) +
       "<bdi>" +
       id +
       "</bdi></div>" +

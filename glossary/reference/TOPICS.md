@@ -15,9 +15,18 @@ topic. A network or protocol can appear in several.
 | Infrastructure | Bridges, nodes, oracles, rollups, transaction ordering and developer tools | 7 | 1,845 |
 | Governance | Upgrades, forks, voting, treasuries, public goods and grants | 5 | 793 |
 | Law and public impact | Consumer rights, compliance, tax, energy and public costs | 4 | 1,065 |
-| Art and online communities | NFTs, collecting, names, memes, social networks, preservation and games | 6 | 1,578 |
+| Art and collecting | Digital art, collecting, cultural rights and preservation | 2 | 602 |
+| Online communities and games | Names, identity, memes, social networks and games | 4 | 976 |
 | Decentralized services | Storage, connectivity, compute, AI, mapping and sensors | 3 | 426 |
 | **Total** | | **55** | **15,000** |
+
+## NFTs
+
+[Browse NFTs](https://translate.6529.io/topics#nfts) across standards, minting,
+trading, finance, rights, identity, games, collecting and physical assets.
+An NFT can represent a membership, a loan position or an item in a game.
+These entries also appear under their main topics. We count each entry
+once in the table above.
 
 ## Networks and protocols
 
@@ -36,7 +45,7 @@ terms that contain the letters of the code.
 
 | Topic | Area | Code | Concepts | First example in English |
 |---|---|---|---:|---|
-| Art, collecting and cultural rights | Art and online communities | `art` | 406 | [g00018](entries/g00001/en-US.json#L19) |
+| Art, collecting and cultural rights | Art and collecting | `art` | 406 | [g00018](entries/g00001/en-US.json#L19) |
 | Asset, network and recipient checks | Wallets and access | `address` | 326 | [g00002](entries/g00001/en-US.json#L3) |
 | Bitcoin and proof of work | How networks work | `bitcoin` | 374 | [g00078](entries/g00001/en-US.json#L79) |
 | Borrowing, collateral and liquidation | Markets and DeFi | `loans` | 317 | [g00017](entries/g00001/en-US.json#L18) |
@@ -52,7 +61,7 @@ terms that contain the letters of the code.
 | Event markets and outcomes | Markets and DeFi | `prediction` | 171 | [g00056](entries/g00001/en-US.json#L57) |
 | Fraud, mistakes and recourse | Wallets and access | `fraud` | 261 | [g00007](entries/g00001/en-US.json#L8) |
 | Funds and exchange-traded access | Markets and DeFi | `products` | 276 | [g00061](entries/g00001/en-US.json#L62) |
-| Games, virtual goods and work | Art and online communities | `games` | 85 | [g00034](entries/g00001/en-US.json#L35) |
+| Games, virtual goods and work | Online communities and games | `games` | 85 | [g00034](entries/g00001/en-US.json#L35) |
 | Getting in, getting out and choosing cash | Payments | `cash` | 200 | [g00004](entries/g00001/en-US.json#L5) |
 | History, forks and project endings | Governance | `forks` | 208 | [g00019](entries/g00001/en-US.json#L20) |
 | Identity checks and regulated transfers | Law and public impact | `compliance` | 225 | [g00016](entries/g00001/en-US.json#L17) |
@@ -62,11 +71,11 @@ terms that contain the letters of the code.
 | Local economies and access barriers | Payments | `local` | 120 | [g00032](entries/g00001/en-US.json#L33) |
 | Local rules, rights and complaints | Law and public impact | `rules` | 335 | [g00014](entries/g00001/en-US.json#L15) |
 | Mapping, sensing and contributed data | Decentralized services | `maps` | 7 | [g00036](entries/g00001/en-US.json#L37) |
-| Media storage and permanence | Art and online communities | `preservation` | 196 | [g00133](entries/g00001/en-US.json#L134) |
-| Memes, speculation and attention | Art and online communities | `narratives` | 142 | [g00030](entries/g00001/en-US.json#L31) |
+| Media storage and permanence | Art and collecting | `preservation` | 196 | [g00133](entries/g00001/en-US.json#L134) |
+| Memes, speculation and attention | Online communities and games | `narratives` | 142 | [g00030](entries/g00001/en-US.json#L31) |
 | Merchant payments, payroll and refunds | Payments | `invoice` | 243 | [g00043](entries/g00001/en-US.json#L44) |
 | Moving value between networks | Infrastructure | `bridge` | 452 | [g00015](entries/g00001/en-US.json#L16) |
-| Names, identity and reputation | Art and online communities | `names` | 421 | [g00082](entries/g00001/en-US.json#L83) |
+| Names, identity and reputation | Online communities and games | `names` | 421 | [g00082](entries/g00001/en-US.json#L83) |
 | Nodes, interfaces and data services | Infrastructure | `nodes` | 255 | [g00020](entries/g00001/en-US.json#L21) |
 | Prices, external facts and event feeds | Infrastructure | `oracles` | 314 | [g00021](entries/g00001/en-US.json#L22) |
 | Privacy and disclosure | Wallets and access | `privacy` | 323 | [g00012](entries/g00001/en-US.json#L13) |
@@ -78,7 +87,7 @@ terms that contain the letters of the code.
 | Scaling and secondary networks | Infrastructure | `rollups` | 233 | [g00022](entries/g00001/en-US.json#L23) |
 | Sending money across borders | Payments | `remittance` | 215 | [g00013](entries/g00001/en-US.json#L14) |
 | Signatures, hashes and proofs | How networks work | `proofs` | 427 | [g00042](entries/g00001/en-US.json#L43) |
-| Social networks, membership and expression | Art and online communities | `social` | 328 | [g00037](entries/g00001/en-US.json#L38) |
+| Social networks, membership and expression | Online communities and games | `social` | 328 | [g00037](entries/g00001/en-US.json#L38) |
 | Stablecoins and redemption | Assets and issuance | `stable` | 312 | [g00005](entries/g00001/en-US.json#L6) |
 | Staking services, vaults and returns | Markets and DeFi | `yields` | 444 | [g00041](entries/g00001/en-US.json#L42) |
 | Storage and connectivity markets | Decentralized services | `storage` | 293 | [g00182](entries/g00001/en-US.json#L183) |

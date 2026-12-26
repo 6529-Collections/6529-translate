@@ -38,11 +38,17 @@ export function library() {
     translateKeys: 0,
   };
   for (const row of records) counts[row[3]]++;
+  const inherited = {};
   function values(tag) {
     if (tag === "en-US") return records;
     const messages = Object.fromEntries(
       [...catalogs, "translate"].map((name) => [name, read(name, tag)]),
     );
+    inherited[tag] = records.filter(
+      ([name, key]) =>
+        tag === "en-GB" &&
+        (name === "translate" || messages[name][key] == null),
+    ).length;
     return records.map(([name, key, english]) => {
       const value =
         messages[name][key] ?? (tag === "en-GB" ? english : undefined);
@@ -87,5 +93,5 @@ export function library() {
     products.length,
   );
   const linked = new Set(products.flatMap((x) => x.positions));
-  return { counts, values, products, linkedKeys: linked.size };
+  return { counts, inherited, values, products, linkedKeys: linked.size };
 }

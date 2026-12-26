@@ -6,7 +6,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 import { readData, text, json, base, concept, root } from "../site/data.mjs";
-import { render, esc, direction } from "../site/views.mjs";
+import { render, esc, direction, catalogTotals } from "../site/views.mjs";
 
 import { discovery } from "../site/discovery.mjs";
 const host = process.env.DICTIONARY_ORIGIN || "https://translate.6529.io";
@@ -33,6 +33,9 @@ export function build({ sample = false } = {}) {
   }
   m.origin = host;
   m.reader = 1;
+  m.publications = true;
+  m.flags = true;
+  m.historyEnabled = !sample && process.env.PUBLISH_HISTORY === "yes";
   if (process.env.ENABLE_CORRECTIONS === "yes") {
     m.corrections = true;
     m.repository = "https://github.com/6529-Collections/6529-translate";
@@ -63,7 +66,12 @@ export function build({ sample = false } = {}) {
   const publish = (path, value) => put(asset.slice(1) + "/" + path, value);
   // Term HTML is reusable. The current release supplies the reader and its
   // pinned imports, so a wording-only change does not rewrite 15,000 pages.
-  for (const file of ["style.css", "6529.svg", "montserrat.woff2"])
+  for (const file of [
+    "style.css",
+    "6529.svg",
+    "language-flags.svg",
+    "montserrat.woff2",
+  ])
     put("reader/" + file, readFileSync(new URL("site/" + file, root)));
   put("reader/app.mjs", 'import "' + asset + '/app.mjs";');
   const en = ids.map((i) => terms[i].term);
@@ -80,6 +88,7 @@ export function build({ sample = false } = {}) {
     "style.css",
     "6529.svg",
     "OFL.txt",
+    "language-flags.svg",
     "views.mjs",
     "app.mjs",
     "contribute.mjs",
@@ -153,6 +162,8 @@ export function build({ sample = false } = {}) {
       names: m.queue[locale].map((i) => names[+i.slice(1) - 1]),
     };
   }
+  m.totals = catalogTotals(m, messages.inherited);
+  assert(Number.isSafeInteger(m.totals.translations));
   const { evidence, ...index } = m;
   publish("index.json", index);
   for (const [file, data] of Object.entries(
@@ -241,6 +252,7 @@ export function build({ sample = false } = {}) {
     "languages",
     "review",
     "about",
+    "updates",
     "search",
     "404",
   ]) {

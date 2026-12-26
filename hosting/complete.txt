@@ -1,0 +1,46 @@
+Full deployment
+===============
+
+Use a protected branch, a custom domain and a dedicated static hosting
+account in us-east-1. Keep generated templates and stack records private.
+The commands below render templates. Review a CloudFormation change set
+before each deployment. Never recreate an active stack to install a change.
+
+1. Deploy the base site from the hosting guide with EDGE_PROTECTION=enabled,
+   STACK_NAME, DOMAIN_NAME and your own ACCESS_LOG_BUCKET if configured.
+   Publish the first release manually. Save the unchanged CDK template as
+   BASE. Use the original base template each time, not an attached template.
+   Use the values for ACCOUNT, SITE_STACK and PREFIX in the publishing guide.
+
+   aws cloudformation describe-stacks --stack-name "$SITE_STACK" > site.json
+   python -B hosting/complete.py "$BASE" site.json "$ACCOUNT" "$PREFIX" roles
+
+2. Follow automation.txt to configure the GitHub OIDC provider, environment
+   and variables. If this stack owns the provider, include --create-provider
+   in both commands. Deploy roles/publishing.json as $SITE_STACK-Publishing
+   before roles/feedback.json as $SITE_STACK-Feedback with Accept=no.
+   The publisher needs to understand the latest inventory before you
+   publish new routes. Keep both stacks protected against deletion.
+
+3. Follow feedback.txt for the corrections environment. Set TOPIC to your
+   existing notification topic with the policy in notifications.txt.
+   Retrieve the feedback outputs and render the complete site.
+
+   aws cloudformation describe-stacks --stack-name "$SITE_STACK-Feedback" > feedback.json
+   aws cloudformation list-stack-resources --stack-name "$SITE_STACK-Feedback" > queues.json
+   python -B hosting/complete.py "$BASE" site.json "$ACCOUNT" "$PREFIX" full \
+     --feedback feedback.json --queues queues.json --topic "$TOPIC"
+
+4. Review full/site.json for the CloudFront origins, WAF rules, route
+   selector and six alarms. Update the existing site stack with both
+   ReleaseId and TermRoutes set to UsePreviousValue. Confirm the deployed
+   version, selector and alarms before enabling submission and publishing.
+   Do not reset Accept, the provider, the topic policy or the live selector
+   during a routine update. GuardDuty and DNS remain account-level setup.
+
+5. Keep the repository workflows for checks, publishing and forwarding
+   corrections. Each verified automatic publication writes a new public
+   receipt under assets/publications. The website uses it for the footer
+   and publication log. Retain past receipts, manifests and term files.
+   The static-only build has no publication history. No new AWS permissions
+   are required to write a receipt.
