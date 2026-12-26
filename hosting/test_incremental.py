@@ -33,3 +33,11 @@ class TermRoutes(unittest.TestCase):
                 decode(bad,a,3)
         self.assertEqual(encode({f"{i:05d}":a if i%2 else b for i in range(1,2001)}),"none")
         self.assertEqual(decode("none",a,1),{"00001":a})
+
+    def test_removed_term_resets_baseline(self):
+        a,b="1"*40,"2"*40
+        paths={path_for("00001",b):None}
+        self.assertEqual(plan(None,"test",b,a,a+";"+b+":00003",paths),"none")
+        with patch("release.terms_at",return_value={path_for("00002",a):"old"}):
+            self.assertEqual(plan(None,"test",b,a,a,paths),"none")
+        self.assertEqual(len(paths),1)

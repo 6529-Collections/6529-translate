@@ -142,18 +142,26 @@ def terms_at(s3, bucket, releases):
             for obj in page.get("Contents", []) if obj["Size"] > 0}
 
 
-def plan(s3, bucket, commit, previous, routes, paths):
+def plan(s3, bucket, commit, previous, routes, paths, etags=None):
     prefix = "releases/" + commit + "/"
     terms = {m[1]: path for key, path in paths.items()
              if (m := TERM.fullmatch(key.removeprefix(prefix)))}
     count = len(terms)
     if routes == "none":
         return "none"
-    old = decode(routes, previous, count)
+    try:
+        old = decode(routes, previous, count)
+    except ValueError:
+        # A shorter dictionary may no longer contain an old override.
+        return "none"
     known = terms_at(s3, bucket, old.values())
+    if any(int(key[-10:-5]) > count for key in known if TERM.fullmatch(key.split("/",2)[2])):
+        # Reusing the old base could keep a removed term publicly addressable.
+        return "none"
     choice = {}
     for number, path in terms.items():
-        digest = hashlib.md5(path.read_bytes(), usedforsecurity=False).hexdigest()
+        digest = etags[number] if etags is not None else hashlib.md5(
+            path.read_bytes(), usedforsecurity=False).hexdigest()
         choice[number] = old[number] if known.get(path_for(number, old[number])) == digest else commit
     value = encode(choice)
     if value != "none":
@@ -275,7 +283,7 @@ def main(argv=None):
             etags = {m[1]: hashlib.md5(path.read_bytes(), usedforsecurity=False).hexdigest()
                      for key, path in paths.items()
                      if (m := TERM.fullmatch(key.removeprefix(f"releases/{args.commit}/")))}
-            value = plan(s3, bucket, args.commit, previous, routes, paths)
+            value = plan(s3, bucket, args.commit, previous, routes, paths, etags)
             if value == "none":
                 value = args.commit
             receipt = ROOT / "dist" / (args.commit + ".json")
