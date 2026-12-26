@@ -41,12 +41,7 @@ test("Suggestions preserve Unicode and line breaks without adding recipients or 
     locale: "ja-JP",
     comment: note,
   });
-  const url = new URL(draft.href);
-  assert.equal(url.protocol, "mailto:");
-  assert.equal(url.pathname, "support@6529.io");
-  assert.deepEqual([...url.searchParams.keys()], ["subject", "body"]);
-  assert.equal(url.hash, "");
-  assert.equal(url.searchParams.get("body"), draft.body);
+  assert.deepEqual(Object.keys(draft), ["body"]);
   assert(
     draft.body.includes(commit) && draft.body.includes("g00124?lang=ja-JP"),
   );

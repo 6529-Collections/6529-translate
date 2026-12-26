@@ -51,8 +51,8 @@ use it too.
 
 [Search the dictionary](https://translate.6529.io/) in English or in your
 own language. You can [compare two translations](https://translate.6529.io/term/g00124?lang=es-ES&compare=en-US)
-and suggest a correction on the same page. You can email a suggestion
-without a GitHub account.
+and copy a suggested correction from the same page. You can also
+[read the documentation in your language](https://translate.6529.io/docs).
 
 [Run a copy of the site](hosting/README.md) or
 [choose a review task for an agent](AGENT-GUIDE.md#find-a-dictionary-task).

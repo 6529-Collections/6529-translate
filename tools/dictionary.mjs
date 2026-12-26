@@ -1,3 +1,4 @@
+import { manualBuilder } from "../site/guide-pages.mjs";
 import { readFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -86,6 +87,8 @@ export function build({ sample = false } = {}) {
   const readStrings = (tag) =>
     json("site/strings/" + (tag === "en-GB" ? "en-US" : tag) + ".json");
   const menus = {};
+  const manualFor = manualBuilder(commit);
+  let manual;
   for (const [num, locale] of Object.keys(languages).entries()) {
     const strings = readStrings(locale);
     assert.deepEqual(Object.keys(strings), Object.keys(dictionary), locale);
@@ -94,6 +97,12 @@ export function build({ sample = false } = {}) {
         (s) => typeof s === "string" && s.trim().length,
       ),
     );
+    const guide = manualFor(locale, strings);
+    publish("manual/" + locale + ".json", guide);
+    if (locale === "en-US") {
+      manual = guide;
+      m.guides = Object.keys(guide.titles).filter((k) => k !== "about");
+    }
     publish("strings/" + locale + ".json", strings);
     const done = new Set(
       m.reviews.filter((r) => r.locale === locale).map((r) => r.id),
@@ -138,7 +147,7 @@ export function build({ sample = false } = {}) {
     const tag = lang === "en-US" ? "en" : lang;
     const details = term ? terms[term] : null;
     const held = term && evidence[term]?.status === "hold";
-    const desc = details && !held ? details.definition : dictionary.aboutText;
+    const desc = details && !held ? details.definition : dictionary.welcome;
     const strings = menus[lang].strings;
     const local = lang === "en-US" ? en : [];
     if (local !== en)
@@ -146,6 +155,7 @@ export function build({ sample = false } = {}) {
         local[+i.slice(1) - 1] = menus[lang].names[n];
     const markup = render({
       meta: m,
+      manual,
       asset,
       locale: lang,
       compare: "",
@@ -218,6 +228,9 @@ export function build({ sample = false } = {}) {
       name === "404" ? dictionary.notFound : dictionary[name || "title"],
     );
   }
+  pathPage("/docs", dictionary.guides);
+  pathPage("/license", dictionary.licence);
+  for (const k of m.guides) pathPage("/docs/" + k, manual.titles[k]);
   for (const [k, { title }] of Object.entries(topics))
     pathPage("/topic/" + k, title);
   for (const [k, { name }] of Object.entries(protocols))

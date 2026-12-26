@@ -20,21 +20,27 @@ both use `g00124`.
 - For a button, a heading or a topic name on this site, edit the matching
   file in [strings](strings/). US and UK English share the same controls.
 
-A primary source check covers the English definition. The website shows
-human reviews separately. See [how we check entries](../glossary/reference/REVIEW.md)
+A primary source check covers the English definition.
+See [how we check entries](../glossary/reference/REVIEW.md)
 and [how we handle changes to the English text](../glossary/reference/INTEGRITY.md).
 
-## Suggest a change by email
+## Prepare a correction
 
-Open the term in the language you want to correct. Under **Improve this
-entry**, choose **Suggest a correction without GitHub**. Describe the
-problem and propose better wording. Review the draft and send it in your
-mail app, or copy the text into an email to support@6529.io.
+Open an entry in your language. Describe the problem, suggest better
+wording and copy the draft. It includes the term, language, link and
+release. Copying a draft keeps it on your device. It does not send
+anything. Keep private information out of the draft. For a sensitive
+finding, follow the [security policy](../SECURITY.md).
 
-The draft includes the term, language, link and release. The site never
-submits your text. Your email address is visible to the recipient when
-you send the message. Keep private information out of the draft. For a
-sensitive finding, follow the [security policy](../SECURITY.md).
+## Read the documentation
+
+[About](https://translate.6529.io/about) shows the project README.
+[Documentation](https://translate.6529.io/docs) includes the guides in
+all 75 languages. The site uses the English Markdown files and the
+translations in [manual](manual/). If a paragraph changes, the site
+shows the English original until the translation is updated.
+The [license page](https://translate.6529.io/license) preserves the
+original English license texts.
 
 Agents can use the [data index](https://translate.6529.io/agents.json)
 and the [contribution guide](../AGENT-GUIDE.md#find-a-dictionary-task).

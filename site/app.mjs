@@ -69,6 +69,13 @@ async function start() {
     data("strings/" + locale + ".json"),
     list("en-US"),
     localized ? list(locale) : null,
+    ...(["docs", "about", "license"].includes(page)
+      ? [
+          data("manual/" + locale + ".json").then((x) => {
+            options.manual = x;
+          }),
+        ]
+      : []),
     ...(folder
       ? [
           data("sources/" + folder + ".json").then((rows) => {
@@ -147,7 +154,7 @@ async function start() {
   if (page === "term") {
     const field = document.getElementById("comment");
     const copy = document.getElementById("copy-draft");
-    const draft = document.getElementById("draft");
+
     const status = document.getElementById("draft-status");
     const manual = document.getElementById("manual");
     const read = () =>
@@ -167,14 +174,9 @@ async function start() {
       manual.select();
     };
     field.addEventListener("input", () => {
-      draft.disabled = copy.disabled = !field.value.trim();
+      copy.disabled = !field.value.trim();
       status.textContent = "";
       manual.hidden = true;
-    });
-    draft.addEventListener("click", () => {
-      const { href } = read();
-      if (href.length > 1900) fallback();
-      else location.assign(href);
     });
     copy.addEventListener("click", async () => {
       try {

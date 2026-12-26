@@ -84,14 +84,20 @@ export function route(pathname, m) {
   const [, p = "", id = "", extra] = pathname.split("/");
   if (
     extra !== undefined ||
-    (id && !["language", "term", "protocol", "topic"].includes(p))
+    (id && !["language", "term", "protocol", "topic", "docs"].includes(p))
   )
     return ["404", ""];
   if (
     !p ||
-    ["topics", "protocols", "languages", "review", "search", "about"].includes(
-      p,
-    )
+    [
+      "topics",
+      "protocols",
+      "languages",
+      "review",
+      "search",
+      "about",
+      "license",
+    ].includes(p)
   )
     return [p || "home", ""];
   if (
@@ -102,6 +108,7 @@ export function route(pathname, m) {
   )
     return [p, id];
   if (
+    (p === "docs" && (!id || (m.guides ?? []).includes(id))) ||
     (p === "language" && Object.hasOwn(m.languages, id)) ||
     (p === "protocol" && Object.hasOwn(m.protocols, id)) ||
     (p === "topic" && Object.hasOwn(m.topics, id))
@@ -120,6 +127,7 @@ export function render({
   local,
   byTopic,
   records,
+  manual,
   asset,
 }) {
   const [page, id] = route(path, m),
@@ -277,11 +285,9 @@ export function render({
     t("review") +
     "</a>" +
     agentLink +
-    '<a href="' +
-    repo +
-    '">GitHub ' +
-    icon("ext") +
-    "</a></div><p>" +
+    anchor("/docs", "guides") +
+    anchor("/license", "licence") +
+    "</div><p>" +
     t("hint") +
     "</p></div></footer>";
   const ids = (k) => byTopic[k] || [];
@@ -366,38 +372,6 @@ export function render({
     );
   }
   const evidence = (i) => m.evidence[i]?.status;
-  const stats = (lang, selection = null) => {
-    const done = new Set(
-      m.reviews
-        .filter(
-          (r) => r.locale === lang && (!selection || selection.includes(r.id)),
-        )
-        .map((r) => r.id),
-    );
-    return (
-      '<span class="total">' +
-      t("recorded") +
-      " · <bdi>" +
-      num(done.size) +
-      " / " +
-      num(selection?.length ?? m.count) +
-      "</bdi></span>"
-    );
-  };
-  const human = (i, tag) =>
-    m.reviews
-      .filter((r) => r.id === i && r.locale === tag)
-      .map(
-        (r) =>
-          '<a href="' +
-          esc(r.pr) +
-          '">' +
-          t(r.kind === "protocol" ? "expert" : "community") +
-          " · <bdi>" +
-          esc(r.reviewer) +
-          "</bdi></a>",
-      )
-      .join(" · ") || t("unreviewed");
   function brief(selection, protocol = "") {
     const open = selection.filter(
       (i) =>
@@ -447,7 +421,12 @@ export function render({
       t("copyTask") +
       '</button><span id="brief-status" role="status"></span>' +
       external(issues, "check") +
-      external(project.href, "suggest") +
+      external(
+        project.href.length <= 1900
+          ? project.href
+          : repo + "/issues/new?title=" + encodeURIComponent(subject),
+        "suggest",
+      ) +
       "</div></details>"
     );
   }
@@ -473,27 +452,30 @@ export function render({
       .join("") +
     "</ol>" +
     brief(arr) +
-    external(repo + "/blob/main/glossary/reference/CONTRIBUTE.md", "guide") +
+    anchor("/docs/corrections", "guide") +
     "</section>";
   if (page === "home") {
     const ideas = ["g00001", "g00011", "g00099", "g00124"];
     main =
-      '<section class="hero"><div><div class="kicker">' +
-      num(m.count) +
-      " " +
-      t("concepts") +
-      " <span>·</span> " +
-      num(Object.keys(langs).length) +
-      " " +
-      t("languages") +
-      "</div>" +
-      title(t("title"), t("intro")) +
+      '<section class="hero"><div>' +
+      title(t("title")) +
       warning +
+      '<p class="lede"><strong>' +
+      t("welcome") +
+      "</strong></p>" +
       search +
       '<div class="try">' +
       t("popular") +
       ideas.map((i) => link(i, "chip")).join("") +
-      "</div></div></section>" +
+      '</div><div class="welcome"><p>' +
+      t("intro")
+        .replace("{concepts}", num(m.count))
+        .replace("{languages}", num(Object.keys(langs).length)) +
+      "</p><p>" +
+      t("purpose") +
+      "</p><strong>" +
+      anchor("/review", "invitation") +
+      "</strong></div></div></section>" +
       '<section class="homeareas"><div class="sectionTitle"><h2>' +
       t("browse") +
       "</h2>" +
@@ -558,7 +540,13 @@ export function render({
             dirList(
               Object.entries(m.protocols)
                 .filter(([, p]) => p.group === n)
-                .map(([k, p]) => row("/protocol/" + k, esc(p.name))),
+                .map(([k, p]) =>
+                  row(
+                    "/protocol/" + k,
+                    esc(p.name),
+                    num(p.ids.length) + " · " + t("concepts"),
+                  ),
+                ),
             ) +
             "</section>",
         )
@@ -567,45 +555,22 @@ export function render({
     const p = m.protocols[id];
     main =
       anchor("/protocols", "allProtocols") +
-      title(esc(p.name), t("projectScope")) +
+      title(esc(p.name)) +
       list(p.ids) +
-      "<section><h2>" +
-      t("index") +
-      "</h2>" +
-      stats(l, p.ids) +
-      brief(p.ids, p.name) +
-      '<p><a class="textlink" href="' +
-      url("/search", { q: p.name }) +
-      '">' +
-      t("searchButton") +
-      " · " +
-      esc(p.name) +
-      icon("arrow") +
-      "</a></p>" +
-      "<p>" +
-      t("taskInstructions") +
-      "</p>" +
-      external(repo + "/blob/main/glossary/reference/CONTRIBUTE.md", "guide") +
-      "</section>";
+      brief(p.ids, p.name);
   } else if (page === "languages" || page === "review") {
     main =
       page === "languages"
         ? title(t("languages"), t("languageHelp"))
         : title(t("help"), t("helpText")) +
-          "<p>" +
-          t("emailHelp") +
-          "</p>" +
           agentLink +
           '<div class="note">' +
           t("caution") +
           " " +
           external(repo + "/security/advisories/new", "private") +
           '</div><div class="actions">' +
-          external(
-            repo + "/blob/main/glossary/reference/CONTRIBUTE.md",
-            "guide",
-          ) +
-          external(repo + "/blob/main/AGENT-GUIDE.md", "developers") +
+          anchor("/docs/corrections", "guide") +
+          anchor("/docs/agents", "developers") +
           external(repo + "/issues/111", "publicIndex") +
           "</div><h2>" +
           t("index") +
@@ -631,7 +596,6 @@ export function render({
             esc(x.native) +
             "</bdi> · " +
             esc(x.english),
-          stats(tag),
         ),
       ),
     );
@@ -639,7 +603,6 @@ export function render({
     main =
       anchor("/languages", "allLanguages") +
       title(esc(langs[id].native), esc(langs[id].english) + " · " + id) +
-      stats(id) +
       '<div class="actions">' +
       anchor("/topics", "browse") +
       anchor("/protocols", "protocols") +
@@ -647,21 +610,39 @@ export function render({
       reviewList(id, m.queue[id]);
   } else if (page === "search")
     main = title(t("results")) + (query ? list(rank(en, local, query)) : "");
-  else if (page === "about")
-    main =
-      title(t("aboutTitle"), t("aboutText")) +
-      "<p>" +
-      t("hint") +
-      '</p><div class="actions">' +
-      external(
-        repo + "/blob/main/glossary/reference/REVIEW.md",
-        "reviewGuide",
-      ) +
-      external(repo + "/blob/main/INTERFACE.md", "catalogs") +
-      external(repo + "/blob/main/glossary/README.md#reuse", "licence") +
-      external(repo, "view") +
-      "</div>";
-  else if (page === "404") main = title(t("notFound")) + anchor("/", "home");
+  else if (["docs", "about", "license"].includes(page)) {
+    const slug = page === "docs" ? id : page;
+    const go = (k) => (k === "about" ? "/about" : "/docs/" + k);
+    if (!slug)
+      main =
+        title(t("guides")) +
+        dirList(
+          Object.entries(manual.titles).map(([k, v]) => row(go(k), esc(v))),
+        ) +
+        anchor("/license", "licence");
+    else
+      main =
+        anchor("/docs", "guides") +
+        (!l.startsWith("en-") && slug !== "license"
+          ? '<p class="note">' +
+            t("documentBeta") +
+            ' <a href="' +
+            url(path, { lang: "en-US" }) +
+            '">' +
+            t("englishDocument") +
+            "</a></p>"
+          : "") +
+        '<div class="document">' +
+        manual.html[slug] +
+        (slug === "about"
+          ? '<div class="actions">' +
+            anchor("/docs/methodology", "reviewGuide") +
+            anchor("/docs/interface", "catalogs") +
+            anchor("/license", "licence") +
+            "</div>"
+          : "") +
+        "</div>";
+  } else if (page === "404") main = title(t("notFound")) + anchor("/", "home");
   else if (page === "term") {
     const topic = m.topicOf[id],
       group = ids(topic),
@@ -712,9 +693,7 @@ export function render({
                   "</p>",
               )
               .join("")) +
-        '<div class="human">' +
-        human(id, actual) +
-        "</div></article>"
+        "</article>"
       );
     };
     const adjacent = group.slice(offset + 1, offset + 5);
@@ -760,13 +739,7 @@ export function render({
           "</a> · " +
           esc(e.date)
         : t("pending")) +
-      '</p><div class="actions">' +
-      external(links.source, "original") +
-      external(
-        repo + "/blob/main/glossary/reference/REVIEW.md",
-        "reviewGuide",
-      ) +
-      "</div></section>" +
+      "</p></section>" +
       "<section><h2>" +
       t("related") +
       '</h2><div class="try">' +
@@ -777,19 +750,17 @@ export function render({
       "</h2><p>" +
       t("caution") +
       " " +
-      external(links.privateReport, "private") +
+      anchor("/docs/security", "private") +
       "</p>" +
       '<details class="brief feedback"><summary>' +
-      t("noGithub") +
+      t("draftTitle") +
       "</summary>" +
       '<p id="mail-help">' +
       t("mailHelp") +
       '</p><div hidden id="editor"><label for="comment">' +
       t("correction") +
       '</label><textarea autocomplete="off" dir="auto" maxlength="1000" rows="4" id="comment" aria-describedby="mail-help"></textarea>' +
-      '<div class="actions"><button type="button" id="draft" disabled>' +
-      t("draft") +
-      '</button><button type="button" id="copy-draft" disabled>' +
+      '<div class="actions"><button type="button" id="copy-draft" disabled>' +
       t("copyDraft") +
       "</button></div>" +
       '<div role="status" id="draft-status"></div><textarea hidden rows="7" readonly dir="auto" id="manual" aria-label="' +
@@ -797,22 +768,26 @@ export function render({
       '"></textarea></div>' +
       "<p>" +
       t("sendHelp") +
-      '<br><bdi>support@6529.io</bdi></p><small dir="ltr">' +
+      '</p><small dir="ltr">' +
       id +
       " · " +
       l +
       " · " +
       m.commit.slice(0, 8) +
-      "</small></details><p>" +
+      '</small></details><details class="brief"><summary>' +
+      t("useGitHub") +
+      "</summary><p>" +
       t("issueIntro") +
       " " +
       t("public") +
       '</p><div class="actions">' +
+      external(links.privateReport, "private") +
       external(links.search, "check") +
       external(links.issue, "suggest") +
       external(links.edit, "edit") +
-      external(links.guide, "guide") +
-      "</div></section>";
+      external(links.source, "original") +
+      anchor("/docs/corrections", "guide") +
+      "</div></details></section>";
   }
   return (
     header +
