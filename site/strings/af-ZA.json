@@ -233,5 +233,8 @@
   "legalText": "Oorspronklike lisensieteks in Engels",
   "englishDocument": "Lees in Engels",
   "issueTitle": "Beplan ’n vertaalprojek",
-  "draftTitle": "Berei ’n regstelling voor"
+  "draftTitle": "Berei ’n regstelling voor",
+  "directFix": "Wysig die inskrywing en stel 'n pull request voor, of open 'n issue met die bewoording wat jy voorstel.",
+  "reviewLink": "Kyk na bestaande pull requests",
+  "availability": "Beskikbaar in {count} tale en streeksvariante"
 }

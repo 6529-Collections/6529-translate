@@ -17,7 +17,8 @@ test("a correction starts from the published line and opens a public draft with 
   assert.equal(issue.origin + issue.pathname, repo + "/issues/new");
   assert.match(issue.searchParams.get("title"), /g00124.*pt-BR/);
   const body = issue.searchParams.get("body");
-  for (const url of [links.source, links.privateReport, links.search]) assert(body.includes(url));
+  for (const url of [links.source, links.search]) assert(body.includes(url));
+  assert(!body.includes(links.privateReport));
   assert(body.includes(repo + "/pulls?q=%22g00124%22"));
   assert.match(body, /primary source/);
   assert.doesNotMatch(body, /unrelated search/);

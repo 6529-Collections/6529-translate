@@ -233,5 +233,8 @@
   "legalText": "Text original de la llicència en anglès",
   "englishDocument": "Llegeix en anglès",
   "issueTitle": "Planifica un projecte de traducció",
-  "draftTitle": "Prepara una correcció"
+  "draftTitle": "Prepara una correcció",
+  "directFix": "Edita l'entrada i proposa una pull request, o obre una issue amb la redacció que suggereixes.",
+  "reviewLink": "Consulta les pull requests existents",
+  "availability": "Disponible en {count} llengües i variants regionals"
 }

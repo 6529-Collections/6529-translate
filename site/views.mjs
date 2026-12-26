@@ -165,9 +165,9 @@ export function render({
     '">' +
     label(i) +
     "</a>";
-  const langOptions = (selected, omit = "") =>
+  const langOptions = (selected, omit = "", excluded = []) =>
     Object.entries(langs)
-      .filter(([tag]) => tag !== omit)
+      .filter(([tag]) => tag !== omit && !excluded.includes(tag))
       .map(
         ([tag, lang]) =>
           '<option value="' +
@@ -648,7 +648,31 @@ export function render({
       group = ids(topic),
       offset = group.indexOf(id),
       e = m.evidence[id];
-    const links = contributionLinks({
+    const excluded = m.pending
+      .filter((p) => p.id === id)
+      .flatMap((p) => p.locales);
+    const available = Object.keys(langs).filter(
+      (tag) => !excluded.includes(tag),
+    );
+    const actions = (tag) => {
+      const links = contributionLinks({
+        id,
+        locale: tag,
+        commit: m.commit,
+        partSize: m.partSize,
+      });
+      return (
+        '<div class="actions github-actions">' +
+        (c
+          ? '<bdi lang="' + tag + '">' + esc(langs[tag].native) + "</bdi>"
+          : "") +
+        external(links.edit, "edit") +
+        external(links.issue, "suggest") +
+        external(links.source, "original") +
+        "</div>"
+      );
+    };
+    const work = contributionLinks({
       id,
       locale: l,
       commit: m.commit,
@@ -710,8 +734,13 @@ export function render({
       ' <select id="compare"><option value="">' +
       t("off") +
       "</option>" +
-      langOptions(c, l) +
+      langOptions(c, l, excluded) +
       "</select></label>" +
+      (evidence(id) === "hold"
+        ? ""
+        : '<span class="availability">' +
+          t("availability").replace("{count}", num(available.length)) +
+          "</span>") +
       '<button id="copy">' +
       icon("link") +
       t("copy") +
@@ -748,10 +777,15 @@ export function render({
       "<section><h2>" +
       t("correctTitle") +
       "</h2><p>" +
-      t("caution") +
-      " " +
-      anchor("/docs/security", "private") +
+      t("directFix") +
       "</p>" +
+      actions(l) +
+      (c ? actions(c) : "") +
+      '<div class="actions">' +
+      external(work.search, "check") +
+      external(work.pulls, "reviewLink") +
+      anchor("/docs/corrections", "guide") +
+      "</div>" +
       '<details class="brief feedback"><summary>' +
       t("draftTitle") +
       "</summary>" +
@@ -774,20 +808,7 @@ export function render({
       l +
       " · " +
       m.commit.slice(0, 8) +
-      '</small></details><details class="brief"><summary>' +
-      t("useGitHub") +
-      "</summary><p>" +
-      t("issueIntro") +
-      " " +
-      t("public") +
-      '</p><div class="actions">' +
-      external(links.privateReport, "private") +
-      external(links.search, "check") +
-      external(links.issue, "suggest") +
-      external(links.edit, "edit") +
-      external(links.source, "original") +
-      anchor("/docs/corrections", "guide") +
-      "</div></details></section>";
+      "</small></details></section>";
   }
   return (
     header +

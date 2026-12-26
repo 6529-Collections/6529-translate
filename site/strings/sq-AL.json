@@ -233,5 +233,8 @@
   "legalText": "Teksti origjinal i licencës në anglisht",
   "englishDocument": "Lexo në anglisht",
   "issueTitle": "Planifiko një projekt përkthimi",
-  "draftTitle": "Përgatit një korrigjim"
+  "draftTitle": "Përgatit një korrigjim",
+  "directFix": "Redakto zërin dhe propozo një pull request, ose hap një issue me formulimin që sugjeron.",
+  "reviewLink": "Shiko pull request-et ekzistuese",
+  "availability": "E disponueshme në {count} gjuhë dhe variante rajonale"
 }

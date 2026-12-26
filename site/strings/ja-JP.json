@@ -233,5 +233,8 @@
   "legalText": "英語のライセンス原文",
   "englishDocument": "英語で読む",
   "issueTitle": "翻訳プロジェクトを計画する",
-  "draftTitle": "修正案を作成"
+  "draftTitle": "修正案を作成",
+  "directFix": "項目を編集してプルリクエストを送るか、提案する文言でissueを作成してください。",
+  "reviewLink": "既存のプルリクエストを確認",
+  "availability": "{count}言語・地域版で利用可能"
 }

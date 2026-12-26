@@ -3,8 +3,7 @@
 ## Report a vulnerability
 
 Please use [GitHub’s private reporting form](https://github.com/6529-Collections/6529-translate/security/advisories/new)
-for security issues. This includes wording that could mislead someone
-about a payment, a signature or the permissions they would grant.
+for security issues. Use public issues or pull requests for ordinary wording changes, including translations of financial terms.
 
 If the form is unavailable, send a private message to
 [the owner on 6529.io](https://6529.io/punk6529). Keep the report out

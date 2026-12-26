@@ -233,5 +233,8 @@
   "legalText": "Özgün lisans metni İngilizce",
   "englishDocument": "İngilizce oku",
   "issueTitle": "Bir çeviri projesi planla",
-  "draftTitle": "Bir düzeltme hazırla"
+  "draftTitle": "Bir düzeltme hazırla",
+  "directFix": "Girdiyi düzenleyip bir pull request önerin veya önerdiğiniz ifadeyle bir issue açın.",
+  "reviewLink": "Mevcut pull request'leri kontrol edin",
+  "availability": "{count} dil ve bölgesel varyantta mevcut"
 }

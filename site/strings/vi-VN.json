@@ -233,5 +233,8 @@
   "legalText": "Văn bản giấy phép gốc bằng tiếng Anh",
   "englishDocument": "Đọc bằng tiếng Anh",
   "issueTitle": "Lên kế hoạch cho một dự án dịch thuật",
-  "draftTitle": "Chuẩn bị bản chỉnh sửa"
+  "draftTitle": "Chuẩn bị bản chỉnh sửa",
+  "directFix": "Chỉnh sửa mục này và đề xuất pull request, hoặc mở issue với cách diễn đạt bạn đề xuất.",
+  "reviewLink": "Xem các pull request hiện có",
+  "availability": "Có sẵn trong {count} ngôn ngữ và biến thể khu vực"
 }

@@ -233,5 +233,8 @@
   "legalText": "Opprinnelig lisetekst på engelsk",
   "englishDocument": "Les på engelsk",
   "issueTitle": "Planlegg et oversettelsesprosjekt",
-  "draftTitle": "Forbered en korreksjon"
+  "draftTitle": "Forbered en korreksjon",
+  "directFix": "Rediger oppføringen og foreslå en pull request, eller åpne en issue med formuleringen du foreslår.",
+  "reviewLink": "Sjekk eksisterende pull requests",
+  "availability": "Tilgjengelig på {count} språk og regionale varianter"
 }

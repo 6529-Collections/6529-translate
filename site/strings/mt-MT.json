@@ -233,5 +233,8 @@
   "legalText": "Test oriġinali tal-liċenzja bl-Ingliż",
   "englishDocument": "Aqra bl-Ingliż",
   "issueTitle": "Ippjana proġett ta’ traduzzjoni",
-  "draftTitle": "Ipprepara korrezzjoni"
+  "draftTitle": "Ipprepara korrezzjoni",
+  "directFix": "Editja d-dħul u pproponi pull request, jew iftaħ issue bil-kliem li tissuġġerixxi.",
+  "reviewLink": "Iċċekkja pull requests eżistenti",
+  "availability": "Disponibbli f'{count} lingwi u varjanti reġjonali"
 }

@@ -233,5 +233,8 @@
   "legalText": "英文授權原文",
   "englishDocument": "以英文閱讀",
   "issueTitle": "規劃翻譯專案",
-  "draftTitle": "準備更正"
+  "draftTitle": "準備更正",
+  "directFix": "編輯此條目並提出 pull request，或以你建議的措辭開啟 issue。",
+  "reviewLink": "查看現有的 pull request",
+  "availability": "提供 {count} 種語言與地區版本"
 }

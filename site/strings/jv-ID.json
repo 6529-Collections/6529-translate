@@ -233,5 +233,8 @@
   "legalText": "Teks lisensi asli ing basa Inggris",
   "englishDocument": "Waca ing basa Inggris",
   "issueTitle": "Rencanakake proyek terjemahan",
-  "draftTitle": "Siapake koreksi"
+  "draftTitle": "Siapake koreksi",
+  "directFix": "Sunting entri lan usulake pull request, utawa bukak issue kanthi tembung sing disaranake.",
+  "reviewLink": "Priksa pull request sing wis ana",
+  "availability": "Kasedhiya ing {count} basa lan varian regional"
 }

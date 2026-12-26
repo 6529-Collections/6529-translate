@@ -233,5 +233,8 @@
   "legalText": "Alkuperäinen lisenssiteksti englanniksi",
   "englishDocument": "Lue englanniksi",
   "issueTitle": "Suunnittele käännösprojekti",
-  "draftTitle": "Valmistele korjaus"
+  "draftTitle": "Valmistele korjaus",
+  "directFix": "Muokkaa merkintää ja ehdota pull requestia tai avaa issue ehdotetulla sanamuodolla.",
+  "reviewLink": "Tarkista olemassa olevat pull requestit",
+  "availability": "Saatavilla {count} kielellä ja alueellisena varianttina"
 }

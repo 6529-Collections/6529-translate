@@ -3,11 +3,6 @@
 A single sentence is enough. Tell us what a reader might misunderstand
 and how you would explain it in your language.
 
-**Could someone misunderstand a payment, signature or permission?**
-[Report it privately](https://github.com/6529-Collections/6529-translate/security/advisories/new)
-and follow the [security policy](../../SECURITY.md). Keep the details out
-of public issues, pull requests, Waves and model prompts.
-
 ## Suggest a correction
 
 1. Search [issues](https://github.com/6529-Collections/6529-translate/issues)

@@ -233,5 +233,8 @@
   "legalText": "ຂໍ້ຄວາມໃບອະນຸຍາດຕົ້ນສະບັບເປັນພາສາອັງກິດ",
   "englishDocument": "ອ່ານເປັນພາສາອັງກິດ",
   "issueTitle": "ວາງແຜນໂຄງການແປ",
-  "draftTitle": "ກະກຽມການແກ້ໄຂ"
+  "draftTitle": "ກະກຽມການແກ້ໄຂ",
+  "directFix": "ແກ້ໄຂລາຍການ ແລະ ສະເໜີ pull request, ຫຼືເປີດ issue ດ້ວຍຂໍ້ຄວາມທີ່ທ່ານສະເໜີ.",
+  "reviewLink": "ກວດເບິ່ງ pull request ທີ່ມີຢູ່",
+  "availability": "ມີໃນ {count} ພາສາ ແລະ ຮູບແບບພາກພື້ນ"
 }

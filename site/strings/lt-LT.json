@@ -233,5 +233,8 @@
   "legalText": "Originalus licencijos tekstas anglų kalba",
   "englishDocument": "Skaityti anglų kalba",
   "issueTitle": "Suplanuoti vertimo projektą",
-  "draftTitle": "Parengti pataisą"
+  "draftTitle": "Parengti pataisą",
+  "directFix": "Redaguokite įrašą ir pasiūlykite pull request, arba atidarykite issue su siūlomu tekstu.",
+  "reviewLink": "Patikrinkite esamus pull request",
+  "availability": "Prieinama {count} kalbų ir regioninių variantų"
 }

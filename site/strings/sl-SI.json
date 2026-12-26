@@ -233,5 +233,8 @@
   "legalText": "Izvirno besedilo licence v angleščini",
   "englishDocument": "Berite v angleščini",
   "issueTitle": "Načrtujte prevajalski projekt",
-  "draftTitle": "Pripravite popravek"
+  "draftTitle": "Pripravite popravek",
+  "directFix": "Uredite vnos in predlagajte pull request ali odprite issue s predlaganim besedilom.",
+  "reviewLink": "Preverite obstoječe pull requeste",
+  "availability": "Na voljo v {count} jezikih in regionalnih različicah"
 }

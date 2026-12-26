@@ -233,5 +233,8 @@
   "legalText": "英文原始许可文本",
   "englishDocument": "阅读英文版",
   "issueTitle": "规划翻译项目",
-  "draftTitle": "准备更正"
+  "draftTitle": "准备更正",
+  "directFix": "编辑该条目并提交拉取请求，或创建一个 issue 说明你建议的措辞。",
+  "reviewLink": "查看现有拉取请求",
+  "availability": "提供 {count} 种语言和地区变体"
 }

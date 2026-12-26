@@ -233,5 +233,8 @@
   "legalText": "मूल लाइसेंस पाठ अंग्रेज़ी में",
   "englishDocument": "अंग्रेज़ी में पढ़ें",
   "issueTitle": "अनुवाद परियोजना की योजना बनाएँ",
-  "draftTitle": "सुधार तैयार करें"
+  "draftTitle": "सुधार तैयार करें",
+  "directFix": "प्रविष्टि संपादित करें और pull request प्रस्तावित करें, या अपने सुझाए शब्दों के साथ issue खोलें।",
+  "reviewLink": "मौजूदा pull requests देखें",
+  "availability": "{count} भाषाओं और क्षेत्रीय रूपों में उपलब्ध"
 }

@@ -26,11 +26,9 @@ and [how we handle changes to the English text](../glossary/reference/INTEGRITY.
 
 ## Prepare a correction
 
-Open an entry in your language. Describe the problem, suggest better
-wording and copy the draft. It includes the term, language, link and
-release. Copying a draft keeps it on your device. It does not send
-anything. Keep private information out of the draft. For a sensitive
-finding, follow the [security policy](../SECURITY.md).
+Use Edit on GitHub to propose a pull request or open an issue from the entry.
+Check for existing work first. You can also copy a suggestion without an account.
+Copying keeps the text on your device.
 
 ## Read the documentation
 

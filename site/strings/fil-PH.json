@@ -233,5 +233,8 @@
   "legalText": "Orihinal na teksto ng lisensya sa Ingles",
   "englishDocument": "Basahin sa Ingles",
   "issueTitle": "Magplano ng proyekto ng pagsasalin",
-  "draftTitle": "Maghanda ng pagwawasto"
+  "draftTitle": "Maghanda ng pagwawasto",
+  "directFix": "I-edit ang entry at mag-propose ng pull request, o magbukas ng issue gamit ang salitang iminumungkahi mo.",
+  "reviewLink": "Tingnan ang mga existing na pull request",
+  "availability": "Available sa {count} na wika at rehiyonal na variant"
 }

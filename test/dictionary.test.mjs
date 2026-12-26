@@ -140,7 +140,16 @@ test("Dictionary content renders as plain text with separate language direction 
         "/glossary/reference/entries/g00001/en-US.json#L125",
     ),
   );
-  assert(html.includes("/security/advisories/new"));
+  assert(!html.includes("/security/advisories/new"));
+  assert(html.includes("Available in 75 languages and regional variants"));
+  assert(
+    html.includes("/edit/main/glossary/reference/entries/g00001/ar.json#L125"),
+  );
+  assert(html.indexOf(strings.edit) < html.indexOf('class="brief feedback"'));
+  page.meta = { ...meta, pending: [{ id: "g00124", locales: ["lt-LT"] }] };
+  assert(
+    render(page).includes("Available in 74 languages and regional variants"),
+  );
 });
 test("Unavailable translations and held definitions are never presented as reviewed", () => {
   const page = entry("g00124");
@@ -222,5 +231,7 @@ test("Home presents the invitation and actual counts. Entries have no email acti
   );
   const term = render(page);
   assert(!/mailto:|support@|No human review|REVIEW\.md/.test(term));
-  assert(term.includes(strings.useGitHub) && term.includes(strings.sendHelp));
+  assert(term.includes(strings.directFix) && term.includes(strings.sendHelp));
+  assert(!term.includes(strings.useGitHub));
+  assert(term.includes(strings.edit) && term.includes(strings.suggest));
 });

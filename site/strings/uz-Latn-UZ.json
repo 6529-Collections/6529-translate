@@ -233,5 +233,8 @@
   "legalText": "Litsenziyaning inglizcha asl matni",
   "englishDocument": "Ingliz tilida o‘qish",
   "issueTitle": "Tarjima loyihasini rejalashtirish",
-  "draftTitle": "Tuzatishni tayyorlash"
+  "draftTitle": "Tuzatishni tayyorlash",
+  "directFix": "Yozuvni tahrirlang va pull request taklif qiling yoki taklif qilgan matningiz bilan issue oching.",
+  "reviewLink": "Mavjud pull requestlarni tekshiring",
+  "availability": "{count} ta til va hududiy variantda mavjud"
 }

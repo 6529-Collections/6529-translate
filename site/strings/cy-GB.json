@@ -233,5 +233,8 @@
   "legalText": "Testun gwreiddiol y drwydded yn Saesneg",
   "englishDocument": "Darllen yn Saesneg",
   "issueTitle": "Cynllunio prosiect cyfieithu",
-  "draftTitle": "Paratoi cywiriad"
+  "draftTitle": "Paratoi cywiriad",
+  "directFix": "Golygwch y cofnod a chynnig cais tynnu, neu agorwch fater gyda'r geiriad rydych yn ei awgrymu.",
+  "reviewLink": "Gwiriwch geisiadau tynnu presennol",
+  "availability": "Ar gael mewn {count} iaith a fersiwn rhanbarthol"
 }

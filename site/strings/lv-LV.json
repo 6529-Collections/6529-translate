@@ -233,5 +233,8 @@
   "legalText": "Oriģinālais licences teksts angļu valodā",
   "englishDocument": "Lasīt angļu valodā",
   "issueTitle": "Plānot tulkošanas projektu",
-  "draftTitle": "Sagatavot labojumu"
+  "draftTitle": "Sagatavot labojumu",
+  "directFix": "Rediģē ierakstu un ierosini pull request, vai atver issue ar ieteikto formulējumu.",
+  "reviewLink": "Pārbaudi esošos pull requestus",
+  "availability": "Pieejams {count} valodās un reģionālajos variantos"
 }

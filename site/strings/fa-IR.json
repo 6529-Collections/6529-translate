@@ -233,5 +233,8 @@
   "legalText": "متن اصلی مجوز به انگلیسی",
   "englishDocument": "خواندن به انگلیسی",
   "issueTitle": "برنامه‌ریزی یک پروژهٔ ترجمه",
-  "draftTitle": "آماده‌سازی یک اصلاح"
+  "draftTitle": "آماده‌سازی یک اصلاح",
+  "directFix": "مدخل را ویرایش کنید و یک pull request پیشنهاد دهید، یا با متن پیشنهادی‌تان یک issue باز کنید.",
+  "reviewLink": "بررسی pull requestهای موجود",
+  "availability": "در {count} زبان و گونهٔ منطقه‌ای موجود است"
 }

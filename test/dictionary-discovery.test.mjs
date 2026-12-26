@@ -27,6 +27,10 @@ test("An agent can locate the exact translation, source, and existing work from 
     task.translation,
     host + "/assets/" + commit + "/data/g00001/ja-JP.json",
   );
+  assert(task.edit.includes("/edit/main/" + task.file));
+  assert(
+    new URL(task.openIssue).searchParams.get("title").includes(task.locale),
+  );
   assert(task.source.includes(commit + "/" + task.file));
   assert(task.issues.includes(task.id) && task.pulls.includes(task.id));
   assert(files["llms.txt"].includes(host + "/agents.json"));

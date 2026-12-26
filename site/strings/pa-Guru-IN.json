@@ -233,5 +233,8 @@
   "legalText": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਮੂਲ ਲਾਇਸੰਸ ਟੈਕਸਟ",
   "englishDocument": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਪੜ੍ਹੋ",
   "issueTitle": "ਅਨੁਵਾਦ ਪ੍ਰੋਜੈਕਟ ਦੀ ਯੋਜਨਾ ਬਣਾਓ",
-  "draftTitle": "ਸੁਧਾਰ ਤਿਆਰ ਕਰੋ"
+  "draftTitle": "ਸੁਧਾਰ ਤਿਆਰ ਕਰੋ",
+  "directFix": "ਐਂਟਰੀ ਸੋਧੋ ਅਤੇ pull request ਪ੍ਰਸਤਾਵਿਤ ਕਰੋ, ਜਾਂ ਤੁਹਾਡੇ ਸੁਝਾਏ ਸ਼ਬਦਾਂ ਨਾਲ issue ਖੋਲ੍ਹੋ।",
+  "reviewLink": "ਮੌਜੂਦਾ pull requests ਵੇਖੋ",
+  "availability": "{count} ਭਾਸ਼ਾਵਾਂ ਅਤੇ ਖੇਤਰੀ ਰੂਪਾਂ ਵਿੱਚ ਉਪਲਬਧ"
 }

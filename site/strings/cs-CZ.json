@@ -233,5 +233,8 @@
   "legalText": "Původní text licence v angličtině",
   "englishDocument": "Číst v angličtině",
   "issueTitle": "Naplánovat překladatelský projekt",
-  "draftTitle": "Připravit opravu"
+  "draftTitle": "Připravit opravu",
+  "directFix": "Upravte záznam a navrhněte pull request, nebo otevřete issue s navrhovaným zněním.",
+  "reviewLink": "Zkontrolovat existující pull requesty",
+  "availability": "K dispozici v {count} jazycích a regionálních variantách"
 }

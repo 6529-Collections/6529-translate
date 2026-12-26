@@ -233,5 +233,8 @@
   "legalText": "ข้อความสัญญาอนุญาตต้นฉบับเป็นภาษาอังกฤษ",
   "englishDocument": "อ่านเป็นภาษาอังกฤษ",
   "issueTitle": "วางแผนโครงการแปล",
-  "draftTitle": "เตรียมการแก้ไข"
+  "draftTitle": "เตรียมการแก้ไข",
+  "directFix": "แก้ไขรายการและเสนอ pull request หรือเปิด issue พร้อมข้อความที่คุณแนะนำ",
+  "reviewLink": "ตรวจสอบ pull request ที่มีอยู่",
+  "availability": "มีใน {count} ภาษาและรูปแบบตามภูมิภาค"
 }

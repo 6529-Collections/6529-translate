@@ -37,8 +37,6 @@ before committing time or money to a full review.
 Use only accounts and budgets you control. Give the model public
 translation text and the public context it needs. Keep credentials,
 real profiles, user content and private logs out of prompts.
-[Report sensitive findings privately](SECURITY.md), especially when
-wording could mislead someone about a payment, signature or permission.
 
 ## Review a crypto concept
 

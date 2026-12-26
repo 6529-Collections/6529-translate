@@ -480,6 +480,19 @@ section {
 .actions button {
   justify-content: center;
 }
+.availability {
+  color: var(--muted);
+  font-size: 0.925rem;
+}
+.github-actions a:first-of-type {
+  background: var(--primary, #3657da);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+}
+.github-actions a:first-of-type:hover {
+  text-decoration: underline;
+}
 .toolbar {
   margin-bottom: 16px;
 }

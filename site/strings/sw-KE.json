@@ -233,5 +233,8 @@
   "legalText": "Maandishi asili ya leseni kwa Kiingereza",
   "englishDocument": "Soma kwa Kiingereza",
   "issueTitle": "Panga mradi wa tafsiri",
-  "draftTitle": "Andaa marekebisho"
+  "draftTitle": "Andaa marekebisho",
+  "directFix": "Hariri ingizo na pendekeza pull request, au fungua issue na maneno unayopendekeza.",
+  "reviewLink": "Angalia pull requests zilizopo",
+  "availability": "Inapatikana katika lugha {count} na aina za kikanda"
 }
