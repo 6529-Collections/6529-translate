@@ -11190,7 +11190,7 @@
   "museum.catalogue.shell.decisionName.accession": "ଅକ୍ସେସନ୍: {title}",
   "museum.catalogue.shell.decisionName.amendment": "ସଂଶୋଧନ: {title}",
   "museum.catalogue.shell.decisionName.approval": "ଅନୁମୋଦନ: {title}",
-  "museum.catalogue.shell.decisionName.correction": "ସଂଶୋଧନ: {title}",
+  "museum.catalogue.shell.decisionName.correction": "ସୁଧାରଣ: {title}",
   "museum.catalogue.shell.decisionName.giftAcceptance": "ଉପହାର ଗ୍ରହଣ: {title}",
   "museum.catalogue.shell.decisionName.giftVote": "ଉପହାର ଭୋଟ୍: {title}",
   "museum.catalogue.shell.decisionName.governance": "{title}",
