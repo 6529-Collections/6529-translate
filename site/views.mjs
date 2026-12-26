@@ -194,9 +194,9 @@ export function render({
   const logo =
     '<a href="' +
     url("/") +
-    '" class="logo" lang="en" dir="ltr"><img width="40" height="40" src="' +
+    '" class="logo" lang="en"><img width="40" height="40" src="' +
     asset +
-    '/6529.svg" alt="6529"> Translate</a>';
+    '/6529.svg" alt="6529"> <span dir="ltr">Translate</span></a>';
   const agentLink =
     '<a href="/llms.txt" class="agents">' + t("agents") + icon("ext") + "</a>";
   const warning =
