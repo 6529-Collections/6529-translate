@@ -1,0 +1,50 @@
+How to read the speaker estimates
+
+Each row represents one language or group in the source. The table covers
+the languages with estimates in this dataset. Many smaller languages are
+absent. Speakers without a direct match may still use the site. Some read
+a shared written language or another language.
+
+We used the August 2023 speaker data from Daan van Esch, Tamar Lucassen,
+Sebastian Ruder, Isaac Caswell and Clara Rivera, Writing System and Speaker
+Metadata for 2,800+ Language Varieties, LREC 2022, section 3.2.3.
+https://aclanthology.org/2022.lrec-1.538/
+https://github.com/google-research/url-nlp/tree/452a21ad3dae5668c06ceeac21ff073e1e40f9be/language_metadata
+
+The speaker figures and names in these two CSVs adapt that dataset under
+Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+We sorted the estimates, simplified some names and linked the languages
+to the translation files. We used LinguaMeta (Ritchie et al., 2024) to
+identify groups. When the data had a group total, we kept that figure
+and removed its constituent rows. This removed 184 of 2,836 rows.
+https://aclanthology.org/2024.lrec-main.921/
+https://github.com/google-research/url-nlp/tree/452a21ad3dae5668c06ceeac21ff073e1e40f9be/linguameta
+
+The estimates come from different years. The source sometimes supplies
+only a band. Rows marked Midpoint use 5,000 for fewer than 10,000 and
+55,000 for 10,000 to 100,000. They are rough planning figures. Ties are
+ordered by ISO code. The order within a tie has no special significance.
+
+The 13 rows marked conflict have a group estimate smaller than the sum
+of the available estimates for its members. For example, the source gives
+Marwari 8 million and its six members a combined 34.2 million. We keep the
+published group estimate for consistency. Treat these ranks with care.
+The percentages sum estimates. They cannot count unique people precisely.
+
+The Translate options column gives the menu codes we matched. None means
+there is no direct match in our mapping. Both English options count once.
+We matched both written Chinese options to Mandarin. The source groups
+Malay and Indonesian together. Our 75 options therefore match 72 rows.
+These matches are approximate. A translation in one script or regional
+variety may serve only some of the speakers of a language.
+
+World share divides each estimate by the UN estimate of 8,091,735,000
+people in mid-2023. We use the same denominator throughout. The current
+share counts every matched row once. The last percentage in languages-to-add.csv
+adds the rows above it and the row itself to that starting point. It measures
+potential first-language coverage. It cannot predict how many new people
+will read the site. The estimates do not cover the whole world and will not
+sum to 100%.
+https://desapublications.un.org/file/21005/download#page=7

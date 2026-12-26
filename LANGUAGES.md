@@ -3,6 +3,38 @@
 Find a language by its English name, its local name or its language code.
 The codes distinguish regional variants such as US and UK English.
 
+## How many people speak these languages?
+
+**About 5.1 billion people speak one of these languages as a first language. That is roughly 63% of the world population.** Our 75 language options correspond to 72 groups in the data. We count US and UK English once, for example.
+
+[All 2,652 languages and groups in the data](coverage/all-languages.csv) · [Languages we could add, largest first](coverage/languages-to-add.csv)
+
+The estimates total 7.49 billion people. Of those, 2.38 billion speak languages we have yet to add. The difference between the estimates and the 2023 world population of 8.09 billion is about 606 million. Missing languages and estimates from different years help explain this gap.
+
+### Which languages would add the most speakers?
+
+The last column starts with our current languages and adds each row in order. The estimates describe first languages. People may already read a translation in another language or script.
+
+| Language or group | Native speakers | Share of world population after each addition |
+| --- | ---: | ---: |
+| Yue Chinese (includes Cantonese) | 86,000,000 | 64.1% |
+| Wu Chinese | 80,000,000 | 65.1% |
+| Jin Chinese | 63,000,000 | 65.9% |
+| Igbo | 60,000,000 | 66.6% |
+| Min Nan Chinese | 59,000,000 | 67.3% |
+| Bhojpuri | 51,000,000 | 68.0% |
+| Hausa | 51,000,000 | 68.6% |
+| Yoruba | 50,000,000 | 69.2% |
+| Hakka Chinese | 48,000,000 | 69.8% |
+| Sundanese | 42,000,000 | 70.3% |
+| Xiang Chinese | 38,000,000 | 70.8% |
+| Oromo | 37,000,000 | 71.3% |
+| Maithili | 34,000,000 | 71.7% |
+| Amharic | 32,000,000 | 72.1% |
+| Sindhi | 32,000,000 | 72.5% |
+
+We use [Google’s language estimates](https://github.com/google-research/url-nlp/tree/452a21ad3dae5668c06ceeac21ff073e1e40f9be/language_metadata) and the [UN world population estimate for 2023](https://desapublications.un.org/file/21005/download#page=7). The source covers part of the world’s languages. We count overlapping groups once and use the midpoint when the source gives a band. [Data credits and calculation](coverage/sources.txt).
+
 ## Change your language on 6529.io
 
 On [6529.io](https://6529.io), select the flag marked **Beta** near the

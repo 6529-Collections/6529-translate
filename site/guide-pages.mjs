@@ -101,7 +101,7 @@ export function manualBuilder(commit) {
         const shape = (s) =>
           tokens(s).filter(
             (m) =>
-              !["literal", "code", "strong"].includes(
+              !["literal", "code", "strong", "number"].includes(
                 slots[Number(m.slice(1, -1)) - 1]?.[0],
               ),
           );
@@ -116,6 +116,7 @@ export function manualBuilder(commit) {
           const [kind, v] = slots[n - 1];
           if (kind === "strong")
             return (strong = !strong) ? "<strong>" : "</strong>";
+          if (kind === "number") return esc(v.toLocaleString(lang));
           if (kind === "code") return '<code dir="ltr">' + esc(v) + "</code>";
           if (kind === "literal") return '<bdi dir="ltr">' + esc(v) + "</bdi>";
           if (kind === "link")
@@ -142,6 +143,21 @@ export function manualBuilder(commit) {
           continue;
         }
         const parts = b.parts.map(inline);
+        if (key === "languages" && kind === "td" && parts.length === 3) {
+          const [, count, share] = parts;
+          if (/^\d{1,3}(,\d{3})+$/.test(count) && /^\d+\.\d%$/.test(share)) {
+            parts[1] = esc(
+              Number(count.replaceAll(",", "")).toLocaleString(lang),
+            );
+            parts[2] = esc(
+              new Intl.NumberFormat(lang, {
+                style: "percent",
+                minimumFractionDigits: 1,
+                maximumFractionDigits: 1,
+              }).format(Number(share.slice(0, -1)) / 100),
+            );
+          }
+        }
         if (kind === "quote") {
           if (prev !== kind) section += "<blockquote>";
           section += "<p>" + parts[0] + "</p>";

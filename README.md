@@ -80,6 +80,8 @@ warnings and screen reader announcements.
 The [language directory](LANGUAGES.md) links to all four catalogs in
 75 languages and regional variants.
 
+[See how many people speak each language and which languages we could add next.](LANGUAGES.md#how-many-people-speak-these-languages)
+
 To reuse a message in your application, check the
 [screen notes](INTERFACE.md#find-the-right-message) to see how 6529.io
 uses it. Then look up the same message ID in the files for the languages
