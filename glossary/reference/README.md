@@ -59,10 +59,17 @@ The tool prints one JSON object per line. It matches a complete ID,
 a topic code or part of a term in English or the chosen language.
 An unsupported language code returns an error.
 
-For a complete topic review, keep the results whose `topic` field
-matches the code exactly. A search for `art` can also return words
-that contain those letters. Check your total against the
-[topic directory](TOPICS.md).
+For a complete topic review, use the exact-topic selector rather than
+generic search, which can also find matching words from other topics.
+
+```sh
+node tools/reference-topic.mjs pt-BR wallets
+node tools/reference-topic.mjs pt-BR wallets --count
+```
+
+The first command prints only records assigned to that topic. The second
+prints the selected locale, topic and count as JSON; compare the count
+with the [topic directory](TOPICS.md).
 
 ## Read the files in an application
 
