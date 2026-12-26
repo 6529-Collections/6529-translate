@@ -58,6 +58,26 @@ A swapped definition is easier to detect than a subtle change in usage
 or protocol behavior. The results show what the reviewers flagged in
 these samples. They cannot tell us how accurate the whole glossary is.
 
+## Review equivalent labels
+
+Use the read-only label report to find different stable IDs whose translated
+terms have the same compatibility- and locale-case-normalized label.
+
+```sh
+node tools/reference-labels.mjs es-ES
+node tools/reference-labels.mjs ja-JP --topic art
+```
+
+The report lists each group's original terms, English labels, IDs and topics.
+The optional topic filter keeps a group if any member belongs to that topic;
+it retains the other members so cross-topic ambiguity remains visible. An
+empty report is valid. Unknown locales or topics are errors.
+
+These are review candidates, not translation errors. Different meanings can
+legitimately share a label. Read the definitions and distinctions before
+suggesting a change. The report does not change files or replace the full
+reference validator. Keep sensitive findings private.
+
 ## Original edition
 
 The first edition covered 74 languages and regional variants, including
