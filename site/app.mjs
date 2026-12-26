@@ -24,7 +24,7 @@ async function start() {
   if (page === "search") {
     const hash = location.hash;
     for (const [key, value] of new URLSearchParams(hash.slice(1))) {
-      if (["q", "token", "group", "area", "batch"].includes(key))
+      if (["q", "token", "group", "area", "batch", "subject"].includes(key))
         params.set(key, value);
     }
     window.addEventListener("hashchange", () => {
@@ -87,13 +87,15 @@ async function start() {
       }));
   }
   if (
-    page === "search" &&
     m.messages &&
-    (params.has("token") ||
-      params.has("q") ||
-      ["sharedUI", "siteUI", "websiteKeys", "translateKeys"].includes(
-        params.get("group"),
-      ))
+    ((page === "protocol" && id === "6529" && locale !== "en-US") ||
+      (page === "search" &&
+        (params.has("subject") ||
+          params.has("token") ||
+          params.has("q") ||
+          ["sharedUI", "siteUI", "websiteKeys", "translateKeys"].includes(
+            params.get("group"),
+          ))))
   ) {
     options.messages = (await catalog()) ?? undefined;
     options.messageError = !options.messages;
@@ -467,9 +469,8 @@ async function start() {
         seen.add(key);
         return true;
       });
-      const exact = tokens
-        .filter((x) => x.terms.includes(fold(text)))
-        .slice(0, 2);
+      const folded = fold(text);
+      const exact = tokens.filter((x) => x.terms.includes(folded)).slice(0, 2);
       const rest = tokens.filter((x) => !exact.includes(x));
       const found = [
         ...terms.slice(0, 1),

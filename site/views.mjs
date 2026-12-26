@@ -92,6 +92,7 @@ export function messageIndex(rows, translated, other) {
     const value = translated?.[i] ?? english;
     return {
       catalog,
+      index: i,
       id,
       kind,
       value,
@@ -533,6 +534,50 @@ export function render({
   const libraryUrl = (fields) =>
     url("/search") + "#" + esc(new URLSearchParams(fields).toString());
   const protocol = new Set(m.protocols["6529"]?.ids || []);
+  const products = m.products || [];
+  const subjectUrl = (x) => libraryUrl({ subject: x.term });
+  const productName = (x) => messages[x.label]?.value || x.term;
+  const productList = (items) =>
+    dirList(
+      items.map(
+        (x) =>
+          '<a class="row" href="' +
+          subjectUrl(x) +
+          '"><span><bdi>' +
+          esc(productName(x)) +
+          "</bdi><small>" +
+          (productName(x) !== x.term
+            ? '<bdi lang="en">' + esc(x.term) + "</bdi> · "
+            : "") +
+          t("allKeys") +
+          " · " +
+          num(x.positions.length) +
+          "</small></span>" +
+          icon("arrow") +
+          "</a>",
+      ),
+    );
+  const subjects = () =>
+    products.length
+      ? "<section><h2>" +
+        t("nameIndex") +
+        " · " +
+        num(products.length) +
+        "</h2><p>" +
+        t("allKeys") +
+        " · " +
+        num(m.linkedKeys) +
+        "</p>" +
+        productList(products) +
+        "</section>"
+      : "";
+  const protocolTotals = (k) =>
+    num(m.protocols[k].ids.length) +
+    " · " +
+    t("concepts") +
+    (k === "6529" && products.length
+      ? " · " + t("nameIndex") + " · " + num(products.length)
+      : "");
   const shelves = () =>
     m.messages
       ? '<section class="library"><div class="sectionTitle"><h2>' +
@@ -583,9 +628,49 @@ export function render({
       "</option>" +
       langOptions(c, l) +
       "</select></label>";
+    const subject = params.get("subject");
+    if (subject) {
+      const entry = products.find((x) => x.term === subject);
+      if (!entry || !messages.length) return warning || title(t("notFound"));
+      const explanation = messages[entry.description];
+      const n = Math.min(
+        Math.ceil(entry.positions.length / 40),
+        Math.max(1, parseInt(params.get("batch"), 10) || 1),
+      );
+      const advance = (batch, label) =>
+        '<a href="' + libraryUrl({ subject, batch }) + '">' + t(label) + "</a>";
+      return (
+        anchor("/protocol/6529", "protocolTerms") +
+        title(
+          "<bdi>" + esc(productName(entry)) + "</bdi>",
+          productName(entry) !== entry.term ? esc(entry.term) : "",
+        ) +
+        (entry.id ? link(entry.id) : "") +
+        (explanation
+          ? '<p dir="auto">' + esc(explanation.value) + "</p>"
+          : "") +
+        "<h2>" +
+        t("allKeys") +
+        " · " +
+        num(entry.positions.length) +
+        "</h2><p>" +
+        t("keyHelp") +
+        "</p>" +
+        dirList(
+          entry.positions
+            .slice((n - 1) * 40, n * 40)
+            .map((i) => line(messages[i])),
+        ) +
+        '<div class="pager">' +
+        (n > 1 ? advance(n - 1, "previousPage") : "") +
+        (n * 40 < entry.positions.length ? advance(n + 1, "nextPage") : "") +
+        "</div>"
+      );
+    }
     if (token) {
       const item = messages.find((x) => x.token === token);
       if (!item) return warning || title(t("notFound"));
+      const linked = products.filter((x) => x.positions.includes(item.index));
       const panel = (tag, value) =>
         '<article lang="' +
         tag +
@@ -632,14 +717,25 @@ export function render({
             }),
           "suggest",
         ) +
-        "</div>"
+        "</div>" +
+        (linked.length
+          ? "<section><h2>" +
+            anchor("/protocol/6529", "protocolTerms") +
+            "</h2>" +
+            productList(linked) +
+            "</section>"
+          : "")
       );
     }
     if (group === "cryptoTerms" || group === "protocolTerms") {
       const selected = en
         .map((_, i) => key(i + 1))
         .filter((x) => protocol.has(x) === (group === "protocolTerms"));
-      return title(t(group)) + list(selected);
+      return (
+        title(t(group)) +
+        list(selected) +
+        (group === "protocolTerms" ? subjects() : "")
+      );
     }
     const searching = !!query;
     if (
@@ -712,12 +808,14 @@ export function render({
       '">' +
       t(k) +
       "</a>";
+    const counts = {};
+    for (const item of subset) counts[item.kind] = (counts[item.kind] || 0) + 1;
     const section = (kind, items) =>
       items.length
         ? "<section><h2>" +
           t(kind) +
           " · " +
-          num(items.length) +
+          num(counts[kind]) +
           "</h2>" +
           dirList(items.map(line)) +
           "</section>"
@@ -736,6 +834,14 @@ export function render({
         "siteUI",
         part.filter((x) => x.kind === "siteUI"),
       );
+    const q = fold(query || "");
+    const named = q
+      ? products.filter((x) =>
+          [x.term, productName(x), ...x.aliases].some((s) =>
+            fold(s).includes(q),
+          ),
+        )
+      : [];
     const hits = concepts.filter((x) => protocol.has(x));
     const general = concepts.filter((x) => !protocol.has(x));
     const dictionary = concepts.length
@@ -771,10 +877,19 @@ export function render({
             "</a>" +
             title(esc(area))) +
       warning +
-      (!body && !dictionary && !warning
+      (!body && !dictionary && !warning && !named.length
         ? '<p role="status">' + t("empty") + "</p>"
         : "") +
       dictionary +
+      (named.length
+        ? "<section><h2>" +
+          anchor("/protocol/6529", "nameIndex") +
+          " · " +
+          num(named.length) +
+          "</h2>" +
+          productList(named) +
+          "</section>"
+        : "") +
       body +
       pager
     );
@@ -841,11 +956,7 @@ export function render({
       "</div>" +
       dirList(
         ["bitcoin", "ethereum", "solana", "ens", "ipfs", "6529"].map((k) =>
-          row(
-            "/protocol/" + k,
-            esc(m.protocols[k].name),
-            num(m.protocols[k].ids.length) + " · " + t("concepts"),
-          ),
+          row("/protocol/" + k, esc(m.protocols[k].name), protocolTotals(k)),
         ),
       ) +
       "</section>" +
@@ -871,11 +982,7 @@ export function render({
               Object.entries(m.protocols)
                 .filter(([, p]) => p.group === n)
                 .map(([k, p]) =>
-                  row(
-                    "/protocol/" + k,
-                    esc(p.name),
-                    num(p.ids.length) + " · " + t("concepts"),
-                  ),
+                  row("/protocol/" + k, esc(p.name), protocolTotals(k)),
                 ),
             ) +
             "</section>",
@@ -887,6 +994,7 @@ export function render({
       anchor("/protocols", "allProtocols") +
       title(esc(p.name)) +
       list(p.ids) +
+      (id === "6529" ? subjects() : "") +
       brief(p.ids, p.name) +
       (id === "6529" ? shelves() : "");
   } else if (page === "languages" || page === "review") {
@@ -1067,6 +1175,10 @@ export function render({
         "</article>"
       );
     };
+    const related = Object.entries(m.protocols).filter(([, p]) =>
+      p.ids.includes(id),
+    );
+    const subjectsForEntry = products.filter((x) => x.id === id);
     const adjacent = group.slice(offset + 1, offset + 5);
     if (adjacent.length < 4)
       adjacent.push(...group.slice(0, Math.min(offset, 4 - adjacent.length)));
@@ -1098,7 +1210,20 @@ export function render({
       '<div class="entries">' +
       explain(l) +
       (c ? explain(c) : "") +
-      '</div><section class="sources"><h2>' +
+      "</div>" +
+      (related.length
+        ? "<section><h2>" +
+          t("protocols") +
+          "</h2>" +
+          dirList(
+            related.map(([slug, p]) =>
+              row("/protocol/" + slug, esc(p.name), protocolTotals(slug)),
+            ),
+          ) +
+          "</section>"
+        : "") +
+      (subjectsForEntry.length ? productList(subjectsForEntry) : "") +
+      '<section class="sources"><h2>' +
       t("sources") +
       "</h2><p>" +
       t("ai") +

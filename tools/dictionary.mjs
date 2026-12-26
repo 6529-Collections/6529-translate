@@ -26,6 +26,11 @@ export function build({ sample = false } = {}) {
   const { meta: m, ids, folders, terms, byTopic } = readData(commit);
   const messages = library();
   m.messages = messages.counts;
+  m.products = messages.products;
+  m.linkedKeys = messages.linkedKeys;
+  for (const item of m.products) {
+    if (item.id) assert(m.protocols["6529"].ids.includes(item.id));
+  }
   m.origin = host;
   if (process.env.ENABLE_CORRECTIONS === "yes") {
     m.corrections = true;

@@ -40,6 +40,11 @@ test("Project links and topic groups resolve to the glossary actually on disk", 
   assert(!meta.protocols.move.ids.includes("g09724"));
   assert(meta.protocols.move.ids.includes("g03151"));
   assert(meta.protocols.bitcoin.ids.includes("g01383"));
+  assert(meta.protocols.ethereum.ids.includes("g10705"));
+  assert(!meta.protocols.safe.ids.includes("g08803"));
+  assert(!meta.protocols.bitcoin.ids.includes("g04425"));
+  assert(!meta.protocols.usdc.ids.includes("g05120"));
+  assert(render(entry("g00124")).includes('href="/protocol/ens"'));
   assert.equal(meta.protocols["6529"].group, 0);
   for (const p of Object.values(meta.protocols)) {
     assert(meta.groups[p.group]);
