@@ -19612,7 +19612,7 @@
   "transactions.records.DELEGATION_RENOUNCE.label": "Delegasyon reddedildi",
   "transactions.records.DELEGATION_REVOKE.ask": "bir delegasyonu bitir",
   "transactions.records.DELEGATION_REVOKE.ask.consolidation": "{delegate} ile birleşmesini bitir",
-  "transactions.records.DELEGATION_REVOKE.ask.manager": "{delegate} delegasyon yöneticisi rolünü bitir",
+  "transactions.records.DELEGATION_REVOKE.ask.manager": "{delegate} hesabının delegasyon yöneticisi rolünü bitir",
   "transactions.records.DELEGATION_REVOKE.ask.to": "{delegate} delegasyonunu bitir",
   "transactions.records.DELEGATION_REVOKE.did": "bir delegasyonu bitirdi",
   "transactions.records.DELEGATION_REVOKE.did.consolidation": "{delegate} ile birleşmesini bitirdi",
