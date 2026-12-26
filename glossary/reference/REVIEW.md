@@ -46,6 +46,31 @@ still miss an incorrect unit, a misplaced decimal separator or a payment
 going to the wrong person. Short technical phrases and closely related
 languages can also be hard to tell apart.
 
+## Check parallel translation proposals
+
+Compare committed, translation-only reference proposals against a shared
+current revision before integrating them. Use each proposal's own
+construction base; they do not have to start from the same commit.
+
+```sh
+node tools/reference-overlap.mjs CURRENT BASE_A HEAD_A BASE_B HEAD_B
+```
+
+The JSON report identifies changed concept fields, identical and conflicting
+overlaps, and source, topic or target drift without printing their text.
+When the values can be composed, it lists the expected Git blob hash of
+each resulting file. Compare those hashes with the integrated files using
+`git hash-object`. The planner does not modify the checkout, index or
+branches, and refuses proposals containing changes outside the target
+reference language files. Fetch the named commits and their base history
+before running it.
+
+An exit code of 1 means the report found incompatible values or drift;
+2 means the input could not be checked. A compatible report checks only
+field composition, not translation meaning or the full reference format.
+Run the full reference and catalog validators and tests on the eventual
+integrated revision.
+
 ## How the blind samples worked
 
 For each batch we drew 40 random translations per target language.
