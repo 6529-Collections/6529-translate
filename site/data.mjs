@@ -121,7 +121,9 @@ export function readData(commit) {
       .split("|")
       .map((s) => s.trim().replaceAll("\x60", ""));
     assert.equal(topics[code].title, label);
-    areas[topics[code].domain] = area;
+    const domain = topics[code].domain;
+    if (Object.hasOwn(areas, domain)) assert.equal(areas[domain], area);
+    areas[domain] = area;
   }
   const terms = {},
     ids = [],
@@ -145,10 +147,6 @@ export function readData(commit) {
   assert.equal(ids.length, count);
   // NFT collections cross primary topics. Preserve the original topic and
   // the dictionary total even when a term has another route into it.
-  areas.culture = "Art and collecting";
-  areas.community = "Online communities and games";
-  for (const k of ["games", "narratives", "names", "social"])
-    topics[k].domain = "community";
   const nftTopics = {};
   const seen = new Set();
   areas.nfts = "NFTs";

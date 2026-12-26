@@ -50,7 +50,7 @@ limits scripts, styles, fonts and network requests to the same origin.
 The public deployment adds two dedicated stacks. One publishes verified
 updates from GitHub. The other receives corrections at a separate origin
 on the same domain. Readers can suggest a public GitHub issue without an
-account. A queue holds each receipt until the forwarding job processes it.
+account. A queue stores each suggestion until the forwarding job processes it.
 Both stacks run independently of the main 6529 application.
 
 The [publication history](https://translate.6529.io/updates) lists successful

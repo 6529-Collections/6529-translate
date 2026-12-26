@@ -253,7 +253,7 @@ export function render({
     label(i) +
     "</a>";
   const flag = (tag) =>
-    '<svg aria-hidden="true" class="langFlag" width="18" height="12" viewBox="0 0 24 16"><use width="24" height="16" href="' +
+    '<svg aria-hidden="true" focusable="false" class="langFlag" width="18" height="12" viewBox="0 0 24 16"><use width="24" height="16" href="' +
     asset +
     "/language-flags.svg#" +
     tag +

@@ -109,7 +109,7 @@
   },
   "names": {
     "title": "Names, identity and reputation",
-    "domain": "culture"
+    "domain": "community"
   },
   "nodes": {
     "title": "Nodes, interfaces and data services",
@@ -157,11 +157,11 @@
   },
   "narratives": {
     "title": "Memes, speculation and attention",
-    "domain": "culture"
+    "domain": "community"
   },
   "social": {
     "title": "Social networks, membership and expression",
-    "domain": "culture"
+    "domain": "community"
   },
   "standards": {
     "title": "Token standards and lifecycle",
@@ -193,7 +193,7 @@
   },
   "games": {
     "title": "Games, virtual goods and work",
-    "domain": "culture"
+    "domain": "community"
   },
   "resources": {
     "title": "Energy, equipment and public costs",

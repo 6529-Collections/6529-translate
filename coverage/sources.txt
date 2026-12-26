@@ -1,4 +1,4 @@
-How to read the speaker estimates
+How we estimate the number of native speakers of each language
 
 Each row represents one language or group in the source. The table covers
 the languages with estimates in this dataset. Many smaller languages are

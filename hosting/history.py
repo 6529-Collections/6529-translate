@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 import urllib.request
+from urllib.error import HTTPError
 
 from botocore.exceptions import ClientError
 
@@ -42,7 +43,27 @@ def get_json(url):
         return json.loads(response.read(1_000_000))
 
 
-def prepare(domain, previous, target):
+def recover(domain, previous, repo, s3, bucket):
+    # A cancelled run may have changed the public version before writing the
+    # receipt. Keep earlier verified history without inventing a publication time.
+    print("::warning::Prior publication receipt missing. Check the previous run.", flush=True)
+    pages = s3.get_paginator("list_objects_v2").paginate(Bucket=bucket, Prefix="assets/publications/")
+    records = (item for page in pages for item in page.get("Contents", [])
+               if re.fullmatch(r"assets/publications/[0-9a-f]{40}\.json", item["Key"])
+               and not item["Key"].endswith("/" + previous + ".json"))
+    latest = max(records, default=None, key=lambda row: row["LastModified"])
+    if latest:
+        prior = get_json(f"https://{domain}/" + latest["Key"])
+        first = prior["entries"][0]
+        if first["repository"] != repo or latest["Key"] != "assets/publications/" + first["commit"] + ".json":
+            raise ValueError("Invalid recovery receipt")
+        return prior
+    if repo == "6529-Collections/6529-translate":
+        return json.loads(Path(__file__).with_name("prior.json").read_text("utf8"))
+    return {"entries": []}
+
+
+def prepare(domain, previous, target, s3=None, bucket=None):
     if not SHA.fullmatch(previous) or not SHA.fullmatch(target):
         raise ValueError("Invalid commit")
     repo = os.environ["GITHUB_REPOSITORY"]
@@ -56,9 +77,14 @@ def prepare(domain, previous, target):
     if index["commit"] != previous:
         raise ValueError("Invalid prior release")
     if index.get("historyEnabled"):
-        prior = get_json(f"https://{domain}/assets/publications/{previous}.json")
-        if prior["entries"][0]["commit"] != previous:
-            raise ValueError("Prior history mismatch")
+        try:
+            prior = get_json(f"https://{domain}/assets/publications/{previous}.json")
+            if prior["entries"][0]["commit"] != previous:
+                raise ValueError("Prior history mismatch")
+        except HTTPError as error:
+            if error.code not in (403, 404) or s3 is None:
+                raise
+            prior = recover(domain, previous, repo, s3, bucket)
     else:
         prior = json.loads(Path(__file__).with_name("prior.json").read_text("utf8"))
         if repo != "6529-Collections/6529-translate" or prior["entries"][0]["commit"] != previous:

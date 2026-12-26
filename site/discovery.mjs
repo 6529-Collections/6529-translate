@@ -49,7 +49,10 @@ export function discovery(m, host, asset, folders, sample = false) {
     partSize,
     locales: Object.keys(languages),
     totals: m.totals,
-    topics: Object.keys(topics),
+    topics: Object.keys(topics).filter(
+      (k) => !Object.hasOwn(m.nftTopics || {}, k),
+    ),
+    nftCollections: Object.keys(m.nftTopics || {}),
     protocols: Object.keys(protocols),
     ...(m.products
       ? {

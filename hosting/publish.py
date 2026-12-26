@@ -52,7 +52,7 @@ def publish():
     require(re.fullmatch("[0-9a-f]{40}", previous), "First deployment must be manual")
     publication = None
     if sha != previous:
-        publication = history.prepare(domain, previous, sha)
+        publication = history.prepare(domain, previous, sha, boto3.client("s3"), outputs()["Bucket"])
         subprocess.run([sys.executable, "-B", "hosting/release.py", "upload", sha,
                         "--domain", domain, "--stack", stack, "--account", account, "--workers", "24"],
                        check=True)

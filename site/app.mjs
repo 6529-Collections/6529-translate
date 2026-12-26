@@ -32,15 +32,20 @@ async function showPublications(commit, locale, labels) {
   }
   const hash = /^[a-f0-9]{40}$/;
   const seen = new Set();
+  const status = list?.querySelector('[role="status"]');
   async function show(id, button) {
-    if (button) button.disabled = true;
+    if (button?.getAttribute("aria-disabled") === "true") return;
+    if (button) {
+      button.setAttribute("aria-disabled", "true");
+      status.textContent = labels.loading;
+    }
     try {
       if (!hash.test(id) || seen.has(id)) throw Error();
       const { entries, older } = await data(
         "/assets/publications/" + id + ".json",
       );
       if (entries[0].commit !== id) throw Error();
-      if (!button) {
+      if (id === commit) {
         footer.replaceChildren(
           labels.publishedOn + " · ",
           time(entries[0].published),
@@ -61,6 +66,7 @@ async function showPublications(commit, locale, labels) {
         for (const text of item.changes) {
           const li = document.createElement("li");
           li.dir = "auto";
+          li.lang = "en";
           li.textContent = text;
           ul.append(li);
         }
@@ -85,24 +91,26 @@ async function showPublications(commit, locale, labels) {
       }
       const first = block.firstElementChild;
       seen.add(id);
+      status.textContent = "";
       if (button) {
+        const restoreFocus = document.activeElement === button;
         button.replaceWith(block);
-        first.tabIndex = -1;
-        first.focus();
-      } else list.replaceChildren(block);
+        if (restoreFocus) {
+          first.tabIndex = -1;
+          first.focus();
+        }
+      } else list.append(block);
     } catch {
       if (!list) return;
+      status.textContent = labels.historyError;
       if (button) {
-        button.disabled = false;
+        button.removeAttribute("aria-disabled");
         button.textContent = labels.retry;
       } else {
-        list.querySelector('[role="status"]').textContent = labels.historyError;
         const retry = document.createElement("button");
+        retry.type = "button";
         retry.textContent = labels.retry;
-        retry.addEventListener("click", () => {
-          retry.remove();
-          void show(id);
-        });
+        retry.addEventListener("click", () => show(id, retry));
         list.append(retry);
       }
     }
@@ -304,8 +312,11 @@ async function start() {
     expand(open);
     if (open) nav.querySelector("a").focus();
   });
-  if (CSS.supports("appearance", "base-select")) {
-    const marker = document.querySelector(".picker .langFlag");
+  const marker = document.querySelector(".picker .langFlag");
+  if (
+    marker?.querySelector("use") &&
+    CSS.supports("appearance", "base-select")
+  ) {
     for (const option of document.querySelectorAll("#lang option")) {
       const icon = marker.cloneNode(true);
       icon

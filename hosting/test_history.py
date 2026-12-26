@@ -28,6 +28,20 @@ class History(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "history mismatch"):
             history.prepare("example.org","a"*40,"b"*40)
 
+    @patch.dict("os.environ", GITHUB_REPOSITORY="example/repo")
+    @patch("history.subprocess.check_output", return_value='{"commits":[{"commit":{"message":"Change"}}]}')
+    @patch("history.get_json")
+    def test_missing_prior(self, get, compare):
+        receipt = {"entries":[{"commit":"c"*40, "repository":"example/repo"}]}
+        get.side_effect = [{"commit":"a"*40, "historyEnabled":True},
+                           history.HTTPError("https://example.org/",404,"Missing",{},None),receipt]
+        client = Mock()
+        client.get_paginator.return_value.paginate.return_value = [{"Contents":[
+            {"Key":"assets/publications/" + "c"*40 + ".json","LastModified":1}]}]
+        next_entry, prior = history.prepare("example.org","a"*40,"b"*40,client,"bucket")
+        self.assertEqual(next_entry["previous"],"a"*40)
+        self.assertEqual(prior,receipt)
+
     def test_immutable_pages(self):
         client = Mock()
         def put(**args):
@@ -41,6 +55,11 @@ class History(unittest.TestCase):
         self.assertEqual(len(data["entries"]), 25)
         self.assertEqual(data["older"], f"{24:040x}")
         self.assertEqual(data["entries"][0]["commit"], entry["commit"])
+        seed = json.loads(history.Path(history.__file__).with_name("prior.json").read_text("utf8"))
+        history.record(client,"bucket",entry,{"entries":[entry]*24 + seed["entries"]})
+        data = json.loads(client.put_object.call_args.kwargs["Body"])
+        self.assertIsNone(data["older"])
+        self.assertEqual(data["entries"][25:],seed["entries"])
         client.put_object.side_effect = ClientError({"Error":{"Code":"PreconditionFailed"}},"put_object")
         history.record(client,"bucket",entry,{"entries":[]})
         client.put_object.side_effect = ClientError({"Error":{"Code":"AccessDenied"}},"put_object")
