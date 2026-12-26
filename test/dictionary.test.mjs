@@ -36,6 +36,9 @@ test("Project links and topic groups resolve to the glossary actually on disk", 
     Object.keys(meta.topics).sort(),
   );
   assert(meta.protocols.ens.ids.includes("g00124"));
+  assert(!meta.protocols.optimism.ids.includes("g12148"));
+  assert(!meta.protocols.move.ids.includes("g09724"));
+  assert(meta.protocols.move.ids.includes("g03151"));
   assert(meta.protocols.bitcoin.ids.includes("g01383"));
   assert.equal(meta.protocols["6529"].group, 0);
   for (const p of Object.values(meta.protocols)) {
@@ -185,4 +188,39 @@ test("Search results and pagination preserve the comparison on both search paths
       html.includes(path + "?lang=en-US&amp;compare=ja-JP&amp;page=2#q=wallet"),
     );
   }
+});
+
+test("Protocol pages include all named terms alongside curated examples without extra searches", () => {
+  const ids = Object.keys(terms).filter((id) =>
+    terms[id].term.startsWith("Conflux "),
+  );
+  assert(ids.length >= 33);
+  assert.deepEqual(new Set(meta.protocols.conflux.ids), new Set(ids));
+  for (const { ids } of Object.values(meta.protocols))
+    assert.equal(new Set(ids).size, ids.length);
+  assert(
+    !meta.protocols.safe.ids.some((id) =>
+      /safe (?:harbor|transfer)/i.test(terms[id].term),
+    ),
+  );
+  assert(
+    !meta.protocols.curve.ids.some((id) => /elliptic/i.test(terms[id].term)),
+  );
+  const html = render({ ...entry("g00001"), path: "/protocol/conflux" });
+  for (const id of ids) assert(html.includes('href="/term/' + id + '"'));
+  assert(!html.includes("/search?") && !html.includes("Review progress"));
+});
+test("Home presents the invitation and actual counts. Entries have no email action or individual review labels", () => {
+  const page = entry("g00124"),
+    home = render({ ...page, path: "/" });
+  for (const k of ["welcome", "purpose", "invitation", "warning"])
+    assert(home.includes(esc(strings[k])));
+  assert(
+    home.includes("15,000") &&
+      home.includes("75") &&
+      !home.includes("{concepts}"),
+  );
+  const term = render(page);
+  assert(!/mailto:|support@|No human review|REVIEW\.md/.test(term));
+  assert(term.includes(strings.useGitHub) && term.includes(strings.sendHelp));
 });

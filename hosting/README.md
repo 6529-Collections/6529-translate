@@ -48,8 +48,7 @@ neither cookies nor query strings to S3. The bucket blocks public access.
 Its policy permits the distribution to read objects and denies insecure
 transport. The site policy limits scripts, styles, fonts and network requests
 to the same origin. The stack creates no application roles, backend, database
-or connection to a production network. Email drafts stay in the browser
-until the reader opens their mail app. GitHub handles proposed edits.
+or connection to a production network. GitHub handles proposed edits.
 
 ## Deploy an independent copy on AWS
 

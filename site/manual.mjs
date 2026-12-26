@@ -1,0 +1,135 @@
+// Compile only the repository's own Markdown. Translations supply plain
+// text. All links, code and formatting come from the English source.
+import { hash, text } from "./data.mjs";
+export const documents = {
+  about: "README.md",
+  dictionary: "site/README.md",
+  contributing: "CONTRIBUTING.md",
+  glossary: "glossary/reference/README.md",
+  methodology: "glossary/reference/REVIEW.md",
+  corrections: "glossary/reference/CONTRIBUTE.md",
+  integrity: "glossary/reference/INTEGRITY.md",
+  topics: "glossary/reference/TOPICS.md",
+  protocols: "glossary/reference/PROTOCOLS.md",
+  languages: "LANGUAGES.md",
+  interface: "INTERFACE.md",
+  brief: "BRIEF.md",
+  terminology: "glossary/README.md",
+  senses: "glossary/senses/README.md",
+  benchmark: "benchmarks/blind-meaning/README.md",
+  security: "SECURITY.md",
+  agents: "AGENT-GUIDE.md",
+  instructions: "AGENTS.md",
+  hosting: "hosting/README.md",
+  project: ".github/ISSUE_TEMPLATE/translation-project.md",
+};
+export function compile() {
+  const phrases = {},
+    pages = {};
+  for (const [key, file] of Object.entries(documents)) {
+    const blocks = (pages[key] = []);
+    let raw = text(file).replaceAll("\r", "").trim();
+    if (key === "project")
+      raw = raw.replace(/^---\nname: (.+)\nabout: (.+)\n---/, "# $1\n\n$2");
+    const helper = raw.match(/^\[merge-helper\]: (.+)$/m);
+    if (helper)
+      raw = raw
+        .replace(helper[0], "")
+        .replace("][merge-helper]", "](" + helper[1] + ")");
+    raw = raw.replace(/<!--[\s\S]*?-->/g, "");
+    function phrase(source, fixed = false) {
+      const slots = [];
+      const slot = (kind, value = "") => "{" + slots.push([kind, value]) + "}";
+      const body = fixed
+        ? source
+        : source.replace(
+            /`([^`]+)`|\[([^\]]+)\]\(([^)]+)\)|(\*\*)|(https?:\/\/[^\s]+|[\w./-]+\.(?:md|json|mjs|yml)\b|6529-Collections\/6529-translate|[a-z]{2}-[A-Z]{2}\b|chainIdentity\.session\.|competitions\.vote|[0-9a-f]{40,})/g,
+            (_, code, label, url, strong, constant) =>
+              code
+                ? slot("code", code)
+                : label
+                  ? slot("link", url) + label + slot("end")
+                  : strong
+                    ? slot("strong")
+                    : slot("literal", constant),
+          );
+      const id = hash(source).slice(0, 16);
+      if (!fixed && /[a-zA-Z]/.test(body)) phrases[id] = body;
+      return { id, body, slots, fixed };
+    }
+    const rows = raw.split("\n");
+    for (let i = 0; i < rows.length; i++) {
+      const row = rows[i].trim();
+      if (!row || row === ">") continue;
+      if (row.startsWith("```")) {
+        const lines = [];
+        while (++i < rows.length && !rows[i].startsWith("```"))
+          lines.push(rows[i]);
+        if (row === "```text" && key !== "hosting")
+          blocks.push({
+            kind: "sample",
+            parts: lines
+              .join("\n")
+              .split(/\n\n+/)
+              .map((v) => phrase(v.replace(/\n/g, " "))),
+          });
+        else blocks.push({ kind: "pre", text: lines.join("\n") });
+        continue;
+      }
+      if (row.startsWith("|")) {
+        const cells = row
+          .split("|")
+          .slice(1, -1)
+          .map((v) => v.trim());
+        if (cells.every((v) => /^:?-+:?$/.test(v))) continue;
+        const head =
+          rows[i + 1]?.startsWith("|") && /^\|\s*:?-+/.test(rows[i + 1]);
+        blocks.push({
+          kind: head ? "th" : "td",
+          parts: cells.map((v, j) =>
+            phrase(
+              v,
+              !head &&
+                ((key === "languages" && j < 2) ||
+                  (key === "protocols" && j === 0)),
+            ),
+          ),
+        });
+        continue;
+      }
+      const prefix = row.match(/^(#{1,6} |[-*] |\d+\. |> )/);
+      const mark = prefix?.[0] ?? "";
+      const kind = mark.startsWith("#")
+        ? "h" + (mark.length - 1)
+        : mark === "> "
+          ? "quote"
+          : /^\d/.test(mark)
+            ? "ol"
+            : mark
+              ? "ul"
+              : "p";
+      let body = row.slice(mark.length);
+      if (!kind.startsWith("h"))
+        while (
+          rows[i + 1]?.trim() &&
+          !/^(#{1,6} |[-*] |\d+\. |\||```)/.test(rows[i + 1].trim()) &&
+          rows[i + 1].trim().startsWith("> ") === (kind === "quote")
+        )
+          body += " " + rows[++i].trim().replace(/^> /, "");
+      if (body)
+        blocks.push({
+          kind,
+          parts: [phrase(body)],
+          ...(kind.startsWith("h")
+            ? {
+                anchor: body
+                  .toLowerCase()
+                  .replace(/[^\p{L}\d_ -]/gu, "")
+                  .replaceAll(" ", "-"),
+              }
+            : {}),
+        });
+    }
+  }
+  return { pages, phrases };
+}

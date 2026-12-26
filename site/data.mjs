@@ -17,6 +17,37 @@ export const slug = (name) =>
     .replace(/-$/, "");
 export const concept = (n) => "g" + String(n).padStart(5, "0");
 
+// The repository guide highlights examples. A protocol page also links
+// titles that name the protocol, regardless of the reader's language.
+function namedEntries(name, terms) {
+  const aliases = {
+    "Lightning Network": "Lightning",
+    "XRP Ledger": "XRP Ledger|XRPL",
+    "Decentralized identifiers": "decentralized identifiers?|DID|DIDs",
+  };
+  const match = new RegExp(
+    "\\b(?:" +
+      (aliases[name] ?? name.replace(/[.*+?^$()|[\]\\]/g, "\\$&")) +
+      ")\\b",
+    "i",
+  );
+  return Object.keys(terms).filter((id) => {
+    const title = terms[id].term;
+    if (!match.test(title)) return false;
+    // These concepts describe a cognitive bias and social graph migration.
+    if (name === "Optimism" && id === "g12148") return false;
+    if (name === "Move" && id === "g09724") return false;
+    if (name === "Safe")
+      return (
+        /^Safe(?: |$)/.test(title) && !/^Safe (batch )?transfer/i.test(title)
+      );
+    if (name === "Curve") return title.startsWith("Curve ");
+    if (name === "Nym") return title.startsWith("Nym ");
+    if (name === "Move") return /\bMove\b/.test(title);
+    if (name === "Bitcoin") return !/\bBitcoin Cash\b/i.test(title);
+    return true;
+  });
+}
 function projects(terms) {
   const groups = [],
     protocols = {};
@@ -42,7 +73,11 @@ function projects(terms) {
       ids.length && key && !Object.hasOwn(protocols, key),
       "Check protocol " + name,
     );
-    protocols[key] = { name, ids, group: groups.length - 1 };
+    protocols[key] = {
+      name,
+      ids: [...new Set([...ids, ...namedEntries(name, terms)])],
+      group: groups.length - 1,
+    };
   }
   return { protocols, groups };
 }

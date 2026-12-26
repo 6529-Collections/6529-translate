@@ -72,6 +72,12 @@ def names(index, assets):
         *(assets + x for x in ("style.css", "6529.svg", "montserrat.woff2", "OFL.txt",
                                "app.mjs", "views.mjs", "contribute.mjs", "index.json")),
     }
+    if "guides" in index:
+        expected.update({"docs.html", "license.html"})
+        for page in index["guides"]:
+            require(re.fullmatch(r"[a-z-]+", page), "Unexpected guide path")
+            expected.add("docs/" + page + ".html")
+        expected.update(assets + "manual/" + tag + ".json" for tag in index["languages"])
     for group in ("languages", "topics", "protocols"):
         expected.update(group[:-1] + "/" + key + ".html" for key in index[group])
     for tag in index["languages"]:

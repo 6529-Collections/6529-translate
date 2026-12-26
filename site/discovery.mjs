@@ -45,6 +45,8 @@ export function discovery(m, host, asset, folders, sample = false) {
     locales: Object.keys(languages),
     topics: Object.keys(topics),
     protocols: Object.keys(protocols),
+    documentation: host + "/docs",
+    license: host + "/license",
     batches,
     urls: {
       names: base + "/names/{locale}.json",
@@ -76,6 +78,7 @@ export function discovery(m, host, asset, folders, sample = false) {
 Release ${commit}${sample ? " (sample data only)" : ""}.
 
 - [Machine-readable index and URL templates](${host}/agents.json)
+- [Reader documentation and contribution guides](${host}/docs)
 - [Available translation reviews](${host}/tasks.json)
 - [Languages, topics, protocols, holds and review history](${base}/index.json)
 - [Worked contribution instructions](${host}/llms-full.txt)
