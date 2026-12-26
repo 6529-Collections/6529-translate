@@ -140,7 +140,7 @@ def upload(client, bucket, commit, paths, workers):
     print("Complete", commit, len(checked), "objects")
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["check", "upload", "select"])
     parser.add_argument("commit")
@@ -149,7 +149,7 @@ def main():
     parser.add_argument("--account")
     parser.add_argument("--expected")
     parser.add_argument("--workers", type=int, default=12, choices=range(1, 33))
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     require(re.fullmatch("[0-9a-f]{40}", args.commit), "Use a full commit ID")
     if args.action == "check":
         print(len(files(args.commit, args.domain)), "files")

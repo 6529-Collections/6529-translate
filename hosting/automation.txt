@@ -1,0 +1,42 @@
+Automatic publishing for a custom domain
+=========================================
+
+The static stack also works without Actions. Set up its first release
+manually. Keep infrastructure changes separate from dictionary updates.
+
+The optional publisher runs after catalog and hosting checks on main. It
+builds the full dictionary without cloud access and transfers the checked
+build to a serialized deployment job. The job uploads missing objects under
+the commit ID. A separate Lambda uses the reviewed selection code packaged
+in its stack. It checks the previous version, selects the complete build
+and checks public pages after invalidation. If verification fails while that
+commit is active, it attempts to select and verify the prior release.
+
+Start with a protected main branch. Require PRs and trusted maintainers for
+changes, especially workflows and publishing code. Use a separate AWS
+account for static hosting. In us-east-1, run these commands in a private
+directory outside your checkout, using your own identifiers.
+
+  aws cloudformation describe-stacks --stack-name "$SITE_STACK" > site.json
+  gh api repos/OWNER/REPO/actions/oidc/customization/sub
+  python /path/to/hosting/automation.py site.json "$ACCOUNT" "$PREFIX" > publisher.json
+
+Use the exact sub_claim_prefix from the repository, including immutable
+IDs when present. The generator expects the default ref suffix for main.
+If the account has no GitHub OIDC provider, add --create-provider before
+redirecting the output. Retain this setting on later updates. Do not create
+a second provider or change another application's trust policy.
+
+Review the generated template. Deploy it as a separate stack with
+CAPABILITY_IAM. Keep the output and deployment logs private. Set repository
+Actions variables TRANSLATE_ACCOUNT, TRANSLATE_DOMAIN (hostname only),
+TRANSLATE_STACK (site stack name) and finally TRANSLATE_ROLE (Role output).
+Never put access keys in repository variables. Clear TRANSLATE_ROLE to stop
+new builds from entering the publishing workflow. For a retry on the same
+main commit run Check translations manually after checking the stack and
+the publicly served version. Inspect Lambda logs and CloudFront invalidation
+on failure. Do not start another switch while one is in progress.
+
+When the selection code or inventory format changes, review and update the
+publisher stack before changing the website output. Keep it compatible with
+the previous release until the new release has passed public checks.
