@@ -19504,7 +19504,7 @@
   "transactions.records.CAPABILITY_ACCEPT.did.no": "menolak izin yang diberikan kepadanya",
   "transactions.records.CAPABILITY_ACCEPT.did.yes": "telah menerima izin yang diberikan kepadanya",
   "transactions.records.CAPABILITY_ACCEPT.label": "Izin dijawab",
-  "transactions.records.CAPABILITY_GRANT.ask": "beri izin untuk bertindak atas namanya",
+  "transactions.records.CAPABILITY_GRANT.ask": "memberikan izin untuk bertindak atas namanya",
   "transactions.records.CAPABILITY_GRANT.ask.identity": "izinkan {grantee} menandatangani {what} untuknya, {until}",
   "transactions.records.CAPABILITY_GRANT.ask.key": "izinkan aplikasi atau perangkat menandatangani {what} untuknya, {until}",
   "transactions.records.CAPABILITY_GRANT.ask.wallet": "izinkan dompet {wallet} menandatangani {what} untuknya, {until}",

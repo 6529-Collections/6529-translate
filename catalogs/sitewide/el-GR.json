@@ -19499,7 +19499,7 @@
   "transactions.records.BALANCE_TRANSFER.label": "Μεταφορά",
   "transactions.records.CAPABILITY_ACCEPT.ask": "αποδεχτεί μια άδεια που του δόθηκε",
   "transactions.records.CAPABILITY_ACCEPT.ask.no": "απορρίψει μια άδεια που του δόθηκε",
-  "transactions.records.CAPABILITY_ACCEPT.ask.yes": "αποδέξου μια άδεια που του δόθηκε",
+  "transactions.records.CAPABILITY_ACCEPT.ask.yes": "αποδεχτεί μια άδεια που του δόθηκε",
   "transactions.records.CAPABILITY_ACCEPT.did": "απάντησε σε μια άδεια που του δόθηκε",
   "transactions.records.CAPABILITY_ACCEPT.did.no": "απέρριψε μια άδεια που του δόθηκε",
   "transactions.records.CAPABILITY_ACCEPT.did.yes": "αποδέχτηκε μια άδεια που του δόθηκε",
