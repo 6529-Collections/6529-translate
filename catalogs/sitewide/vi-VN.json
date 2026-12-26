@@ -20071,7 +20071,7 @@
   "transactions.records.VALIDATOR_EXIT.ask": "rời khỏi vai trò trình xác thực",
   "transactions.records.VALIDATOR_EXIT.did": "đã rời khỏi vai trò trình xác thực",
   "transactions.records.VALIDATOR_EXIT.label": "Trình xác thực",
-  "transactions.records.VALIDATOR_SEAT_SET.ask": "chọn hoặc xóa ví xác thực cho danh tính của mình",
+  "transactions.records.VALIDATOR_SEAT_SET.ask": "chọn hoặc bỏ chọn ví xác thực cho danh tính của mình",
   "transactions.records.VALIDATOR_SEAT_SET.did": "đã chọn hoặc xóa ví xác thực cho danh tính của mình",
   "transactions.records.VALIDATOR_SEAT_SET.label": "Ví trình xác thực",
   "transactions.records.VOTE_RELEASE.ask": "gỡ phiếu bầu khỏi một quyết định",
