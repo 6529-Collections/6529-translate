@@ -1,0 +1,158 @@
+import {key, direction, render, route, rank} from './views.mjs';
+
+const base=new URL('.',import.meta.url);
+const data=async path=>{
+  const response=await fetch(new URL(path,base),{credentials:'omit'});
+  if(!response.ok) throw new Error('Could not load '+path);
+  return response.json();
+};
+let strings;
+async function start(){
+  const params=new URLSearchParams(location.search);
+  const m=await data('index.json');
+  const [page,id]=route(location.pathname,m);
+  const valid=l=>Object.hasOwn(m.languages,l);
+  let saved;
+  try {saved=localStorage.getItem('dictionary-language');} catch { /* Storage is optional. */ }
+  const lang=params.get('lang');
+  const locale=page==='language'?id:valid(lang)?lang:valid(saved)&&!lang?saved:'en-US';
+  const other=params.get('compare');
+  const compare=valid(other)&&other!==locale&&page==='term'?other:'';
+  const asset=base.pathname.slice(0,-1);
+  const options={meta:m,locale,compare,params,path:location.pathname,asset};
+  const list=async tag=>data('names/'+tag+'.json');
+  const localized=locale!=='en-US';
+  const folder=page==='term'?key(1+m.partSize*Math.floor((+id.slice(1)-1)/m.partSize)):'';
+  const records={};
+  m.evidence=folder?await data('sources/'+folder+'.json'):{};
+  const entry=async tag=>{
+    if(m.pending.some(p=>p.id===id && p.locales.includes(tag))) return;
+    const value=(await data('data/'+folder+'/'+tag+'.json'))[id];
+    if(!value)throw new Error('Missing entry');
+    records[tag]=value;
+  };
+  const [messages,en,local]=await Promise.all([
+    data('strings/'+locale+'.json'),list('en-US'),localized?list(locale):null,
+    ...folder?[...new Set(['en-US',locale,compare].filter(Boolean))].map(entry):[]
+  ]);
+  strings=messages;
+  const names=local??en;
+  for (const item of m.pending) if(item.locales.includes(locale))names[+item.id.slice(1)-1]=en[+item.id.slice(1)-1];
+  const byTopic={};
+  for(const [i,k] of m.codes.entries()){
+    (byTopic[k]??=[]).push(key(i+1));
+  }
+  m.topicOf=Object.fromEntries(m.codes.map((k,i)=>[key(i+1),k]));
+  const renderNow=localized||compare||page==='search'||params.has('page')||page==='language';
+  if(renderNow){
+    document.documentElement.lang=locale;
+    document.documentElement.dir=direction(locale);
+    document.getElementById('site').innerHTML=render({...options,strings,records,en,local:names,byTopic});
+    document.title=(document.querySelector('h1')?.textContent||strings.title)+' · 6529 Translate';
+    if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+  const change=(tag,comparison)=>{
+    const url=new URL(location.href);
+    if(page==='language')url.pathname='/language/'+tag;
+    url.searchParams.set('lang',tag);
+    if(comparison&&comparison!==tag)url.searchParams.set('compare',comparison);
+    else url.searchParams.delete('compare');
+    location.assign(url);
+  };
+  document.getElementById('lang').addEventListener('change',e=>{
+    const l=e.target.value;
+    if(!valid(l))return;
+    try{localStorage.setItem('dictionary-language',l);}catch{}
+    change(l,l===compare?locale:compare);
+  });
+  document.getElementById('compare')?.addEventListener('change',e=>change(locale,e.target.value));
+  document.getElementById('copy')?.addEventListener('click',async()=>{
+    const url=new URL(location.origin+location.pathname);
+    url.searchParams.set('lang',locale);
+    if(compare)url.searchParams.set('compare',compare);
+    const msg=document.getElementById('message');
+    try{await navigator.clipboard.writeText(url.href);msg.textContent=strings.copied;}
+    catch{msg.textContent=strings.copyError;}
+  });
+  const input=document.querySelector('input[type=search]');
+  const box=document.createElement('div');
+  box.className='matches';
+  box.id='matches';
+  box.hidden=true;
+  input.closest('form').append(box);
+  input.setAttribute('role','combobox');
+  input.setAttribute('aria-autocomplete','list');
+  input.setAttribute('aria-expanded','false');
+  input.setAttribute('aria-controls',box.id);
+  box.setAttribute('role','listbox');
+  box.setAttribute('aria-label',strings.results);
+  let active=-1, request=0;
+  const close=()=>{
+    request++;active=-1;
+    box.hidden=true;
+    input.setAttribute('aria-expanded','false');
+    input.removeAttribute('aria-activedescendant');
+  };
+  const choose=i=>{
+    const opt=box.children[i];
+    if(opt)location.assign(opt.dataset.href);
+  };
+  function suggest(){
+    close();
+    const text=input.value.trim(),seq=request;
+    if(!text)return;
+
+    const found=rank(en,names,text).slice(0,6);
+    if(seq!==request||!found.length||document.activeElement!==input)return;
+    box.replaceChildren();
+    for(const item of found){
+      const i=+item.slice(1)-1;
+      const opt=document.createElement('div');
+      opt.id='match-'+item;opt.setAttribute('role','option');
+      opt.setAttribute('aria-selected','false');
+      opt.dataset.href='/term/'+item+'?lang='+locale;
+      const word=document.createElement('bdi');
+      word.textContent=names[i];
+      const context=document.createElement('small');
+      context.textContent=localized?en[i]:strings['topic.'+m.codes[i]];
+      context.dir='auto';
+      if(localized)context.lang='en';
+      opt.append(word,context);
+      opt.addEventListener('mousedown',e=>e.preventDefault());
+      opt.addEventListener('click',()=>location.assign(opt.dataset.href));
+      box.append(opt);
+    }
+    box.hidden=false;
+    input.setAttribute('aria-expanded','true');
+  }
+  input.addEventListener('input',suggest);
+  input.addEventListener('keydown',event=>{
+    if(event.isComposing)return;
+    if(event.key==='Escape'&&!box.hidden){event.preventDefault();close();return;}
+    if(box.hidden)return;
+    if(event.key==='Enter'&&active>=0){event.preventDefault();choose(active);return;}
+    if(!['ArrowDown','ArrowUp'].includes(event.key))return;
+    event.preventDefault();
+    const n=box.children.length;
+    active=(active<0?(event.key==='ArrowDown'?0:n-1):(active+n+(event.key==='ArrowDown'?1:-1))%n);
+    for(const [i,opt]of Array.from(box.children).entries())opt.setAttribute('aria-selected',String(active===i));
+    input.setAttribute('aria-activedescendant',box.children[active].id);
+    box.children[active].scrollIntoView({block:'nearest'});
+  });
+  input.addEventListener('blur',()=>setTimeout(close,180));
+  document.addEventListener('keydown',event=>{
+    if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&!event.target.matches('input,select,textarea')){
+      event.preventDefault();input.focus();
+    }
+  });
+}
+start().catch(()=>{
+  const notice=document.createElement('p');
+  notice.className='note bound';notice.setAttribute('role','alert');
+  notice.textContent=strings?.loadError||'Could not load the dictionary. Check your connection and try again.';
+  const retry=document.createElement('button');
+  retry.textContent=strings?.retry||'Try again';
+  retry.addEventListener('click',()=>location.reload());
+  notice.append(' ',retry);
+  document.getElementById('site').prepend(notice);
+});

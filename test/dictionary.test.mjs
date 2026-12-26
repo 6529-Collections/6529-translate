@@ -1,0 +1,76 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readData,json,base,concept,text} from '../site/data.mjs';
+import {direction,rank,route,render,esc,areaOrder} from '../site/views.mjs';
+
+const {meta,terms,ids,byTopic}=readData('1'.repeat(40));
+const strings=json('site/strings/en-US.json');
+const en=ids.map(i=>terms[i].term);
+meta.topicOf=Object.fromEntries(ids.map(i=>[i,terms[i].topic]));
+const entry=id=>({meta,locale:'en-US',compare:'',strings,path:'/term/'+id,params:new URLSearchParams(),en,local:en,byTopic,records:{'en-US':terms[id]},asset:'/assets/test'});
+
+test('Project links and topic groups resolve to the glossary actually on disk',()=>{
+  assert.equal(ids.length,meta.count);
+  assert.deepEqual(Object.keys(meta.areas).sort(),[...areaOrder].sort());
+  assert.deepEqual(Object.keys(byTopic).sort(),Object.keys(meta.topics).sort());
+  assert(meta.protocols.ens.ids.includes('g00124'));
+  assert(meta.protocols.bitcoin.ids.includes('g01383'));
+  assert.equal(meta.protocols['6529'].group,0);
+  for(const p of Object.values(meta.protocols)){
+    assert(meta.groups[p.group]);
+    for(const i of p.ids)assert(terms[i]);
+  }
+});
+test('Each language has complete controls and topic names',()=>{
+  assert.deepEqual(Object.keys(meta.languages).sort(),json(base+'manifest.json').locales.toSorted());
+  for(const tag in meta.languages){
+    const dict=json('site/strings/'+(tag==='en-GB'?'en-US':tag)+'.json');
+    assert.deepEqual(Object.keys(dict),Object.keys(strings));
+    for(const [key,s] of Object.entries(dict)){
+      assert(typeof s==='string'&&s===s.trim()&&s&&!/^(?:OK|P|PASS|N\/A)$/.test(s)&&!/[<>\u0000-\u001F\u202A-\u202E]/u.test(s),tag+' '+key);
+    }
+  }
+  for(const k in meta.topics)assert(strings['topic.'+k]);
+  for(const k in meta.areas)assert(strings['area.'+k]);
+  for(const n of meta.groups.keys())assert(strings['group.'+n]);
+  assert.deepEqual(Object.keys(meta.languages).filter(t=>direction(t)==='rtl').sort(),['ar','fa-IR','he-IL','ur-PK']);
+  for(const name of ['views','app']){
+    for(const m of text('site/'+name+'.mjs').matchAll(/(?:\bt\('([a-zA-Z]+)'\)|strings(?:\?\.|\.)([A-Za-z]+))/g)){
+      assert(strings[m[1]||m[2]],'Missing '+m[0]);
+    }
+  }
+});
+test('Search accepts an ID, diacritics, English or the translated term and puts exact matches first',()=>{
+  assert.deepEqual(rank(en,en,'g00124')[0],'g00124');
+  assert.equal(rank(en,en,'wallet')[0],concept(1));
+  assert.equal(rank(['abc','abcde'],['ñandú','año'],'nandu')[0],'g00001');
+  assert.equal(rank(['test'],['財布'],'財布')[0],'g00001');
+  assert.deepEqual(rank(['hello'],['hola'],' '),[]);
+  assert.equal(rank(['Ab','A'],['X','Y'],'a')[0],'g00002');
+});
+test('Paths reject invalid IDs, unknown locales and unexpected segments',()=>{
+  for(const bad of ['/term/g00000','/term/g00124/extra','/term/__proto__','/language/constructor','/protocol/not-real','/topic/../','/language/x','/term/g99999']){
+    assert.equal(route(bad,meta)[0],'404',bad);
+  }
+  for(const i of ids)assert.deepEqual(route('/term/'+i,meta),['term',i]);
+});
+test('Dictionary content renders as plain text with separate language direction and immutable correction references',()=>{
+  const page=entry('g00124');
+  const phrase='<i>"hello"&</i>';
+  page.compare='ar';
+  page.records.ar={...page.records['en-US'],term:phrase};
+  const html=render(page);
+  assert(html.includes('lang="ar" dir="rtl"'));
+  assert(!html.includes(phrase)&&html.includes(esc(phrase)));
+  assert(html.includes('/blob/'+meta.commit+'/glossary/reference/entries/g00001/en-US.json#L125'));
+  assert(html.includes('/security/advisories/new'));
+});
+test('Unavailable translations and held definitions are never presented as reviewed',()=>{
+  const page=entry('g00124');
+  page.compare='ar';
+  page.meta={...meta,evidence:{g00124:{status:'hold'}}};
+  const html=render(page);
+  assert(!html.includes(esc(terms.g00124.definition)));
+  assert(html.includes(strings.held));
+  assert(html.includes(strings.stale));
+});
