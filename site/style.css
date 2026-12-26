@@ -1038,3 +1038,387 @@ footer p {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+/* Search and orientation */
+.hero h1 {
+  margin-bottom: 18px;
+}
+.hero .try {
+  margin-top: 14px;
+}
+.hero .beta,
+.term .beta {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 14px 0;
+  padding: 10px 12px;
+}
+.hero .stats {
+  margin: 24px 0 8px;
+}
+.homeareas {
+  margin-top: 28px;
+}
+.home .welcome {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 40px;
+}
+:is(.term, .search) .smallsearch {
+  margin-bottom: 16px;
+}
+.term .breadcrumbs {
+  margin: 10px 0;
+}
+.term .toolbar {
+  margin: 10px 0 14px;
+}
+.toolbar label {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.toolbar select {
+  width: auto;
+  max-width: 100%;
+}
+.share {
+  justify-content: flex-start;
+}
+.share button {
+  width: auto;
+}
+.fieldLanguage {
+  display: none;
+}
+.entries article h1 {
+  margin: 6px 0;
+}
+.termHeading + .pairField .field {
+  margin-top: 14px;
+}
+.entries article:only-child p {
+  max-width: 72ch;
+}
+.sources time {
+  white-space: nowrap;
+}
+.released time {
+  unicode-bidi: isolate;
+}
+.directoryFilter,
+.directoryFilter label,
+.reviewNow,
+.keyLine {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.directoryFilter {
+  margin: 20px 0 12px;
+}
+.directoryFilter label {
+  flex: 1;
+  max-width: 480px;
+  background: #1c1c21;
+  border: 1px solid #37373e;
+  border-radius: 10px;
+  padding-inline: 14px;
+  color: var(--muted);
+}
+.directoryFilter input {
+  width: 100%;
+  padding: 8px 0;
+  min-height: 44px;
+  background: none;
+  border: none;
+  font: inherit;
+  color: white;
+  font-size: 16px;
+}
+.directoryFilter input::placeholder {
+  color: #babac4;
+}
+.directoryFilter output {
+  color: var(--muted);
+}
+.reviewNow {
+  margin-block: 16px;
+  min-height: 44px;
+  font-weight: 600;
+}
+:is(.topics, .protocols, .languages, .review, .search, .docs) .directory {
+  gap: 8px;
+}
+:is(.topics, .protocols, .languages, .review, .search, .docs) .row {
+  padding: 12px 14px;
+  min-height: 54px;
+}
+.counts summary,
+.resources summary,
+#publication summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--blue);
+  cursor: pointer;
+}
+:is(.counts, .resources, #publication) summary::before {
+  content: "+";
+  font-size: 18px;
+}
+:is(.counts, .resources, #publication) details[open] > summary::before,
+details[open]:is(.counts, .resources) > summary::before {
+  content: "−";
+}
+.languages .stats {
+  margin-bottom: 6px;
+}
+.languages .directoryFilter {
+  margin-top: 6px;
+}
+.jumpLinks {
+  margin-top: 16px;
+  gap: 8px;
+}
+.jumpLinks a {
+  display: inline-flex;
+  align-items: center;
+}
+.jumpLinks + section {
+  margin-top: 20px;
+}
+.directory:has(.messageRow) {
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-block-start: 1px solid var(--line);
+}
+.search .messageRow {
+  align-items: flex-start;
+  padding: 16px 10px;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  font-weight: 500;
+  line-height: 1.55;
+}
+.messageRow:hover,
+.messageRow:focus-visible {
+  background: #18191d;
+}
+.messageRow bdi {
+  display: block;
+  max-width: 85ch;
+}
+.messageRow mark {
+  font-weight: 650;
+  color: #bed3ff;
+  background: #253355;
+  border-radius: 3px;
+}
+.messageRow small {
+  font:
+    13px/1.5 ui-monospace,
+    monospace;
+  margin-top: 5px;
+}
+.messageRow .i {
+  margin-top: 3px;
+}
+.definitionPreview:not(:empty) {
+  display: block;
+  margin-block: 6px;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #dedee4;
+}
+.row:has(.definitionPreview:not(:empty)) {
+  grid-column: 1/-1;
+}
+.keyLine {
+  flex-wrap: wrap;
+  margin: 12px 0 20px;
+}
+.keyLine code,
+#metadata {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  color: #c7cad4;
+}
+.keyLine button {
+  color: var(--blue);
+}
+#preview > small {
+  display: block;
+  font-weight: 600;
+  margin-top: 14px;
+}
+#preview p {
+  margin: 4px 0;
+}
+#preview strong {
+  display: block;
+}
+#metadata {
+  display: block;
+}
+.resources + .feedback {
+  margin-block: 8px;
+}
+.licenseLinks {
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.licenseLinks a {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.document .method {
+  max-width: 74ch;
+  font-size: 16px;
+}
+.document .method p {
+  margin: 1.2em 0 0.5em;
+}
+.document .method .actions {
+  margin-top: 4px;
+  font-size: 14px;
+}
+.license .document pre {
+  white-space: pre-line;
+  font: inherit;
+  line-height: 1.7;
+  max-width: 78ch;
+  padding: 18px;
+  background: none;
+  border: 0;
+  border-inline-start: 2px solid var(--line);
+  border-radius: 0;
+}
+@media (max-width: 1050px) {
+  .entries:has(article + article):has(.pairField) {
+    display: grid;
+    grid-template-columns: 100%;
+    gap: 0;
+    grid-auto-flow: row;
+  }
+  .entries:has(article + article):has(.pairField) article {
+    display: contents;
+  }
+  .entries:has(article + article) .fieldLanguage {
+    display: block;
+    font-size: 13px;
+    color: var(--blue);
+    font-weight: 600;
+  }
+  .entries:has(article + article) :is(.termHeading, .pairField) {
+    padding: 12px 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+  }
+  .entries:has(article + article)
+    article:first-child
+    :is(.termHeading, .pairField) {
+    border-radius: 12px 12px 0 0;
+  }
+  .entries:has(article + article)
+    article
+    + article
+    :is(.termHeading, .pairField) {
+    border-radius: 0 0 12px 12px;
+    border-top: 0;
+    margin-bottom: 14px;
+    background: #111114;
+  }
+  .entries:has(article + article) .pairField {
+    order: 1;
+  }
+  .entries:has(article + article) .pairField + .pairField {
+    order: 2;
+  }
+  .entries:has(article + article) .pairField + .pairField + .pairField {
+    order: 3;
+  }
+  .entries:has(article + article) article .field {
+    margin: 3px 0;
+    font-size: 12px;
+  }
+  .entries:has(article + article) article p {
+    margin: 2px 0;
+    line-height: 1.5;
+  }
+  .entries:has(article + article) article :is(h1, h2:not(.field)) {
+    font-size: 22px;
+    margin: 2px 0;
+  }
+}
+@media (max-width: 620px) {
+  main.bound {
+    padding-top: 16px;
+  }
+  .hero h1 {
+    margin-bottom: 12px;
+  }
+  .hero .try {
+    margin-top: 10px;
+  }
+  .hero .stats {
+    margin-top: 16px;
+  }
+  .term .beta,
+  .hero .beta {
+    padding: 8px 10px;
+    gap: 7px;
+    margin: 12px 0;
+  }
+  .term .toolbar label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+  }
+  .term .toolbar select {
+    width: auto;
+    flex: 1 1 145px;
+  }
+  .term .toolbar {
+    margin: 8px 0 12px;
+  }
+  .term article p {
+    line-height: 1.6;
+    margin-block: 4px;
+  }
+  .term article .field {
+    margin-top: 18px;
+  }
+  .term article .termHeading + .pairField .field {
+    margin-top: 12px;
+  }
+  .term .breadcrumbs {
+    gap: 4px;
+  }
+  .term .breadcrumbs .back {
+    flex: 1;
+  }
+  .term .entries h1 {
+    font-size: 26px;
+  }
+  .directoryFilter label {
+    padding-inline: 10px;
+  }
+  .license .document pre {
+    padding-inline: 8px 0;
+  }
+  .search .messageRow {
+    padding-inline: 4px;
+  }
+  .jumpLinks .chip {
+    padding: 6px 10px;
+  }
+}

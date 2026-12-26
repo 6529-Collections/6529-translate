@@ -34,6 +34,7 @@ export const areaOrder = [
 ];
 export function icon(name) {
   const paths = {
+    copy: "M8 8h12v13H8zM16 5V3H4v13h1",
     clock: "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 7v5l3 2",
     search: "M18 10a8 8 0 1 0-16 0 8 8 0 1 0 16 0M16 16l6 6",
     chevron: "m6 9 6 6 6-6",
@@ -137,6 +138,31 @@ export function findMessages(items, query) {
   }
   return groups.flatMap((g) =>
     g.sort((a, b) => a.value.length - b.value.length),
+  );
+}
+// Keep the original string intact on the detail screen. Only shorten the list.
+export function messageExcerpt(value, query) {
+  const text = value.replace(/\s+/gu, " ").trim();
+  const match =
+    query &&
+    text.match(new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "iu"));
+  const start = match ? Math.max(0, match.index - 42) : 0;
+  const end = Math.max(
+    start + 132,
+    match ? match.index + match[0].length + 24 : 0,
+  );
+  const left = start && /[\uDC00-\uDFFF]/.test(text[start]) ? start - 1 : start;
+  const right = /[\uDC00-\uDFFF]/.test(text[end]) ? end + 1 : end;
+  return (
+    (left ? "…" : "") +
+    (match
+      ? esc(text.slice(left, match.index)) +
+        "<mark>" +
+        esc(match[0]) +
+        "</mark>" +
+        esc(text.slice(match.index + match[0].length, right))
+      : esc(text.slice(left, right))) +
+    (text.length > right ? "…" : "")
   );
 }
 export function route(pathname, m) {
@@ -320,6 +346,7 @@ export function render({
   };
   const options = [
     "home",
+    "catalogs",
     "topics",
     "protocols",
     "languages",
@@ -328,6 +355,7 @@ export function render({
   ];
   const icons = [
     "book",
+    "infrastructure",
     "settlement",
     "services",
     "globe",
@@ -338,10 +366,11 @@ export function render({
     .map(
       (k, i) =>
         '<a href="' +
-        url(k === "home" ? "/" : "/" + k) +
+        url(k === "home" ? "/" : k === "catalogs" ? "/search" : "/" + k) +
         '"' +
         (k === page ||
-        (k === "home" && ["term", "search"].includes(page)) ||
+        (k === "home" && page === "term") ||
+        (k === "catalogs" && page === "search") ||
         (["protocols", "topics", "languages"].includes(k) &&
           k.slice(0, -1) === page)
           ? ' aria-current="page"'
@@ -413,7 +442,7 @@ export function render({
     '<input name="q" type="search" maxlength="150" aria-label="' +
     t("search") +
     '" placeholder="' +
-    t("searchBox") +
+    t("searchButton") +
     '" value="' +
     esc(query) +
     '" autocomplete="off" required>' +
@@ -486,6 +515,18 @@ export function render({
     "</span>" +
     icon("arrow") +
     "</a>";
+  const filterBox = (label) =>
+    '<div class="directoryFilter" hidden><label>' +
+    icon("search") +
+    '<input type="search" id="filter-list" aria-label="' +
+    t("find") +
+    " · " +
+    t(label) +
+    '" placeholder="' +
+    t("find") +
+    " · " +
+    t(label) +
+    '" autocomplete="off"></label><output for="filter-list"></output></div>';
   const areaGroup = (a) =>
     '<section id="' +
     a +
@@ -519,15 +560,17 @@ export function render({
           : "");
     if (!all.length) return '<p role="status">' + t("empty") + "</p>";
     return (
-      '<p class="total">' +
-      num(all.length) +
-      " · " +
-      t(
-        page === "protocol" || params.get("group") === "protocolTerms"
-          ? "terms"
-          : "concepts",
-      ) +
-      "</p>" +
+      (page === "search" && query
+        ? ""
+        : '<p class="total">' +
+          num(all.length) +
+          " · " +
+          t(
+            page === "protocol" || params.get("group") === "protocolTerms"
+              ? "terms"
+              : "concepts",
+          ) +
+          "</p>") +
       dirList(
         all.slice((p - 1) * n, p * n).map((i) => {
           const origin = ["topic", "protocol"].includes(page)
@@ -552,6 +595,12 @@ export function render({
             url("/term/" + i, origin) +
             '"><span>' +
             label(i) +
+            (query &&
+            [en, local].some(
+              (names) => fold(names[+i.slice(1) - 1]) === fold(query),
+            )
+              ? '<span class="definitionPreview" data-entry="' + i + '"></span>'
+              : "") +
             "<small>" +
             (l === source ? t("topic." + m.topicOf[i]) : label(i, source)) +
             "</small></span>" +
@@ -637,7 +686,7 @@ export function render({
     );
   }
   const reviewList = (lang, arr) =>
-    '<section class="tasks"><h2>' +
+    '<section class="tasks" id="review-tasks"><h2>' +
     t("reviewTask") +
     "</h2><p>" +
     t("instructions") +
@@ -750,10 +799,10 @@ export function render({
       ? '<p role="status">' + t("messageLoadError") + "</p>"
       : "";
     const line = (item) =>
-      '<a class="row" href="' +
+      '<a class="row messageRow" href="' +
       libraryUrl({ token: item.token }) +
       '"><span><bdi>' +
-      esc(item.value) +
+      messageExcerpt(item.value, query || params.get("subject")) +
       '</bdi><small dir="ltr">' +
       esc(item.catalog + " / " + item.id) +
       "</small></span>" +
@@ -837,13 +886,14 @@ export function render({
           : "catalogs/" + item.catalog + "/" + sourceKey + ".json";
       return (
         anchor("/search", "catalogs") +
-        title(
-          t("messageKey") + ' · <bdi dir="ltr">' + esc(item.token) + "</bdi>",
-          t(item.kind),
-        ) +
-        "<p>" +
-        t("keyHelp") +
-        "</p>" +
+        title("<bdi>" + messageExcerpt(item.value) + "</bdi>", t(item.kind)) +
+        '<div class="keyLine"><code dir="ltr" id="token">' +
+        esc(item.token) +
+        '</code><button type="button" hidden id="copy-key">' +
+        t("messageKey") +
+        " " +
+        icon("copy") +
+        '</button><span role="status" id="key-state"></span></div>' +
         compareControl +
         '<div class="catalog-panels">' +
         panel(l, item.value) +
@@ -923,6 +973,7 @@ export function render({
             "</div>"
           : "") +
         warning +
+        filterBox("area") +
         dirList(
           [...sections]
             .sort(([a], [b]) => a.localeCompare(b, "en"))
@@ -989,16 +1040,45 @@ export function render({
       : [];
     const hits = concepts.filter((x) => protocol.has(x));
     const general = concepts.filter((x) => !protocol.has(x));
+    const jumps = [
+      ["protocolTerms", hits.length],
+      ["cryptoTerms", general.length],
+      ["nameIndex", named.length],
+      ["catalogs", subset.length],
+    ].filter(([, count]) => count);
+    const shortcuts =
+      searching && jumps.length > 1
+        ? '<div class="try jumpLinks">' +
+          jumps
+            .map(
+              ([k, n]) =>
+                '<a class="chip" data-target="matches-' +
+                k +
+                '" href="' +
+                libraryUrl({
+                  q: query,
+                  section: k,
+                  ...(chunk > 1 ? { batch: chunk } : {}),
+                }) +
+                '">' +
+                t(k) +
+                " · " +
+                num(n) +
+                "</a>",
+            )
+            .join("") +
+          "</div>"
+        : "";
     const dictionary = concepts.length
       ? (hits.length
-          ? "<section><h2>" +
+          ? '<section><h2 tabindex="-1" id="matches-protocolTerms">' +
             t("protocolTerms") +
             "</h2>" +
             list(hits) +
             "</section>"
           : "") +
         (general.length
-          ? "<section><h2>" +
+          ? '<section><h2 tabindex="-1" id="matches-cryptoTerms">' +
             t("cryptoTerms") +
             "</h2>" +
             list(general) +
@@ -1023,11 +1103,17 @@ export function render({
             title(esc(area))) +
       warning +
       (!body && !dictionary && !warning && !named.length
-        ? '<p role="status">' + t("empty") + "</p>"
+        ? '<p role="status">' +
+          t("missing") +
+          '</p><div class="actions">' +
+          anchor("/search", "clear") +
+          anchor("/topics", "browse") +
+          "</div>"
         : "") +
+      shortcuts +
       dictionary +
       (named.length
-        ? "<section><h2>" +
+        ? '<section><h2 tabindex="-1" id="matches-nameIndex">' +
           anchor("/protocol/6529", "nameIndex") +
           " · " +
           num(named.length) +
@@ -1035,7 +1121,9 @@ export function render({
           productList(named) +
           "</section>"
         : "") +
-      body +
+      (body
+        ? '<div id="matches-catalogs" tabindex="-1">' + body + "</div>"
+        : "") +
       pager
     );
   }
@@ -1044,24 +1132,14 @@ export function render({
     main =
       '<section class="hero"><div>' +
       title(t("title")) +
-      warning +
-      '<p class="lede"><strong>' +
-      t("welcome") +
-      "</strong></p>" +
-      stats +
       search +
       '<div class="try">' +
       t("popular") +
       ideas.map((i) => link(i, "chip")).join("") +
-      '</div><div class="welcome"><p>' +
-      t("intro")
-        .replace("{concepts}", num(m.count))
-        .replace("{languages}", num(Object.keys(langs).length)) +
-      "</p><p>" +
-      t("purpose") +
-      "</p><strong>" +
-      anchor("/review", "invitation") +
-      "</strong></div></div></section>" +
+      "</div>" +
+      warning +
+      stats +
+      "</div></section>" +
       '<section class="homeareas"><div class="sectionTitle"><h2>' +
       t("browse") +
       "</h2>" +
@@ -1106,11 +1184,23 @@ export function render({
         ),
       ) +
       "</section>" +
-      shelves();
+      shelves() +
+      '<section class="welcome"><p><strong>' +
+      t("welcome") +
+      "</strong></p><p>" +
+      t("intro")
+        .replace("{concepts}", num(m.count))
+        .replace("{languages}", num(Object.keys(langs).length)) +
+      "</p><p>" +
+      t("purpose") +
+      "</p><strong>" +
+      anchor("/review", "invitation") +
+      "</strong></section>";
   } else if (page === "topics")
     main =
       back(url("/"), strings.home) +
       title(t("topics")) +
+      filterBox("topics") +
       areaOrder.map(areaGroup).join("") +
       shelves();
   else if (page === "topic") {
@@ -1123,6 +1213,7 @@ export function render({
     main =
       back(url("/"), strings.home) +
       title(t("protocols"), t("networkIntro")) +
+      filterBox("protocols") +
       m.groups
         .map(
           (group, n) =>
@@ -1151,7 +1242,11 @@ export function render({
       page === "languages"
         ? title(t("languages"), t("languageHelp")) +
           stats +
-          "<p>" +
+          '<details class="counts"><summary>' +
+          t("details") +
+          "</summary><p>" +
+          coverage(l).split("<br>").slice(0, -1).join("<br>") +
+          "</p><p>" +
           t("countMethod") +
           "</p>" +
           "<p>" +
@@ -1160,8 +1255,17 @@ export function render({
           num((m.holds || []).length) +
           ". " +
           t("legendCounts") +
-          "</p>"
+          "</p></details>"
         : title(t("help"), t("helpText")) +
+          '<a class="reviewNow" href="' +
+          url("/language/" + l) +
+          '#review-tasks">' +
+          flag(l) +
+          esc(langs[l].native) +
+          " · " +
+          t("reviewTask") +
+          icon("arrow") +
+          "</a>" +
           agentLink +
           '<div class="note">' +
           t("caution") +
@@ -1185,21 +1289,25 @@ export function render({
           "</p><h2>" +
           t("languages") +
           "</h2>";
-    main += dirList(
-      Object.entries(langs).map(([tag, x]) =>
-        row(
-          "/language/" + tag,
-          flag(tag) +
-            '<bdi lang="' +
-            tag +
-            '">' +
-            esc(x.native) +
-            "</bdi>" +
-            (x.native === x.english ? "" : " · " + esc(x.english)),
-          page === "languages" ? coverage(tag) : "",
+    main +=
+      filterBox("languages") +
+      dirList(
+        Object.entries(langs).map(([tag, x]) =>
+          row(
+            "/language/" + tag,
+            flag(tag) +
+              '<bdi lang="' +
+              tag +
+              '">' +
+              esc(x.native) +
+              "</bdi>" +
+              (x.native === x.english ? "" : " · " + esc(x.english)),
+            page === "languages"
+              ? t("entriesShown") + " · " + num(availableDefinitions(m, tag))
+              : "",
+          ),
         ),
-      ),
-    );
+      );
   } else if (page === "language") {
     main =
       anchor("/languages", "allLanguages") +
@@ -1222,9 +1330,44 @@ export function render({
     if (!slug)
       main =
         title(t("guides")) +
-        dirList(
-          Object.entries(manual.titles).map(([k, v]) => row(go(k), esc(v))),
-        ) +
+        Object.entries(manual.titles)
+          .reduce(
+            (groups, [k, v]) => {
+              const group = [
+                "hosting",
+                "deployment",
+                "publishing",
+                "feedback",
+                "alarms",
+              ].includes(k)
+                ? 2
+                : [
+                      "contributing",
+                      "corrections",
+                      "brief",
+                      "integrity",
+                      "benchmark",
+                      "agents",
+                      "instructions",
+                      "project",
+                      "security",
+                    ].includes(k)
+                  ? 1
+                  : 0;
+              groups[group].push(row(go(k), esc(v)));
+              return groups;
+            },
+            [[], [], []],
+          )
+          .map(
+            (items, i) =>
+              "<section><h2>" +
+              [t("read"), t("review"), esc(manual.titles.hosting)][i] +
+              "</h2>" +
+              dirList(items) +
+              "</section>",
+          )
+          .join("") +
         anchor("/license", "licence");
     else
       main =
@@ -1308,7 +1451,7 @@ export function render({
         direction(tag) +
         '">' +
         info +
-        '<div class="kicker" lang="' +
+        '<div class="termHeading"><div class="kicker" lang="' +
         actual +
         '" dir="auto">' +
         esc(langs[actual].native) +
@@ -1321,11 +1464,22 @@ export function render({
         '">' +
         esc(values.term) +
         (tag === l ? "</h1>" : "</h2>") +
+        "</div>" +
         (evidence(id) === "hold"
-          ? '<p class="note">' + heading("held") + "</p>"
+          ? '<p class="note">' +
+            heading("entriesHold") +
+            " · " +
+            heading("pending") +
+            "</p>"
           : ["definition", "example", "distinction"]
               .map(
                 (k) =>
+                  '<div class="pairField">' +
+                  (c
+                    ? '<span class="fieldLanguage" aria-hidden="true">' +
+                      esc(langs[actual].native) +
+                      "</span>"
+                    : "") +
                   (tag === l ? '<h2 class="field">' : '<h3 class="field">') +
                   heading(k) +
                   (tag === l ? "</h2>" : "</h3>") +
@@ -1335,7 +1489,7 @@ export function render({
                   direction(actual) +
                   '">' +
                   esc(values[k]) +
-                  "</p>",
+                  "</p></div>",
               )
               .join("")) +
         "</article>"
@@ -1356,14 +1510,22 @@ export function render({
       id +
       "</bdi></div>" +
       '<div class="actions toolbar"><label>' +
-      t("comparison") +
+      t("compare") +
       ' <select id="compare"><option value="">' +
       t("off") +
       "</option>" +
       langOptions(c, l, excluded) +
       "</select></label>" +
+      "</div>" +
+      (evidence(id) === "review"
+        ? '<p class="note">' + t("notice") + "</p>"
+        : "") +
+      '<div class="entries">' +
+      explain(l) +
+      (c ? explain(c) : "") +
+      '</div><div class="actions share">' +
       (evidence(id) === "hold"
-        ? ""
+        ? back(url("/topic/" + topic), strings["topic." + topic])
         : '<span class="availability">' +
           t("availability").replace("{count}", num(available.length)) +
           "</span>") +
@@ -1371,13 +1533,6 @@ export function render({
       icon("link") +
       t("copy") +
       '</button><span role="status" id="message"></span></div>' +
-      (evidence(id) === "review"
-        ? '<p class="note">' + t("notice") + "</p>"
-        : "") +
-      '<div class="entries">' +
-      explain(l) +
-      (c ? explain(c) : "") +
-      "</div>" +
       (related.length
         ? "<section><h2>" +
           t("protocols") +
@@ -1405,7 +1560,9 @@ export function render({
           esc(e.section) +
           icon("ext") +
           "</a> · " +
-          esc(e.date)
+          '<time dir="ltr">' +
+          esc(e.date) +
+          "</time>"
         : t("pending")) +
       "</p></section>" +
       "<section><h2>" +
@@ -1420,16 +1577,21 @@ export function render({
       "</p>" +
       actions(l) +
       (c ? actions(c) : "") +
-      '<div class="actions">' +
+      '<details class="resources"><summary>' +
+      t("tools") +
+      '</summary><div class="actions">' +
       external(work.search, "check") +
       external(work.pulls, "reviewLink") +
       anchor("/docs/corrections", "guide") +
-      "</div>" +
+      "</div></details>" +
       '<details class="brief feedback"><summary>' +
       t(
         m.corrections && evidence(id) !== "hold" ? "alternative" : "draftTitle",
       ) +
       "</summary>" +
+      (m.corrections && evidence(id) !== "hold"
+        ? "<p>" + t("publicNote") + "</p>"
+        : "") +
       '<p id="mail-help">' +
       t(m.corrections && evidence(id) !== "hold" ? "fieldsHelp" : "mailHelp") +
       '</p><div hidden id="editor">' +
@@ -1492,9 +1654,9 @@ export function render({
         ? ""
         : '<div id="publication" hidden><h3>' +
           t("previewIssue") +
-          '</h3><div dir="auto" id="preview"></div><p>' +
-          t("publicNote") +
-          " " +
+          '</h3><div id="preview"></div><details><summary>' +
+          t("details") +
+          '</summary><code dir="ltr" id="metadata"></code></details><p>' +
           t("retention") +
           '</p><label class="permission"><input type="checkbox" autocomplete="off" id="consent"> ' +
           t("publicConsent") +

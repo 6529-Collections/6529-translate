@@ -61,18 +61,22 @@ function destination(file, href, lang, commit) {
 
 export function manualBuilder(commit) {
   const { pages, phrases } = compile();
+  const licenseNames = {
+    apache: "Apache License 2.0",
+    notice: "NOTICE",
+    cc0: "CC0 1.0 Universal",
+    font: "SIL Open Font License 1.1",
+  };
+  const jumpLinks = licenseFiles
+    .map(([id]) => '<a href="#' + id + '">' + licenseNames[id] + "</a>")
+    .join("");
   const licenses = licenseFiles
     .map(
       ([id, f]) =>
         '<h2 id="' +
         id +
         '">' +
-        {
-          apache: "Apache License 2.0",
-          notice: "NOTICE",
-          cc0: "CC0 1.0 Universal",
-          font: "SIL Open Font License 1.1",
-        }[id] +
+        licenseNames[id] +
         "</h2><pre>" +
         esc(text(f)) +
         "</pre>",
@@ -138,6 +142,56 @@ export function manualBuilder(commit) {
         const kind = b.kind,
           prev = blocks[i - 1]?.kind,
           next = blocks[i + 1]?.kind;
+        if (key === "estimates" && kind === "pre") {
+          const sources = {
+            "https://aclanthology.org/2022.lrec-1.538/":
+              "ACL · Writing System and Speaker Metadata",
+            "https://aclanthology.org/2024.lrec-main.921/": "ACL · LinguaMeta",
+            "https://creativecommons.org/licenses/by/4.0/":
+              "Creative Commons BY 4.0",
+            "https://desapublications.un.org/file/21005/download#page=7":
+              "United Nations · World Population Prospects",
+          };
+          section +=
+            '<div lang="en" dir="ltr" class="method">' +
+            b.text
+              .split(/\n\n+/)
+              .map((block) => {
+                const lines = block.split("\n");
+                const prose = lines
+                  .filter((line) => !line.startsWith("https://"))
+                  .join(" ");
+                const links = lines
+                  .filter((line) => line.startsWith("https://"))
+                  .map((href) => {
+                    const name =
+                      sources[href] ??
+                      (href.startsWith(
+                        "https://github.com/google-research/url-nlp/",
+                      )
+                        ? "Google Research · " + href.split("/").pop()
+                        : href);
+                    return (
+                      '<a rel="noreferrer" href="' +
+                      esc(href) +
+                      '">' +
+                      esc(name) +
+                      "</a>"
+                    );
+                  });
+                return (
+                  "<p>" +
+                  esc(prose) +
+                  "</p>" +
+                  (links.length
+                    ? '<div class="actions">' + links.join("") + "</div>"
+                    : "")
+                );
+              })
+              .join("") +
+            "</div>";
+          continue;
+        }
         if (kind === "pre") {
           section +=
             '<pre dir="ltr"' +
@@ -208,6 +262,9 @@ export function manualBuilder(commit) {
       "<h1>" +
       esc(strings.licence) +
       "</h1>" +
+      '<div class="actions licenseLinks" lang="en" dir="ltr">' +
+      jumpLinks +
+      "</div>" +
       html.about.slice(html.about.indexOf('<h2 id="license-and-attribution"')) +
       "<p>" +
       esc(strings.legalText) +

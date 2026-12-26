@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readData, json, base, concept, text } from "../site/data.mjs";
 import {
+  messageExcerpt,
   direction,
   catalogTotals,
   rank,
@@ -163,7 +164,10 @@ test("Unavailable translations and held definitions are never presented as revie
   page.meta = { ...meta, evidence: { g00124: { status: "hold" } } };
   const html = render(page);
   assert(!html.includes(esc(terms.g00124.definition)));
-  assert(html.includes(strings.held));
+  assert(html.includes(strings.entriesHold));
+  assert(html.includes(strings.pending));
+  assert(!html.includes(strings.held));
+  assert(html.includes("/topic/" + terms.g00124.topic));
   assert(html.includes(strings.stale));
 });
 
@@ -335,4 +339,46 @@ test("Only enabled, available entries offer public submission", () => {
   );
   page.meta.evidence = { g00230: { status: "hold" } };
   assert(!render(page).includes('id="submit-correction"'));
+});
+
+test("Long message results show a safe contextual match without changing the source", () => {
+  const text =
+    "x".repeat(1900) + " <script>NextGen</script> " + "y".repeat(2000);
+  const short = messageExcerpt(text, "nextGEN");
+  assert(short.length < 180);
+  assert(short.includes("&lt;script&gt;<mark>NextGen</mark>&lt;/script&gt;"));
+  assert.equal(messageExcerpt("one [two]", "[two]"), "one <mark>[two]</mark>");
+  assert(!messageExcerpt("a".repeat(131) + "😀🎨").includes("\uFFFD"));
+  assert.equal(messageExcerpt("<b> &"), "&lt;b&gt; &amp;");
+});
+test("The home screen puts search before counts and keeps the risk warning visible", () => {
+  const homepage = render({
+    ...entry("g00011"),
+    path: "/",
+    meta: {
+      ...meta,
+      totals: { keys: 40000, languages: 75, translations: 2900000 },
+    },
+  });
+  assert(homepage.indexOf('name="q"') < homepage.indexOf('class="stats"'));
+  assert(homepage.indexOf(strings.warning) < homepage.indexOf('class="stats"'));
+  assert(homepage.includes('aria-label="' + strings.catalogs + '"'));
+});
+test("Empty results offer local ways forward and exact terms keep their source links", () => {
+  const search = {
+    ...entry("g00011"),
+    path: "/search",
+    params: new URLSearchParams({ q: "zxzxzxzxzx" }),
+  };
+  const empty = render(search);
+  assert(
+    empty.includes(strings.missing) &&
+      empty.includes(strings.browse) &&
+      empty.includes(strings.clear),
+  );
+  assert(!empty.includes(strings.empty));
+  search.params.set("q", "smart contract");
+  const results = render(search);
+  assert(results.includes('data-entry="g00011"'));
+  assert(results.includes("/term/g00011"));
 });
