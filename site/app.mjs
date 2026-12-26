@@ -27,7 +27,10 @@ async function showPublications(commit, locale, labels) {
   function time(value) {
     const el = document.createElement("time");
     el.dateTime = value;
-    el.textContent = dates.format(new Date(value));
+    const display = dates.format(new Date(value));
+    el.textContent = /\bM\d{1,2}\b/.test(display)
+      ? new Date(value).toISOString().replace("T", " ").slice(0, 19) + " UTC"
+      : display;
     return el;
   }
   const hash = /^[a-f0-9]{40}$/;
@@ -118,6 +121,83 @@ async function showPublications(commit, locale, labels) {
   await show(commit);
 }
 let strings;
+function setupDirectory(locale, strings) {
+  const field = document.getElementById("filter-list");
+  if (!field) return;
+  const root = field.closest("main");
+  const rows = Array.from(root.querySelectorAll(".directory .row"), (row) => {
+    const tag = row.pathname.startsWith("/language/")
+      ? row.pathname.split("/").pop()
+      : "";
+    return {
+      row,
+      name: fold(
+        (row.querySelector(".languageName") ?? row).textContent + " " + tag,
+      ),
+    };
+  });
+  const groups = [...root.querySelectorAll("section")].filter((s) =>
+    s.querySelector(".directory"),
+  );
+  const box = field.closest(".directoryFilter");
+  box.hidden = false;
+  function apply() {
+    const q = fold(field.value);
+    let count = 0;
+    for (const { row, name } of rows) {
+      row.hidden =
+        !name.includes(q) &&
+        !name.replaceAll(" ", "").includes(q.replaceAll(" ", ""));
+      if (!row.hidden) count++;
+    }
+    for (const group of groups)
+      group.hidden = !group.querySelector(".row:not([hidden])");
+    box.querySelector(".filterCount").textContent = count
+      ? new Intl.NumberFormat(locale).format(count)
+      : strings.missing;
+  }
+  field.addEventListener("input", apply);
+  apply();
+}
+
+async function previewDefinition(m, locale, strings) {
+  await Promise.all(
+    Array.from(document.querySelectorAll(".definitionPreview"), (el) =>
+      fillPreview(el, m, locale, strings),
+    ),
+  );
+}
+
+async function fillPreview(el, m, locale, strings) {
+  const id = el.dataset.entry;
+  if (
+    m.holds?.includes(id) ||
+    m.pending?.some((x) => x.id === id && x.locales.includes(locale))
+  )
+    return;
+  const folder = key(
+    1 + m.partSize * Math.floor((+id.slice(1) - 1) / m.partSize),
+  );
+  try {
+    const sources = await data("sources/" + folder + ".json");
+    if (sources[id]?.status === "hold") return;
+    const rows = await data("data/" + folder + "/" + locale + ".json");
+    if (rows[id]?.definition) {
+      el.textContent = rows[id].definition;
+      const status = document.createElement("small");
+      status.textContent =
+        strings.ai +
+        " · " +
+        (sources[id]?.status === "support"
+          ? strings.sourceCheck
+          : strings.pending);
+      el.append(status);
+    }
+  } catch {
+    /* The term link remains usable when the preview is unavailable. */
+  }
+}
+
 async function start() {
   const params = new URLSearchParams(location.search);
   const m = await data("index.json");
@@ -298,6 +378,88 @@ async function start() {
     if (location.hash)
       document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
+  setupDirectory(locale, strings);
+  if (page === "search") {
+    const preview = previewDefinition(m, locale, strings);
+    // App results use fragments so a query stays in the browser. Their DOM
+    // is built asynchronously, after native back navigation restores scroll.
+    const results = document.getElementById("main");
+    const savedPosition = history.state?.result;
+    if (savedPosition && savedPosition.hash === location.hash) {
+      const row = Array.from(results.querySelectorAll("a.row")).find(
+        (a) => a.href === savedPosition.href,
+      );
+      if (row) {
+        const restore = () =>
+          window.scrollBy(
+            0,
+            row.getBoundingClientRect().top - savedPosition.top,
+          );
+        row.focus({ preventScroll: true });
+        restore();
+        const top = scrollY;
+        void Promise.all([preview, document.fonts.ready]).then(() => {
+          if (document.activeElement === row && scrollY === top) restore();
+        });
+      }
+    }
+    results.addEventListener("click", (event) => {
+      const row = event.target.closest("a.row");
+      if (
+        row &&
+        !event.defaultPrevented &&
+        !event.ctrlKey &&
+        !event.metaKey &&
+        !event.shiftKey &&
+        !event.altKey
+      )
+        history.replaceState(
+          {
+            ...history.state,
+            result: {
+              hash: location.hash,
+              href: row.href,
+              top: row.getBoundingClientRect().top,
+            },
+          },
+          "",
+        );
+    });
+    for (const item of document.querySelectorAll(".jumpLinks a")) {
+      item.addEventListener("click", (event) => {
+        const heading = document.getElementById(item.dataset.target);
+        if (
+          !heading ||
+          event.ctrlKey ||
+          event.metaKey ||
+          event.shiftKey ||
+          event.altKey
+        )
+          return;
+        event.preventDefault();
+        heading.focus({ preventScroll: true });
+        heading.scrollIntoView();
+      });
+    }
+    const section = new URLSearchParams(location.hash.slice(1)).get("section");
+    if (section && !savedPosition)
+      document.getElementById("matches-" + section)?.scrollIntoView();
+    const copyKey = document.getElementById("copy-key");
+    if (copyKey) {
+      copyKey.hidden = false;
+      copyKey.addEventListener("click", async () => {
+        const token = document.getElementById("token");
+        const state = document.getElementById("key-state");
+        try {
+          await navigator.clipboard.writeText(token.textContent);
+          state.textContent = strings.done;
+        } catch {
+          getSelection()?.selectAllChildren(token);
+          state.textContent = strings.manual;
+        }
+      });
+    }
+  }
   if (m.historyEnabled) void showPublications(m.commit, locale, strings);
   const menu = document.getElementById("menu");
   const nav = document.getElementById("navigation");
@@ -339,6 +501,16 @@ async function start() {
     }
   });
   if (page === "term") {
+    const alternative = document.querySelector("button.alternative");
+    if (alternative) {
+      alternative.hidden = false;
+      alternative.addEventListener("click", () => {
+        const form = document.querySelector("details.feedback");
+        form.open = true;
+        form.querySelector("summary").focus({ preventScroll: true });
+        form.scrollIntoView();
+      });
+    }
     const field = document.getElementById("comment");
     const copy = document.getElementById("copy-draft");
 
@@ -401,15 +573,34 @@ async function start() {
         original.lang = lang;
         preview.lang = lang;
         original.textContent = records[lang][which.value];
-        preview.textContent = [
+        const title = document.createElement("strong");
+        title.textContent = [
+          records[lang].term,
+          m.languages[lang].native,
+          which.selectedOptions[0].text,
+        ].join(" · ");
+        preview.replaceChildren(title);
+        for (const [label, value] of [
+          ["originalText", original.textContent],
+          ["proposal", field.value.trim()],
+          ["copyReason", why.value.trim()],
+        ]) {
+          if (!value) continue;
+          const caption = document.createElement("small");
+          caption.lang = locale;
+          caption.dir = direction(locale);
+          caption.textContent = strings[label];
+          const text = document.createElement("p");
+          text.dir = "auto";
+          text.textContent = value;
+          preview.append(caption, text);
+        }
+        document.getElementById("metadata").textContent = [
           id,
           lang,
-          which.selectedOptions[0].text,
+          which.value,
           m.commit,
-          original.textContent,
-          field.value.trim(),
-          why.value.trim(),
-        ].join("\n");
+        ].join(" · ");
         consent.checked = false;
         send.disabled = true;
         copy.disabled = !field.value.trim();
@@ -558,6 +749,19 @@ async function start() {
     }
   });
   const input = document.querySelector("input[type=search]");
+  // Keep the full accessible label even where a long hint cannot fit.
+  const compactHint = () => {
+    const style = getComputedStyle(input);
+    const canvas = document.createElement("canvas").getContext("2d");
+    if (!canvas) return;
+    canvas.font = style.fontSize + " " + style.fontFamily;
+    input.placeholder =
+      canvas.measureText(strings.searchBox).width + 24 < input.clientWidth
+        ? strings.searchBox
+        : strings.searchButton;
+  };
+  new ResizeObserver(compactHint).observe(input);
+  void document.fonts.ready.then(compactHint);
   const box = document.createElement("div");
   box.className = "matches";
   box.id = "matches";
@@ -651,6 +855,17 @@ async function start() {
         box.append(opt);
       }
       box.hidden = false;
+      // End the menu at a complete option. Keyboard and touch users can
+      // reach further options by scrolling the same list.
+      box.style.maxHeight = "";
+      const lastVisible = [...box.children]
+        .filter(
+          (item) => item.offsetTop + item.offsetHeight + 6 <= box.clientHeight,
+        )
+        .at(-1);
+      if (lastVisible && lastVisible !== box.lastElementChild)
+        box.style.maxHeight =
+          lastVisible.offsetTop + lastVisible.offsetHeight + 8 + "px";
       input.setAttribute("aria-expanded", "true");
     };
     show(null);

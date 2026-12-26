@@ -22,6 +22,14 @@ test("Documentation preserves source links, license texts and formatting tokens 
       maximumFractionDigits: 1,
     });
     assert(book.html.languages.includes(pct.format(0.641)), tag);
+    const files = book.html.languages.split('<div class="fileList">')[1];
+    assert(files, tag);
+    const rows = files.split("</div></details>").slice(0, -1);
+    assert.equal(rows.length, 75, tag);
+    for (const row of rows) {
+      assert(row.includes("<summary>"), tag);
+      assert.equal((row.match(/<a href=/g) ?? []).length, 5, tag);
+    }
     assert.deepEqual(Object.keys(book.titles), Object.keys(documents));
     for (const f of ["LICENSE", "NOTICE", "site/CC0-1.0.txt"])
       assert(book.html.license.includes(esc(text(f))));

@@ -2,6 +2,8 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readData, json, base, concept, text } from "../site/data.mjs";
 import {
+  areaName,
+  messageExcerpt,
   direction,
   catalogTotals,
   rank,
@@ -163,7 +165,13 @@ test("Unavailable translations and held definitions are never presented as revie
   page.meta = { ...meta, evidence: { g00124: { status: "hold" } } };
   const html = render(page);
   assert(!html.includes(esc(terms.g00124.definition)));
-  assert(html.includes(strings.held));
+  assert(html.includes(strings.entriesHold));
+  assert(html.includes(strings.pending));
+  assert(
+    !html.split('<div class="actions share">')[0].includes(strings.pending),
+  );
+  assert(!html.includes(strings.held));
+  assert(html.includes("/topic/" + terms.g00124.topic));
   assert(html.includes(strings.stale));
 });
 
@@ -252,14 +260,30 @@ test("Comparison headings follow their own language and duplicate names are show
   p.records[p.locale] = p.records["en-US"];
   p.records[p.compare] = p.records["en-US"];
   const html = render(p);
-  const parts = html
-    .split("<article ")
-    .map((part) => part.split("</article>")[0]);
-  assert(parts[1].includes(">Tərif<"));
-  assert(parts[2].includes(">Definition<") && !parts[2].includes(">Tərif<"));
+  assert.equal(html.split('class="fieldLanguage" aria-hidden="true"').length - 1, 6);
+  const fields = [
+    ...html.matchAll(
+      /<div class="pairField" lang="([^"]+)"[^>]*>.*?<h2 class="field" aria-label="([^"]+)">([^<]+)<\/h2>/g,
+    ),
+  ];
+  assert.deepEqual(
+    fields.map(([, lang, name, heading]) => [lang, name, heading]),
+    ["definition", "example", "distinction"].flatMap((k) => [
+      [
+        p.locale,
+        p.strings[k] + " · " + meta.languages[p.locale].native,
+        p.strings[k],
+      ],
+      [
+        p.compare,
+        strings[k] + " · " + meta.languages[p.compare].native,
+        strings[k],
+      ],
+    ]),
+  );
   assert(!html.includes("English (UK) · English (UK)"));
 });
-test("Language totals exclude holds and unavailable translations once", () => {
+test("Language rows count all keys while definition details exclude unavailable translations once", () => {
   const page = entry("g00001");
   page.path = "/languages";
   page.meta = {
@@ -271,9 +295,19 @@ test("Language totals exclude holds and unavailable translations once", () => {
     ],
   };
   const html = render(page);
-  assert(html.includes("Catalog entries · 15,000"));
-  assert(html.includes("Available definitions · 14,998"));
-  assert(html.includes("Available definitions · 14,999"));
+  assert.equal(html.split("Keys · 15,000").length - 1, 75);
+  assert(!html.includes("Available definitions"));
+  for (const [tag, total] of [
+    ["en-GB", "14,998"],
+    ["en-US", "14,999"],
+  ]) {
+    const details = render({
+      ...page,
+      path: "/language/" + tag,
+      meta: { ...page.meta, queue: { [tag]: [] } },
+    });
+    assert(details.includes("Available definitions · " + total));
+  }
 });
 
 test("Counts include both apps exactly once and exclude unavailable versions", () => {
@@ -293,15 +327,37 @@ test("Counts include both apps exactly once and exclude unavailable versions", (
   const html = render({
     ...entry("g00001"),
     path: "/languages",
-    meta: { ...meta, messages: m.messages, totals },
+    meta: { ...meta, messages: m.messages, totals: { ...totals, keys: 15025 } },
   });
-  for (const field of [
-    "Catalog entries · 15,025",
-    "6529.io keys · 20",
-    "6529 Translate keys · 5",
-    "<dd>60</dd>",
-  ])
-    assert(html.includes(field));
+  assert.equal(html.split("Keys · 15,025").length - 1, 75);
+  assert(!html.includes(strings.entriesShown));
+  assert(html.includes("<dd>60</dd>"));
+  const detail = render({
+    ...entry("g00001"),
+    path: "/language/en-US",
+    meta: {
+      ...meta,
+      messages: m.messages,
+      totals: { ...totals, keys: 15025 },
+      queue: { "en-US": [] },
+    },
+  });
+  for (const [label, n] of [
+    ["Dictionary", "15,000"],
+    ["6529.io keys", "20"],
+    ["6529 Translate keys", "5"],
+    ["Total entries", "15,025"],
+  ]) {
+    assert(
+      detail.includes(
+        label +
+          (label === "Total entries" ? "" : "</a>") +
+          "</dt><dd>" +
+          n +
+          "</dd>",
+      ),
+    );
+  }
 });
 test("Every locale has one flag and an independent text label", () => {
   const flags = [
@@ -335,4 +391,52 @@ test("Only enabled, available entries offer public submission", () => {
   );
   page.meta.evidence = { g00230: { status: "hold" } };
   assert(!render(page).includes('id="submit-correction"'));
+});
+
+test("Long message results show a safe contextual match without changing the source", () => {
+  const text =
+    "x".repeat(1900) + " <script>NextGen</script> " + "y".repeat(2000);
+  const short = messageExcerpt(text, "nextGEN");
+  assert(short.length < 180);
+  assert(short.includes("&lt;script&gt;<mark>NextGen</mark>&lt;/script&gt;"));
+  assert.equal(messageExcerpt("one [two]", "[two]"), "one <mark>[two]</mark>");
+  assert(!messageExcerpt("a".repeat(131) + "😀🎨").includes("\uFFFD"));
+  assert.equal(messageExcerpt("<b> &"), "&lt;b&gt; &amp;");
+});
+test("The home screen puts search before counts and keeps the risk warning visible", () => {
+  const homepage = render({
+    ...entry("g00011"),
+    path: "/",
+    meta: {
+      ...meta,
+      totals: { keys: 40000, languages: 75, translations: 2900000 },
+    },
+  });
+  assert(homepage.indexOf('name="q"') < homepage.indexOf('class="stats"'));
+  assert(homepage.indexOf(strings.warning) < homepage.indexOf('class="stats"'));
+  assert(homepage.includes('aria-label="' + strings.catalogs + '"'));
+});
+test("Empty results offer local ways forward and exact terms keep their source links", () => {
+  const search = {
+    ...entry("g00011"),
+    path: "/search",
+    params: new URLSearchParams({ q: "zxzxzxzxzx" }),
+  };
+  const empty = render(search);
+  assert(
+    empty.includes(strings.missing) &&
+      empty.includes(strings.browse) &&
+      empty.includes(strings.clear),
+  );
+  assert(!empty.includes(strings.empty));
+  search.params.set("q", "smart contract");
+  const results = render(search);
+  assert(results.includes('data-entry="g00011"'));
+  assert(results.includes("/term/g00011"));
+});
+
+test("Catalog groups use readable labels without changing the keys", () => {
+  assert.equal(areaName("acceptConnection"), "Accept Connection");
+  assert.equal(areaName("ai"), "AI");
+  assert.equal(areaName("nftOwnership"), "NFT Ownership");
 });
