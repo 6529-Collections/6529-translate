@@ -87,6 +87,9 @@ returns `en-US` in `inheritedFrom` for that message and `null` when
 a language supplies its own wording. A missing ID without a valid
 fallback produces an error.
 
+Matching entries in full-copy inherited catalogs are marked as inherited;
+sparse overrides stay explicit even when they match US English.
+
 ## License
 
 The original definitions, examples and editorial guidance in this directory
