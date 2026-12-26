@@ -78,3 +78,40 @@ test("Clean links select the release while existing versioned assets stay availa
   for (const uri of ["/assets/previous/app.mjs", "/releases/build/404.html"])
     assert.equal(handler({ request: { uri } }).uri, uri);
 });
+
+test("Protection changes only the distribution ACL and adds scoped metrics and alarms", (t) => {
+  const outdir = mkdtempSync(join(tmpdir(), "edge-"));
+  t.after(() => rmSync(outdir, { recursive: true, force: true }));
+  const baseline = synth({ outdir }).Resources;
+  assert(!baseline.WebAcl);
+  const { WebAcl, BlockAlarm, ErrorAlarm, ...resources } = synth({
+    outdir,
+    protection: "enabled",
+  }).Resources;
+  assert.deepEqual(
+    resources.Distribution.Properties.DistributionConfig.WebACLId,
+    { "Fn::GetAtt": ["WebAcl", "Arn"] },
+  );
+  delete resources.Distribution.Properties.DistributionConfig.WebACLId;
+  assert.deepEqual(resources, baseline);
+  assert.equal(WebAcl.Properties.Scope, "CLOUDFRONT");
+  assert.equal(
+    WebAcl.Properties.VisibilityConfig.SampledRequestsEnabled,
+    false,
+  );
+  const [rate, ...managed] = WebAcl.Properties.Rules;
+  assert.equal(rate.Statement.RateBasedStatement.AggregateKeyType, "IP");
+  assert.deepEqual(rate.Action, { Block: {} });
+  assert.equal(managed.length, 3);
+  for (const rule of managed) {
+    assert.equal(rule.Statement.ManagedRuleGroupStatement.VendorName, "AWS");
+    assert.equal(rule.VisibilityConfig.SampledRequestsEnabled, false);
+    assert.deepEqual(rule.OverrideAction, { None: {} });
+  }
+  assert.equal(BlockAlarm.Properties.MetricName, "BlockedRequests");
+  assert.equal(ErrorAlarm.Properties.MetricName, "5xxErrorRate");
+  assert.throws(
+    () => synth({ outdir, protection: "invalid" }),
+    /EDGE_PROTECTION/,
+  );
+});
