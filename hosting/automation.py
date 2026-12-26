@@ -65,6 +65,9 @@ def template(site, account, subject, create_provider=False):
                                RetentionInDays=30)
     r["PromoteRole"] = worker([*reads, grant("s3:GetObject", objects),
         grant("cloudformation:UpdateStack", site["StackId"]),
+        # CloudFront does not support resource ARNs for these two read-only actions.
+        grant("cloudfront:GetOriginAccessControl cloudfront:GetResponseHeadersPolicy", "*"),
+        grant("wafv2:GetWebACL wafv2:ListTagsForResource", f"arn:aws:wafv2:us-east-1:{account}:global/webacl/{name}-Web/*"),
         grant("cloudfront:GetDistributionConfig cloudfront:UpdateDistribution cloudfront:CreateInvalidation "
               "cloudfront:GetInvalidation cloudfront:ListTagsForResource", distribution),
         grant("cloudfront:DescribeFunction cloudfront:GetFunction cloudfront:UpdateFunction "
