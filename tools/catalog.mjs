@@ -411,8 +411,17 @@ export function checkCatalog(catalog = "header-search") {
   const root = catalogRoot(catalog);
   const read = (file) => readFileSync(new URL(file, root), "utf8").replaceAll("\r\n", "\n");
   const parse = (name) => JSON.parse(read(name));
-  const context = parse("context.json");
-  const meta = parse("manifest.json");
+  // Check the original metadata too: JSON.parse hides shadowed keys, even
+  // when their surviving values still produce the expected revision digest.
+  const parseMetadata = (name) => {
+    const text = read(name);
+    const data = JSON.parse(text);
+    assert.ok(text === JSON.stringify(data, null, 2) + "\n",
+      "Use two spaces, a final newline and no duplicate keys in " + name);
+    return data;
+  };
+  const context = parseMetadata("context.json");
+  const meta = parseMetadata("manifest.json");
   const source = parse("en-US.json");
   assert.ok(Object.keys(source).length > 0);
   for (const [key, value] of Object.entries(source)) {
