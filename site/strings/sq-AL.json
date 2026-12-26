@@ -222,5 +222,18 @@
   "group.4": "Emrat, komunitetet dhe qeverisja",
   "group.5": "Ruajtja, privatësia dhe lidhshmëria",
   "group.6": "Infrastruktura dhe zhvillimi",
-  "taskInstructions": "Kontrollo për punë ekzistuese përpara se të fillosh. Përshkruaj çfarë kontrollove dhe cito burimet e tua."
+  "taskInstructions": "Kontrollo për punë ekzistuese përpara se të fillosh. Përshkruaj çfarë kontrollove dhe cito burimet e tua.",
+  "intro": "6529 Translate është një fjalor kripto me burim të hapur dhe biblioteka e përkthimit që përdor 6529.io. Kërkoni një term, lexoni një shembull dhe krahasoni gjuhët.",
+  "beta": "Beta e hershme",
+  "warning": "AI ndihmoi në shkrimin dhe përkthimin e këtyre zërave. Anëtarët e komunitetit kontribuojnë korrigjime. Gabimet mbeten. Kontrolloni burimet origjinale përpara se të nënshkruani një mesazh, të jepni leje ose të dërgoni fonde.",
+  "agents": "Për agjentët AI",
+  "noGithub": "Sugjeroni një korrigjim pa GitHub",
+  "correction": "Çfarë do të ndryshonit?",
+  "mailHelp": "Përshkruani gabimin dhe sugjeroni formulim më të mirë. Mos jepni informacione personale ose detaje të portofolit.",
+  "draft": "Hapni draftin e emailit",
+  "copyDraft": "Kopjoni sugjerimin",
+  "sendHelp": "Rishiko mesazhin në aplikacionin tënd të emailit përpara se ta dërgosh. Nëse drafti nuk hapet, kopjo sugjerimin tënd dhe dërgoje me email në adresën më poshtë.",
+  "copiedDraft": "Sugjerimi u kopjua",
+  "manual": "Zgjidhni dhe kopjoni tekstin më poshtë.",
+  "emailHelp": "Për të sugjeruar një korrigjim me email, hap një term në gjuhën tënde dhe përdor formularin poshtë zërit."
 }

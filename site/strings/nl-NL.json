@@ -222,5 +222,18 @@
   "group.4": "Namen, gemeenschappen en bestuur",
   "group.5": "Opslag, privacy en connectiviteit",
   "group.6": "Infrastructuur en ontwikkeling",
-  "taskInstructions": "Controleer eerst of er al werk bestaat. Beschrijf wat je hebt gecontroleerd en vermeld je bronnen."
+  "taskInstructions": "Controleer eerst of er al werk bestaat. Beschrijf wat je hebt gecontroleerd en vermeld je bronnen.",
+  "intro": "6529 Translate is een opensource-cryptowoordenboek en de vertaalbibliotheek die door 6529.io wordt gebruikt. Zoek een term op, lees een voorbeeld en vergelijk talen.",
+  "beta": "Vroege bèta",
+  "warning": "AI heeft geholpen deze items te schrijven en te vertalen. Leden van de community dragen correcties bij. Er blijven fouten bestaan. Controleer de oorspronkelijke bronnen voordat je een bericht ondertekent, machtigingen verleent of geld verstuurt.",
+  "agents": "Voor AI-agenten",
+  "noGithub": "Correctie voorstellen zonder GitHub",
+  "correction": "Wat zou je wijzigen?",
+  "mailHelp": "Beschrijf de fout en stel een betere formulering voor. Laat persoonlijke gegevens en walletgegevens weg.",
+  "draft": "E-mailconcept openen",
+  "copyDraft": "Suggestie kopiëren",
+  "sendHelp": "Controleer het bericht in je e-mailapp voordat je het verzendt. Als het concept niet opent, kopieer je suggestie en e-mail deze naar het onderstaande adres.",
+  "copiedDraft": "Suggestie gekopieerd",
+  "manual": "Selecteer en kopieer de tekst hieronder.",
+  "emailHelp": "Om een correctie per e-mail voor te stellen, open je een term in jouw taal en gebruik je het formulier onder de vermelding."
 }

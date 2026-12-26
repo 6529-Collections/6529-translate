@@ -1,0 +1,244 @@
+{
+  "Content": {
+    "Type": "AWS::S3::Bucket",
+    "Properties": {
+      "BucketEncryption": {
+        "ServerSideEncryptionConfiguration": [
+          {
+            "ServerSideEncryptionByDefault": {
+              "SSEAlgorithm": "AES256"
+            }
+          }
+        ]
+      },
+      "PublicAccessBlockConfiguration": {
+        "BlockPublicAcls": true,
+        "IgnorePublicAcls": true,
+        "BlockPublicPolicy": true,
+        "RestrictPublicBuckets": true
+      },
+      "OwnershipControls": {
+        "Rules": [
+          {
+            "ObjectOwnership": "BucketOwnerEnforced"
+          }
+        ]
+      }
+    },
+    "DeletionPolicy": "RetainExceptOnCreate",
+    "UpdateReplacePolicy": "Retain"
+  },
+  "Certificate": {
+    "Type": "AWS::CertificateManager::Certificate",
+    "Properties": {
+      "DomainName": "",
+      "ValidationMethod": "DNS"
+    }
+  },
+  "ViewerRequest": {
+    "Type": "AWS::CloudFront::Function",
+    "Properties": {
+      "Name": "Dictionary-Selector",
+      "AutoPublish": true,
+      "FunctionConfig": {
+        "Comment": "Dictionary release selector and clean URLs",
+        "Runtime": "cloudfront-js-2.0"
+      },
+      "FunctionCode": {}
+    }
+  },
+  "Headers": {
+    "Type": "AWS::CloudFront::ResponseHeadersPolicy",
+    "Properties": {
+      "ResponseHeadersPolicyConfig": {
+        "Name": "Dictionary-Headers",
+        "Comment": "Dictionary site policy",
+        "SecurityHeadersConfig": {
+          "ContentSecurityPolicy": {
+            "ContentSecurityPolicy": "default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+            "Override": true
+          },
+          "ContentTypeOptions": {
+            "Override": true
+          },
+          "FrameOptions": {
+            "FrameOption": "DENY",
+            "Override": true
+          },
+          "StrictTransportSecurity": {
+            "AccessControlMaxAgeSec": 31536000,
+            "IncludeSubdomains": false,
+            "Preload": false,
+            "Override": true
+          },
+          "ReferrerPolicy": {
+            "ReferrerPolicy": "strict-origin-when-cross-origin",
+            "Override": true
+          }
+        }
+      }
+    }
+  },
+  "OAC": {
+    "Type": "AWS::CloudFront::OriginAccessControl",
+    "Properties": {
+      "OriginAccessControlConfig": {
+        "Name": "Dictionary-S3",
+        "OriginAccessControlOriginType": "s3",
+        "SigningBehavior": "always",
+        "SigningProtocol": "sigv4"
+      }
+    }
+  },
+  "Distribution": {
+    "Type": "AWS::CloudFront::Distribution",
+    "Properties": {
+      "DistributionConfig": {
+        "Enabled": true,
+        "IPV6Enabled": true,
+        "Aliases": [],
+        "Comment": "Dictionary",
+        "Origins": [
+          {
+            "Id": "Dictionary",
+            "DomainName": {
+              "Fn::GetAtt": [
+                "Content",
+                "RegionalDomainName"
+              ]
+            },
+            "S3OriginConfig": {
+              "OriginAccessIdentity": ""
+            },
+            "OriginAccessControlId": {
+              "Fn::GetAtt": [
+                "OAC",
+                "Id"
+              ]
+            }
+          }
+        ],
+        "DefaultCacheBehavior": {
+          "TargetOriginId": "Dictionary",
+          "ViewerProtocolPolicy": "redirect-to-https",
+          "AllowedMethods": [
+            "GET",
+            "HEAD"
+          ],
+          "CachedMethods": [
+            "GET",
+            "HEAD"
+          ],
+          "Compress": true,
+          "CachePolicyId": "658327ea-f89d-4fab-a63d-7e88639e58f6",
+          "ResponseHeadersPolicyId": {
+            "Ref": "Headers"
+          },
+          "FunctionAssociations": [
+            {
+              "EventType": "viewer-request",
+              "FunctionARN": {
+                "Fn::GetAtt": [
+                  "ViewerRequest",
+                  "FunctionMetadata.FunctionARN"
+                ]
+              }
+            }
+          ]
+        },
+        "HttpVersion": "http2and3",
+        "DefaultRootObject": "index.html",
+        "ViewerCertificate": {
+          "AcmCertificateArn": {
+            "Ref": "Certificate"
+          },
+          "SslSupportMethod": "sni-only",
+          "MinimumProtocolVersion": "TLSv1.2_2021"
+        },
+        "Restrictions": {
+          "GeoRestriction": {
+            "RestrictionType": "blacklist",
+            "Locations": [
+              "CU",
+              "IR",
+              "KP"
+            ]
+          }
+        },
+        "CustomErrorResponses": [
+          {
+            "ErrorCode": 403,
+            "ErrorCachingMinTTL": 60,
+            "ResponseCode": 404,
+            "ResponsePagePath": {
+              "Fn::Sub": "/releases/${ReleaseId}/404.html"
+            }
+          },
+          {
+            "ErrorCode": 404,
+            "ErrorCachingMinTTL": 60,
+            "ResponseCode": 404,
+            "ResponsePagePath": {
+              "Fn::Sub": "/releases/${ReleaseId}/404.html"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "ContentPolicy": {
+    "Type": "AWS::S3::BucketPolicy",
+    "Properties": {
+      "Bucket": {
+        "Ref": "Content"
+      },
+      "PolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Sid": "DenyInsecureConnections",
+            "Effect": "Deny",
+            "Principal": {
+              "AWS": "*"
+            },
+            "Action": "s3:*",
+            "Resource": [
+              {
+                "Fn::GetAtt": [
+                  "Content",
+                  "Arn"
+                ]
+              },
+              {
+                "Fn::Sub": "${Content.Arn}/*"
+              }
+            ],
+            "Condition": {
+              "Bool": {
+                "aws:SecureTransport": "false"
+              }
+            }
+          },
+          {
+            "Sid": "DistributionReadOnly",
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "cloudfront.amazonaws.com"
+            },
+            "Action": "s3:GetObject",
+            "Resource": {
+              "Fn::Sub": "${Content.Arn}/*"
+            },
+            "Condition": {
+              "StringEquals": {
+                "AWS:SourceArn": {
+                  "Fn::Sub": "arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${Distribution}"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

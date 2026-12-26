@@ -222,5 +222,18 @@
   "group.4": "Nama, komunitas, dan tata kelola",
   "group.5": "Penyimpanan, privasi, dan konektivitas",
   "group.6": "Infrastruktur dan pengembangan",
-  "taskInstructions": "Periksa pekerjaan yang sudah ada sebelum memulai. Jelaskan apa yang Anda periksa dan cantumkan sumber Anda."
+  "taskInstructions": "Periksa pekerjaan yang sudah ada sebelum memulai. Jelaskan apa yang Anda periksa dan cantumkan sumber Anda.",
+  "intro": "6529 Translate adalah kamus kripto sumber terbuka dan pustaka terjemahan yang digunakan oleh 6529.io. Cari istilah, baca contoh, dan bandingkan bahasa.",
+  "beta": "Beta awal",
+  "warning": "AI membantu menulis dan menerjemahkan entri ini. Anggota komunitas menyumbangkan koreksi. Masih ada kesalahan. Periksa sumber asli sebelum menandatangani pesan, memberikan izin, atau mengirim dana.",
+  "agents": "Untuk agen AI",
+  "noGithub": "Usulkan koreksi tanpa GitHub",
+  "correction": "Apa yang ingin Anda ubah?",
+  "mailHelp": "Jelaskan kesalahannya dan usulkan kata-kata yang lebih baik. Jangan sertakan informasi pribadi dan detail dompet.",
+  "draft": "Buka draf email",
+  "copyDraft": "Salin usulan",
+  "sendHelp": "Tinjau pesan di aplikasi email Anda sebelum mengirimnya. Jika draf tidak terbuka, salin saran Anda dan kirimkan melalui email ke alamat di bawah ini.",
+  "copiedDraft": "Usulan disalin",
+  "manual": "Pilih dan salin teks di bawah ini.",
+  "emailHelp": "Untuk menyarankan koreksi melalui email, buka istilah dalam bahasa Anda dan gunakan formulir di bawah entri."
 }

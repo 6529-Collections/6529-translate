@@ -222,5 +222,18 @@
   "group.4": "Jeneng, komunitas lan pamrentahan",
   "group.5": "Panyimpenan, privasi lan konektivitas",
   "group.6": "Infrastruktur lan pangembangan",
-  "taskInstructions": "Priksa manawa wis ana pakaryan sadurunge miwiti. Jlentrehake apa sing wis dipriksa lan sebutake sumbere."
+  "taskInstructions": "Priksa manawa wis ana pakaryan sadurunge miwiti. Jlentrehake apa sing wis dipriksa lan sebutake sumbere.",
+  "intro": "6529 Translate iku kamus kripto sumber terbuka lan pustaka terjemahan sing digunakake dening 6529.io. Goleki istilah, waca conto lan bandhingake basa.",
+  "beta": "Beta awal",
+  "warning": "AI mbantu nulis lan nerjemahake entri iki. Anggota komunitas menehi koreksi. Isih ana kesalahan. Priksa sumber asli sadurunge mlebu pesen, menehi idin utawa ngirim dana.",
+  "agents": "Kanggo agen AI",
+  "noGithub": "Usulake koreksi tanpa GitHub",
+  "correction": "Apa sing arep diowahi?",
+  "mailHelp": "Jelasake kesalahane lan usulake tembung sing luwih apik. Aja nyantumake informasi pribadi lan rincian dompet.",
+  "draft": "Bukak draf email",
+  "copyDraft": "Salin usulan",
+  "sendHelp": "Delengen pesen ing aplikasi email sampeyan sadurunge ngirim. Yen draf ora mbukak, salin saran sampeyan banjur kirim menyang alamat ing ngisor iki.",
+  "copiedDraft": "Usulan wis disalin",
+  "manual": "Pilih lan salin teks ing ngisor iki.",
+  "emailHelp": "Kanggo menehi saran koreksi liwat email, bukak istilah ing basa sampeyan banjur gunakake formulir ing ngisor entri kasebut."
 }

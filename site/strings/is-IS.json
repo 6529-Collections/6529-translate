@@ -222,5 +222,18 @@
   "group.4": "Nöfn, samfélög og stjórnun",
   "group.5": "Geymsla, persónuvernd og nettenging",
   "group.6": "Grunnvirkni og þróun",
-  "taskInstructions": "Athugaðu hvort verk sé þegar til áður en þú byrjar. Lýstu því sem þú athugaðir og vísaðu í heimildir þínar."
+  "taskInstructions": "Athugaðu hvort verk sé þegar til áður en þú byrjar. Lýstu því sem þú athugaðir og vísaðu í heimildir þínar.",
+  "intro": "6529 Translate er opinn hugbúnaður fyrir dulritunarorðabók og þýðingasafnið sem 6529.io notar. Leitaðu að hugtaki, lestu dæmi og berðu saman tungumál.",
+  "beta": "Snemma betaútgáfa",
+  "warning": "Gervigreind aðstoðaði við að skrifa og þýða þessar færslur. Samfélagsmeðlimir leggja til leiðréttingar. Villur eru enn til staðar. Athugaðu upprunalegu heimildirnar áður en þú undirritar skilaboð, veitir heimildir eða sendir fjármuni.",
+  "agents": "Fyrir gervigreindarumboða",
+  "noGithub": "Leggðu til leiðréttingu án GitHub",
+  "correction": "Hverju myndir þú breyta?",
+  "mailHelp": "Lýstu villunni og leggðu til betri orðalag. Slepptu persónuupplýsingum og veskiupplýsingum.",
+  "draft": "Opna tölvupóstdrög",
+  "copyDraft": "Afrita tillögu",
+  "sendHelp": "Farðu yfir skilaboðin í tölvupóstforritinu þínu áður en þú sendir þau. Ef dröginn opnast ekki skaltu afrita tillögu þína og senda hana í tölvupósti á netfangið hér fyrir neðan.",
+  "copiedDraft": "Tillaga afrituð",
+  "manual": "Veldu og afritaðu textann hér fyrir neðan.",
+  "emailHelp": "Til að leggja til leiðréttingu í tölvupósti skaltu opna hugtak á þínu tungumáli og nota eyðublaðið fyrir neðan færsluna."
 }

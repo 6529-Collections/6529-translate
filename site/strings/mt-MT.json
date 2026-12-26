@@ -222,5 +222,18 @@
   "group.4": "Ismijiet, komunitajiet u governanza",
   "group.5": "Ħażna, privatezza u konnettività",
   "group.6": "Infrastruttura u żvilupp",
-  "taskInstructions": "Iċċekkja jekk hemmx xogħol eżistenti qabel tibda. Iddeskrivi x'ċċekkjajt u ċċita s-sorsi tiegħek."
+  "taskInstructions": "Iċċekkja jekk hemmx xogħol eżistenti qabel tibda. Iddeskrivi x'ċċekkjajt u ċċita s-sorsi tiegħek.",
+  "intro": "6529 Translate huwa dizzjunarju kripto open-source u l-librerija tat-traduzzjoni użata minn 6529.io. Fittex terminu, aqra eżempju u qabbel il-lingwi.",
+  "beta": "Beta bikrija",
+  "warning": "L-IA għenet tikteb u tittraduċi dawn id-dħuliet. Membri tal-komunità jikkontribwixxu korrezzjonijiet. Għad fadal żbalji. Iċċekkja s-sorsi oriġinali qabel tiffirma messaġġ, tagħti permessi jew tibgħat fondi.",
+  "agents": "Għal aġenti tal-IA",
+  "noGithub": "Issuġġerixxi korrezzjoni mingħajr GitHub",
+  "correction": "X'se tibdel?",
+  "mailHelp": "Iddeskrivi l-iżball u ssuġġerixxi kliem aħjar. Ħalli barra informazzjoni personali u dettalji tal-wallet.",
+  "draft": "Iftaħ abbozz tal-email",
+  "copyDraft": "Ikkopja s-suġġeriment",
+  "sendHelp": "Iċċekkja l-messaġġ fl-app tal-email tiegħek qabel ma tibgħatu. Jekk l-abbozz ma jinfetaħx, ikkopja s-suġġeriment tiegħek u ibgħatu bl-email lill-indirizz hawn taħt.",
+  "copiedDraft": "Suġġeriment ikkupjat",
+  "manual": "Agħżel u kkopja t-test hawn taħt.",
+  "emailHelp": "Biex tissuġġerixxi korrezzjoni bl-email, iftaħ terminu bil-lingwa tiegħek u uża l-formola taħt id-dħul."
 }

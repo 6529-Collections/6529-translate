@@ -45,3 +45,33 @@ export function contributionLinks({ id, locale, commit, partSize = 250 }) {
   );
   return { issue: issue.href, edit, source, search, privateReport, guide };
 }
+
+// Construct locally, only when a reader asks to copy or email a correction.
+export function suggestion({
+  id,
+  locale,
+  commit,
+  comment,
+  term,
+  origin = "https://translate.6529.io",
+}) {
+  const subject = ["6529 Translate", id, locale].join(" · ");
+  const body = [
+    subject,
+    term,
+    origin + "/term/" + id + "?lang=" + locale,
+    commit,
+    "",
+    comment.trim(),
+  ]
+    .join("\n")
+    .replace(/\r?\n/g, "\r\n");
+  return {
+    body,
+    href:
+      "mailto:support@6529.io?subject=" +
+      encodeURIComponent(subject) +
+      "&body=" +
+      encodeURIComponent(body.toWellFormed()),
+  };
+}

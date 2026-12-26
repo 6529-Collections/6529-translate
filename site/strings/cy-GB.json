@@ -222,5 +222,18 @@
   "group.4": "Enwau, cymunedau a llywodraethu",
   "group.5": "Storio, preifatrwydd a chysylltedd",
   "group.6": "Seilwaith a datblygu",
-  "taskInstructions": "Gwiriwch am waith presennol cyn dechrau. Disgrifiwch beth a wiriwyd gennych a dyfynnwch eich ffynonellau."
+  "taskInstructions": "Gwiriwch am waith presennol cyn dechrau. Disgrifiwch beth a wiriwyd gennych a dyfynnwch eich ffynonellau.",
+  "intro": "Mae 6529 Translate yn eiriadur crypto open-source ac yn llyfrgell gyfieithu a ddefnyddir gan 6529.io. Chwiliwch am derm, darllenwch enghraifft a chymharwch ieithoedd.",
+  "beta": "Beta cynnar",
+  "warning": "Cynorthwyodd AI i ysgrifennu a chyfieithu'r cofnodion hyn. Mae aelodau'r gymuned yn cyfrannu cywiriadau. Mae gwallau'n parhau. Gwiriwch y ffynonellau gwreiddiol cyn llofnodi neges, rhoi caniatâd neu anfon arian.",
+  "agents": "Ar gyfer asiantau AI",
+  "noGithub": "Awgrymu cywiriad heb GitHub",
+  "correction": "Beth fyddech chi'n ei newid?",
+  "mailHelp": "Disgrifiwch y gwall ac awgrymwch eiriad gwell. Peidiwch â chynnwys gwybodaeth bersonol na manylion waled.",
+  "draft": "Agor drafft e-bost",
+  "copyDraft": "Copïo'r awgrym",
+  "sendHelp": "Adolygwch y neges yn eich ap e-bost cyn ei hanfon. Os nad yw'r drafft yn agor, copïwch eich awgrym a'i e-bostio i'r cyfeiriad isod.",
+  "copiedDraft": "Copïwyd yr awgrym",
+  "manual": "Dewiswch a chopïwch y testun isod.",
+  "emailHelp": "I awgrymu cywiriad drwy e-bost, agorwch derm yn eich iaith a defnyddiwch y ffurflen o dan y cofnod."
 }

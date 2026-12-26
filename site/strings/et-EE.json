@@ -222,5 +222,18 @@
   "group.4": "Nimed, kogukonnad ja valitsemine",
   "group.5": "Salvestus, privaatsus ja ühenduvus",
   "group.6": "Taristu ja arendus",
-  "taskInstructions": "Enne alustamist kontrolli, kas töö on juba tehtud. Kirjelda, mida kontrollisid, ja viita allikatele."
+  "taskInstructions": "Enne alustamist kontrolli, kas töö on juba tehtud. Kirjelda, mida kontrollisid, ja viita allikatele.",
+  "intro": "6529 Translate on avatud lähtekoodiga krüptosõnastik ja tõlkekogu, mida kasutab 6529.io. Otsi terminit, loe näidet ja võrdle keeli.",
+  "beta": "Varajane beetaversioon",
+  "warning": "AI aitas neid kirjeid kirjutada ja tõlkida. Kogukonnaliikmed annavad parandusi. Vigu esineb endiselt. Enne sõnumi allkirjastamist, õiguste andmist või raha saatmist kontrolli algallikaid.",
+  "agents": "AI-agentidele",
+  "noGithub": "Soovita parandust ilma GitHubita",
+  "correction": "Mida sa muudaksid?",
+  "mailHelp": "Kirjelda viga ja soovita paremat sõnastust. Ära lisa isikuandmeid ega rahakoti andmeid.",
+  "draft": "Ava e-kirja mustand",
+  "copyDraft": "Kopeeri soovitus",
+  "sendHelp": "Enne saatmist vaata sõnum oma e-posti rakenduses üle. Kui mustand ei avane, kopeeri oma ettepanek ja saada see allpool olevale aadressile.",
+  "copiedDraft": "Soovitus kopeeritud",
+  "manual": "Vali ja kopeeri allolev tekst.",
+  "emailHelp": "Paranduse e-posti teel esitamiseks ava oma keeles mõiste ja kasuta kirje all olevat vormi."
 }

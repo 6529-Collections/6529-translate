@@ -222,5 +222,18 @@
   "group.4": "Imena, skupnosti in upravljanje",
   "group.5": "Shranjevanje, zasebnost in povezljivost",
   "group.6": "Infrastruktura in razvoj",
-  "taskInstructions": "Pred začetkom preverite, ali delo že obstaja. Opišite, kaj ste preverili, in navedite svoje vire."
+  "taskInstructions": "Pred začetkom preverite, ali delo že obstaja. Opišite, kaj ste preverili, in navedite svoje vire.",
+  "intro": "6529 Translate je odprtokodni kripto slovar in prevajalska knjižnica, ki jo uporablja 6529.io. Poiščite izraz, preberite primer in primerjajte jezike.",
+  "beta": "Zgodnja različica beta",
+  "warning": "Pri pisanju in prevajanju teh vnosov je pomagala umetna inteligenca. Člani skupnosti prispevajo popravke. Napake so še vedno mogoče. Pred podpisom sporočila, podelitvijo dovoljenj ali pošiljanjem sredstev preverite izvirne vire.",
+  "agents": "Za agente AI",
+  "noGithub": "Predlagajte popravek brez GitHub",
+  "correction": "Kaj bi spremenili?",
+  "mailHelp": "Opišite napako in predlagajte boljše besedilo. Ne navajajte osebnih podatkov in podatkov o denarnici.",
+  "draft": "Odpri osnutek e-pošte",
+  "copyDraft": "Kopiraj predlog",
+  "sendHelp": "Preden sporočilo pošljete, ga preglejte v svoji e-poštni aplikaciji. Če se osnutek ne odpre, kopirajte svoj predlog in ga pošljite na spodnji e-poštni naslov.",
+  "copiedDraft": "Predlog kopiran",
+  "manual": "Izberite in kopirajte spodnje besedilo.",
+  "emailHelp": "Če želite predlagati popravek po e-pošti, odprite izraz v svojem jeziku in uporabite obrazec pod vnosom."
 }

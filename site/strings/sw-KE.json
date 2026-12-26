@@ -222,5 +222,18 @@
   "group.4": "Majina, jamii na utawala",
   "group.5": "Hifadhi, faragha na muunganisho",
   "group.6": "Miundombinu na maendeleo",
-  "taskInstructions": "Angalia kama kuna kazi iliyopo kabla ya kuanza. Eleza ulichokagua na taja vyanzo vyako."
+  "taskInstructions": "Angalia kama kuna kazi iliyopo kabla ya kuanza. Eleza ulichokagua na taja vyanzo vyako.",
+  "intro": "6529 Translate ni kamusi ya kripto ya chanzo huria na maktaba ya tafsiri inayotumiwa na 6529.io. Tafuta neno, soma mfano na linganisha lugha.",
+  "beta": "Beta ya mapema",
+  "warning": "AI ilisaidia kuandika na kutafsiri maingizo haya. Wanajamii huchangia marekebisho. Makosa bado yapo. Angalia vyanzo asili kabla ya kutia sahihi ujumbe, kutoa ruhusa au kutuma fedha.",
+  "agents": "Kwa mawakala wa AI",
+  "noGithub": "Pendekeza marekebisho bila GitHub",
+  "correction": "Ungebadilisha nini?",
+  "mailHelp": "Eleza kosa na pendekeza maneno bora. Usiweke taarifa binafsi wala maelezo ya pochi.",
+  "draft": "Fungua rasimu ya barua pepe",
+  "copyDraft": "Nakili pendekezo",
+  "sendHelp": "Kagua ujumbe kwenye programu yako ya barua pepe kabla ya kuutuma. Ikiwa rasimu haifunguki, nakili pendekezo lako na ulitume kwa barua pepe kwa anwani iliyo hapa chini.",
+  "copiedDraft": "Pendekezo limenakiliwa",
+  "manual": "Chagua na nakili maandishi hapa chini.",
+  "emailHelp": "Ili kupendekeza marekebisho kwa barua pepe, fungua neno katika lugha yako na utumie fomu iliyo chini ya kiingilio."
 }

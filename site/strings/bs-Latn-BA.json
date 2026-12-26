@@ -222,5 +222,18 @@
   "group.4": "Imena, zajednice i upravljanje",
   "group.5": "Pohrana, privatnost i povezanost",
   "group.6": "Infrastruktura i razvoj",
-  "taskInstructions": "Provjerite postoji li već obavljen posao prije početka. Opišite šta ste provjerili i navedite svoje izvore."
+  "taskInstructions": "Provjerite postoji li već obavljen posao prije početka. Opišite šta ste provjerili i navedite svoje izvore.",
+  "intro": "6529 Translate je otvoreni kripto rječnik i biblioteka prijevoda koju koristi 6529.io. Potražite pojam, pročitajte primjer i uporedite jezike.",
+  "beta": "Rana beta verzija",
+  "warning": "AI je pomogao napisati i prevesti ove unose. Članovi zajednice doprinose ispravkama. Greške su i dalje moguće. Provjerite izvorne izvore prije potpisivanja poruke, dodjele dozvola ili slanja sredstava.",
+  "agents": "Za AI agente",
+  "noGithub": "Predložite ispravku bez GitHuba",
+  "correction": "Šta biste promijenili?",
+  "mailHelp": "Opišite grešku i predložite bolji tekst. Nemojte navoditi lične podatke ni podatke o novčaniku.",
+  "draft": "Otvori nacrt e-poruke",
+  "copyDraft": "Kopiraj prijedlog",
+  "sendHelp": "Pregledajte poruku u aplikaciji za e-poštu prije nego što je pošaljete. Ako se nacrt ne otvori, kopirajte svoj prijedlog i pošaljite ga e-poštom na adresu ispod.",
+  "copiedDraft": "Prijedlog je kopiran",
+  "manual": "Odaberite i kopirajte tekst ispod.",
+  "emailHelp": "Da biste predložili ispravku e-poštom, otvorite pojam na svom jeziku i koristite obrazac ispod unosa."
 }

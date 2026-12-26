@@ -222,5 +222,18 @@
   "group.4": "Nomes, comunidades e gobernanza",
   "group.5": "Almacenamento, privacidade e conectividade",
   "group.6": "Infraestrutura e desenvolvemento",
-  "taskInstructions": "Comproba se xa hai traballo feito antes de comezar. Describe o que comprobaches e cita as túas fontes."
+  "taskInstructions": "Comproba se xa hai traballo feito antes de comezar. Describe o que comprobaches e cita as túas fontes.",
+  "intro": "6529 Translate é un dicionario cripto de código aberto e a biblioteca de tradución que usa 6529.io. Busca un termo, le un exemplo e compara linguas.",
+  "beta": "Beta temperá",
+  "warning": "A IA axudou a escribir e traducir estas entradas. Membros da comunidade contribúen correccións. Aínda hai erros. Comproba as fontes orixinais antes de asinar unha mensaxe, conceder permisos ou enviar fondos.",
+  "agents": "Para axentes de IA",
+  "noGithub": "Suxire unha corrección sen GitHub",
+  "correction": "Que cambiarías?",
+  "mailHelp": "Describe o erro e suxire unha redacción mellor. Non inclúas información persoal nin datos da carteira.",
+  "draft": "Abrir borrador de correo",
+  "copyDraft": "Copiar suxestión",
+  "sendHelp": "Revisa a mensaxe na túa aplicación de correo antes de enviala. Se o borrador non se abre, copia a túa suxestión e envíaa por correo ao enderezo que aparece a continuación.",
+  "copiedDraft": "Suxestión copiada",
+  "manual": "Selecciona e copia o texto de abaixo.",
+  "emailHelp": "Para suxerir unha corrección por correo electrónico, abre un termo na túa lingua e usa o formulario que aparece debaixo da entrada."
 }

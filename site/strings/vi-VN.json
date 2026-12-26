@@ -222,5 +222,18 @@
   "group.4": "Tên, cộng đồng và quản trị",
   "group.5": "Lưu trữ, quyền riêng tư và kết nối",
   "group.6": "Hạ tầng và phát triển",
-  "taskInstructions": "Kiểm tra công việc hiện có trước khi bắt đầu. Mô tả những gì bạn đã kiểm tra và trích dẫn nguồn của bạn."
+  "taskInstructions": "Kiểm tra công việc hiện có trước khi bắt đầu. Mô tả những gì bạn đã kiểm tra và trích dẫn nguồn của bạn.",
+  "intro": "6529 Translate là từ điển tiền mã hóa mã nguồn mở và thư viện dịch được 6529.io sử dụng. Tra cứu thuật ngữ, đọc ví dụ và so sánh các ngôn ngữ.",
+  "beta": "Bản beta đầu tiên",
+  "warning": "AI đã hỗ trợ viết và dịch các mục này. Thành viên cộng đồng đóng góp chỉnh sửa. Vẫn còn lỗi. Hãy kiểm tra các nguồn gốc trước khi ký tin nhắn, cấp quyền hoặc gửi tiền.",
+  "agents": "Dành cho tác nhân AI",
+  "noGithub": "Đề xuất chỉnh sửa không cần GitHub",
+  "correction": "Bạn muốn thay đổi điều gì?",
+  "mailHelp": "Mô tả lỗi và đề xuất cách diễn đạt tốt hơn. Không đưa thông tin cá nhân và chi tiết ví.",
+  "draft": "Mở bản nháp email",
+  "copyDraft": "Sao chép đề xuất",
+  "sendHelp": "Hãy xem lại tin nhắn trong ứng dụng email của bạn trước khi gửi. Nếu bản nháp không mở được, hãy sao chép đề xuất của bạn và gửi email đến địa chỉ bên dưới.",
+  "copiedDraft": "Đã sao chép đề xuất",
+  "manual": "Chọn và sao chép văn bản bên dưới.",
+  "emailHelp": "Để đề xuất chỉnh sửa qua email, hãy mở một thuật ngữ bằng ngôn ngữ của bạn và sử dụng biểu mẫu bên dưới mục nhập."
 }

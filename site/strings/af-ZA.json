@@ -222,5 +222,18 @@
   "group.4": "Name, gemeenskappe en bestuur",
   "group.5": "Berging, privaatheid en verbinding",
   "group.6": "Infrastruktuur en ontwikkeling",
-  "taskInstructions": "Kyk vir bestaande werk voordat jy begin. Beskryf wat jy nagegaan het en noem jou bronne."
+  "taskInstructions": "Kyk vir bestaande werk voordat jy begin. Beskryf wat jy nagegaan het en noem jou bronne.",
+  "intro": "6529 Translate is 'n oopbron-kriptowoordeboek en die vertaalbiblioteek wat deur 6529.io gebruik word. Soek 'n term op, lees 'n voorbeeld en vergelyk tale.",
+  "beta": "Vroeë beta",
+  "warning": "KI het gehelp om hierdie inskrywings te skryf en te vertaal. Gemeenskapslede dra regstellings by. Foute bly bestaan. Kontroleer die oorspronklike bronne voordat jy 'n boodskap onderteken, toestemmings verleen of fondse stuur.",
+  "agents": "Vir KI-agente",
+  "noGithub": "Stel 'n regstelling voor sonder GitHub",
+  "correction": "Wat sou jy verander?",
+  "mailHelp": "Beskryf die fout en stel beter bewoording voor. Laat persoonlike inligting en beursiebesonderhede weg.",
+  "draft": "Maak e-poskonsep oop",
+  "copyDraft": "Kopieer voorstel",
+  "sendHelp": "Gaan die boodskap in jou e-posprogram na voordat jy dit stuur. As die konsep nie oopmaak nie, kopieer jou voorstel en e-pos dit na die adres hieronder.",
+  "copiedDraft": "Voorstel gekopieer",
+  "manual": "Kies en kopieer die teks hieronder.",
+  "emailHelp": "Om 'n regstelling per e-pos voor te stel, maak 'n term in jou taal oop en gebruik die vorm onder die inskrywing."
 }

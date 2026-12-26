@@ -222,5 +222,18 @@
   "group.4": "Nosaukumi, kopienas un pārvaldība",
   "group.5": "Glabāšana, privātums un savienojamība",
   "group.6": "Infrastruktūra un izstrāde",
-  "taskInstructions": "Pirms sākšanas pārbaudiet, vai darbs jau nav veikts. Aprakstiet, ko pārbaudījāt, un norādiet avotus."
+  "taskInstructions": "Pirms sākšanas pārbaudiet, vai darbs jau nav veikts. Aprakstiet, ko pārbaudījāt, un norādiet avotus.",
+  "intro": "6529 Translate ir atvērtā koda kripto vārdnīca un tulkošanas bibliotēka, ko izmanto 6529.io. Meklējiet terminu, lasiet piemēru un salīdziniet valodas.",
+  "beta": "Agrīna beta versija",
+  "warning": "Mākslīgais intelekts palīdzēja rakstīt un tulkot šos ierakstus. Kopienas dalībnieki sniedz labojumus. Kļūdas joprojām pastāv. Pirms parakstāt ziņojumu, piešķirat atļaujas vai sūtāt līdzekļus, pārbaudiet oriģinālos avotus.",
+  "agents": "Mākslīgā intelekta aģentiem",
+  "noGithub": "Ierosināt labojumu bez GitHub",
+  "correction": "Ko jūs mainītu?",
+  "mailHelp": "Aprakstiet kļūdu un ierosiniet labāku formulējumu. Neiekļaujiet personīgo informāciju un maka datus.",
+  "draft": "Atvērt e-pasta melnrakstu",
+  "copyDraft": "Kopēt ierosinājumu",
+  "sendHelp": "Pirms nosūtīšanas pārskatiet ziņojumu savā e-pasta lietotnē. Ja melnraksts neatveras, nokopējiet savu ieteikumu un nosūtiet to uz tālāk norādīto adresi.",
+  "copiedDraft": "Ierosinājums nokopēts",
+  "manual": "Atlasiet un nokopējiet tālāk esošo tekstu.",
+  "emailHelp": "Lai ieteiktu labojumu pa e-pastu, atveriet terminu savā valodā un izmantojiet veidlapu zem ieraksta."
 }
