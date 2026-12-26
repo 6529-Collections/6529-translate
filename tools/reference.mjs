@@ -64,6 +64,7 @@ function records(path, keys) {
   assert.equal(rows.pop(), "}", path);
   assert.equal(rows.length, keys.length, path);
   const result = Object.create(null);
+  const isIndex = path.endsWith("/index.json");
   for (const [i, line] of rows.entries()) {
     const item = JSON.parse("{" + (i < rows.length - 1 ? line.slice(0, -1) : line) + "}");
     const key = keys[i];
@@ -71,6 +72,13 @@ function records(path, keys) {
     const expected = "  " + JSON.stringify(key) + ": " + JSON.stringify(item[key]) +
       (i < rows.length - 1 ? "," : "");
     assert(line === expected, path + " " + key + " must occupy one canonical JSON line");
+    // A topic code is a string, not a value that can merely coerce to one.
+    if (isIndex) {
+      const value = item[key];
+      assert(value && typeof value === "object" && !Array.isArray(value) &&
+        Object.keys(value).length === 1 && Object.hasOwn(value, "topic") &&
+        typeof value.topic === "string", path + " " + key + " invalid topic index row");
+    }
     result[key] = item[key];
   }
   return result;
