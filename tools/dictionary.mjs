@@ -172,10 +172,10 @@ export function build({ sample = false } = {}) {
       '<script type="module" src="' +
       asset +
       '/app.mjs"></script></head>';
-    put(
-      (path === "/" ? "index" : path.slice(1)) + ".html",
-      head + '<body><div id="site">' + markup + "</div></body></html>",
-    );
+    const html =
+      head + '<body><div id="site">' + markup + "</div></body></html>";
+    put((path === "/" ? "index" : path.slice(1)) + ".html", html);
+    if (path === "/search") put("search/index.html", html);
   };
   for (const name of [
     "",
