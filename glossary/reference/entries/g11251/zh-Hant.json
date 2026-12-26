@@ -23,7 +23,7 @@
   "g11272": {"term":"手續費成長","definition":"在一段期間內歸屬於流動性部位或池的手續費累積增加量，通常以每單位流動性追蹤。","example":"一個 Uniswap 部位顯示自擁有者存入以來，每流動性單位的手續費成長為 0.0003 token。","distinction":"與作為快照的當前費率不同，fee growth 衡量隨時間的累積應計量。"},
   "g11273": {"term":"決議程序","definition":"當多個來源意見分歧或回報不一致時，用於判定外部事實或價格之公認值的既定流程。","example":"預言機的 resolution procedure 在捨棄最高與最低值後，選取七個提交價格的中位數。","distinction":"與收集回報的原始資料收集不同，resolution procedure 從衝突的輸入中產生單一權威答案。"},
   "g11274": {"term":"變動債務代幣","definition":"一種未償餘額會隨時間因利息累積而變動、而非在發行時保持固定的債務代幣。","example":"代表 1,000 USDC 的 variable debt token 在利息累積後可能顯示欠款 1,025 USDC。","distinction":"與維持固定面值的 stable debt token 不同，variable debt token 會調整其餘額以反映累積利息。"},
-  "g11275": {"term":"暫時帳戶","definition":"Sia 上的一種暫存儲存帳戶，僅在租用者合約期間存在，並於合約結束時捨棄。","example":"租用者建立 ephemeral account 以持有上傳的額度，該帳戶在儲存協議到期後消失。","distinction":"與錢包帳戶不同，ephemeral account 繫結於特定儲存合約，無法獨立持續存在。"},
+  "g11275": {"term":"臨時帳戶","definition":"Sia 主機為租戶保留的預付餘額，用於支付下載等服務。該餘額可能在一段閒置期後到期。","example":"租戶向主機存入資金。每次租戶下載備份的一部分時，主機從該帳戶扣除費用。","distinction":"檔案合約訂定儲存資料的條款。主機另行追蹤帳戶餘額，並可自行設定閒置期限。"},
   "g11276": {"term":"DID subject","definition":"由去中心化識別碼所識別的實體，可能是個人、組織、裝置、文件或其他資源。","example":"DID subject 可以是一間公司，其識別碼解析為包含其公鑰與服務端點的 DID 文件。","distinction":"與可更新 DID 文件的 DID controller 不同，DID subject 僅是該識別碼所指涉的實體。"},
   "g11277": {"term":"Bundle auction","definition":"一種將多筆交易或訂單一起提交並作為一組選取的機制，通常用於最佳化執行或手續費分配。","example":"在 bundle auction 中，搜尋者提交三筆連結的交易，這些交易作為一個單位被接受或拒絕。","distinction":"與交易隨時間個別撮合的連續訂單簿不同，bundle auction 以離散回合評估分組提交。"},
   "g11278": {"term":"transaction relay","definition":"從一個網路參與者接收有效交易並轉發至其他節點，使其能向礦工或驗證者傳播的過程。","example":"一個比特幣節點將其已驗證的交易轉發給對等節點，協助其在網路上散播。","distinction":"與檢查正確性與政策的交易驗證不同，relay 著重於將已接受的交易繼續傳遞。"},
