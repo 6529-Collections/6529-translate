@@ -272,7 +272,7 @@
   "cac3a15cd8404ad4": "litovščina",
   "ebaf1988f89da0ca": "Litovščina je glosar razširila na 75 jezikov in regionalnih različic. Katalogi aplikacij so litovščino že vključevali.",
   "1b7eee9496ee3696": "DeepSeek je prevedel vseh 15.000 vnosov iz ameriške angleščine. Flash in Pro sta prevode pregledala. Preverili smo tudi naslove, količine, vloge in jezik po celotnem glosarju ter ločeno pregledali 24 vnosov s koledarskimi datumi.",
-  "6d8eb60af5dccc92": "Pro ni bil na voljo za drugi pregled od {1} do {2}. Za skupino 40 vnosov, ki vsebuje teh 20, smo uporabili metodo povratnega prevajanja {3}{4}. Spodnji naključni vzorci izključujejo 20 vnosov, ki niso bili deležni drugega pregleda modela.",
+  "6d8eb60af5dccc92": "Pro ni bil na voljo za drugi pregled od {1} do {2}. Za skupino 40 vnosov, ki vsebuje teh 20, smo uporabili {3}metodo povratnega prevajanja{4}. Spodnji naključni vzorci izključujejo 20 vnosov, ki niso bili deležni drugega pregleda modela.",
   "a19d184f68cf304a": "Slepa preverjanja",
   "959f509a524a8ba6": "Tri prvotne skupine pojmov smo vzorčili ločeno. Prvi krog je vključeval 40 naključnih prevodov in osem kontrolnih primerov iz vsake skupine. Drugi je uporabil 20 novih naključnih prevodov in štiri nove kontrolne primere na skupino ter 25 vnosov na skupino, izbranih za dodaten pregled.",
   "ad0457800a1f0eb4": "Krog",

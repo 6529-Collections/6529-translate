@@ -272,7 +272,7 @@
   "cac3a15cd8404ad4": "Litovčina",
   "ebaf1988f89da0ca": "Litovčina rozšírila glosár na 75 jazykov a regionálnych variantov. Katalógy aplikácií už litovčinu obsahovali.",
   "1b7eee9496ee3696": "DeepSeek preložil všetkých 15 000 položiek z americkej angličtiny. Preklady skontrolovali Flash a Pro. Skontrolovali sme aj nadpisy, množstvá, roly a jazyk v celom glosári a samostatne sme preskúmali 24 položiek s kalendárnymi dátumami.",
-  "6d8eb60af5dccc92": "Pro nebol dostupný na druhú kontrolu položiek {1} až {2}. Na skupinu 40 položiek obsahujúcu týchto 20 sme použili metódu spätného prekladu {3}{4}. Náhodné vzorky nižšie vylučujú 20 položiek, ktoré vynechali druhú kontrolu modelom.",
+  "6d8eb60af5dccc92": "Pro nebol dostupný na druhú kontrolu položiek {1} až {2}. Na skupinu 40 položiek obsahujúcu týchto 20 sme použili {3}metódu spätného prekladu{4}. Náhodné vzorky nižšie vylučujú 20 položiek, ktoré vynechali druhú kontrolu modelom.",
   "a19d184f68cf304a": "Slepé kontroly",
   "959f509a524a8ba6": "Tri pôvodné skupiny konceptov sme vzorkovali samostatne. Prvé kolo zahŕňalo 40 náhodných prekladov a osem kontrolných položiek z každej skupiny. Druhé použilo 20 nových náhodných prekladov a štyri nové kontrolné položky na skupinu plus 25 položiek na skupinu vybraných na ďalšie preskúmanie.",
   "ad0457800a1f0eb4": "Kolo",

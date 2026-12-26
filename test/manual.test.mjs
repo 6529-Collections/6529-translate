@@ -17,6 +17,7 @@ test("Documentation preserves source links, license texts and formatting tokens 
     for (const f of ["LICENSE", "NOTICE", "site/CC0-1.0.txt"])
       assert(book.html.license.includes(esc(text(f))));
     for (const page of Object.values(book.html)) {
+      assert.doesNotMatch(page, /<a [^>]*>\s*<\/a>/, tag);
       assert.equal((page.match(/<h1[ >]/g) ?? []).length, 1);
       assert(
         !/<script|javascript:|mailto:|support@6529|href="undefined/i.test(page),
