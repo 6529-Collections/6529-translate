@@ -1,6 +1,9 @@
 // Compile only the repository's own Markdown. Translations supply plain
 // text. All links, code and formatting come from the English source.
 import { hash, text } from "./data.mjs";
+// Only the live summaries in the two READMEs and TOPICS change with the
+// manifest. The review samples and integrity baseline describe fixed editions.
+export const glossaryTotal = /\d{1,3}(?:,\d{3})+(?= (?:concepts|entries) in\s)/g;
 export const documents = {
   about: "README.md",
   dictionary: "site/README.md",
@@ -53,6 +56,7 @@ export function compile() {
     function phrase(source, fixed = false) {
       const slots = [];
       const slot = (kind, value = "") => "{" + slots.push([kind, value]) + "}";
+      const number = (value) => slot("number", Number(value.replaceAll(",", "")));
       let body = fixed
         ? source
         : source.replace(
@@ -70,9 +74,14 @@ export function compile() {
         key === "languages" &&
         source.includes("](coverage/all-languages.csv)")
       ) {
-        body = body.replace(/\d{1,3}(?:,\d{3})+/g, (value) =>
-          slot("number", Number(value.replaceAll(",", ""))),
-        );
+        body = body.replace(/\d{1,3}(?:,\d{3})+/g, number);
+      }
+      if (["about", "glossary", "topics"].includes(key)) {
+        // A count change alone must not invalidate the translated paragraph.
+        body = body.replace(glossaryTotal, number);
+        source = source.replace(glossaryTotal, "{count}");
+        if (key === "topics" && /^\d[\d,]*$/.test(source.replaceAll("**", "")))
+          body = body.replace(/(?<!\{)[\d,]+(?!\})/, number);
       }
       const id = hash(source).slice(0, 16);
       if (!fixed && /[a-zA-Z]/.test(body)) phrases[id] = body;

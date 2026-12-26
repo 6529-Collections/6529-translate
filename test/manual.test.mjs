@@ -7,13 +7,20 @@ import { esc } from "../site/views.mjs";
 test("Documentation preserves source links, license texts and formatting tokens across locales", () => {
   const { phrases } = compile();
   const manual = manualBuilder("1".repeat(40));
-  for (const tag of json("glossary/reference/manifest.json").locales) {
+  const { locales, count } = json("glossary/reference/manifest.json");
+  for (const tag of locales) {
     const book = manual(
       tag,
       json("site/strings/" + (tag === "en-GB" ? "en-US" : tag) + ".json"),
     );
     assert.equal(book.missing, 0, tag);
     const number = new Intl.NumberFormat(tag);
+    for (const key of ["about", "glossary", "topics"])
+      assert(book.html[key].includes(number.format(count)), tag + " " + key);
+    assert(
+      book.html.topics.includes("<strong>" + number.format(count) + "</strong>"),
+      tag,
+    );
     assert(book.html.languages.includes(number.format(2_652)), tag);
     assert(book.html.languages.includes(number.format(86_000_000)), tag);
     const pct = new Intl.NumberFormat(tag, {

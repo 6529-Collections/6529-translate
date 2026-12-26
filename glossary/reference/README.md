@@ -66,8 +66,8 @@ that contain those letters. Check your total against the
 
 ## Read the files in an application
 
-The files are organized by concept ID. The 60 directories in
-[entries](entries/) each hold 250 concepts. A directory contains one
+The files are organized by concept ID. Each directory in
+[entries](entries/) holds up to 250 concepts. A directory contains one
 file per language and an index that assigns each concept to one topic.
 Entries about the same network can appear in many directories.
 

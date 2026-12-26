@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readData, json, base, concept, text } from "../site/data.mjs";
+import { countUpdates } from "../tools/reference-counts.mjs";
 import {
   areaName,
   messageExcerpt,
@@ -13,7 +14,8 @@ import {
   areaOrder,
 } from "../site/views.mjs";
 
-const { meta, terms, ids, byTopic } = readData("1".repeat(40));
+const { meta, terms, ids, byTopic, folders } = readData("1".repeat(40));
+const format = (n) => n.toLocaleString("en-US");
 const strings = json("site/strings/en-US.json");
 const en = ids.map((i) => terms[i].term);
 meta.topicOf = Object.fromEntries(ids.map((i) => [i, terms[i].topic]));
@@ -32,7 +34,10 @@ const entry = (id) => ({
 });
 
 test("Project links and topic groups resolve to the glossary actually on disk", () => {
+  assert(meta.count >= 15000);
   assert.equal(ids.length, meta.count);
+  assert.equal(folders.length, Math.ceil(meta.count / meta.partSize));
+  assert.equal(folders.at(-1), ids[(folders.length - 1) * meta.partSize]);
   assert.deepEqual(Object.keys(meta.areas).sort(), [...areaOrder].sort());
   assert.deepEqual(
     Object.keys(byTopic).sort(),
@@ -53,6 +58,13 @@ test("Project links and topic groups resolve to the glossary actually on disk", 
     assert(meta.groups[p.group]);
     for (const i of p.ids) assert(terms[i]);
   }
+});
+test("The guides count each concept once under its primary topic", () => {
+  assert.deepEqual(
+    [...countUpdates().keys()],
+    [],
+    "Run node tools/reference-counts.mjs --write",
+  );
 });
 test("Each language has complete controls and topic names", () => {
   assert.deepEqual(
@@ -127,7 +139,7 @@ test("Paths reject invalid IDs, unknown locales and unexpected segments", () => 
     "/protocol/not-real",
     "/topic/../",
     "/language/x",
-    "/term/g99999",
+    "/term/" + concept(meta.count + 1),
   ]) {
     assert.equal(route(bad, meta)[0], "404", bad);
   }
@@ -240,7 +252,7 @@ test("Home presents the invitation and actual counts. Entries have no email acti
   for (const k of ["welcome", "purpose", "invitation", "warning"])
     assert(home.includes(esc(strings[k])));
   assert(
-    home.includes("15,000") &&
+    home.includes(format(meta.count)) &&
       home.includes("75") &&
       !home.includes("{concepts}"),
   );
@@ -295,11 +307,11 @@ test("Language rows count all keys while definition details exclude unavailable 
     ],
   };
   const html = render(page);
-  assert.equal(html.split("Keys · 15,000").length - 1, 75);
+  assert.equal(html.split("Keys · " + format(meta.count)).length - 1, 75);
   assert(!html.includes("Available definitions"));
   for (const [tag, total] of [
-    ["en-GB", "14,998"],
-    ["en-US", "14,999"],
+    ["en-GB", format(meta.count - 2)],
+    ["en-US", format(meta.count - 1)],
   ]) {
     const details = render({
       ...page,
@@ -324,12 +336,13 @@ test("Counts include both apps exactly once and exclude unavailable versions", (
   };
   const totals = catalogTotals(m, { "lt-LT": 0, "en-GB": 7 });
   assert.deepEqual(totals, { keys: 35, languages: 3, translations: 60 });
+  const keys = meta.count + 25;
   const html = render({
     ...entry("g00001"),
     path: "/languages",
-    meta: { ...meta, messages: m.messages, totals: { ...totals, keys: 15025 } },
+    meta: { ...meta, messages: m.messages, totals: { ...totals, keys } },
   });
-  assert.equal(html.split("Keys · 15,025").length - 1, 75);
+  assert.equal(html.split("Keys · " + format(keys)).length - 1, 75);
   assert(!html.includes(strings.entriesShown));
   assert(html.includes("<dd>60</dd>"));
   const detail = render({
@@ -338,15 +351,15 @@ test("Counts include both apps exactly once and exclude unavailable versions", (
     meta: {
       ...meta,
       messages: m.messages,
-      totals: { ...totals, keys: 15025 },
+      totals: { ...totals, keys },
       queue: { "en-US": [] },
     },
   });
   for (const [label, n] of [
-    ["Dictionary", "15,000"],
+    ["Dictionary", format(meta.count)],
     ["6529.io keys", "20"],
     ["6529 Translate keys", "5"],
-    ["Total entries", "15,025"],
+    ["Total entries", format(keys)],
   ]) {
     assert(
       detail.includes(
