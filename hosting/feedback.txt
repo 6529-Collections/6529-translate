@@ -1,0 +1,42 @@
+Reader corrections
+
+The static site works without a receiver. In that mode readers can copy
+their suggestion. Use a dedicated account and the protected main branch
+described in automation.txt before enabling public submissions.
+
+1. Create a translate-corrections GitHub environment for main only. Keep
+   repository settings restricted to maintainers. Check that your repository
+   allows issues. Use your own repository in the site links for a fork.
+2. Use feedback.template(site, account, subject) with the same stack record
+   and GitHub subject prefix as the publisher. Deploy it in us-east-1 with
+   CAPABILITY_IAM and Accept=no. Keep outputs in the operator environment.
+3. Upgrade the publishing stack to recognize the second origin. Apply
+   feedback.attach(site_template, outputs) to the original site template.
+   Review the changes to the distribution and Web ACL. Preserve ReleaseId.
+   Verify the endpoint through the custom domain. A POST containing only
+   an unknown 48-character hexadecimal receipt should return 404.
+4. Set CORRECTIONS_ROLE, CORRECTIONS_TABLE and CORRECTIONS_QUEUE to the
+   Role, Receipts and Inbox outputs. Run Forward dictionary corrections
+   on main. Set Accept=yes and ENABLE_CORRECTIONS=yes before the next
+   build. To stop intake immediately set Accept=no. Remove the build flag
+   to hide submission controls on the next release.
+
+Readers choose a field and review their text before agreeing to publish it.
+They need no account. The server checks the entry and source revision,
+limits submissions and rejects links and some common forms of sensitive
+data. These checks cannot detect all private information. Treat requests
+as untrusted data. Never execute their contents or forward them to a model.
+
+The transaction records the suggestion and a duplicate marker before
+acknowledgement. Only the receipt goes into the queue. A scheduled job
+repairs interrupted deliveries and sends up to five issues per run. It
+removes the suggestion from the table after recording the issue number.
+Records expire after 21 days and DynamoDB deletes them asynchronously.
+Queue messages expire after 14 days. GitHub issues are public and can
+remain online indefinitely.
+
+If a GitHub response was lost, the job looks for the matching marker
+on an issue opened by GitHub Actions. Inspect delivery failures and the
+dead-letter queue before redriving. Confirm the issue number or establish
+that no issue was created before clearing an attempt marker. Never put
+reader text or receipt values in logs.

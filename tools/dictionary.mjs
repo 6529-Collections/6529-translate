@@ -24,6 +24,10 @@ export function build({ sample = false } = {}) {
   const commit = git("rev-parse", "HEAD");
   const { meta: m, ids, folders, terms, byTopic } = readData(commit);
   m.origin = host;
+  if (process.env.ENABLE_CORRECTIONS === "yes") {
+    m.corrections = true;
+    m.repository = "https://github.com/6529-Collections/6529-translate";
+  }
   const { partSize, count, languages, protocols, topics, pending } = m;
   const output = new URL("dist/" + (sample ? "sample/" : commit + "/"), root);
   if (!sample) {

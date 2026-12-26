@@ -164,14 +164,22 @@ async function start() {
 
     const status = document.getElementById("draft-status");
     const manual = document.getElementById("manual");
+    const target = document.getElementById("for-language");
+    const which = document.getElementById("which");
+    const why = document.getElementById("why");
+    const chosen = () => target?.value || locale;
     const read = () =>
       suggestion({
         id,
-        locale,
+        locale: chosen(),
         commit: m.commit,
         origin: m.origin,
-        comment: field.value,
-        term: names[+id.slice(1) - 1],
+        comment: which
+          ? [which.value, field.value.trim(), why.value.trim()]
+              .filter(Boolean)
+              .join("\n")
+          : field.value,
+        term: records[chosen()]?.term ?? names[+id.slice(1) - 1],
       });
     const fallback = () => {
       status.textContent = strings.manual;
@@ -194,6 +202,129 @@ async function start() {
       }
     });
     document.getElementById("editor").hidden = false;
+    if (target?.value && crypto.subtle && m.corrections) {
+      const consent = document.getElementById("consent"),
+        send = document.getElementById("submit-correction"),
+        result = document.getElementById("result"),
+        statusButton = document.getElementById("check-receipt"),
+        original = document.getElementById("original"),
+        preview = document.getElementById("preview");
+      const inputs = [target, which, why, field, consent];
+      let receipt;
+      function refresh() {
+        const lang = chosen();
+        field.lang = lang;
+        original.lang = lang;
+        original.textContent = records[lang][which.value];
+        preview.textContent = [
+          id,
+          lang,
+          which.selectedOptions[0].text,
+          m.commit,
+          original.textContent,
+          field.value.trim(),
+          why.value.trim(),
+        ].join("\n");
+        consent.checked = false;
+        send.disabled = true;
+        copy.disabled = !field.value.trim();
+        manual.hidden = true;
+        status.textContent = "";
+      }
+      async function post(payload) {
+        const body = JSON.stringify(payload);
+        const digest = await crypto.subtle.digest(
+          "SHA-256",
+          new TextEncoder().encode(body),
+        );
+        const hash = Array.from(new Uint8Array(digest), (b) =>
+          b.toString(16).padStart(2, "0"),
+        ).join("");
+        const response = await fetch("/api/corrections", {
+          method: "POST",
+          body,
+          credentials: "omit",
+          referrerPolicy: "no-referrer",
+          redirect: "error",
+          headers: {
+            "Content-Type": "application/json",
+            "x-amz-content-sha256": hash,
+          },
+          signal: AbortSignal.timeout(20000),
+        });
+        if (!response.ok)
+          throw new Error(
+            response.status === 409
+              ? strings.oldCorrection
+              : response.status === 400
+                ? strings.invalidCorrection
+                : strings.busyCorrection,
+          );
+        return response.json();
+      }
+      function showReceipt(message) {
+        result.textContent = message + " ";
+        const token = document.createElement("bdi");
+        token.textContent = receipt;
+        result.append(token);
+        statusButton.hidden = false;
+      }
+      statusButton.addEventListener("click", async () => {
+        statusButton.disabled = true;
+        try {
+          const { issue } = await post({ receipt });
+          if (Number.isSafeInteger(issue) && issue > 0) {
+            const a = document.createElement("a");
+            a.href = m.repository + "/issues/" + issue;
+            a.textContent = strings.publicIssue + " #" + issue;
+            result.replaceChildren(a);
+            statusButton.hidden = true;
+          } else showReceipt(strings.pendingIssue);
+        } catch {
+          showReceipt(strings.busyCorrection);
+        } finally {
+          statusButton.disabled = false;
+        }
+      });
+      [target, which, why, field].forEach((el) =>
+        el.addEventListener("input", refresh),
+      );
+      consent.addEventListener("change", () => {
+        send.disabled = !consent.checked || !field.value.trim();
+      });
+      send.addEventListener("click", async () => {
+        if (send.disabled || !consent.checked || !field.value.trim()) return;
+        const payload = {
+          id,
+          locale: chosen(),
+          field: which.value,
+          release: m.commit,
+          proposal: field.value.trim(),
+          reason: why.value.trim(),
+          consent: true,
+        };
+        for (const el of [...inputs, send]) el.disabled = true;
+        result.textContent = strings.sendingPublic;
+        try {
+          const r = await post(payload);
+          if (!/^[a-f0-9]{48}$/.test(r.receipt)) throw new Error();
+          receipt = r.receipt;
+          showReceipt(strings.receiptLabel);
+          send.hidden = true;
+        } catch (e) {
+          result.textContent = [
+            strings.oldCorrection,
+            strings.invalidCorrection,
+          ].includes(e.message)
+            ? e.message
+            : strings.busyCorrection;
+          for (const el of inputs) el.disabled = false;
+          consent.checked = false;
+        }
+      });
+      refresh();
+      document.getElementById("publication").hidden = false;
+    }
   }
   const change = (tag, comparison) => {
     const url = new URL(location.href);

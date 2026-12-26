@@ -172,7 +172,16 @@ def main(argv=None):
     front = session.client("cloudfront")
     distribution = outputs["DistributionId"]
     config = front.get_distribution(Id=distribution)["Distribution"]
-    origin, = config["DistributionConfig"]["Origins"]["Items"]
+    cdn = config["DistributionConfig"]
+    origin, = [o for o in cdn["Origins"]["Items"] if o["Id"] == "Dictionary"]
+    require(cdn["DefaultCacheBehavior"]["TargetOriginId"] == "Dictionary", "Check default origin")
+    if len(cdn["Origins"]["Items"]) > 1:
+        extra, = [o for o in cdn["Origins"]["Items"] if o["Id"] != "Dictionary"]
+        route, = cdn["CacheBehaviors"]["Items"]
+        require(extra["Id"] == route["TargetOriginId"] == "Intake" and
+                route["PathPattern"] == "/api/corrections" and extra["OriginAccessControlId"]
+                and re.fullmatch(r"[a-z0-9]+\.lambda-url\.us-east-1\.on\.aws", extra["DomainName"])
+                and extra["CustomOriginConfig"]["OriginProtocolPolicy"] == "https-only", "Check feedback path")
     bucket = outputs["Bucket"]
     require(config["Status"] == "Deployed" and
             origin["DomainName"] == bucket + ".s3.us-east-1.amazonaws.com" and

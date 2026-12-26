@@ -822,13 +822,51 @@ export function render({
       anchor("/docs/corrections", "guide") +
       "</div>" +
       '<details class="brief feedback"><summary>' +
-      t("draftTitle") +
+      t("alternative") +
       "</summary>" +
       '<p id="mail-help">' +
-      t("mailHelp") +
-      '</p><div hidden id="editor"><label for="comment">' +
-      t("correction") +
+      t("fieldsHelp") +
+      '</p><div hidden id="editor">' +
+      (!m.corrections || evidence(id) === "hold"
+        ? ""
+        : "<label>" +
+          t("language") +
+          ' <select id="for-language">' +
+          [l, c]
+            .filter((tag) => tag && records[tag])
+            .map(
+              (tag) =>
+                '<option value="' +
+                tag +
+                '">' +
+                esc(langs[tag].native) +
+                "</option>",
+            )
+            .join("") +
+          "</select></label><label>" +
+          t("correctionField") +
+          ' <select id="which">' +
+          ["definition", "term", "example", "distinction"]
+            .map(
+              (k) =>
+                '<option value="' +
+                k +
+                '">' +
+                t(k === "term" ? "termLabel" : k) +
+                "</option>",
+            )
+            .join("") +
+          "</select></label><div>" +
+          t("originalText") +
+          '</div><blockquote id="original" dir="auto"></blockquote>') +
+      '<label for="comment">' +
+      t("proposal") +
       '</label><textarea autocomplete="off" dir="auto" maxlength="1000" rows="4" id="comment" aria-describedby="mail-help"></textarea>' +
+      (!m.corrections || evidence(id) === "hold"
+        ? ""
+        : '<label for="why">' +
+          t("reason") +
+          '</label><textarea rows="2" autocomplete="off" maxlength="400" dir="auto" id="why"></textarea>') +
       '<div class="actions"><button type="button" id="copy-draft" disabled>' +
       t("copyDraft") +
       "</button></div>" +
@@ -843,7 +881,23 @@ export function render({
       l +
       " · " +
       m.commit.slice(0, 8) +
-      "</small></details></section>";
+      "</small>" +
+      (!m.corrections || evidence(id) === "hold"
+        ? ""
+        : '<div id="publication" hidden><h3>' +
+          t("previewIssue") +
+          '</h3><div dir="auto" id="preview"></div><p>' +
+          t("publicNote") +
+          " " +
+          t("retention") +
+          '</p><label class="permission"><input type="checkbox" autocomplete="off" id="consent"> ' +
+          t("publicConsent") +
+          '</label><button type="button" disabled id="submit-correction">' +
+          t("sendPublic") +
+          '</button><p role="status" id="result"></p><button type="button" hidden id="check-receipt">' +
+          t("statusCheck") +
+          "</button></div>") +
+      "</details></section>";
   }
   return (
     header +

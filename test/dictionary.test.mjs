@@ -245,7 +245,9 @@ test("Comparison headings follow their own language and duplicate names are show
   p.records[p.locale] = p.records["en-US"];
   p.records[p.compare] = p.records["en-US"];
   const html = render(p);
-  const parts = html.split("<article ");
+  const parts = html
+    .split("<article ")
+    .map((part) => part.split("</article>")[0]);
   assert(parts[1].includes(">Tərif<"));
   assert(parts[2].includes(">Definition<") && !parts[2].includes(">Tərif<"));
   assert(!html.includes("English (UK) · English (UK)"));
@@ -265,4 +267,19 @@ test("Language totals exclude holds and unavailable translations once", () => {
   assert(html.includes("Catalog entries · 15,000"));
   assert(html.includes("Available definitions · 14,998"));
   assert(html.includes("Available definitions · 14,999"));
+});
+
+test("Only enabled, available entries offer public submission", () => {
+  const page = entry("g00230");
+  assert(!render(page).includes('id="submit-correction"'));
+  page.meta = { ...meta, corrections: true };
+  const html = render(page);
+  assert(html.includes('id="submit-correction"'));
+  assert(html.includes('id="consent"'));
+  assert(
+    html.indexOf('class="actions github-actions"') <
+      html.indexOf('id="submit-correction"'),
+  );
+  page.meta.evidence = { g00230: { status: "hold" } };
+  assert(!render(page).includes('id="submit-correction"'));
 });
