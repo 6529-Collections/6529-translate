@@ -114,6 +114,27 @@ export function validate() {
   return { concepts: m.count, locales: m.locales.length, entries: m.count * m.locales.length };
 }
 
+// Retrieve a known concept without scanning the text of every part.
+export function lookup(locale, id) {
+  const m = manifest();
+  if (!m.locales.includes(locale)) throw new Error("Unknown locale");
+  if (typeof id !== "string" || !/^g[0-9]{5,}$/iu.test(id)) throw new Error("Invalid concept ID");
+  const key = id.toLowerCase();
+  const n = Number(key.slice(1));
+  if (!Number.isSafeInteger(n) || key !== "g" + String(n).padStart(5, "0")) {
+    throw new Error("Invalid concept ID");
+  }
+  if (n < 1 || n > m.count) return undefined;
+  const first = 1 + Math.floor((n - 1) / m.partSize) * m.partSize;
+  const folder = "entries/g" + String(first).padStart(5, "0") + "/";
+  const entries = json(folder + locale + ".json");
+  const en = locale === m.source ? entries : json(folder + m.source + ".json");
+  const index = json(folder + "index.json");
+  assert(Object.hasOwn(entries, key) && Object.hasOwn(en, key) && Object.hasOwn(index, key),
+    "Missing reference entry " + key);
+  return { id: key, topic: index[key].topic, locale, english: en[key].term, ...entries[key] };
+}
+
 export function* search(locale, query) {
   const m = manifest();
   if (!m.locales.includes(locale)) throw new Error("Unknown locale");
@@ -136,10 +157,25 @@ export function* search(locale, query) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const [locale, ...words] = process.argv.slice(2);
+  const usage = "Usage: node tools/reference.mjs <locale> <term, ID or topic> | --id <locale> <id> | --locales | --check";
   if (locale === "--check") console.log(JSON.stringify(validate()));
   else if (locale === "--locales") console.log(manifest().locales.join("\n"));
-  else if (!locale || !words.length) {
-    console.error("Usage: node tools/reference.mjs <locale> <term, ID or topic> | --locales | --check");
+  else if (locale === "--id") {
+    if (words.length !== 2) {
+      console.error(usage);
+      process.exitCode = 2;
+    } else {
+      try {
+        const entry = lookup(words[0], words[1]);
+        if (entry) console.log(JSON.stringify(entry));
+        else process.exitCode = 1;
+      } catch (error) {
+        console.error(error.message);
+        process.exitCode = 2;
+      }
+    }
+  } else if (!locale || !words.length) {
+    console.error(usage);
     process.exitCode = 2;
   } else {
     let count = 0;

@@ -46,6 +46,8 @@ You can use it offline without installing packages or setting up an account.
 
 ```sh
 node tools/reference.mjs --locales
+# A known stable ID: read one part without a text search.
+node tools/reference.mjs --id ja-JP g00124
 node tools/reference.mjs de-DE wallet
 node tools/reference.mjs ja-JP g00124
 node tools/reference.mjs pt-BR wallets
