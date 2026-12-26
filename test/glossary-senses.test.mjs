@@ -174,6 +174,34 @@ test("lookup separates the senses of one English word", () => {
   assert.deepEqual(matches("dro"), []);
 });
 
+test("word lookup handles canonically equivalent accents and pasted spacing", () => {
+  assert.deepEqual(matches("EMISSÃO"), ["mint"]);
+  assert.deepEqual(matches("emissão".normalize("NFD")), ["mint"]);
+  assert.deepEqual(matches("emissao"), []);
+  assert.deepEqual(matches("DROP\u00a0  FORGE"), ["drop-forge"]);
+  assert.deepEqual(matches("arrastar\t e  soltar"), ["file-drop"]);
+  assert.deepEqual(matches("dro"), []);
+  const result = run("pt-BR", "emissão".normalize("NFD"));
+  assert.equal(result.status, 0, result.stderr);
+  assert.equal(result.stdout, run("pt-BR", "emissão").stdout);
+});
+
+test("target word casing respects its locale without changing English or ID matching", () => {
+  const fictional = {
+    locale: "tr-TR", sourceLocale: "en-US",
+    senses: [{ id: "light", sourceForms: ["light", "image"], targetForms: ["ışık", "işaret"],
+      catalogIds: ["sitewide/demo.light"], exceptions: [] }],
+  };
+  const lookup = (query) => findSenses(fictional, query).map(({ id }) => id);
+  assert.deepEqual(lookup("IŞIK"), ["light"]);
+  assert.deepEqual(lookup("İŞARET"), ["light"]);
+  assert.deepEqual(lookup("ISIK"), []);
+  assert.deepEqual(lookup("IMAGE"), ["light"]);
+  assert.deepEqual(lookup("SITEWIDE/DEMO.LIGHT"), ["light"]);
+  assert.deepEqual(lookup("DEMO.LIGHT"), ["light"]);
+  assert.deepEqual(lookup("LIGHT"), ["light"]);
+});
+
 test("the CLI is reproducible and leaves the existing glossary alone", () => {
   const before = read("glossary/terms.json");
   const first = run();
