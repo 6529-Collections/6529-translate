@@ -67,19 +67,61 @@ export function icon(name) {
 export function rank(en, local, query) {
   const q = fold(query);
   if (!q) return [];
-  const buckets = [[], [], [], []];
+  const buckets = [[], [], [], [], []];
   for (let n = 0; n < en.length; n++) {
     const a = fold(en[n]),
       b = local === en ? a : fold(local[n]),
       id = key(n + 1);
     if (id === q || a === q || b === q) buckets[0].push(id);
-    else if (a.startsWith(q) || b.startsWith(q)) buckets[1].push(id);
-    else if (a.includes(" " + q) || b.includes(" " + q)) buckets[2].push(id);
-    else if (a.includes(q) || b.includes(q)) buckets[3].push(id);
+    else if (
+      a.startsWith(q + " (") ||
+      b.startsWith(q + " (") ||
+      (q.endsWith("s") && a === q.slice(0, -1) + " (6529)")
+    )
+      buckets[1].push(id);
+    else if (a.startsWith(q) || b.startsWith(q)) buckets[2].push(id);
+    else if (a.includes(" " + q) || b.includes(" " + q)) buckets[3].push(id);
+    else if (a.includes(q) || b.includes(q)) buckets[4].push(id);
   }
   return buckets.flat();
 }
 
+// English keys and catalog text are public. Queries stay in the browser.
+export function messageIndex(rows, translated, other) {
+  return rows.map(([catalog, id, english, kind], i) => {
+    const value = translated?.[i] ?? english;
+    return {
+      catalog,
+      id,
+      kind,
+      value,
+      english,
+      other: other?.[i],
+      token: catalog + ":" + id,
+      terms: [english, value, id, catalog + ":" + id].map(fold),
+    };
+  });
+}
+export function findMessages(items, query) {
+  const q = fold(query);
+  if (!q) return [];
+  const groups = [[], [], [], [], [], []];
+  for (const item of items) {
+    let best = groups.length;
+    for (const [index,term] of item.terms.entries()) {
+      const pos = term.indexOf(q);
+      if (pos < 0) continue;
+      best = Math.min(
+        best,
+        term === q ? 0 : index>=2 ? 5 : term==="6529 "+q ? 1 : pos === 0 ? 2 : term[pos - 1] === " " ? 3 : 4,
+      );
+    }
+    if (best < groups.length) groups[best].push(item);
+  }
+  return groups.flatMap((g) =>
+    g.sort((a, b) => a.value.length - b.value.length),
+  );
+}
 export function route(pathname, m) {
   const [, p = "", id = "", extra] = pathname.split("/");
   if (
@@ -122,6 +164,8 @@ export function render({
   compare: c,
   strings,
   comparisonStrings,
+  messages = [],
+  messageError = false,
   path,
   params,
   en,
@@ -353,7 +397,11 @@ export function render({
       );
     const pathPage = (value) =>
       url(path, { page: String(value) }) +
-      (query ? "#" + esc(new URLSearchParams({ q: query }).toString()) : "");
+      (query
+        ? "#" + esc(new URLSearchParams({ q: query }).toString())
+        : page === "search" && params.has("group")
+          ? "#group=" + encodeURIComponent(params.get("group"))
+          : "");
     if (!all.length) return '<p role="status">' + t("empty") + "</p>";
     return (
       '<p class="total">' +
@@ -472,6 +520,209 @@ export function render({
     brief(arr) +
     anchor("/docs/corrections", "guide") +
     "</section>";
+  const libraryUrl = (fields) =>
+    url("/search") + "#" + esc(new URLSearchParams(fields).toString());
+  const protocol = new Set(m.protocols["6529"]?.ids || []);
+  const shelves = () =>
+    m.messages
+      ? '<section class="library"><p>' +
+        t("searchGuide") +
+        "</p>" +
+        dirList(
+          ["cryptoTerms", "protocolTerms", "sharedUI", "siteUI"].map(
+            (kind, i) => {
+              const count = [
+                m.count - protocol.size,
+                protocol.size,
+                m.messages.sharedUI,
+                m.messages.siteUI,
+              ][i];
+              return (
+                '<a class="row" href="' +
+                libraryUrl({ group: kind }) +
+                '"><span>' +
+                t(kind) +
+                "<small>" +
+                num(count) +
+                "</small></span>" +
+                icon("arrow") +
+                "</a>"
+              );
+            },
+          ),
+        ) +
+        "</section>"
+      : "";
+  function catalogPage() {
+    const group = params.get("group"),
+      token = params.get("token"),
+      area = params.get("area");
+    const warning = messageError
+      ? '<p role="status">' + t("messageLoadError") + "</p>"
+      : "";
+    const line = (item) =>
+      '<a class="row" href="' +
+      libraryUrl({ token: item.token }) +
+      '"><span><bdi>' +
+      esc(item.value) +
+      '</bdi><small dir="ltr">' +
+      esc(item.catalog + " / " + item.id) +
+      "</small></span>" +
+      icon("arrow") +
+      "</a>";
+    const compareControl =
+      "<label>" +
+      t("comparison") +
+      ' <select id="compare"><option value="">' +
+      t("off") +
+      "</option>" +
+      langOptions(c, l) +
+      "</select></label>";
+    if (token) {
+      const item = messages.find((x) => x.token === token);
+      if (!item) return warning || title(t("notFound"));
+      const panel = (tag, value) =>
+        '<article lang="' +
+        tag +
+        '" dir="' +
+        direction(tag) +
+        '"><h2>' +
+        esc(langs[tag].native) +
+        '</h2><p dir="auto">' +
+        esc(value) +
+        "</p></article>";
+      const sourceKey =
+        l === "en-GB" && item.value === item.english ? "en-US" : l;
+      const file = "catalogs/" + item.catalog + "/" + sourceKey + ".json";
+      return (
+        anchor("/search", "catalogs") +
+        title(t(item.kind)) +
+        "<p>" +
+        t("messageKey") +
+        ' · <bdi dir="ltr">' +
+        esc(item.token) +
+        "</bdi></p>" +
+        compareControl +
+        '<div class="catalog-panels">' +
+        panel(l, item.value) +
+        (c
+          ? panel(c, item.other ?? item.english)
+          : l !== source
+            ? panel(source, item.english)
+            : "") +
+        '</div><div class="actions">' +
+        external(repo + "/edit/main/" + file, "edit") +
+        external(
+          repo +
+            "/issues/new?" +
+            new URLSearchParams({
+              title: item.token + " · " + l,
+              body: file + "\n" + item.id + "\n" + m.commit,
+            }),
+          "suggest",
+        ) +
+        "</div>"
+      );
+    }
+    if (group === "cryptoTerms" || group === "protocolTerms") {
+      const selected = en
+        .map((_, i) => key(i + 1))
+        .filter((x) => protocol.has(x) === (group === "protocolTerms"));
+      return title(t(group)) + list(selected);
+    }
+    const searching = !!query;
+    if (!searching && !["sharedUI", "siteUI"].includes(group)) return shelves();
+    const collection = searching
+      ? findMessages(messages, query)
+      : messages.filter((x) => x.kind === group);
+    if (!searching && !area) {
+      const sections = new Map();
+      for (const x of collection) {
+        const name = x.catalog === "sitewide" ? x.id.split(".")[0] : x.catalog;
+        sections.set(name, (sections.get(name) || 0) + 1);
+      }
+      return (
+        title(t(group)) +
+        warning +
+        dirList(
+          [...sections]
+            .sort(([a], [b]) => a.localeCompare(b, "en"))
+            .map(
+              ([name, n]) =>
+                '<a class="row" href="' +
+                libraryUrl({ group, area: name }) +
+                '"><span><bdi>' +
+                esc(name.replace(/([a-z])([A-Z])/g, "$1 $2")) +
+                "</bdi><small>" +
+                num(n) +
+                "</small></span>" +
+                icon("arrow") +
+                "</a>",
+            ),
+        )
+      );
+    }
+    const subset = searching
+      ? collection
+      : collection.filter(
+          (x) =>
+            (x.catalog === "sitewide" ? x.id.split(".")[0] : x.catalog) ===
+            area,
+        );
+    const concepts = searching ? rank(en, local, query) : [];
+    const chunk = Math.max(1, Number.parseInt(params.get("batch"), 10) || 1);
+    const jump = (batch, k) =>
+      '<a href="' +
+      libraryUrl({ ...(searching ? { q: query } : { group, area }), batch }) +
+      '">' +
+      t(k) +
+      "</a>";
+    const section = (kind, items) =>
+      items.length
+        ? "<section><h2>" +
+          t(kind) +
+          " · " +
+          num(items.length) +
+          "</h2>" +
+          dirList(items.map(line)) +
+          "</section>"
+        : "";
+    const part = subset.slice((chunk - 1) * 40, chunk * 40);
+    const body =
+      section(
+        "sharedUI",
+        part.filter((x) => x.kind === "sharedUI"),
+      ) +
+      section(
+        "siteUI",
+        part.filter((x) => x.kind === "siteUI"),
+      );
+    const dictionary = concepts.length
+      ? "<section><h2>" + t("home") + "</h2>" + list(concepts) + "</section>"
+      : "";
+    const pager =
+      '<div class="pager">' +
+      (chunk > 1 ? jump(chunk - 1, "previousPage") : "") +
+      (chunk * 40 < subset.length ? jump(chunk + 1, "nextPage") : "") +
+      "</div>";
+    return (
+      (searching
+        ? title(t("results"))
+        : '<a href="' +
+          libraryUrl({ group }) +
+          '">' +
+          t(group) +
+          "</a>" +
+          title(esc(area))) +
+      warning +
+      (!body && !dictionary && !warning
+        ? '<p role="status">' + t("empty") + "</p>"
+        : "") +
+      dictionary +
+      body +
+      pager
+    );
+  }
   if (page === "home") {
     const ideas = ["g00001", "g00011", "g00099", "g00124"];
     main =
@@ -494,6 +745,7 @@ export function render({
       "</p><strong>" +
       anchor("/review", "invitation") +
       "</strong></div></div></section>" +
+      shelves() +
       '<section class="homeareas"><div class="sectionTitle"><h2>' +
       t("browse") +
       "</h2>" +
@@ -637,8 +889,7 @@ export function render({
       anchor("/protocols", "protocols") +
       "</div>" +
       reviewList(id, m.queue[id]);
-  } else if (page === "search")
-    main = title(t("results")) + (query ? list(rank(en, local, query)) : "");
+  } else if (page === "search") main = catalogPage();
   else if (["docs", "about", "license"].includes(page)) {
     const slug = page === "docs" ? id : page;
     const go = (k) => (k === "about" ? "/about" : "/docs/" + k);

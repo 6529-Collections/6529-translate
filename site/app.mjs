@@ -1,5 +1,14 @@
 import { suggestion } from "./contribute.mjs";
-import { key, direction, render, route, rank } from "./views.mjs";
+import {
+  key,
+  direction,
+  render,
+  route,
+  rank,
+  findMessages,
+  messageIndex,
+  fold,
+} from "./views.mjs";
 
 const base = new URL(".", import.meta.url);
 const data = async (path) => {
@@ -13,12 +22,13 @@ async function start() {
   const m = await data("index.json");
   const [page, id] = route(location.pathname, m);
   if (page === "search") {
-    const readQuery = () =>
-      new URLSearchParams(location.hash.slice(1)).get("q");
-    const original = readQuery();
-    if (original !== null) params.set("q", original);
+    const hash = location.hash;
+    for (const [key, value] of new URLSearchParams(hash.slice(1))) {
+      if (["q", "token", "group", "area", "batch"].includes(key))
+        params.set(key, value);
+    }
     window.addEventListener("hashchange", () => {
-      if (readQuery() !== original) location.reload();
+      if (hash !== location.hash) location.reload();
     });
   }
   const valid = (l) => Object.hasOwn(m.languages, l);
@@ -39,9 +49,17 @@ async function start() {
           : "en-US";
   const other = params.get("compare");
   const compare =
-    valid(other) && other !== locale && (page === "term" || page === "search")
+    valid(other) &&
+    other !== locale &&
+    !m.pending.some((p) => p.id === id && p.locales.includes(other)) &&
+    (page === "term" || page === "search")
       ? other
       : "";
+  if (page === "term" && other && !compare) {
+    const cleaned = new URL(location.href);
+    cleaned.searchParams.delete("compare");
+    history.replaceState(history.state, "", cleaned);
+  }
   const asset = base.pathname.slice(0, -1);
   const options = {
     meta: m,
@@ -51,6 +69,33 @@ async function start() {
     path: location.pathname,
     asset,
   };
+  let library;
+  function catalog() {
+    const load = (tag) =>
+      tag && tag !== "en-US" ? data("messages/" + tag + ".json") : null;
+    return (library ??= Promise.all([
+      data("messages/en-US.json"),
+      load(locale),
+      load(compare),
+    ])
+      .then(([rows, translated, other]) =>
+        messageIndex(rows, translated, other),
+      )
+      .catch(() => {
+        library = undefined;
+        return null;
+      }));
+  }
+  if (
+    page === "search" &&
+    m.messages &&
+    (params.has("token") ||
+      params.has("q") ||
+      ["sharedUI", "siteUI"].includes(params.get("group")))
+  ) {
+    options.messages = (await catalog()) ?? undefined;
+    options.messageError = !options.messages;
+  }
   const list = async (tag) => data("names/" + tag + ".json");
   const localized = locale !== "en-US";
   const folder =
@@ -400,40 +445,75 @@ async function start() {
       seq = request;
     if (!text) return;
 
-    const found = rank(en, names, text).slice(0, 6);
-    if (seq !== request || !found.length || document.activeElement !== input)
-      return;
-    box.replaceChildren();
-    for (const item of found) {
-      const i = +item.slice(1) - 1;
-      const opt = document.createElement("div");
-      opt.id = "match-" + item;
-      opt.setAttribute("role", "option");
-      opt.setAttribute("aria-selected", "false");
-      opt.dataset.href =
-        "/term/" +
-        item +
-        "?lang=" +
-        locale +
-        (compare ? "&compare=" + compare : "");
-      const word = document.createElement("bdi");
-      word.textContent = names[i];
-      const context = document.createElement("small");
-      context.textContent = localized ? en[i] : strings["topic." + m.codes[i]];
-      context.dir = "auto";
-      if (localized) context.lang = "en";
-      opt.append(word, context);
-      opt.addEventListener("mousedown", (e) => e.preventDefault());
-      opt.addEventListener("click", () => location.assign(opt.dataset.href));
-      box.append(opt);
-    }
-    box.hidden = false;
-    input.setAttribute("aria-expanded", "true");
+    const terms = rank(en, names, text);
+    const show = (items) => {
+      if (seq !== request || document.activeElement !== input || active >= 0)
+        return;
+      const choices = items ? findMessages(items, text) : [];
+      const seen = new Set();
+      const tokens = choices.filter((x) => {
+        const key = x.kind + ":" + x.value;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      });
+      const exact = tokens
+        .filter((x) => x.terms.includes(fold(text)))
+        .slice(0, 2);
+      const rest = tokens.filter((x) => !exact.includes(x));
+      const found = [
+        ...terms.slice(0, 1),
+        ...exact,
+        ...terms.slice(1, 3),
+        ...rest,
+        ...terms.slice(3),
+      ].slice(0, 6);
+      if (!found.length) return;
+      box.replaceChildren();
+      for (const item of found) {
+        const term = typeof item === "string";
+        const i = term ? +item.slice(1) - 1 : 0;
+        const opt = document.createElement("div");
+        opt.id = "match-" + (term ? item : "token-" + box.children.length);
+        opt.setAttribute("role", "option");
+        opt.setAttribute("aria-selected", "false");
+        opt.dataset.href =
+          (term ? "/term/" + item : "/search") +
+          "?lang=" +
+          locale +
+          (compare ? "&compare=" + compare : "") +
+          (term ? "" : "#" + new URLSearchParams({ token: item.token }));
+        const word = document.createElement("bdi");
+        word.textContent = term ? names[i] : item.value;
+        const context = document.createElement("small");
+        context.textContent = term
+          ? m.protocols["6529"].ids.includes(item)
+            ? strings.protocolTerms
+            : localized
+              ? en[i]
+              : strings["topic." + m.codes[i]]
+          : strings[item.kind] + " · " + item.id;
+        context.dir = "auto";
+        if (localized && term && context.textContent === en[i])
+          context.lang = "en";
+        opt.append(word, context);
+        opt.addEventListener("mousedown", (e) => e.preventDefault());
+        opt.addEventListener("click", () => location.assign(opt.dataset.href));
+        box.append(opt);
+      }
+      box.hidden = false;
+      input.setAttribute("aria-expanded", "true");
+    };
+    show(null);
+    if (m.messages) catalog().then(show);
   }
+  input.addEventListener("focus", () => {
+    if (m.messages) void catalog();
+  });
   input.addEventListener("input", suggest);
   input.addEventListener("keydown", (event) => {
     if (event.isComposing) return;
-    if (event.key === "Escape" && !box.hidden) {
+    if (event.key === "Escape") {
       event.preventDefault();
       close();
       return;

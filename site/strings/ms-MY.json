@@ -7,7 +7,7 @@
   "title": "Kamus kripto",
   "concepts": "Konsep",
   "language": "Bahasa",
-  "search": "Cari istilah dalam bahasa Inggeris atau bahasa pilihan anda",
+  "search": "Cari entri kamus dan mesej laman web mengikut perkataan atau kunci",
   "searchButton": "Cari",
   "popular": "Cuba",
   "browse": "Semak imbas mengikut topik",
@@ -94,7 +94,7 @@
   "checked": "Sumber disemak oleh AI",
   "editorial": "Semakan sumber merangkumi definisi bahasa Inggeris sahaja.",
   "all": "Semua",
-  "searchBox": "Cari dalam kamus",
+  "searchBox": "Cari istilah, mesej atau kunci",
   "total": "Jumlah entri",
   "queue": "Perlu semakan",
   "info": "Cara menyumbang",
@@ -261,5 +261,14 @@
   "alternative": "Cadangkan pembetulan tanpa akaun",
   "fieldsHelp": "Gunakan teks biasa. Tiada pautan, kod, maklumat peribadi atau butiran dompet.",
   "copyReason": "Sebab",
-  "publicNote": "Sesiapa sahaja boleh membaca isu GitHub awam. Cadangan anda mungkin diterbitkan di sana. Tiada akaun diperlukan."
+  "publicNote": "Sesiapa sahaja boleh membaca isu GitHub awam. Cadangan anda mungkin diterbitkan di sana. Tiada akaun diperlukan.",
+  "cryptoTerms": "Konsep kripto umum",
+  "protocolTerms": "Konsep Protokol 6529",
+  "sharedUI": "Teks umum laman web",
+  "siteUI": "Teks antara muka 6529.io",
+  "searchGuide": "Kamus ini menerangkan konsep kripto dan Protokol 6529. Pustaka terjemahan menunjukkan perkataan tepat yang digunakan pada 6529.io, daripada butang biasa hingga mesej tentang Waves dan koleksi.",
+  "moreMessages": "Lebih banyak mesej sepadan",
+  "messageKey": "Kunci mesej",
+  "messageText": "Perkataan laman web",
+  "messageLoadError": "Mesej laman web tidak dapat dimuatkan. Carian kamus masih tersedia."
 }

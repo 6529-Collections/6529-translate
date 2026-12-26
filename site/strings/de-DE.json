@@ -7,7 +7,7 @@
   "title": "Krypto-Wörterbuch",
   "concepts": "Begriffe",
   "language": "Sprache",
-  "search": "Begriffe auf Englisch oder in der gewählten Sprache suchen",
+  "search": "Wörterbucheinträge und Website-Nachrichten nach Formulierung oder Schlüssel durchsuchen",
   "searchButton": "Suchen",
   "popular": "Ausprobieren",
   "browse": "Nach Thema durchsuchen",
@@ -94,7 +94,7 @@
   "checked": "Quelle durch KI geprüft",
   "editorial": "Die Quellprüfung umfasst nur die englische Definition.",
   "all": "Alle",
-  "searchBox": "Wörterbuch durchsuchen",
+  "searchBox": "Begriffe, Nachrichten oder Schlüssel suchen",
   "total": "Einträge insgesamt",
   "queue": "Prüfung ausstehend",
   "info": "Wie Sie beitragen können",
@@ -261,5 +261,14 @@
   "alternative": "Korrektur ohne Konto vorschlagen",
   "fieldsHelp": "Nur Klartext verwenden. Keine Links, Codes, persönlichen Daten oder Wallet-Details.",
   "copyReason": "Grund",
-  "publicNote": "Jeder kann ein öffentliches GitHub-Issue lesen. Dein Vorschlag kann dort veröffentlicht werden. Ein Konto ist nicht erforderlich."
+  "publicNote": "Jeder kann ein öffentliches GitHub-Issue lesen. Dein Vorschlag kann dort veröffentlicht werden. Ein Konto ist nicht erforderlich.",
+  "cryptoTerms": "Allgemeine Krypto-Konzepte",
+  "protocolTerms": "Konzepte des 6529-Protokolls",
+  "sharedUI": "Allgemeiner Website-Text",
+  "siteUI": "6529.io-Oberflächentext",
+  "searchGuide": "Das Wörterbuch erklärt Krypto- und 6529-Protokoll-Konzepte. Die Übersetzungsbibliothek zeigt die genauen Wörter, die auf 6529.io verwendet werden – von gängigen Schaltflächen bis zu Nachrichten über Waves und Sammlungen.",
+  "moreMessages": "Weitere passende Nachrichten",
+  "messageKey": "Nachrichtenschlüssel",
+  "messageText": "Website-Formulierung",
+  "messageLoadError": "Website-Nachrichten konnten nicht geladen werden. Die Wörterbuchsuche ist weiterhin verfügbar."
 }

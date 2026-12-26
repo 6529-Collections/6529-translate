@@ -7,7 +7,7 @@
   "title": "Kripto lugʻati",
   "concepts": "Tushunchalar",
   "language": "Til",
-  "search": "Ingliz tilida yoki tanlangan tilda atamalarni qidirish",
+  "search": "Lug‘at yozuvlari va veb-sayt xabarlarini so‘z yoki kalit bo‘yicha qidirish",
   "searchButton": "Qidirish",
   "popular": "Sinab koʻring",
   "browse": "Mavzu boʻyicha koʻrish",
@@ -94,7 +94,7 @@
   "checked": "Manba AI tomonidan tekshirilgan",
   "editorial": "Manba tekshiruvi faqat inglizcha ta’rifni qamrab oladi.",
   "all": "Barchasi",
-  "searchBox": "Lug‘atdan qidirish",
+  "searchBox": "Atamalar, xabarlar yoki kalitlarni qidirish",
   "total": "Jami yozuvlar",
   "queue": "Tekshiruv talab qilinadi",
   "info": "Qanday hissa qo‘shish mumkin",
@@ -261,5 +261,14 @@
   "alternative": "Hisobsiz tuzatish taklif qiling",
   "fieldsHelp": "Oddiy matndan foydalaning. Havolalar, kod, shaxsiy ma'lumotlar yoki hamyon tafsilotlari yo'q.",
   "copyReason": "Sabab",
-  "publicNote": "Har kim ommaviy GitHub issue'ni o'qiy oladi. Taklifingiz u yerda e'lon qilinishi mumkin. Hisob talab qilinmaydi."
+  "publicNote": "Har kim ommaviy GitHub issue'ni o'qiy oladi. Taklifingiz u yerda e'lon qilinishi mumkin. Hisob talab qilinmaydi.",
+  "cryptoTerms": "Umumiy kripto tushunchalari",
+  "protocolTerms": "6529 Protokoli tushunchalari",
+  "sharedUI": "Umumiy veb-sayt matni",
+  "siteUI": "6529.io interfeys matni",
+  "searchGuide": "Lug‘at kripto va 6529 Protokoli tushunchalarini tushuntiradi. Tarjimalar kutubxonasi 6529.io saytida ishlatiladigan aniq so‘zlarni, oddiy tugmalardan tortib Waves va to‘plamlar haqidagi xabarlargacha ko‘rsatadi.",
+  "moreMessages": "Ko‘proq mos xabarlar",
+  "messageKey": "Xabar kaliti",
+  "messageText": "Veb-sayt matni",
+  "messageLoadError": "Veb-sayt xabarlarini yuklab bo‘lmadi. Lug‘at qidiruvi hali ham mavjud."
 }

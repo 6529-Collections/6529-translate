@@ -7,7 +7,7 @@
   "title": "Crypto-woordenboek",
   "concepts": "Concepten",
   "language": "Taal",
-  "search": "Zoek termen in het Engels of in de geselecteerde taal",
+  "search": "Zoek woordenboekitems en websiteberichten op bewoording of sleutel",
   "searchButton": "Zoeken",
   "popular": "Probeer",
   "browse": "Bladeren op onderwerp",
@@ -94,7 +94,7 @@
   "checked": "Bron gecontroleerd door AI",
   "editorial": "De broncontrole omvat alleen de Engelse definitie.",
   "all": "Alle",
-  "searchBox": "Zoek in het woordenboek",
+  "searchBox": "Zoek termen, berichten of sleutels",
   "total": "Totaal aantal items",
   "queue": "Te beoordelen",
   "info": "Hoe bij te dragen",
@@ -261,5 +261,14 @@
   "alternative": "Stel een correctie voor zonder account",
   "fieldsHelp": "Gebruik platte tekst. Geen links, code, persoonlijke gegevens of walletgegevens.",
   "copyReason": "Reden",
-  "publicNote": "Iedereen kan een openbare GitHub-issue lezen. Je suggestie kan daar worden gepubliceerd. Er is geen account nodig."
+  "publicNote": "Iedereen kan een openbare GitHub-issue lezen. Je suggestie kan daar worden gepubliceerd. Er is geen account nodig.",
+  "cryptoTerms": "Algemene cryptoconcepten",
+  "protocolTerms": "Concepten van het 6529 Protocol",
+  "sharedUI": "Algemene websitetekst",
+  "siteUI": "Interface-tekst van 6529.io",
+  "searchGuide": "Het woordenboek legt crypto- en 6529 Protocol-concepten uit. De vertaalbibliotheek toont de exacte woorden die op 6529.io worden gebruikt, van veelvoorkomende knoppen tot berichten over Waves en collecties.",
+  "moreMessages": "Meer overeenkomende berichten",
+  "messageKey": "Berichtsleutel",
+  "messageText": "Websitebewoording",
+  "messageLoadError": "Websiteberichten konden niet worden geladen. Zoeken in het woordenboek is nog steeds beschikbaar."
 }

@@ -7,7 +7,7 @@
   "title": "Kripto lüğəti",
   "concepts": "Anlayışlar",
   "language": "Dil",
-  "search": "İngilis dilində və ya seçdiyiniz dildə terminlər axtarın",
+  "search": "Lüğət qeydlərini və vebsayt mesajlarını söz və ya açar üzrə axtarın",
   "searchButton": "Axtar",
   "popular": "Sınayın",
   "browse": "Mövzu üzrə bax",
@@ -94,7 +94,7 @@
   "checked": "Mənbə AI tərəfindən yoxlanılıb",
   "editorial": "Mənbə yoxlaması yalnız İngilis dilindəki tərifi əhatə edir.",
   "all": "Hamısı",
-  "searchBox": "Lüğətdə axtarın",
+  "searchBox": "Termin, mesaj və ya açar axtarın",
   "total": "Ümumi girişlər",
   "queue": "Yoxlama tələb olunur",
   "info": "Necə töhfə vermək olar",
@@ -261,5 +261,14 @@
   "alternative": "Hesab olmadan düzəliş təklif edin",
   "fieldsHelp": "Sadə mətn istifadə edin. Link, kod, şəxsi məlumat və ya pul kisəsi detalları yox.",
   "copyReason": "Səbəb",
-  "publicNote": "İctimai GitHub issue-nu hər kəs oxuya bilər. Təklifiniz orada dərc oluna bilər. Hesab tələb olunmur."
+  "publicNote": "İctimai GitHub issue-nu hər kəs oxuya bilər. Təklifiniz orada dərc oluna bilər. Hesab tələb olunmur.",
+  "cryptoTerms": "Ümumi kripto anlayışları",
+  "protocolTerms": "6529 Protokolu anlayışları",
+  "sharedUI": "Ümumi vebsayt mətni",
+  "siteUI": "6529.io interfeys mətni",
+  "searchGuide": "Lüğət kripto və 6529 Protokolu anlayışlarını izah edir. Tərcümə kitabxanası 6529.io-da istifadə olunan dəqiq sözləri göstərir — adi düymələrdən tutmuş Waves və kolleksiyalar haqqında mesajlara qədər.",
+  "moreMessages": "Daha çox uyğun mesaj",
+  "messageKey": "Mesaj açarı",
+  "messageText": "Vebsayt mətni",
+  "messageLoadError": "Vebsayt mesajları yüklənə bilmədi. Lüğət axtarışı hələ də əlçatandır."
 }

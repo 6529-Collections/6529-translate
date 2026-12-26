@@ -7,7 +7,7 @@
   "title": "Fjalor kripto",
   "concepts": "Konceptet",
   "language": "Gjuha",
-  "search": "Kërko terma në anglisht ose në gjuhën e zgjedhur",
+  "search": "Kërko në hyrjet e fjalorit dhe mesazhet e faqes sipas formulimit ose çelësit",
   "searchButton": "Kërko",
   "popular": "Provo",
   "browse": "Shfleto sipas temës",
@@ -94,7 +94,7 @@
   "checked": "Burimi u kontrollua nga AI",
   "editorial": "Kontrolli i burimit mbulon vetëm përkufizimin në anglisht.",
   "all": "Të gjitha",
-  "searchBox": "Kërkoni në fjalor",
+  "searchBox": "Kërko terma, mesazhe ose çelësa",
   "total": "Totali i zërave",
   "queue": "Kërkon rishikim",
   "info": "Si të kontribuoni",
@@ -261,5 +261,14 @@
   "alternative": "Sugjero një korrigjim pa llogari",
   "fieldsHelp": "Përdor tekst të thjeshtë. Pa lidhje, kod, informacion personal ose të dhëna portofoli.",
   "copyReason": "Arsyeja",
-  "publicNote": "Kushdo mund të lexojë një issue publik në GitHub. Sugjerimi yt mund të publikohet atje. Nuk nevojitet llogari."
+  "publicNote": "Kushdo mund të lexojë një issue publik në GitHub. Sugjerimi yt mund të publikohet atje. Nuk nevojitet llogari.",
+  "cryptoTerms": "Koncepte të përgjithshme kripto",
+  "protocolTerms": "Koncepte të Protokollit 6529",
+  "sharedUI": "Tekst i përgjithshëm i faqes",
+  "siteUI": "Tekst i ndërfaqes së 6529.io",
+  "searchGuide": "Fjalori shpjegon konceptet kripto dhe të Protokollit 6529. Biblioteka e përkthimeve tregon fjalët e sakta të përdorura në 6529.io, nga butonat e zakonshëm te mesazhet për Waves dhe koleksionet.",
+  "moreMessages": "Më shumë mesazhe përputhëse",
+  "messageKey": "Çelësi i mesazhit",
+  "messageText": "Formulimi i faqes",
+  "messageLoadError": "Mesazhet e faqes nuk mund të ngarkoheshin. Kërkimi në fjalor është ende i disponueshëm."
 }

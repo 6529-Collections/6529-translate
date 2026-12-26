@@ -7,7 +7,7 @@
   "title": "Từ điển tiền mã hóa",
   "concepts": "Khái niệm",
   "language": "Ngôn ngữ",
-  "search": "Tìm kiếm thuật ngữ bằng tiếng Anh hoặc ngôn ngữ đã chọn",
+  "search": "Tìm kiếm mục từ điển và tin nhắn trang web theo từ ngữ hoặc khóa",
   "searchButton": "Tìm kiếm",
   "popular": "Thử",
   "browse": "Duyệt theo chủ đề",
@@ -94,7 +94,7 @@
   "checked": "Nguồn được AI kiểm tra",
   "editorial": "Việc kiểm tra nguồn chỉ bao gồm định nghĩa tiếng Anh.",
   "all": "Tất cả",
-  "searchBox": "Tìm kiếm trong từ điển",
+  "searchBox": "Tìm kiếm thuật ngữ, tin nhắn hoặc khóa",
   "total": "Tổng số mục",
   "queue": "Cần xem xét",
   "info": "Cách đóng góp",
@@ -261,5 +261,14 @@
   "alternative": "Đề xuất chỉnh sửa mà không cần tài khoản",
   "fieldsHelp": "Dùng văn bản thuần. Không đưa link, mã, thông tin cá nhân hoặc chi tiết ví.",
   "copyReason": "Lý do",
-  "publicNote": "Ai cũng có thể đọc issue công khai trên GitHub. Đề xuất của bạn có thể được đăng ở đó. Không cần tài khoản."
+  "publicNote": "Ai cũng có thể đọc issue công khai trên GitHub. Đề xuất của bạn có thể được đăng ở đó. Không cần tài khoản.",
+  "cryptoTerms": "Khái niệm tiền mã hóa chung",
+  "protocolTerms": "Khái niệm Giao thức 6529",
+  "sharedUI": "Văn bản chung của trang web",
+  "siteUI": "Văn bản giao diện 6529.io",
+  "searchGuide": "Từ điển giải thích các khái niệm tiền mã hóa và Giao thức 6529. Thư viện dịch thuật hiển thị chính xác các từ được dùng trên 6529.io, từ các nút thông dụng đến tin nhắn về Waves và bộ sưu tập.",
+  "moreMessages": "Thêm tin nhắn phù hợp",
+  "messageKey": "Khóa tin nhắn",
+  "messageText": "Từ ngữ trên trang web",
+  "messageLoadError": "Không thể tải tin nhắn trang web. Tìm kiếm từ điển vẫn khả dụng."
 }

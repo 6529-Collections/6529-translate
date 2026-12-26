@@ -7,7 +7,7 @@
   "title": "Kripto vārdnīca",
   "concepts": "Jēdzieni",
   "language": "Valoda",
-  "search": "Meklēt terminus angļu vai izvēlētajā valodā",
+  "search": "Meklēt vārdnīcas ierakstus un vietnes ziņojumus pēc teksta vai atslēgas",
   "searchButton": "Meklēt",
   "popular": "Izmēģiniet",
   "browse": "Pārlūkot pēc tēmas",
@@ -94,7 +94,7 @@
   "checked": "Avots pārbaudīts ar AI",
   "editorial": "Avota pārbaude attiecas tikai uz angļu valodas definīciju.",
   "all": "Visi",
-  "searchBox": "Meklēt vārdnīcā",
+  "searchBox": "Meklēt terminus, ziņojumus vai atslēgas",
   "total": "Kopā ierakstu",
   "queue": "Jāpārskata",
   "info": "Kā piedalīties",
@@ -261,5 +261,14 @@
   "alternative": "Ierosini labojumu bez konta",
   "fieldsHelp": "Izmanto vienkāršu tekstu. Bez saitēm, koda, personas datiem vai maka informācijas.",
   "copyReason": "Iemesls",
-  "publicNote": "Jebkurš var lasīt publisku GitHub issue. Tavs ieteikums var tikt publicēts tur. Konts nav nepieciešams."
+  "publicNote": "Jebkurš var lasīt publisku GitHub issue. Tavs ieteikums var tikt publicēts tur. Konts nav nepieciešams.",
+  "cryptoTerms": "Vispārīgi kripto jēdzieni",
+  "protocolTerms": "6529 Protocol jēdzieni",
+  "sharedUI": "Vispārīgs vietnes teksts",
+  "siteUI": "6529.io saskarnes teksts",
+  "searchGuide": "Vārdnīca skaidro kripto un 6529 Protocol jēdzienus. Tulkojumu bibliotēka parāda precīzus vārdus, kas izmantoti 6529.io, sākot no parastām pogām līdz ziņojumiem par Waves un kolekcijām.",
+  "moreMessages": "Vairāk atbilstošu ziņojumu",
+  "messageKey": "Ziņojuma atslēga",
+  "messageText": "Vietnes teksts",
+  "messageLoadError": "Vietnes ziņojumus neizdevās ielādēt. Vārdnīcas meklēšana joprojām ir pieejama."
 }

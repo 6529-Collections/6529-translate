@@ -7,7 +7,7 @@
   "title": "Geiriadur cripto",
   "concepts": "Cysyniadau",
   "language": "Iaith",
-  "search": "Chwilio termau yn Saesneg neu yn yr iaith a ddewiswyd",
+  "search": "Chwilio cofnodion y geiriadur a negeseuon y wefan yn ôl geiriad neu allwedd",
   "searchButton": "Chwilio",
   "popular": "Rhowch gynnig ar",
   "browse": "Pori yn ôl pwnc",
@@ -94,7 +94,7 @@
   "checked": "Ffynhonnell wedi'i gwirio gan AI",
   "editorial": "Mae'r gwiriad ffynhonnell yn ymdrin â'r diffiniad Saesneg yn unig.",
   "all": "Pob un",
-  "searchBox": "Chwilio'r geiriadur",
+  "searchBox": "Chwilio termau, negeseuon neu allweddi",
   "total": "Cyfanswm y cofnodion",
   "queue": "Angen adolygiad",
   "info": "Sut i gyfrannu",
@@ -261,5 +261,14 @@
   "alternative": "Awgrymwch gywiriad heb gyfrif",
   "fieldsHelp": "Defnyddiwch destun plaen. Dim dolenni, cod, gwybodaeth bersonol na manylion waled.",
   "copyReason": "Rheswm",
-  "publicNote": "Gall unrhyw un ddarllen mater GitHub cyhoeddus. Efallai y bydd eich awgrym yn cael ei gyhoeddi yno. Nid oes angen cyfrif."
+  "publicNote": "Gall unrhyw un ddarllen mater GitHub cyhoeddus. Efallai y bydd eich awgrym yn cael ei gyhoeddi yno. Nid oes angen cyfrif.",
+  "cryptoTerms": "Cysyniadau crypto cyffredinol",
+  "protocolTerms": "Cysyniadau Protocol 6529",
+  "sharedUI": "Testun cyffredinol y wefan",
+  "siteUI": "Testun rhyngwyneb 6529.io",
+  "searchGuide": "Mae'r geiriadur yn esbonio cysyniadau crypto a Phrotocol 6529. Mae'r llyfrgell cyfieithu yn dangos yr union eiriau a ddefnyddir ar 6529.io, o fotymau cyffredin i negeseuon am Waves a chasgliadau.",
+  "moreMessages": "Mwy o negeseuon sy'n cyfateb",
+  "messageKey": "Allwedd neges",
+  "messageText": "Geiriad y wefan",
+  "messageLoadError": "Nid oedd modd llwytho negeseuon y wefan. Mae chwilio'r geiriadur ar gael o hyd."
 }

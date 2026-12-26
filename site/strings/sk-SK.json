@@ -7,7 +7,7 @@
   "title": "Kryptoslovník",
   "concepts": "Pojmy",
   "language": "Jazyk",
-  "search": "Hľadať výrazy v angličtine alebo vo zvolenom jazyku",
+  "search": "Hľadať v slovníkových záznamoch a správach webovej stránky podľa znenia alebo kľúča",
   "searchButton": "Hľadať",
   "popular": "Vyskúšať",
   "browse": "Prehliadať podľa témy",
@@ -94,7 +94,7 @@
   "checked": "Zdroj skontrolovaný AI",
   "editorial": "Kontrola zdroja sa vzťahuje iba na anglickú definíciu.",
   "all": "Všetko",
-  "searchBox": "Hľadať v slovníku",
+  "searchBox": "Hľadať pojmy, správy alebo kľúče",
   "total": "Celkový počet záznamov",
   "queue": "Čaká na kontrolu",
   "info": "Ako prispieť",
@@ -261,5 +261,14 @@
   "alternative": "Navrhnite opravu bez účtu",
   "fieldsHelp": "Použite čistý text. Žiadne odkazy, kód, osobné údaje ani údaje o peňaženke.",
   "copyReason": "Dôvod",
-  "publicNote": "Verejné GitHub issue môže čítať ktokoľvek. Váš návrh tam môže byť zverejnený. Účet nie je potrebný."
+  "publicNote": "Verejné GitHub issue môže čítať ktokoľvek. Váš návrh tam môže byť zverejnený. Účet nie je potrebný.",
+  "cryptoTerms": "Všeobecné kryptografické pojmy",
+  "protocolTerms": "Pojmy protokolu 6529",
+  "sharedUI": "Všeobecný text webovej stránky",
+  "siteUI": "Text rozhrania 6529.io",
+  "searchGuide": "Slovník vysvetľuje kryptografické pojmy a pojmy protokolu 6529. Knižnica prekladov zobrazuje presné slová používané na 6529.io, od bežných tlačidiel po správy o Waves a kolekciách.",
+  "moreMessages": "Ďalšie zodpovedajúce správy",
+  "messageKey": "Kľúč správy",
+  "messageText": "Znenie na webovej stránke",
+  "messageLoadError": "Správy webovej stránky sa nepodarilo načítať. Vyhľadávanie v slovníku je stále dostupné."
 }

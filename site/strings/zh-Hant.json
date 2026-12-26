@@ -7,7 +7,7 @@
   "title": "加密貨幣詞典",
   "concepts": "概念",
   "language": "語言",
-  "search": "以英文或所選語言搜尋詞彙",
+  "search": "依字詞或鍵值搜尋字典條目與網站訊息",
   "searchButton": "搜尋",
   "popular": "試試",
   "browse": "依主題瀏覽",
@@ -94,7 +94,7 @@
   "checked": "原文已由 AI 檢查",
   "editorial": "原文檢查僅涵蓋英文定義。",
   "all": "全部",
-  "searchBox": "搜尋字典",
+  "searchBox": "搜尋詞彙、訊息或鍵值",
   "total": "條目總數",
   "queue": "需要審閱",
   "info": "如何貢獻",
@@ -261,5 +261,14 @@
   "alternative": "無需帳號即可提出修正建議",
   "fieldsHelp": "請使用純文字。勿包含連結、程式碼、個人資訊或錢包詳情。",
   "copyReason": "原因",
-  "publicNote": "任何人都能閱讀公開的 GitHub issue。你的建議可能會發布於該處。無需帳號。"
+  "publicNote": "任何人都能閱讀公開的 GitHub issue。你的建議可能會發布於該處。無需帳號。",
+  "cryptoTerms": "一般加密貨幣概念",
+  "protocolTerms": "6529 Protocol 概念",
+  "sharedUI": "一般網站文字",
+  "siteUI": "6529.io 介面文字",
+  "searchGuide": "本字典說明加密貨幣與 6529 Protocol 概念。翻譯庫顯示 6529.io 上使用的確切字詞，從常見按鈕到關於 Waves 與收藏系列的訊息。",
+  "moreMessages": "更多相符訊息",
+  "messageKey": "訊息鍵值",
+  "messageText": "網站用語",
+  "messageLoadError": "無法載入網站訊息。字典搜尋仍可使用。"
 }

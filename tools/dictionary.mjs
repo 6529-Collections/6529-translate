@@ -1,3 +1,4 @@
+import { library } from "../site/messages.mjs";
 import { manualBuilder } from "../site/guide-pages.mjs";
 import { readFileSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -23,6 +24,8 @@ const git = (...args) =>
 export function build({ sample = false } = {}) {
   const commit = git("rev-parse", "HEAD");
   const { meta: m, ids, folders, terms, byTopic } = readData(commit);
+  const messages = library();
+  m.messages = messages.counts;
   m.origin = host;
   if (process.env.ENABLE_CORRECTIONS === "yes") {
     m.corrections = true;
@@ -108,6 +111,7 @@ export function build({ sample = false } = {}) {
       m.guides = Object.keys(guide.titles).filter((k) => k !== "about");
     }
     publish("strings/" + locale + ".json", strings);
+    publish("messages/" + locale + ".json", messages.values(locale));
     const done = new Set(
       m.reviews.filter((r) => r.locale === locale).map((r) => r.id),
     );

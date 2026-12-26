@@ -7,7 +7,7 @@
   "title": "Dulritunarorðabók",
   "concepts": "Hugtök",
   "language": "Tungumál",
-  "search": "Leita að hugtökum á ensku eða völdu tungumáli",
+  "search": "Leita í orðabókinni og skilaboðum vefsíðunnar eftir orðalagi eða lykli",
   "searchButton": "Leita",
   "popular": "Prófaðu",
   "browse": "Skoða eftir efni",
@@ -94,7 +94,7 @@
   "checked": "Heimild yfirfarin af gervigreind",
   "editorial": "Heimildaryfirferðin nær aðeins yfir ensku skilgreininguna.",
   "all": "Allt",
-  "searchBox": "Leita í orðabókinni",
+  "searchBox": "Leita að hugtökum, skilaboðum eða lyklum",
   "total": "Fjöldi færslna",
   "queue": "Þarf yfirferð",
   "info": "Hvernig á að leggja til",
@@ -261,5 +261,14 @@
   "alternative": "Leggðu til leiðréttingu án reiknings",
   "fieldsHelp": "Notaðu venjulegan texta. Engir tenglar, kóði, persónuupplýsingar eða veskiupplýsingar.",
   "copyReason": "Ástæða",
-  "publicNote": "Allir geta lesið opinbert GitHub issue. Tillagan þín gæti birst þar. Enginn reikningur er nauðsynlegur."
+  "publicNote": "Allir geta lesið opinbert GitHub issue. Tillagan þín gæti birst þar. Enginn reikningur er nauðsynlegur.",
+  "cryptoTerms": "Almenn hugtök um dulritun",
+  "protocolTerms": "Hugtök 6529-samskiptareglunnar",
+  "sharedUI": "Almennur texti vefsíðunnar",
+  "siteUI": "Viðmótstexti 6529.io",
+  "searchGuide": "Orðabókin útskýrir dulritunarhugtök og hugtök 6529-samskiptareglunnar. Þýðingasafnið sýnir nákvæm orð sem notuð eru á 6529.io, allt frá algengum hnöppum til skilaboða um Waves og söfn.",
+  "moreMessages": "Fleiri samsvarandi skilaboð",
+  "messageKey": "Lykill skilaboða",
+  "messageText": "Orðalag vefsíðunnar",
+  "messageLoadError": "Ekki tókst að hlaða skilaboðum vefsíðunnar. Leitað er enn hægt í orðabókinni."
 }

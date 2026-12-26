@@ -7,7 +7,7 @@
   "title": "Dizzjunarju kripto",
   "concepts": "Kunċetti",
   "language": "Lingwa",
-  "search": "Fittex termini bl-Ingliż jew bil-lingwa magħżula tiegħek",
+  "search": "Fittex fil-kliem tad-dizzjunarju u fil-messaġġi tas-sit web bil-kliem jew bil-key",
   "searchButton": "Fittex",
   "popular": "Ipprova",
   "browse": "Ibbrażżja skont is-suġġett",
@@ -94,7 +94,7 @@
   "checked": "Sors iċċekkjat mill-AI",
   "editorial": "L-iċċekkjar tas-sors ikopri d-definizzjoni bl-Ingliż biss.",
   "all": "Kollha",
-  "searchBox": "Fittex fid-dizzjunarju",
+  "searchBox": "Fittex termini, messaġġi jew keys",
   "total": "Total ta' entrati",
   "queue": "Jeħtieġ reviżjoni",
   "info": "Kif tikkontribwixxi",
@@ -261,5 +261,14 @@
   "alternative": "Issuġġerixxi korrezzjoni mingħajr kont",
   "fieldsHelp": "Uża test sempliċi. L-ebda links, kodiċi, informazzjoni personali jew dettalji tal-wallet.",
   "copyReason": "Raġuni",
-  "publicNote": "Kulħadd jista' jaqra issue pubbliku fuq GitHub. Is-suġġeriment tiegħek jista' jiġi ppubblikat hemm. M'hemmx bżonn ta' kont."
+  "publicNote": "Kulħadd jista' jaqra issue pubbliku fuq GitHub. Is-suġġeriment tiegħek jista' jiġi ppubblikat hemm. M'hemmx bżonn ta' kont.",
+  "cryptoTerms": "Kunċetti ġenerali tal-kripto",
+  "protocolTerms": "Kunċetti tal-Protokoll 6529",
+  "sharedUI": "Test ġenerali tas-sit web",
+  "siteUI": "Test tal-interface ta' 6529.io",
+  "searchGuide": "Id-dizzjunarju jispjega l-kunċetti tal-kripto u tal-Protokoll 6529. Il-librerija tat-traduzzjonijiet turi l-kliem eżatt użat fuq 6529.io, mill-buttuni komuni sa messaġġi dwar Waves u kollezzjonijiet.",
+  "moreMessages": "Aktar messaġġi li jaqblu",
+  "messageKey": "Key tal-messaġġ",
+  "messageText": "Kliem tas-sit web",
+  "messageLoadError": "Il-messaġġi tas-sit web ma setgħux jitgħabbew. It-tfittxija fid-dizzjunarju għadha disponibbli."
 }

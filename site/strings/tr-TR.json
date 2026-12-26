@@ -7,7 +7,7 @@
   "title": "Kripto sözlüğü",
   "concepts": "Kavramlar",
   "language": "Dil",
-  "search": "İngilizce veya seçtiğiniz dilde terim arayın",
+  "search": "Sözlük girdilerinde ve web sitesi mesajlarında ifade veya anahtara göre ara",
   "searchButton": "Ara",
   "popular": "Dene",
   "browse": "Konuya göre göz at",
@@ -94,7 +94,7 @@
   "checked": "Kaynak yapay zekâ tarafından kontrol edildi",
   "editorial": "Kaynak kontrolü yalnızca İngilizce tanımı kapsar.",
   "all": "Tümü",
-  "searchBox": "Sözlükte ara",
+  "searchBox": "Terim, mesaj veya anahtar ara",
   "total": "Toplam kayıt",
   "queue": "İnceleme gerekiyor",
   "info": "Nasıl katkıda bulunulur",
@@ -261,5 +261,14 @@
   "alternative": "Hesap olmadan düzeltme önerin",
   "fieldsHelp": "Düz metin kullanın. Bağlantı, kod, kişisel bilgi veya cüzdan bilgisi eklemeyin.",
   "copyReason": "Neden",
-  "publicNote": "Herkese açık bir GitHub issue'sunu herkes okuyabilir. Öneriniz orada yayımlanabilir. Hesap gerekmez."
+  "publicNote": "Herkese açık bir GitHub issue'sunu herkes okuyabilir. Öneriniz orada yayımlanabilir. Hesap gerekmez.",
+  "cryptoTerms": "Genel kripto kavramları",
+  "protocolTerms": "6529 Protokolü kavramları",
+  "sharedUI": "Genel web sitesi metni",
+  "siteUI": "6529.io arayüz metni",
+  "searchGuide": "Sözlük, kripto ve 6529 Protokolü kavramlarını açıklar. Çeviri kütüphanesi, yaygın düğmelerden Waves ve koleksiyonlarla ilgili mesajlara kadar 6529.io'da kullanılan tam sözcükleri gösterir.",
+  "moreMessages": "Daha fazla eşleşen mesaj",
+  "messageKey": "Mesaj anahtarı",
+  "messageText": "Web sitesi ifadesi",
+  "messageLoadError": "Web sitesi mesajları yüklenemedi. Sözlük araması hâlâ kullanılabilir."
 }

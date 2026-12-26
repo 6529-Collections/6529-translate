@@ -7,7 +7,7 @@
   "title": "Kriptoszótár",
   "concepts": "Fogalmak",
   "language": "Nyelv",
-  "search": "Kifejezések keresése angolul vagy a kiválasztott nyelven",
+  "search": "Szótárbejegyzések és weboldalüzenetek keresése szöveg vagy kulcs alapján",
   "searchButton": "Keresés",
   "popular": "Próbálja ki",
   "browse": "Böngészés témakör szerint",
@@ -94,7 +94,7 @@
   "checked": "A forrást AI ellenőrizte",
   "editorial": "A forrásellenőrzés csak az angol meghatározásra terjed ki.",
   "all": "Összes",
-  "searchBox": "Keresés a szótárban",
+  "searchBox": "Kifejezések, üzenetek vagy kulcsok keresése",
   "total": "Összes bejegyzés",
   "queue": "Ellenőrzésre vár",
   "info": "Hogyan működj közre",
@@ -261,5 +261,14 @@
   "alternative": "Javasoljon javítást fiók nélkül",
   "fieldsHelp": "Csak egyszerű szöveget használjon. Ne adjon meg linket, kódot, személyes adatot vagy tárcsadatokat.",
   "copyReason": "Indoklás",
-  "publicNote": "Bárki olvashatja a nyilvános GitHub issue-t. A javaslata ott közzétehető. Fiók nem szükséges."
+  "publicNote": "Bárki olvashatja a nyilvános GitHub issue-t. A javaslata ott közzétehető. Fiók nem szükséges.",
+  "cryptoTerms": "Általános kripto fogalmak",
+  "protocolTerms": "6529 Protokoll fogalmak",
+  "sharedUI": "Általános weboldal szöveg",
+  "siteUI": "6529.io felületi szöveg",
+  "searchGuide": "A szótár a kripto és a 6529 Protokoll fogalmait magyarázza. A fordítási könyvtár a 6529.io-n használt pontos szavakat mutatja, az általános gomboktól a Wavesről és a gyűjteményekről szóló üzenetekig.",
+  "moreMessages": "További egyező üzenetek",
+  "messageKey": "Üzenetkulcs",
+  "messageText": "Weboldal szövege",
+  "messageLoadError": "A weboldalüzenetek nem tölthetők be. A szótárkeresés továbbra is elérhető."
 }

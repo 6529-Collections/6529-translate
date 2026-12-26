@@ -52,6 +52,7 @@ export function discovery(m, host, asset, folders, sample = false) {
     batches,
     urls: {
       names: base + "/names/{locale}.json",
+      ...(m.messages ? { messages: base + "/messages/{locale}.json" } : {}),
       records: base + "/data/{batch}/{locale}.json",
       sources: base + "/sources/{batch}.json",
       entry: host + "/term/{id}?lang={locale}",

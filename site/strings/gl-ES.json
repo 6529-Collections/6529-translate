@@ -7,7 +7,7 @@
   "title": "Dicionario cripto",
   "concepts": "Conceptos",
   "language": "Idioma",
-  "search": "Busca termos en inglés ou no idioma seleccionado",
+  "search": "Buscar entradas do dicionario e mensaxes do sitio web por texto ou chave",
   "searchButton": "Buscar",
   "popular": "Probar",
   "browse": "Explorar por tema",
@@ -94,7 +94,7 @@
   "checked": "Fonte comprobada por IA",
   "editorial": "A comprobación da fonte abrangue só a definición en inglés.",
   "all": "Todo",
-  "searchBox": "Buscar no dicionario",
+  "searchBox": "Buscar termos, mensaxes ou chaves",
   "total": "Total de entradas",
   "queue": "Pendente de revisión",
   "info": "Como contribuír",
@@ -261,5 +261,14 @@
   "alternative": "Suxire unha corrección sen conta",
   "fieldsHelp": "Usa texto simple. Sen ligazóns, código, información persoal nin datos de carteira.",
   "copyReason": "Motivo",
-  "publicNote": "Calquera persoa pode ler un issue público de GitHub. A túa suxestión pode publicarse alí. Non fai falta conta."
+  "publicNote": "Calquera persoa pode ler un issue público de GitHub. A túa suxestión pode publicarse alí. Non fai falta conta.",
+  "cryptoTerms": "Conceptos xerais de cripto",
+  "protocolTerms": "Conceptos do Protocolo 6529",
+  "sharedUI": "Texto xeral do sitio web",
+  "siteUI": "Texto da interface de 6529.io",
+  "searchGuide": "O dicionario explica conceptos de cripto e do Protocolo 6529. A biblioteca de traducións mostra as palabras exactas usadas en 6529.io, desde botóns habituais ata mensaxes sobre Waves e coleccións.",
+  "moreMessages": "Máis mensaxes coincidentes",
+  "messageKey": "Chave da mensaxe",
+  "messageText": "Texto do sitio web",
+  "messageLoadError": "Non se puideron cargar as mensaxes do sitio web. A busca no dicionario segue dispoñible."
 }

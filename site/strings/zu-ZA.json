@@ -7,7 +7,7 @@
   "title": "Isichazamazwi se-crypto",
   "concepts": "Imiqondo",
   "language": "Ulimi",
-  "search": "Sesha amagama ngesiNgisi noma ngolimi olukhethiwe",
+  "search": "Sesha okufakiwe kusichazamazwi nemilayezo yewebhusayithi ngamagama noma ngokhiye",
   "searchButton": "Sesha",
   "popular": "Zama",
   "browse": "Phequlula ngesihloko",
@@ -94,7 +94,7 @@
   "checked": "Umthombo uhlolwe yi-AI",
   "editorial": "Ukuhlolwa komthombo kuhlanganisa incazelo yesiNgisi kuphela.",
   "all": "Konke",
-  "searchBox": "Sesha kusichazamazwi",
+  "searchBox": "Sesha amagama, imilayezo noma okhiye",
   "total": "Inani eliphelele lamarekhodi",
   "queue": "Kudinga ukubuyekezwa",
   "info": "Indlela yokufaka isandla",
@@ -261,5 +261,14 @@
   "alternative": "Sikisela ukulungiswa ngaphandle kwe-akhawunti",
   "fieldsHelp": "Sebenzisa umbhalo ojwayelekile. Akukho zixhumanisi, ikhodi, imininingwane yomuntu siqu noma imininingwane yesikhwama.",
   "copyReason": "Isizathu",
-  "publicNote": "Noma ubani angafunda inkinga yomphakathi ye-GitHub. Isiphakamiso sakho singase sishicilelwe lapho. Akudingeki i-akhawunti."
+  "publicNote": "Noma ubani angafunda inkinga yomphakathi ye-GitHub. Isiphakamiso sakho singase sishicilelwe lapho. Akudingeki i-akhawunti.",
+  "cryptoTerms": "Imiqondo ejwayelekile ye-crypto",
+  "protocolTerms": "Imiqondo ye-6529 Protocol",
+  "sharedUI": "Umbhalo wewebhusayithi ojwayelekile",
+  "siteUI": "Isixhumi sikhombisi se-6529.io",
+  "searchGuide": "Isichazamazwi sichaza imiqondo ye-crypto neye-6529 Protocol. Umtapo wokuhumusha ukhombisa amagama aqondile asetshenziswa ku-6529.io, kusukela kumaknopfu ajwayelekile kuya emilayezweni emayelana ne-Waves namaqoqo.",
+  "moreMessages": "Eminye imilayezo efanayo",
+  "messageKey": "Ukhiye womlayezo",
+  "messageText": "Amagama ewebhusayithi",
+  "messageLoadError": "Imilayezo yewebhusayithi ayikwazanga ukulayishwa. Ukusesha kusichazamazwi kusatholakala."
 }

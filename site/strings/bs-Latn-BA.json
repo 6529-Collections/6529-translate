@@ -7,7 +7,7 @@
   "title": "Kripto rječnik",
   "concepts": "Pojmovi",
   "language": "Jezik",
-  "search": "Pretraži pojmove na engleskom ili odabranom jeziku",
+  "search": "Pretraži rječničke unose i poruke web stranice po tekstu ili ključu",
   "searchButton": "Pretraži",
   "popular": "Isprobaj",
   "browse": "Pregledaj po temama",
@@ -94,7 +94,7 @@
   "checked": "Izvor provjerio AI",
   "editorial": "Provjera izvora obuhvata samo englesku definiciju.",
   "all": "Sve",
-  "searchBox": "Pretražite rječnik",
+  "searchBox": "Pretraži pojmove, poruke ili ključeve",
   "total": "Ukupno unosa",
   "queue": "Čeka pregled",
   "info": "Kako doprinijeti",
@@ -261,5 +261,14 @@
   "alternative": "Predložite ispravku bez računa",
   "fieldsHelp": "Koristite običan tekst. Bez linkova, koda, ličnih podataka ili podataka o novčaniku.",
   "copyReason": "Razlog",
-  "publicNote": "Svako može pročitati javni GitHub issue. Vaš prijedlog može biti objavljen tamo. Račun nije potreban."
+  "publicNote": "Svako može pročitati javni GitHub issue. Vaš prijedlog može biti objavljen tamo. Račun nije potreban.",
+  "cryptoTerms": "Opći kripto pojmovi",
+  "protocolTerms": "Koncepti 6529 protokola",
+  "sharedUI": "Opći tekst web stranice",
+  "siteUI": "Tekst sučelja 6529.io",
+  "searchGuide": "Rječnik objašnjava kripto i koncepte 6529 protokola. Biblioteka prijevoda prikazuje tačne riječi koje se koriste na 6529.io, od uobičajenih dugmadi do poruka o Wavesu i kolekcijama.",
+  "moreMessages": "Više odgovarajućih poruka",
+  "messageKey": "Ključ poruke",
+  "messageText": "Tekst web stranice",
+  "messageLoadError": "Poruke web stranice nisu se mogle učitati. Pretraga rječnika je i dalje dostupna."
 }

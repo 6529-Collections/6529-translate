@@ -7,7 +7,7 @@
   "title": "Kryptoordlista",
   "concepts": "Begrepp",
   "language": "Språk",
-  "search": "Sök termer på engelska eller ditt valda språk",
+  "search": "Sök i ordbokens poster och webbplatsens meddelanden efter ordalydelse eller nyckel",
   "searchButton": "Sök",
   "popular": "Prova",
   "browse": "Bläddra efter ämne",
@@ -94,7 +94,7 @@
   "checked": "Källan kontrollerad av AI",
   "editorial": "Källkontrollen omfattar endast den engelska definitionen.",
   "all": "Alla",
-  "searchBox": "Sök i ordlistan",
+  "searchBox": "Sök termer, meddelanden eller nycklar",
   "total": "Totalt antal poster",
   "queue": "Behöver granskas",
   "info": "Så bidrar du",
@@ -261,5 +261,14 @@
   "alternative": "Föreslå en rättelse utan konto",
   "fieldsHelp": "Använd vanlig text. Inga länkar, kod, personuppgifter eller plånboksuppgifter.",
   "copyReason": "Anledning",
-  "publicNote": "Alla kan läsa ett offentligt GitHub-ärende. Ditt förslag kan publiceras där. Inget konto behövs."
+  "publicNote": "Alla kan läsa ett offentligt GitHub-ärende. Ditt förslag kan publiceras där. Inget konto behövs.",
+  "cryptoTerms": "Allmänna kryptobegrepp",
+  "protocolTerms": "Begrepp i 6529-protokollet",
+  "sharedUI": "Allmän webbplatstext",
+  "siteUI": "Gränssnittstext för 6529.io",
+  "searchGuide": "Ordboken förklarar krypto- och 6529-protokollbegrepp. Översättningsbiblioteket visar de exakta orden som används på 6529.io, från vanliga knappar till meddelanden om Waves och samlingar.",
+  "moreMessages": "Fler matchande meddelanden",
+  "messageKey": "Meddelandenyckel",
+  "messageText": "Webbplatsens ordalydelse",
+  "messageLoadError": "Webbplatsens meddelanden kunde inte läsas in. Ordbokssökningen är fortfarande tillgänglig."
 }
