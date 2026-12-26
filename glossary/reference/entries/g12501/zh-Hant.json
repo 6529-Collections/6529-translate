@@ -126,7 +126,7 @@
   "g12625": {"term":"可撤銷授權","definition":"授予人可隨時終止的使用作品或資產的許可，無論是否附有明示條件。","example":"平台授予使用者展示數位藝術品的可撤銷授權，並保留撤回存取權的權利。","distinction":"與無法單方面終止的不可撤銷授權不同，可撤銷授權使持續使用取決於授予人的裁量。"},
   "g12626": {"term":"淨供給量","definition":"扣除永久移出流通的單位（例如銷毀或贖回的單位）後，資產的總流通量。","example":"發行 1,000,000,000 單位並銷毀 200,000,000 單位的代幣，淨供給量為 800,000,000。","distinction":"與計算所有曾創建單位的總發行量不同，淨供給量僅反映永久減少，而非暫時鎖定的數量。"},
   "g12627": {"term":"難度緞帶","definition":"一組挖礦難度的移動平均線，用於視覺化網路競爭與礦工行為隨時間的變化。","example":"分析師觀察難度緞帶在快速擴張期後隨著挖礦難度穩定而收窄。","distinction":"與追蹤市場價值的價格圖表不同，難度緞帶追蹤工作量證明網路上的運算競爭。"},
-  "g12628": {"term":"EntryPoint deposit","definition":"EntryPoint 合約為帳戶或 paymaster 持有的餘額，用於支付使用者操作的 gas 費用。","example":"一個 paymaster 贊助數筆 ERC-4337 使用者操作。EntryPoint 會將每筆操作的 gas 費用記入該 paymaster 的 deposit。","distinction":"deposit 用於支付 gas 費用。paymaster 另行質押的 stake 會保持鎖定，直到 paymaster 要求解鎖且提領延遲期屆滿。"},
+  "g12628": {"term":"EntryPoint 存款","definition":"EntryPoint 合約為帳戶或 paymaster 持有的餘額，用於支付使用者操作的 gas 費用。","example":"一個 paymaster 贊助數筆 ERC-4337 使用者操作。EntryPoint 會將每筆操作的 gas 費用記入該 paymaster 的 deposit。","distinction":"deposit 用於支付 gas 費用。paymaster 另行質押的 stake 會保持鎖定，直到 paymaster 要求解鎖且提領延遲期屆滿。"},
   "g12629": {"term":"升級金鑰","definition":"有權部署系統智慧合約變更的特權憑證或地址，通常由多重簽章或治理流程控制。","example":"升級金鑰由多重簽章持有，任何對協議橋接合約的變更都必須經其批准，才能部署新程式碼。","distinction":"與控制個人資產的一般使用者金鑰不同，升級金鑰控制共享系統的程式碼與規則。"},
   "g12630": {"term":"WebAssembly 解譯器","definition":"在主機環境中執行 WebAssembly 位元組碼指令的執行階段元件，使可攜式智慧合約邏輯能在支援的區塊鏈上運行。","example":"編譯為 WebAssembly 的智慧合約在使用者呼叫其 transfer 函式時於解譯器內執行。","distinction":"與事先翻譯程式碼的編譯器不同，解譯器在呼叫期間逐條執行位元組碼指令。"},
   "g12631": {"term":"交易 ID","definition":"指派給儲存交易的唯一識別碼，記錄用戶端與儲存供應商之間議定的條款。","example":"用戶端使用交易 ID 查詢網路，以確認其檔案已封裝並正在儲存。","distinction":"與指向資料本身的內容識別碼不同，交易 ID 指向特定的儲存協議。"},

@@ -126,7 +126,7 @@
   "g12625": {"term":"可撤销许可","definition":"授予人可随时终止的使用作品或资产的许可，无论是否附带明示条件。","example":"平台授予用户展示数字艺术品的可撤销许可，并保留撤销访问权的权利。","distinction":"与无法单方面终止的不可撤销许可不同，可撤销许可使持续使用取决于授予人的裁量权。"},
   "g12626": {"term":"净供应量","definition":"扣除永久移出流通的单位（如销毁或赎回的单位）后，资产的未偿总量。","example":"一个已发行 1,000,000,000 个单位并销毁 200,000,000 个单位的代币，其净供应量为 800,000,000。","distinction":"与统计所有曾创建单位的发行总量不同，净供应量仅反映永久性减少，不包括临时锁定的数量。"},
   "g12627": {"term":"难度带","definition":"一组挖矿难度的移动平均线，用于可视化网络竞争和矿工行为随时间的变化。","example":"分析师观察难度带在快速扩张期后挖矿难度趋于稳定时收窄。","distinction":"与跟踪市场价值的价格图表不同，难度带跟踪工作量证明网络上的计算竞争。"},
-  "g12628": {"term":"EntryPoint deposit","definition":"EntryPoint 合约为账户或 paymaster 持有的余额，用于支付用户操作的 gas 费用。","example":"一个 paymaster 赞助了若干 ERC-4337 用户操作。EntryPoint 将每个操作的 gas 费用计入该 paymaster 的 deposit。","distinction":"deposit 用于支付 gas 费用。paymaster 单独的 stake 会保持锁定，直到 paymaster 请求解锁且提款延迟期结束。"},
+  "g12628": {"term":"EntryPoint 存款","definition":"EntryPoint 合约为账户或 paymaster 持有的余额，用于支付用户操作的 gas 费用。","example":"一个 paymaster 赞助了若干 ERC-4337 用户操作。EntryPoint 将每个操作的 gas 费用计入该 paymaster 的 deposit。","distinction":"deposit 用于支付 gas 费用。paymaster 单独的 stake 会保持锁定，直到 paymaster 请求解锁且提款延迟期结束。"},
   "g12629": {"term":"升级密钥","definition":"获授权部署系统智能合约变更的特权凭证或地址，通常由多签或治理流程控制。","example":"升级密钥由多签持有，在部署新代码之前，对协议桥接合约的任何变更都必须获得该多签批准。","distinction":"与控制个人资产的普通用户密钥不同，升级密钥控制共享系统的代码和规则。"},
   "g12630": {"term":"WebAssembly 解释器","definition":"在宿主环境中执行 WebAssembly 字节码指令的运行时组件，使可移植的智能合约逻辑能够在受支持的区块链上运行。","example":"编译为 WebAssembly 的智能合约在用户调用其 transfer 函数时在解释器内运行。","distinction":"与提前翻译代码的编译器不同，解释器在调用期间逐条执行字节码指令。"},
   "g12631": {"term":"存储交易 ID","definition":"分配给存储交易的一个唯一标识符，用于记录客户端与存储提供商之间商定的条款。","example":"客户端使用存储交易 ID 查询网络，以确认其文件已被封装并正在被存储。","distinction":"与指向数据本身的内容标识符不同，存储交易 ID 指向具体的存储协议。"},
