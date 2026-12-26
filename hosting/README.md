@@ -50,6 +50,13 @@ transport. The site policy limits scripts, styles, fonts and network requests
 to the same origin. The stack creates no application roles, backend, database
 or connection to a production network. GitHub handles proposed edits.
 
+Set `EDGE_PROTECTION=enabled` before synthesis to add an AWS WAF web ACL and
+two CloudWatch alarms. AWS charges apply. The rules limit sustained requests
+per IP address and use AWS managed lists for IP reputation, known bad inputs
+and common web threats. The alarms track blocked requests and CloudFront
+server errors. Route them to your own incident channel. Configure GuardDuty
+and its S3 protection in the hosting account.
+
 ## Deploy an independent copy on AWS
 
 Use an account you control. AWS charges for hosting, transfers, requests and

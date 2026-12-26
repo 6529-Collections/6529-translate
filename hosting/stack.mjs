@@ -1,3 +1,4 @@
+import { edge } from "./edge.mjs";
 import {
   App,
   Stack,
@@ -16,6 +17,7 @@ export function synth({
   name = "TranslateClone",
   domain = "",
   logs = "",
+  protection = "disabled",
   outdir = "cdk.out",
 } = {}) {
   if (!/^[a-zA-Z][a-zA-Z0-9-]{0,48}$/.test(name))
@@ -60,6 +62,12 @@ export function synth({
   headers.Comment = label + " site policy";
   resources.OAC.Properties.OriginAccessControlConfig.Name = name + "-S3";
   distribution.Comment = label;
+  if (!["enabled", "disabled"].includes(protection))
+    throw Error("Use enabled or disabled for EDGE_PROTECTION");
+  if (protection === "enabled") {
+    Object.assign(resources, edge(name));
+    distribution.WebACLId = { "Fn::GetAtt": ["WebAcl", "Arn"] };
+  }
   if (domain) {
     resources.Certificate.Properties.DomainName = domain;
     distribution.Aliases = [domain];
@@ -108,6 +116,7 @@ if (
     STACK_NAME: name,
     DOMAIN_NAME: domain,
     ACCESS_LOG_BUCKET: logs,
+    EDGE_PROTECTION: protection,
   } = process.env;
-  synth({ name, domain, logs });
+  synth({ name, domain, logs, protection });
 }
