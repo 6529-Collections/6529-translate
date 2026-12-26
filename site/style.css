@@ -248,6 +248,8 @@ h2,
   font-weight: 600;
 }
 .langFlag {
+  /* The shared flag artwork leaves white stripes and fields transparent. */
+  background: white;
   flex: none;
   display: inline-block;
   border-radius: 2px;
