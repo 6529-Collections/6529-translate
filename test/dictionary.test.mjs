@@ -171,3 +171,18 @@ test("The review brief lists only unreviewed, current and available entries and 
   for (const other of ["g00002", "g00003", "g00004"])
     assert(!brief.includes(other));
 });
+
+test("Search results and pagination preserve the comparison on both search paths", () => {
+  for (const path of ["/search", "/search/"]) {
+    assert.equal(route(path, meta)[0], "search");
+    const p = entry("g00001");
+    p.path = path;
+    p.params = new URLSearchParams({ q: "wallet", lang: "en-US" });
+    p.compare = "ja-JP";
+    const html = render(p);
+    assert(html.includes("/term/g00001?lang=en-US&amp;compare=ja-JP"));
+    assert(
+      html.includes(path + "?lang=en-US&amp;compare=ja-JP&amp;page=2#q=wallet"),
+    );
+  }
+});

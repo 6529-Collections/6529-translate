@@ -134,7 +134,11 @@ export function render({
       !path.startsWith("/language/")
     )
       q.set("lang", l);
-    if (c && path.startsWith("/term/")) q.set("compare", c);
+    if (
+      c &&
+      (path.startsWith("/term/") || path === "/search" || path === "/search/")
+    )
+      q.set("compare", c);
     for (const [k, v] of Object.entries(values)) if (v) q.set(k, v);
     return esc(path + (q.size ? "?" + q : ""));
   };

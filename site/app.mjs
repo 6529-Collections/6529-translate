@@ -9,11 +9,17 @@ const data = async (path) => {
 let strings;
 async function start() {
   const params = new URLSearchParams(location.search);
-  if (location.pathname === "/search" && location.hash.startsWith("#q=")) {
-    params.set("q", new URLSearchParams(location.hash.slice(1)).get("q"));
-  }
   const m = await data("index.json");
   const [page, id] = route(location.pathname, m);
+  if (page === "search") {
+    const readQuery = () =>
+      new URLSearchParams(location.hash.slice(1)).get("q");
+    const original = readQuery();
+    if (original !== null) params.set("q", original);
+    window.addEventListener("hashchange", () => {
+      if (readQuery() !== original) location.reload();
+    });
+  }
   const valid = (l) => Object.hasOwn(m.languages, l);
   let saved;
   try {
@@ -32,7 +38,9 @@ async function start() {
           : "en-US";
   const other = params.get("compare");
   const compare =
-    valid(other) && other !== locale && page === "term" ? other : "";
+    valid(other) && other !== locale && (page === "term" || page === "search")
+      ? other
+      : "";
   const asset = base.pathname.slice(0, -1);
   const options = {
     meta: m,
@@ -189,7 +197,12 @@ async function start() {
       opt.id = "match-" + item;
       opt.setAttribute("role", "option");
       opt.setAttribute("aria-selected", "false");
-      opt.dataset.href = "/term/" + item + "?lang=" + locale;
+      opt.dataset.href =
+        "/term/" +
+        item +
+        "?lang=" +
+        locale +
+        (compare ? "&compare=" + compare : "");
       const word = document.createElement("bdi");
       word.textContent = names[i];
       const context = document.createElement("small");
@@ -241,13 +254,14 @@ async function start() {
     event.preventDefault();
     const target = new URL("/search", location.origin);
     target.searchParams.set("lang", locale);
+    if (compare) target.searchParams.set("compare", compare);
     target.hash = new URLSearchParams({ q: input.value.trim() }).toString();
     if (
       location.pathname === target.pathname &&
       location.search === target.search
     ) {
-      history.pushState(null, "", target);
-      location.reload();
+      if (location.hash !== target.hash) location.assign(target);
+      else location.reload();
     } else location.assign(target);
   });
 }
