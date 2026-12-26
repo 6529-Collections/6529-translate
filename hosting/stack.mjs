@@ -48,6 +48,13 @@ export function synth({
     allowedPattern: "[A-Za-z0-9_-]{1,96}",
     default: "preview",
   });
+  new CfnParameter(stack, "TermRoutes", {
+    type: "String",
+    default: "none",
+    maxLength: 3400,
+    allowedPattern:
+      "none|[a-f0-9]{40}(?:;[a-f0-9]{40}:(?:[0-9]{5},)*[0-9]{5})*",
+  });
   // Keep resource names and relationships stable when importing an existing release.
   const resources = JSON.parse(read("resources.json"));
   const distribution = resources.Distribution.Properties.DistributionConfig;

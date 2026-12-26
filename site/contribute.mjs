@@ -3,7 +3,13 @@ const privateReport = repo + "/security/advisories/new";
 const guide = repo + "/blob/main/glossary/reference/CONTRIBUTE.md";
 
 // Carry only public identifiers into GitHub, never a search term or reader input.
-export function contributionLinks({ id, locale, commit, partSize = 250 }) {
+export function contributionLinks({
+  id,
+  locale,
+  commit,
+  partSize = 250,
+  staticTerm = false,
+}) {
   if (
     typeof id !== "string" ||
     !/^g\d{5}$/.test(id) ||
@@ -22,7 +28,7 @@ export function contributionLinks({ id, locale, commit, partSize = 250 }) {
   const index = Number(id.slice(1)) - 1;
   const first = "g" + String(index - (index % partSize) + 1).padStart(5, "0");
   const path = `glossary/reference/entries/${first}/${locale}.json#L${(index % partSize) + 2}`;
-  const source = `${repo}/blob/${commit}/${path}`;
+  const source = `${repo}/blob/${staticTerm ? "main" : commit}/${path}`;
   const edit = `${repo}/edit/main/${path}`;
   const query = encodeURIComponent('"' + id + '"');
   const search = `${repo}/issues?q=${query}`;

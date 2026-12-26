@@ -72,6 +72,8 @@ def names(index, assets):
         *(assets + x for x in ("style.css", "6529.svg", "montserrat.woff2", "OFL.txt",
                                "app.mjs", "views.mjs", "contribute.mjs", "index.json")),
     }
+    if index.get("reader")==1:
+        expected.update("reader/"+file for file in ("app.mjs","style.css","6529.svg","montserrat.woff2"))
     if "guides" in index:
         expected.update({"docs.html", "license.html"})
         for page in index["guides"]:
@@ -97,6 +99,72 @@ def linked(path):
     return path.is_symlink() or path.is_junction()
 
 
+TERM = re.compile(r"term/g([0-9]{5})\.html")
+ROUTES = r"none|[a-f0-9]{40}(?:;[a-f0-9]{40}:(?:[0-9]{5},)*[0-9]{5})*"
+
+
+def decode(routes, commit, count):
+    require(len(routes) <= 3400 and re.fullmatch(ROUTES, routes), "Invalid term routes")
+    base, *groups = routes.split(";")
+    by_id = {f"{i:05d}": commit if base == "none" else base for i in range(1, count + 1)}
+    seen = set()
+    for group in groups:
+        sha, ids = group.split(":")
+        for number in ids.split(","):
+            require(number in by_id and number not in seen, "Invalid or duplicate term ID")
+            seen.add(number)
+            by_id[number] = sha
+    require(len(set(by_id.values())) <= 16, "Too many term releases")
+    return by_id
+
+
+def encode(by_id):
+    groups = {}
+    for number, sha in sorted(by_id.items()):
+        groups.setdefault(sha, []).append(number)
+    base = max(groups, key=lambda sha: len(groups[sha]))
+    if len(groups) > 16:
+        return "none"
+    value = base + "".join(";" + sha + ":" + ",".join(ids)
+                           for sha, ids in groups.items() if sha != base)
+    return value if len(value) <= 3400 else "none"
+
+
+def path_for(number, sha):
+    return f"releases/{sha}/term/g{number}.html"
+
+
+def terms_at(s3, bucket, releases):
+    pages = s3.get_paginator("list_objects_v2")
+    return {obj["Key"]: obj["ETag"].strip('"')
+            for sha in sorted(set(releases))
+            for page in pages.paginate(Bucket=bucket, Prefix=f"releases/{sha}/term/")
+            for obj in page.get("Contents", []) if obj["Size"] > 0}
+
+
+def plan(s3, bucket, commit, previous, routes, paths):
+    prefix = "releases/" + commit + "/"
+    terms = {m[1]: path for key, path in paths.items()
+             if (m := TERM.fullmatch(key.removeprefix(prefix)))}
+    count = len(terms)
+    if routes == "none":
+        return "none"
+    old = decode(routes, previous, count)
+    known = terms_at(s3, bucket, old.values())
+    choice = {}
+    for number, path in terms.items():
+        digest = hashlib.md5(path.read_bytes(), usedforsecurity=False).hexdigest()
+        choice[number] = old[number] if known.get(path_for(number, old[number])) == digest else commit
+    value = encode(choice)
+    if value != "none":
+        require(decode(value, commit, count) == choice, "Inconsistent term routes")
+        for number, sha in choice.items():
+            if sha != commit:
+                del paths[path_for(number, commit)]
+    print("Uploading", sum(sha == commit for sha in choice.values()) if value != "none" else count,
+          "of", count, "term pages", flush=True)
+    return value
+
 def upload(client, bucket, commit, paths, workers):
     def inventory():
         pages = client.get_paginator("list_objects_v2")
@@ -112,7 +180,8 @@ def upload(client, bucket, commit, paths, workers):
         file = paths[key]
         raw = file.read_bytes()
         if file.suffix == ".html":
-            require(f'name="release" content="{commit}"'.encode() in raw, "Stale page " + key)
+            stamp = "reader" if "/term/" in key and b'src="/reader/app.mjs"' in raw else commit
+            require(f'name="release" content="{stamp}"'.encode() in raw, "Stale page " + key)
         # CloudFront negotiates gzip or Brotli with the reader. Keep identity available.
         body = raw
         digest = hashlib.md5(body, usedforsecurity=False).digest()
@@ -140,6 +209,11 @@ def upload(client, bucket, commit, paths, workers):
                 print("Verified", len(checked), flush=True)
     require(inventory() == checked, "Uploaded inventory differs")
     print("Complete", commit, len(checked), "objects")
+
+
+def current_routes(cf, sid):
+    stack, = cf.describe_stacks(StackName=sid)["Stacks"]
+    return next((p["ParameterValue"] for p in stack["Parameters"] if p["ParameterKey"] == "TermRoutes"), None)
 
 
 def main(argv=None):
@@ -192,7 +266,23 @@ def main(argv=None):
     s3 = session.client("s3", config=Config(max_pool_connections=36, retries={"mode": "standard"}))
     if args.action == "upload":
         require(outputs["ReleaseId"] != args.commit, "Already live")
-        upload(s3, bucket, args.commit, files(args.commit, args.domain), args.workers)
+        paths = files(args.commit, args.domain)
+        assets = f"assets/{args.commit}/"
+        if read(paths[assets+"index.json"]).get("reader")==1:
+            previous = outputs["ReleaseId"]
+            routes = current_routes(cf, sid)
+            require(routes is not None, "Install the incremental selector first")
+            etags = {m[1]: hashlib.md5(path.read_bytes(), usedforsecurity=False).hexdigest()
+                     for key, path in paths.items()
+                     if (m := TERM.fullmatch(key.removeprefix(f"releases/{args.commit}/")))}
+            value = plan(s3, bucket, args.commit, previous, routes, paths)
+            if value == "none":
+                value = args.commit
+            receipt = ROOT / "dist" / (args.commit + ".json")
+            require(not linked(receipt), "Unexpected receipt link")
+            receipt.write_bytes(json.dumps(dict(routes=value, terms=etags), sort_keys=True).encode())
+            paths[assets+"routes.json"] = receipt
+        upload(s3, bucket, args.commit, paths, args.workers)
         return
     require(outputs["ReleaseId"] == args.expected and args.expected != args.commit,
             "Check the current release")
@@ -203,20 +293,41 @@ def main(argv=None):
     index = json.loads(gzip.decompress(payload) if response.get("ContentEncoding") == "gzip" else payload)
     require(index["commit"] == args.commit, "Wrong asset release")
     expected = {k if k.startswith(assets) else release + k for k in names(index, assets)}
+    parameters = [{"ParameterKey":"ReleaseId","ParameterValue":args.commit}]
+    routes = "none"
+    sample = release+"term/g00124.html"
+    if index.get("reader")==1:
+        receipt = json.load(s3.get_object(Bucket=bucket,Key=assets+"routes.json")["Body"])
+        expected.add(assets+"routes.json")
+        routes = receipt["routes"]
+        by_id = decode(routes,args.commit,index["count"])
+        known = terms_at(s3,bucket,by_id.values())
+        for number, sha in by_id.items():
+            target = path_for(number, sha)
+            require(known.get(target) == receipt["terms"][number] and target in known,
+                    "Term inventory mismatch " + number)
+            if sha != args.commit:
+                expected.remove(path_for(number,args.commit))
+        sample = path_for("00124",by_id["00124"])
+    if current_routes(cf,sid) is not None:
+        parameters.append({"ParameterKey":"TermRoutes","ParameterValue":routes})
+    else:
+        require(routes=="none","Missing term selector")
     pages = s3.get_paginator("list_objects_v2")
     present = {obj["Key"] for prefix in (assets, release)
                for page in pages.paginate(Bucket=bucket, Prefix=prefix)
                for obj in page.get("Contents", []) if obj["Size"] > 0}
     require(present == expected, "Verify the complete inventory with the matching release tool")
-    for path in ("index.html", "404.html", "term/g00124.html", "version.json"):
-        obj = s3.head_object(Bucket=bucket, Key=f"releases/{args.commit}/{path}")
+    for path in (release+"index.html", release+"404.html", sample, release+"version.json"):
+        obj = s3.head_object(Bucket=bucket, Key=path)
         require(obj["ContentLength"] and obj["ServerSideEncryption"] == "AES256", "Incomplete release")
     require(current() == (sid, outputs), "Stack changed")
     request = "translate-" + uuid.uuid4().hex
     cf.update_stack(StackName=sid, UsePreviousTemplate=True, ClientRequestToken=request,
-                    Parameters=[{"ParameterKey": "ReleaseId", "ParameterValue": args.commit}])
+                    Parameters=parameters)
     cf.get_waiter("stack_update_complete").wait(StackName=sid)
-    require(current()[1]["ReleaseId"] == args.commit, "Unexpected live release")
+    require(current()[1]["ReleaseId"] == args.commit and
+            (current_routes(cf,sid) or "none")==routes, "Unexpected live release")
     result = front.create_invalidation(DistributionId=distribution, InvalidationBatch={
         "CallerReference": request, "Paths": {"Quantity": 1, "Items": ["/*"]}})
     front.get_waiter("invalidation_completed").wait(

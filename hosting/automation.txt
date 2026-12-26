@@ -45,3 +45,26 @@ on failure. Do not start another switch while one is in progress.
 When the selection code or inventory format changes, review and update the
 publisher stack before changing the website output. Keep it compatible with
 the previous release until the new release has passed public checks.
+
+Publishing changes to dictionary entries
+
+Install the selector with the TermRoutes stack parameter and update the
+promotion function before publishing a build that includes reader files.
+Keep ReleaseId unchanged during the infrastructure update. The default
+TermRoutes value of none uses the original full release layout.
+
+The first reader release uploads every term page. For later builds the
+publisher compares each page with its immutable S3 object using the ETag
+of a single-part encrypted upload. Only changed term pages are uploaded.
+The rest of the site and the locale data are still built and published
+together on every release. The browser starts the reader from the active
+release and imports that release's versioned code and data.
+
+A receipt in assets/<commit>/routes.json lists the selected term versions
+and their expected file checksums. The promotion function verifies the
+complete inventory including unchanged pages before moving the selector.
+Selecting a previous release restores its own mapping. Keep the releases
+that supply referenced pages. Never expire objects by age alone.
+
+If the selector would exceed 3,400 characters or use more than 16 release
+versions, the publisher starts a fresh baseline with all term pages.
