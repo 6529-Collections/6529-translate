@@ -1553,7 +1553,7 @@ export function render({
           attrs +
           ">" +
           (paired
-            ? '<span class="fieldLanguage" lang="' +
+            ? '<span class="fieldLanguage" aria-hidden="true" lang="' +
               actual +
               '">' +
               esc(langs[actual].native) +

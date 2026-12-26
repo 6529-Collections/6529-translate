@@ -260,6 +260,7 @@ test("Comparison headings follow their own language and duplicate names are show
   p.records[p.locale] = p.records["en-US"];
   p.records[p.compare] = p.records["en-US"];
   const html = render(p);
+  assert.equal(html.split('class="fieldLanguage" aria-hidden="true"').length - 1, 6);
   const fields = [
     ...html.matchAll(
       /<div class="pairField" lang="([^"]+)"[^>]*>.*?<h2 class="field" aria-label="([^"]+)">([^<]+)<\/h2>/g,
