@@ -323,6 +323,57 @@ test("sitewide amounts preserve decimal values and distinguish ETH from WETH", (
   assert.throws(() => check("Fee 2.5%", "Gebühr 5,2 %"), /Decimal mismatch/);
 });
 
+test("the month of a date may be a number where the language writes it that way", () => {
+  const check = (locale, english, text) => checkStrings({ date: english }, locale, { date: text }, false, "sitewide");
+  const english = "Deployed: 11 December 2026";
+  check("ja-JP", english, "デプロイ：2026年12月11日");
+  check("ko-KR", english, "배포: 2026년 12월 11일");
+  check("vi-VN", english, "Triển khai: ngày 11 tháng 12 năm 2026");
+  check("zh-Hans", english, "部署：2026年12月11日");
+  check("zh-Hant", english, "部署：2026年12月11日");
+  check("zh-Hant", english, "部署：2026 年 12 月 11 日");
+  check("ja-JP", "Released on Monday 29th April 2024.", "2024年4月29日（月）公開。");
+  check("ko-KR", "In February 2023", "2023년 2월");
+  check("zh-Hant", "About $31 (November 2026)", "約 31 美元（2026 年 11 月）");
+  check("vi-VN", "In use since November", "Được dùng từ tháng 11");
+  // The month in words stays valid.
+  check("ja-JP", english, "デプロイ：2026年十二月11日");
+  assert.throws(() => check("ja-JP", english, "デプロイ：2026年11月11日"), /Number mismatch/);
+  assert.throws(() => check("zh-Hans", english, "部署：2026年12月12日"), /Number mismatch/);
+  assert.throws(() => check("vi-VN", english, "Triển khai: tháng 12 năm 2026"), /Number mismatch/);
+  // Other languages keep the month's name.
+  assert.throws(() => check("de-DE", english, "Bereitgestellt: 11. 12. 2026"), /Number mismatch/);
+});
+
+test("a month's number needs a named month with the same day in English", () => {
+  const check = (locale, english, text) => checkStrings({ date: english }, locale, { date: text }, false, "sitewide");
+  // "May" is not always a month, and a duration never is.
+  assert.throws(() => check("ja-JP", "May be out of date.", "古い可能性があります。5月。"), /Number mismatch/);
+  assert.throws(() => check("ja-JP", "Wait a few months", "3月お待ちください"), /Number mismatch/);
+  check("ko-KR", "Wait 3 months", "3개월 기다리세요");
+  // Every month belongs to its own day.
+  const two = "From 10 May to 20 June 2026";
+  check("ja-JP", two, "2026年5月10日から6月20日まで");
+  check("vi-VN", two, "Từ ngày 10 tháng 5 đến ngày 20 tháng 6 năm 2026");
+  assert.throws(() => check("ja-JP", two, "2026年5月10日から5月20日まで"), /Number mismatch/);
+  assert.throws(() => check("ja-JP", two, "2026年6月10日から5月20日まで"), /Number mismatch/);
+  assert.throws(() => check("vi-VN", two, "Từ ngày 10 tháng 6 đến ngày 20 tháng 5 năm 2026"), /Number mismatch/);
+  // One name can cover two days, with its number written once or twice.
+  const days = "On 22 and 23 November 2026";
+  check("zh-Hans", days, "2026年11月22日和11月23日");
+  check("zh-Hans", days, "2026年11月22日和23日");
+  assert.throws(() => check("zh-Hans", days, "2026年11月22日和12月23日"), /Number mismatch/);
+  // A date that is a number in English is compared as it is, also beside a named one.
+  for (const [locale, text] of [
+    ["ja-JP", "2026年12月11日"], ["ko-KR", "2026년 12월 11일"],
+    ["vi-VN", "ngày 11 tháng 12 năm 2026"], ["zh-Hans", "2026年12月11日"], ["zh-Hant", "2026年12月11日"],
+  ]) {
+    check(locale, "Deployed: 2026-12-11", text);
+    check(locale, "11 December 2026 (2026-12-11)", text + " (2026-12-11)");
+    assert.throws(() => check(locale, "Deployed: 2026-12-11", text.replace("12", "10")), /Number mismatch/);
+  }
+});
+
 test("sitewide amounts stay paired with their own asset in either order", () => {
   const check = (source, value) => checkStrings({ pay: source }, "de-DE", { pay: value }, false, "sitewide");
   const source = "Pay 1 ETH and 2 WETH";
