@@ -16,14 +16,14 @@ test("status lists every manifest locale and counts inherited entries", () => {
   for (const entry of readdirSync(root, { withFileTypes: true })) {
     if (!entry.isDirectory()) continue;
     const read = (file) => JSON.parse(readFileSync(new URL(entry.name + "/" + file, root), "utf8"));
-    const source = Object.keys(read("en-US.json")).length;
+    const sourceKeys = Object.keys(read("en-US.json"));
     for (const locale of Object.keys(read("manifest.json").locales)) {
       const entries = read(locale + ".json");
       const count = Object.keys(entries).length;
       const matches = rows.filter(([name, code]) => name === entry.name && code === locale);
       assert.equal(matches.length, 1);
       assert.deepEqual(matches[0].slice(2, 5).map(Number), [
-        count, source, Object.keys(read("en-US.json")).filter(
+        count, sourceKeys.length, sourceKeys.filter(
           (key) => !Object.hasOwn(entries, key),
         ).length,
       ]);
