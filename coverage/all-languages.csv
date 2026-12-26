@@ -1,0 +1,2653 @@
+Rank,Language or group,ISO 639-3,Estimated native speakers,World share,Translate options,Estimate
+1,Mandarin Chinese,cmn,920000000,11.37%,"zh-Hans, zh-Hant",Reported
+2,Spanish,spa,490000000,6.06%,es-ES,Reported
+3,English,eng,373000000,4.61%,"en-GB, en-US",Reported
+4,Arabic,ara,360000000,4.45%,ar,Reported
+5,Hindi,hin,320000000,3.95%,hi-IN,Reported
+6,Bengali,ben,240000000,2.97%,bn-BD,Reported
+7,Portuguese,por,230000000,2.84%,pt-BR,Reported
+8,Russian,rus,150000000,1.85%,ru-RU,Reported
+9,Japanese,jpn,128000000,1.58%,ja-JP,Reported
+10,Eastern Punjabi,pan,113000000,1.40%,pa-Guru-IN,Reported
+11,German,deu,95000000,1.17%,de-DE,Reported
+12,Yue Chinese (includes Cantonese),yue,86000000,1.06%,None,Reported
+13,Marathi,mar,83000000,1.03%,mr-IN,Reported
+14,Javanese,jav,82000000,1.01%,jv-ID,Reported
+15,Turkish,tur,82000000,1.01%,tr-TR,Reported
+16,Persian,fas,81000000,1.00%,fa-IR,Reported
+17,Telugu,tel,81000000,1.00%,te-IN,Reported
+18,French,fra,80000000,0.99%,fr-FR,Reported
+19,Korean,kor,80000000,0.99%,ko-KR,Reported
+20,Wu Chinese,wuu,80000000,0.99%,None,Reported
+21,Tamil,tam,78000000,0.96%,ta-IN,Reported
+22,Malay (includes Indonesian),msa,77000000,0.95%,"id-ID, ms-MY",Reported
+23,Vietnamese,vie,76000000,0.94%,vi-VN,Reported
+24,Thai,tha,70000000,0.87%,th-TH,Reported
+25,Urdu,urd,70000000,0.87%,ur-PK,Reported
+26,Italian,ita,65000000,0.80%,it-IT,Reported
+27,Jin Chinese,cjy,63000000,0.78%,None,Reported
+28,Igbo,ibo,60000000,0.74%,None,Reported
+29,Min Nan Chinese,nan,59000000,0.73%,None,Reported
+30,Gujarati,guj,57000000,0.70%,gu-IN,Reported
+31,Bhojpuri,bho,51000000,0.63%,None,Reported
+32,Hausa,hau,51000000,0.63%,None,Reported
+33,Yoruba,yor,50000000,0.62%,None,Reported
+34,Hakka Chinese,hak,48000000,0.59%,None,Reported
+35,Kannada,kan,43000000,0.53%,kn-IN,Reported
+36,Sundanese,sun,42000000,0.52%,None,Reported
+37,Polish,pol,40000000,0.49%,pl-PL,Reported
+38,Xiang Chinese,hsn,38000000,0.47%,None,Reported
+39,Malayalam,mal,38000000,0.47%,ml-IN,Reported
+40,Oromo,orm,37000000,0.46%,None,Reported
+41,Odia,ori,35000000,0.43%,or-IN,Reported
+42,Maithili,mai,34000000,0.42%,None,Reported
+43,Burmese,mya,33000000,0.41%,my-MM,Reported
+44,Uzbek,uzb,33000000,0.41%,uz-Latn-UZ,Reported
+45,Amharic,amh,32000000,0.40%,None,Reported
+46,Sindhi,snd,32000000,0.40%,None,Reported
+47,Nigerian Pidgin,pcm,30000000,0.37%,None,Reported
+48,Filipino,fil,28000000,0.35%,fil-PH,Reported
+49,Ukrainian,ukr,27000000,0.33%,uk-UA,Reported
+50,Saraiki,skr,26000000,0.32%,None,Reported
+51,Fula,ful,25000000,0.31%,None,Reported
+52,Kurdish,kur,25000000,0.31%,None,Reported
+53,Malagasy,mlg,25000000,0.31%,None,Reported
+54,Dutch,nld,25000000,0.31%,nl-NL,Reported
+55,Azerbaijani,aze,24000000,0.30%,az-Latn-AZ,Reported
+56,Romanian,ron,24000000,0.30%,ro-RO,Reported
+57,Cebuano,ceb,22000000,0.27%,None,Reported
+58,Gan Chinese,gan,22000000,0.27%,None,Reported
+59,Somali,som,22000000,0.27%,None,Reported
+60,Lao,lao,20000000,0.25%,lo-LA,Reported
+61,Kinshasa Lingala,lin,20000000,0.25%,None,Reported
+62,Swahili,swa,20000000,0.25%,sw-KE,Reported
+63,Chhattisgarhi,hne,18000000,0.22%,None,Reported
+64,Rajasthani,raj,18000000,0.22%,None,Reported
+65,Hungarian,hun,17000000,0.21%,hu-HU,Reported
+66,Dyula,dyu,16000000,0.20%,None,Reported
+67,Central Khmer,khm,16000000,0.20%,None,Reported
+68,Nepali,npi,16000000,0.20%,ne-NP,Reported
+69,Sinhala,sin,16000000,0.20%,si-LK,Reported
+70,Northern Daic,zha,16000000,0.20%,None,Reported
+71,Assamese,asm,15000000,0.19%,as-IN,Reported
+72,Chittagonian,ctg,15000000,0.19%,None,Reported
+73,Kinyarwanda,kin,15000000,0.19%,None,Reported
+74,Rangpuri,rkt,15000000,0.19%,None,Reported
+75,Northeastern Thai,tts,15000000,0.19%,None,Reported
+76,Bambara,bam,14000000,0.17%,None,Reported
+77,Bavarian,bar,14000000,0.17%,None,Reported
+78,Sepedi,nso,14000000,0.17%,None,Reported
+79,Southern Sotho,sot,14000000,0.17%,None,Reported
+80,Akan,aka,13000000,0.16%,None,Reported
+81,Haryanvi,bgc,13000000,0.16%,None,Reported
+82,Deccan,dcc,13000000,0.16%,None,Reported
+83,Modern Greek,ell,13000000,0.16%,el-GR,Reported
+84,Kazakh,kaz,13000000,0.16%,kk-Cyrl-KZ,Reported
+85,Magahi,mag,13000000,0.16%,None,Reported
+86,Pashto,pus,13000000,0.16%,None,Reported
+87,Tsonga,tso,13000000,0.16%,None,Reported
+88,Dagbani,dag,12000000,0.15%,None,Reported
+89,Haitian,hat,12000000,0.15%,None,Reported
+90,Nyanja,nya,12000000,0.15%,None,Reported
+91,Serbian Standard,srp,12000000,0.15%,sr-Cyrl-RS,Reported
+92,Zulu,zul,12000000,0.15%,zu-ZA,Reported
+93,Rundi,run,11000000,0.14%,None,Reported
+94,Turkmen,tuk,11000000,0.14%,None,Reported
+95,Kanauji,bjj,10000000,0.12%,None,Reported
+96,Min Dong Chinese,cdo,10000000,0.12%,None,Reported
+97,Czech,ces,10000000,0.12%,cs-CZ,Reported
+98,Min Bei Chinese,mnp,10000000,0.12%,None,Reported
+99,Swedish,swe,10000000,0.12%,sv-SE,Reported
+100,Sylheti,syl,10000000,0.12%,None,Reported
+101,Uyghur,uig,10000000,0.12%,None,Reported
+102,Ostfränkisch,vmf,10000000,0.12%,None,Reported
+103,Xhosa,xho,10000000,0.12%,None,Reported
+104,Bosnian Standard,bos,9000000,0.11%,bs-Latn-BA,Reported
+105,Iloko,ilo,9000000,0.11%,None,Reported
+106,Kalenjin,kln,9000000,0.11%,None,Reported
+107,Quechua,que,9000000,0.11%,None,Reported
+108,Shona,sna,9000000,0.11%,None,Reported
+109,Tigrinya,tir,9000000,0.11%,None,Reported
+110,Maay,ymm,9000000,0.11%,None,Reported
+111,Balochi,bal,8000000,0.10%,None,Reported
+112,Bagheli,bfy,8000000,0.10%,None,Reported
+113,Kanuri,kau,8000000,0.10%,None,Reported
+114,Kirghiz,kir,8000000,0.10%,ky-KG,Reported
+115,Marwari,mwr,8000000,0.10%,None,Reported
+116,Sukuma,suk,8000000,0.10%,None,Reported
+117,Tajik,tgk,8000000,0.10%,None,Reported
+118,Tswana,tsn,8000000,0.10%,None,Reported
+119,Afrikaans,afr,7000000,0.09%,af-ZA,Reported
+120,Bulgarian,bul,7000000,0.09%,bg-BG,Reported
+121,Hiligaynon,hil,7000000,0.09%,None,Reported
+122,Kashmiri,kas,7000000,0.09%,None,Reported
+123,Kikuyu,kik,7000000,0.09%,None,Reported
+124,Madurese,mad,7000000,0.09%,None,Reported
+125,Makhuwa-Meetto,mgh,7000000,0.09%,None,Reported
+126,Mossi,mos,7000000,0.09%,None,Reported
+127,Santali,sat,7000000,0.09%,None,Reported
+128,Umbundu,umb,7000000,0.09%,None,Reported
+129,Varhadi-Nagpuri,vah,7000000,0.09%,None,Reported
+130,Makhuwa,vmw,7000000,0.09%,None,Reported
+131,Wolaytta,wal,7000000,0.09%,None,Reported
+132,Eastern Armenian,hye,6000000,0.07%,hy-AM,Reported
+133,Kabyle,kab,6000000,0.07%,None,Reported
+134,Kongo,kon,6000000,0.07%,None,Reported
+135,Lambadi,lmn,6000000,0.07%,None,Reported
+136,Luba-Lulua,lua,6000000,0.07%,None,Reported
+137,Mazanderani,mzn,6000000,0.07%,None,Reported
+138,Continental Southern Italian,nap,6000000,0.07%,None,Reported
+139,Northern Thai,nod,6000000,0.07%,None,Reported
+140,Albanian,sqi,6000000,0.07%,sq-AL,Reported
+141,Belarusian,bel,5000000,0.06%,None,Reported
+142,Betawi,bew,5000000,0.06%,None,Reported
+143,Buginese,bug,5000000,0.06%,None,Reported
+144,Hui Chinese,czh,5000000,0.06%,None,Reported
+145,Danish,dan,5000000,0.06%,da-DK,Reported
+146,Finnish,fin,5000000,0.06%,fi-FI,Reported
+147,Ghanaian Pidgin English,gpe,5000000,0.06%,None,Reported
+148,Guarani,grn,5000000,0.06%,None,Reported
+149,Central Alemannic,gsw,5000000,0.06%,None,Reported
+150,Kituba (Democratic Republic of Congo),ktu,5000000,0.06%,None,Reported
+151,Makasar,mak,5000000,0.06%,None,Reported
+152,Kituba (Congo),mkw,5000000,0.06%,None,Reported
+153,Mongolian,mon,5000000,0.06%,mn-Cyrl-MN,Reported
+154,Norwegian,nor,5000000,0.06%,nb-NO,Reported
+155,Tachelhit,shi,5000000,0.06%,None,Reported
+156,Slovak,slk,5000000,0.06%,sk-SK,Reported
+157,Tiv,tiv,5000000,0.06%,None,Reported
+158,Acehnese,ace,4000000,0.05%,None,Reported
+159,Awadhi,awa,4000000,0.05%,None,Reported
+160,Baoulé,bci,4000000,0.05%,None,Reported
+161,Bemba (Zambia),bem,4000000,0.05%,None,Reported
+162,Bangala,bxg,4000000,0.05%,None,Reported
+163,Catalan,cat,4000000,0.05%,ca-ES,Reported
+164,Zarma-Kaado,dje,4000000,0.05%,None,Reported
+165,Ewe,ewe,4000000,0.05%,None,Reported
+166,Modern Hebrew,heb,4000000,0.05%,he-IL,Reported
+167,Northern Hindko,hno,4000000,0.05%,None,Reported
+168,Croatian Standard,hrv,4000000,0.05%,hr-HR,Reported
+169,Kamba (Kenya),kam,4000000,0.05%,None,Reported
+170,Georgian,kat,4000000,0.05%,ka-GE,Reported
+171,Kimbundu,kmb,4000000,0.05%,None,Reported
+172,Konkanic,kok,4000000,0.05%,None,Reported
+173,Krio,kri,4000000,0.05%,None,Reported
+174,Lombard,lmo,4000000,0.05%,None,Reported
+175,Ganda,lug,4000000,0.05%,None,Reported
+176,Luo (Kenya and Tanzania),luo,4000000,0.05%,None,Reported
+177,Romani,rom,4000000,0.05%,None,Reported
+178,Sadri,sck,4000000,0.05%,None,Reported
+179,Sicilian,scn,4000000,0.05%,None,Reported
+180,Shan,shn,4000000,0.05%,None,Reported
+181,Sidamo,sid,4000000,0.05%,None,Reported
+182,Southern Thai,sou,4000000,0.05%,None,Reported
+183,Tatar,tat,4000000,0.05%,None,Reported
+184,Takwane,tke,4000000,0.05%,None,Reported
+185,Tok Pisin,tpi,4000000,0.05%,None,Reported
+186,Venetian,vec,4000000,0.05%,None,Reported
+187,Makhuwa-Shirima,vmk,4000000,0.05%,None,Reported
+188,Wolof,wol,4000000,0.05%,None,Reported
+189,Central-Southern Aymara,aym,3000000,0.04%,None,Reported
+190,Balinese,ban,3000000,0.04%,None,Reported
+191,Bhili,bhb,3000000,0.04%,None,Reported
+192,Bundeli,bns,3000000,0.04%,None,Reported
+193,Brahui,brh,3000000,0.04%,None,Reported
+194,Pu-Xian Chinese,cpx,3000000,0.04%,None,Reported
+195,Emiliano,egl,3000000,0.04%,None,Reported
+196,Garhwali,gbm,3000000,0.04%,None,Reported
+197,Godwari,gdx,3000000,0.04%,None,Reported
+198,Northwest Gondi,gon,3000000,0.04%,None,Reported
+199,Hazaragi,haz,3000000,0.04%,None,Reported
+200,Hmong,hmn,3000000,0.04%,None,Reported
+201,Hunsrik,hrx,3000000,0.04%,None,Reported
+202,Jamaican Creole English,jam,3000000,0.04%,None,Reported
+203,S'gaw Karen,ksw,3000000,0.04%,None,Reported
+204,Lithuanian,lit,3000000,0.04%,lt-LT,Reported
+205,Mende (Sierra Leone),men,3000000,0.04%,None,Reported
+206,Hassaniyya,mey,3000000,0.04%,None,Reported
+207,Masaaba,myx,3000000,0.04%,None,Reported
+208,Nyankole,nyn,3000000,0.04%,None,Reported
+209,Bouyei,pcc,3000000,0.04%,None,Reported
+210,Cebaara Senoufo,sef,3000000,0.04%,None,Reported
+211,Swati,ssw,3000000,0.04%,None,Reported
+212,Tày,tyz,3000000,0.04%,None,Reported
+213,Waray (Philippines),war,3000000,0.04%,None,Reported
+214,Mewati,wtm,3000000,0.04%,None,Reported
+215,Soga,xog,3000000,0.04%,None,Reported
+216,Yao,yao,3000000,0.04%,None,Reported
+217,Zaza,zza,3000000,0.04%,None,Reported
+218,Afar,aar,2000000,0.02%,None,Reported
+219,Lampung Nyo,abl,2000000,0.02%,None,Reported
+220,Ambonese Malay,abs,2000000,0.02%,None,Reported
+221,Alur,alz,2000000,0.02%,None,Reported
+222,Anaang,anw,2000000,0.02%,None,Reported
+223,Batak Toba,bbc,2000000,0.02%,None,Reported
+224,Bikol,bik,2000000,0.02%,None,Reported
+225,Bini,bin,2000000,0.02%,None,Reported
+226,Braj,bra,2000000,0.02%,None,Reported
+227,Chiga,cgg,2000000,0.02%,None,Reported
+228,Nuclear Dan,dnj,2000000,0.02%,None,Reported
+229,Northern Dong,doc,2000000,0.02%,None,Reported
+230,Kangri-Dogri,doi,2000000,0.02%,None,Reported
+231,Efik,efi,2000000,0.02%,None,Reported
+232,Esperanto,epo,2000000,0.02%,None,Reported
+233,Fon,fon,2000000,0.02%,None,Reported
+234,Galician,glg,2000000,0.02%,gl-ES,Reported
+235,Gilaki,glk,2000000,0.02%,None,Reported
+236,Gamo,gmv,2000000,0.02%,None,Reported
+237,Gusii,guz,2000000,0.02%,None,Reported
+238,Iban,iba,2000000,0.02%,None,Reported
+239,Ibibio,ibb,2000000,0.02%,None,Reported
+240,Ebira,igb,2000000,0.02%,None,Reported
+241,Sichuan Yi,iii,2000000,0.02%,None,Reported
+242,Izon,ijc,2000000,0.02%,None,Reported
+243,Jutish,jut,2000000,0.02%,None,Reported
+244,Xaasongaxango,kao,2000000,0.02%,None,Reported
+245,Kabardian,kbd,2000000,0.02%,None,Reported
+246,Kumaoni,kfy,2000000,0.02%,None,Reported
+247,Khandesi,khn,2000000,0.02%,None,Reported
+248,Southern Dong,kmc,2000000,0.02%,None,Reported
+249,Kurukh,kru,2000000,0.02%,None,Reported
+250,Lango (Uganda),laj,2000000,0.02%,None,Reported
+251,Lugbara,lgg,2000000,0.02%,None,Reported
+252,Kru Pidgin English,lir,2000000,0.02%,None,Reported
+253,Lisu,lis,2000000,0.02%,None,Reported
+254,Malawi Lomwe,lon,2000000,0.02%,None,Reported
+255,Northern Luri,lrc,2000000,0.02%,None,Reported
+256,Luba-Katanga,lub,2000000,0.02%,None,Reported
+257,Standard Latvian,lvs,2000000,0.02%,lv-LV,Reported
+258,Meru,mer,2000000,0.02%,None,Reported
+259,Makassar Malay,mfp,2000000,0.02%,None,Reported
+260,Mandeali,mjl,2000000,0.02%,None,Reported
+261,Manipuri,mni,2000000,0.02%,None,Reported
+262,Ndau,ndc,2000000,0.02%,None,Reported
+263,Zimbabwean Ndebele,nde,2000000,0.02%,None,Reported
+264,Mozambique Lomwe,ngl,2000000,0.02%,None,Reported
+265,Nimadi,noe,2000000,0.02%,None,Reported
+266,Giryama,nyf,2000000,0.02%,None,Reported
+267,Nyamwezi,nym,2000000,0.02%,None,Reported
+268,Pampanga,pam,2000000,0.02%,None,Reported
+269,Pahari Potwari,phr,2000000,0.02%,None,Reported
+270,Piemontese,pms,2000000,0.02%,None,Reported
+271,K'iche',quc,2000000,0.02%,None,Reported
+272,Qashqa'i,qxq,2000000,0.02%,None,Reported
+273,Rohingya,rhg,2000000,0.02%,None,Reported
+274,Rakhine,rki,2000000,0.02%,None,Reported
+275,Central Okinawan,ryu,2000000,0.02%,None,Reported
+276,Sango,sag,2000000,0.02%,None,Reported
+277,Sasak,sas,2000000,0.02%,None,Reported
+278,Scots,sco,2000000,0.02%,None,Reported
+279,Sena,seh,2000000,0.02%,None,Reported
+280,Sebat Bet Gurage,sgw,2000000,0.02%,None,Reported
+281,Chaouia of the Aures,shy,2000000,0.02%,None,Reported
+282,Slovenian,slv,2000000,0.02%,sl-SI,Reported
+283,Soninke,snk,2000000,0.02%,None,Reported
+284,Central East Middle German,sxu,2000000,0.02%,None,Reported
+285,Tulu,tcy,2000000,0.02%,None,Reported
+286,Teso,teo,2000000,0.02%,None,Reported
+287,Dangaura Tharu,thl,2000000,0.02%,None,Reported
+288,Tuareg,tmh,2000000,0.02%,None,Reported
+289,Tonga (Zambia),toi,2000000,0.02%,None,Reported
+290,Tumbuka,tum,2000000,0.02%,None,Reported
+291,Central Moroccan Berber,tzm,2000000,0.02%,None,Reported
+292,Mundari,unr,2000000,0.02%,None,Reported
+293,Venda,ven,2000000,0.02%,None,Reported
+294,Cameroon Pidgin,wes,2000000,0.02%,None,Reported
+295,Yiddish,yid,2000000,0.02%,None,Reported
+296,Abron,abr,1000000,0.01%,None,Reported
+297,Acoli,ach,1000000,0.01%,None,Reported
+298,Anyin,any,1000000,0.01%,None,Reported
+299,Bashkir,bak,1000000,0.01%,None,Reported
+300,Baatonum,bba,1000000,0.01%,None,Reported
+301,Central Bai,bca,1000000,0.01%,None,Reported
+302,Beja,bej,1000000,0.01%,None,Reported
+303,Mahasu Pahari,bfz,1000000,0.01%,None,Reported
+304,Bhilali,bhi,1000000,0.01%,None,Reported
+305,Pa'o Karen,blk,1000000,0.01%,None,Reported
+306,Tibetan,bod,1000000,0.01%,None,Reported
+307,Berom,bom,1000000,0.01%,None,Reported
+308,Bakhtiari,bqi,1000000,0.01%,None,Reported
+309,Bodo-Mech,brx,1000000,0.01%,None,Reported
+310,Batak Dairi,btd,1000000,0.01%,None,Reported
+311,Batak Mandailing,btm,1000000,0.01%,None,Reported
+312,Batak Simalungun,bts,1000000,0.01%,None,Reported
+313,Chechen,che,1000000,0.01%,None,Reported
+314,Chuvash,chv,1000000,0.01%,None,Reported
+315,Chuwabu,chw,1000000,0.01%,None,Reported
+316,Chokwe,cjk,1000000,0.01%,None,Reported
+317,Central Dagaare,dga,1000000,0.01%,None,Reported
+318,Dinka,din,1000000,0.01%,None,Reported
+319,Gedeo,drs,1000000,0.01%,None,Reported
+320,Estonian,ekk,1000000,0.01%,et-EE,Reported
+321,Fang (Equatorial Guinea),fan,1000000,0.01%,None,Reported
+322,Guadeloupe-Martinique Creole French,gcf,1000000,0.01%,None,Reported
+323,Gogo,gog,1000000,0.01%,None,Reported
+324,Gorontalo,gor,1000000,0.01%,None,Reported
+325,Garo,grt,1000000,0.01%,None,Reported
+326,Gun,guw,1000000,0.01%,None,Reported
+327,Ha,haq,1000000,0.01%,None,Reported
+328,Haya,hay,1000000,0.01%,None,Reported
+329,Hadiyya,hdy,1000000,0.01%,None,Reported
+330,Ho,hoc,1000000,0.01%,None,Reported
+331,Igala,igl,1000000,0.01%,None,Reported
+332,Kabiyé,kbp,1000000,0.01%,None,Reported
+333,Kalanga,kck,1000000,0.01%,None,Reported
+334,Makonde,kde,1000000,0.01%,None,Reported
+335,Kekchí,kek,1000000,0.01%,None,Reported
+336,Khasi,kha,1000000,0.01%,None,Reported
+337,Pwo Eastern Karen,kjp,1000000,0.01%,None,Reported
+338,Kpelle,kpe,1000000,0.01%,None,Reported
+339,Northern Khmer,kxm,1000000,0.01%,None,Reported
+340,Limburgan,lim,1000000,0.01%,None,Reported
+341,Lampung Api,ljp,1000000,0.01%,None,Reported
+342,Laki,lki,1000000,0.01%,None,Reported
+343,Luhya,luy,1000000,0.01%,None,Reported
+344,Masai,mas,1000000,0.01%,None,Reported
+345,Maguindanao,mdh,1000000,0.01%,None,Reported
+346,Morisyen,mfe,1000000,0.01%,None,Reported
+347,Macedonian,mkd,1000000,0.01%,mk-MK,Reported
+348,Maranao,mrw,1000000,0.01%,None,Reported
+349,Muong,mtq,1000000,0.01%,None,Reported
+350,Manyika,mxc,1000000,0.01%,None,Reported
+351,South Transvaal Ndebele,nbl,1000000,0.01%,None,Reported
+352,Ngbaka Minagende,nga,1000000,0.01%,None,Reported
+353,Nupe-Nupe-Tako,nup,1000000,0.01%,None,Reported
+354,Nung (Viet Nam),nut,1000000,0.01%,None,Reported
+355,Nyakyusa-Ngonde,nyy,1000000,0.01%,None,Reported
+356,Pangasinan,pag,1000000,0.01%,None,Reported
+357,Pfaelzisch-Lothringisch,pfl,1000000,0.01%,None,Reported
+358,Marma,rmz,1000000,0.01%,None,Reported
+359,Tae',rob,1000000,0.01%,None,Reported
+360,Ngambay,sba,1000000,0.01%,None,Reported
+361,Surgujia,sgj,1000000,0.01%,None,Reported
+362,Surjapuri,sjp,1000000,0.01%,None,Reported
+363,Songe,sop,1000000,0.01%,None,Reported
+364,Sardinian,srd,1000000,0.01%,None,Reported
+365,Sereer,srr,1000000,0.01%,None,Reported
+366,Susu,sus,1000000,0.01%,None,Reported
+367,Maore Comorian,swb,1000000,0.01%,None,Reported
+368,Syriac,syr,1000000,0.01%,None,Reported
+369,Tetun Dili,tdt,1000000,0.01%,None,Reported
+370,Timne,tem,1000000,0.01%,None,Reported
+371,Rana Tharu,thr,1000000,0.01%,None,Reported
+372,Tigre,tig,1000000,0.01%,None,Reported
+373,Trinidadian Creole English,trf,1000000,0.01%,None,Reported
+374,Tswa,tsc,1000000,0.01%,None,Reported
+375,Tausug,tsg,1000000,0.01%,None,Reported
+376,Turkana,tuv,1000000,0.01%,None,Reported
+377,Tai Dón,twh,1000000,0.01%,None,Reported
+378,Vasavi,vas,1000000,0.01%,None,Reported
+379,Western Flemish,vls,1000000,0.01%,None,Reported
+380,Zande,zne,1000000,0.01%,None,Reported
+381,Bulu (Cameroon),bum,900000,0.01%,None,Reported
+382,Fur,fvr,900000,0.01%,None,Reported
+383,Gourmanchéma,gux,900000,0.01%,None,Reported
+384,Idoma,idu,900000,0.01%,None,Reported
+385,Isekiri,its,900000,0.01%,None,Reported
+386,Southern Jinghpaw,kac,900000,0.01%,None,Reported
+387,Kabuverdianu,kea,900000,0.01%,None,Reported
+388,Kachchi,kfr,900000,0.01%,None,Reported
+389,Kambaata,ktb,900000,0.01%,None,Reported
+390,Southern Luri,luz,900000,0.01%,None,Reported
+391,Mon,mnw,900000,0.01%,None,Reported
+392,Manggarai,mqy,900000,0.01%,None,Reported
+393,Kathmandu Valley Newari,new,900000,0.01%,None,Reported
+394,Ngaju,nij,900000,0.01%,None,Reported
+395,Nande,nnb,900000,0.01%,None,Reported
+396,Nuer,nus,900000,0.01%,None,Reported
+397,Phu Thai,pht,900000,0.01%,None,Reported
+398,South Wa,prk,900000,0.01%,None,Reported
+399,Silt'e,stv,900000,0.01%,None,Reported
+400,North-Central Talysh,tly,900000,0.01%,None,Reported
+401,Vunjo,vun,900000,0.01%,None,Reported
+402,Waci Gbe,wci,900000,0.01%,None,Reported
+403,Konkomba,xon,900000,0.01%,None,Reported
+404,Yaka-Pelende-Lonzo,yaf,900000,0.01%,None,Reported
+405,Adangme,ada,800000,<0.01%,None,Reported
+406,Batak Angkola,akb,800000,<0.01%,None,Reported
+407,Uab Meto,aoz,800000,<0.01%,None,Reported
+408,Avar,ava,800000,<0.01%,None,Reported
+409,Baikeno,bkx,800000,<0.01%,None,Reported
+410,Tai Dam,blt,800000,<0.01%,None,Reported
+411,Chopi,cce,800000,<0.01%,None,Reported
+412,Dotyali,dty,800000,<0.01%,None,Reported
+413,Hehe,heh,800000,<0.01%,None,Reported
+414,Hani,hni,800000,<0.01%,None,Reported
+415,Ede Ica,ica,800000,<0.01%,None,Reported
+416,Ede Ije,ijj,800000,<0.01%,None,Reported
+417,Iu Mien,ium,800000,<0.01%,None,Reported
+418,Kanembu,kbl,800000,<0.01%,None,Reported
+419,Kafa,kbr,800000,<0.01%,None,Reported
+420,Lendu,led,800000,<0.01%,None,Reported
+421,Limbu,lif,800000,<0.01%,None,Reported
+422,Mizo,lus,800000,<0.01%,None,Reported
+423,Eastern Magar,mgp,800000,<0.01%,None,Reported
+424,Ndonga,ndo,800000,<0.01%,None,Reported
+425,Nias,nia,800000,<0.01%,None,Reported
+426,Pontic,pnt,800000,<0.01%,None,Reported
+427,Toraja-Sa'dan,sda,800000,<0.01%,None,Reported
+428,Swabian,swg,800000,<0.01%,None,Reported
+429,Tetela,tll,800000,<0.01%,None,Reported
+430,Kok Borok,trp,800000,<0.01%,None,Reported
+431,Yucatec Maya,yua,800000,<0.01%,None,Reported
+432,Ngazidja Comorian,zdj,800000,<0.01%,None,Reported
+433,Angika,anp,700000,<0.01%,None,Reported
+434,Bena (Tanzania),bez,700000,<0.01%,None,Reported
+435,Bari,bfa,700000,<0.01%,None,Reported
+436,Chavacano,cbk,700000,<0.01%,None,Reported
+437,Capiznon,cps,700000,<0.01%,None,Reported
+438,Welsh,cym,700000,<0.01%,cy-GB,Reported
+439,Min Zhong Chinese,czo,700000,<0.01%,None,Reported
+440,Basque,eus,700000,<0.01%,None,Reported
+441,Ga,gaa,700000,<0.01%,None,Reported
+442,Gbagyi,gbr,700000,<0.01%,None,Reported
+443,Farefare,gur,700000,<0.01%,None,Reported
+444,Kamwe,hig,700000,<0.01%,None,Reported
+445,Karamojong,kdj,700000,<0.01%,None,Reported
+446,Khmu,kjg,700000,<0.01%,None,Reported
+447,Kuria,kuj,700000,<0.01%,None,Reported
+448,Hlai,lic,700000,<0.01%,None,Reported
+449,Lozi,loz,700000,<0.01%,None,Reported
+450,Mangbetu,mdj,700000,<0.01%,None,Reported
+451,Mamara Senoufo,myk,700000,<0.01%,None,Reported
+452,Nyiha (Tanzania),nih,700000,<0.01%,None,Reported
+453,Nilamba,nim,700000,<0.01%,None,Reported
+454,Nyoro,nyo,700000,<0.01%,None,Reported
+455,Picard,pcd,700000,<0.01%,None,Reported
+456,Ronga,rng,700000,<0.01%,None,Reported
+457,Luguru,ruf,700000,<0.01%,None,Reported
+458,Shina,scl,700000,<0.01%,None,Reported
+459,Shi,shr,700000,<0.01%,None,Reported
+460,Tai Nüa,tdd,700000,<0.01%,None,Reported
+461,Yombe,yom,700000,<0.01%,None,Reported
+462,Adyghe,ady,600000,<0.01%,None,Reported
+463,Akha,ahk,600000,<0.01%,None,Reported
+464,Aimaq,aiq,600000,<0.01%,None,Reported
+465,Aja (Benin),ajg,600000,<0.01%,None,Reported
+466,Asturian-Leonese-Cantabrian,ast,600000,<0.01%,None,Reported
+467,Attié,ati,600000,<0.01%,None,Reported
+468,Pauri Bareli,bfb,600000,<0.01%,None,Reported
+469,Bissa,bib,600000,<0.01%,None,Reported
+470,Ewondo,ewo,600000,<0.01%,None,Reported
+471,Ezaa,eza,600000,<0.01%,None,Reported
+472,Nobiin,fia,600000,<0.01%,None,Reported
+473,Friulian,fur,600000,<0.01%,None,Reported
+474,Gagauz,gag,600000,<0.01%,None,Reported
+475,Kachi Koli,gjk,600000,<0.01%,None,Reported
+476,Gronings,gos,600000,<0.01%,None,Reported
+477,Guyanese Creole English,gyn,600000,<0.01%,None,Reported
+478,Halbi,hlb,600000,<0.01%,None,Reported
+479,Southern Hindko,hnd,600000,<0.01%,None,Reported
+480,Hawai'i Creole English,hwc,600000,<0.01%,None,Reported
+481,Kalabari,ijn,600000,<0.01%,None,Reported
+482,Iraqw,irk,600000,<0.01%,None,Reported
+483,Kara-Kalpak,kaa,600000,<0.01%,None,Reported
+484,Korku,kfq,600000,<0.01%,None,Reported
+485,Lü,khb,600000,<0.01%,None,Reported
+486,Konzo,koo,600000,<0.01%,None,Reported
+487,Kinaray-a,krj,600000,<0.01%,None,Reported
+488,Shambala,ksb,600000,<0.01%,None,Reported
+489,Kuanyama,kua,600000,<0.01%,None,Reported
+490,Wadiyara Koli,kxp,600000,<0.01%,None,Reported
+491,Lezgian,lez,600000,<0.01%,None,Reported
+492,Lahu Shi,lhi,600000,<0.01%,None,Reported
+493,Lahu,lhu,600000,<0.01%,None,Reported
+494,Ligurian,lij,600000,<0.01%,None,Reported
+495,Luvale,lue,600000,<0.01%,None,Reported
+496,Mam,mam,600000,<0.01%,None,Reported
+497,Mising-Padam-Miri-Minyong,mrg,600000,<0.01%,None,Reported
+498,Masbatenyo,msb,600000,<0.01%,None,Reported
+499,Mochi,old,600000,<0.01%,None,Reported
+500,Iron Ossetian,oss,600000,<0.01%,None,Reported
+501,Réunion Creole French,rcf,600000,<0.01%,None,Reported
+502,Nyaturu,rim,600000,<0.01%,None,Reported
+503,Rusyn,rue,600000,<0.01%,None,Reported
+504,Panchpargania,tdb,600000,<0.01%,None,Reported
+505,Urhobo,urh,600000,<0.01%,None,Reported
+506,Marenje,vmr,600000,<0.01%,None,Reported
+507,Walloon,wln,600000,<0.01%,None,Reported
+508,Aklanon,akl,500000,<0.01%,None,Reported
+509,Asu (Tanzania),asa,500000,<0.01%,None,Reported
+510,Awngi,awn,500000,<0.01%,None,Reported
+511,Bima,bhp,500000,<0.01%,None,Reported
+512,Balanta-Kentohe,ble,500000,<0.01%,None,Reported
+513,Batak Karo,btx,500000,<0.01%,None,Reported
+514,Bura-Pabir,bwr,500000,<0.01%,None,Reported
+515,Crimean Tatar,crh,500000,<0.01%,None,Reported
+516,North-Central Dargwa,dar,500000,<0.01%,None,Reported
+517,Digo,dig,500000,<0.01%,None,Reported
+518,Dawro,dwr,500000,<0.01%,None,Reported
+519,Western Frisian,fry,500000,<0.01%,None,Reported
+520,Guro,goa,500000,<0.01%,None,Reported
+521,Havu,hav,500000,<0.01%,None,Reported
+522,Fiji Hindi,hif,500000,<0.01%,None,Reported
+523,Ibanag,ibg,500000,<0.01%,None,Reported
+524,Izi,izz,500000,<0.01%,None,Reported
+525,Kukna,kex,500000,<0.01%,None,Reported
+526,Komering,kge,500000,<0.01%,None,Reported
+527,Southern Kisi,kss,500000,<0.01%,None,Reported
+528,Mandar,mdr,500000,<0.01%,None,Reported
+529,Mambwe-Lungu,mgr,500000,<0.01%,None,Reported
+530,Eastern Mari,mhr,500000,<0.01%,None,Reported
+531,Hills Karbi,mjw,500000,<0.01%,None,Reported
+532,Maltese,mlt,500000,<0.01%,mt-MT,Reported
+533,Mwera (Chimwera),mwe,500000,<0.01%,None,Reported
+534,Southern Ngbandi,nbw,500000,<0.01%,None,Reported
+535,Occitan,oci,500000,<0.01%,None,Reported
+536,Papuan Malay,pmy,500000,<0.01%,None,Reported
+537,Rathawi,rtw,500000,<0.01%,None,Reported
+538,Sakha,sah,500000,<0.01%,None,Reported
+539,Samoan,smo,500000,<0.01%,None,Reported
+540,Supyire Senoufo,spp,500000,<0.01%,None,Reported
+541,Malawi Sena,swk,500000,<0.01%,None,Reported
+542,Silesian,szl,500000,<0.01%,None,Reported
+543,Tetum,tet,500000,<0.01%,None,Reported
+544,Tooro,ttj,500000,<0.01%,None,Reported
+545,Tzeltal,tzh,500000,<0.01%,None,Reported
+546,Malayic Dayak,xdy,500000,<0.01%,None,Reported
+547,Makhuwa-Marrevone,xmc,500000,<0.01%,None,Reported
+548,Adhola,adh,400000,<0.01%,None,Reported
+549,Alago,ala,400000,<0.01%,None,Reported
+550,Ngas,anc,400000,<0.01%,None,Reported
+551,Ayizo Gbe,ayb,400000,<0.01%,None,Reported
+552,Bahamas Creole English,bah,400000,<0.01%,None,Reported
+553,Bamun,bax,400000,<0.01%,None,Reported
+554,Ghomálá',bbj,400000,<0.01%,None,Reported
+555,Guiberoua Béte,bet,400000,<0.01%,None,Reported
+556,Southern Bai,bfs,400000,<0.01%,None,Reported
+557,Bimoba,bim,400000,<0.01%,None,Reported
+558,Bassa,bsq,400000,<0.01%,None,Reported
+559,Buriat,bua,400000,<0.01%,None,Reported
+560,Bu-Nao Bunu,bwx,400000,<0.01%,None,Reported
+561,Kaqchikel,cak,400000,<0.01%,None,Reported
+562,Dandami Maria,daq,400000,<0.01%,None,Reported
+563,Taita,dav,400000,<0.01%,None,Reported
+564,Northern Dagara,dgi,400000,<0.01%,None,Reported
+565,Dhodia-Kukna,dho,400000,<0.01%,None,Reported
+566,Duruma,dug,400000,<0.01%,None,Reported
+567,Jola-Fonyi,dyo,400000,<0.01%,None,Reported
+568,Dazaga,dzg,400000,<0.01%,None,Reported
+569,Ekit,eke,400000,<0.01%,None,Reported
+570,Fuliiru,flr,400000,<0.01%,None,Reported
+571,Far Western Muria,fmu,400000,<0.01%,None,Reported
+572,Gamit,gbl,400000,<0.01%,None,Reported
+573,Gbari,gby,400000,<0.01%,None,Reported
+574,Gofa,gof,400000,<0.01%,None,Reported
+575,Liberian Grebo,grb,400000,<0.01%,None,Reported
+576,Gwere,gwr,400000,<0.01%,None,Reported
+577,Gurani,hac,400000,<0.01%,None,Reported
+578,Igede,ige,400000,<0.01%,None,Reported
+579,Isoko,iso,400000,<0.01%,None,Reported
+580,Machame,jmc,400000,<0.01%,None,Reported
+581,Koya,kff,400000,<0.01%,None,Reported
+582,Komo (Democratic Republic of Congo),kmw,400000,<0.01%,None,Reported
+583,Khorasan Turkic,kmz,400000,<0.01%,None,Reported
+584,Kotafon Gbe,kqk,400000,<0.01%,None,Reported
+585,Kumyk,kum,400000,<0.01%,None,Reported
+586,Kusaal,kus,400000,<0.01%,None,Reported
+587,Kamayo,kyk,400000,<0.01%,None,Reported
+588,Da'a Kaili,kzf,400000,<0.01%,None,Reported
+589,Ladino,lad,400000,<0.01%,None,Reported
+590,Langi,lag,400000,<0.01%,None,Reported
+591,Luchazi,lch,400000,<0.01%,None,Reported
+592,Lega-Shabunda,lea,400000,<0.01%,None,Reported
+593,Lala-Bisa,leb,400000,<0.01%,None,Reported
+594,Ledo Kaili,lew,400000,<0.01%,None,Reported
+595,West-Central Limba,lia,400000,<0.01%,None,Reported
+596,Lobi,lob,400000,<0.01%,None,Reported
+597,Mongo,lol,400000,<0.01%,None,Reported
+598,Loma (Liberia),lom,400000,<0.01%,None,Reported
+599,Moselle Franconian,ltz,400000,<0.01%,None,Reported
+600,Lunda,lun,400000,<0.01%,None,Reported
+601,Mann,mev,400000,<0.01%,None,Reported
+602,Moba,mfq,400000,<0.01%,None,Reported
+603,Mbwela,mfu,400000,<0.01%,None,Reported
+604,Kim Mun,mji,400000,<0.01%,None,Reported
+605,Masalit,mls,400000,<0.01%,None,Reported
+606,Mara Chin,mrh,400000,<0.01%,None,Reported
+607,Western Muria,mut,400000,<0.01%,None,Reported
+608,Kita Maninkakan,mwk,400000,<0.01%,None,Reported
+609,Mbangala,mxg,400000,<0.01%,None,Reported
+610,Erzya,myv,400000,<0.01%,None,Reported
+611,Mumuye,mzm,400000,<0.01%,None,Reported
+612,Eastern Huasteca Nahuatl,nhe,400000,<0.01%,None,Reported
+613,Western Huasteca Nahuatl,nhw,400000,<0.01%,None,Reported
+614,Nyambo,now,400000,<0.01%,None,Reported
+615,Nsenga,nse,400000,<0.01%,None,Reported
+616,Nyungwe,nyu,400000,<0.01%,None,Reported
+617,Nzima,nzi,400000,<0.01%,None,Reported
+618,Plautdietsch,pdt,400000,<0.01%,None,Reported
+619,Phende,pem,400000,<0.01%,None,Reported
+620,Pijin,pis,400000,<0.01%,None,Reported
+621,Rejang,rej,400000,<0.01%,None,Reported
+622,Romagnol,rgn,400000,<0.01%,None,Reported
+623,Caló,rmq,400000,<0.01%,None,Reported
+624,Koyraboro Senni Songhai,ses,400000,<0.01%,None,Reported
+625,Surigaonon,sgd,400000,<0.01%,None,Reported
+626,Samogitian,sgs,400000,<0.01%,None,Reported
+627,Central Sama,sml,400000,<0.01%,None,Reported
+628,Sanga (Democratic Republic of Congo),sng,400000,<0.01%,None,Reported
+629,Sora,srb,400000,<0.01%,None,Reported
+630,Gitonga,toh,400000,<0.01%,None,Reported
+631,Tavoyan,tvn,400000,<0.01%,None,Reported
+632,Varli,vav,400000,<0.01%,None,Reported
+633,Berta,wti,400000,<0.01%,None,Reported
+634,Oirad-Kalmyk-Darkhat,xal,400000,<0.01%,None,Reported
+635,Zapotec,zap,400000,<0.01%,None,Reported
+636,Zigula-Mushungulu,ziw,400000,<0.01%,None,Reported
+637,Mbandja,zmz,400000,<0.01%,None,Reported
+638,Abé,aba,300000,<0.01%,None,Reported
+639,Alaba-K'abeena,alw,300000,<0.01%,None,Reported
+640,Obolo,ann,300000,<0.01%,None,Reported
+641,Mapudungun,arn,300000,<0.01%,None,Reported
+642,Basa (Cameroon),bas,300000,<0.01%,None,Reported
+643,Bench,bcq,300000,<0.01%,None,Reported
+644,Bacama,bcy,300000,<0.01%,None,Reported
+645,Balti,bft,300000,<0.01%,None,Reported
+646,Bhatri,bgw,300000,<0.01%,None,Reported
+647,Rumelian Turkish,bgx,300000,<0.01%,None,Reported
+648,Bajan,bjs,300000,<0.01%,None,Reported
+649,Bomu,bmq,300000,<0.01%,None,Reported
+650,Bata,bta,300000,<0.01%,None,Reported
+651,Ntcham,bud,300000,<0.01%,None,Reported
+652,Chakma,ccp,300000,<0.01%,None,Reported
+653,Western Cham,cja,300000,<0.01%,None,Reported
+654,Chonyi-Dzihana-Kauma,coh,300000,<0.01%,None,Reported
+655,Tedim Chin,ctd,300000,<0.01%,None,Reported
+656,Dendi (Benin),ddn,300000,<0.01%,None,Reported
+657,Dhivehi,div,300000,<0.01%,None,Reported
+658,Embu,ebu,300000,<0.01%,None,Reported
+659,Yekhee,ets,300000,<0.01%,None,Reported
+660,Fijian,fij,300000,<0.01%,None,Reported
+661,Gayo,gay,300000,<0.01%,None,Reported
+662,Gen,gej,300000,<0.01%,None,Reported
+663,Gonja,gjn,300000,<0.01%,None,Reported
+664,Kistane,gru,300000,<0.01%,None,Reported
+665,Wayuu,guc,300000,<0.01%,None,Reported
+666,Gurung,gvr,300000,<0.01%,None,Reported
+667,Wè Southern,gxx,300000,<0.01%,None,Reported
+668,Northwest Gbaya,gya,300000,<0.01%,None,Reported
+669,Huba,hbb,300000,<0.01%,None,Reported
+670,Ibani,iby,300000,<0.01%,None,Reported
+671,Ingush,inh,300000,<0.01%,None,Reported
+672,Inoric,ior,300000,<0.01%,None,Reported
+673,Ikwo,iqw,300000,<0.01%,None,Reported
+674,Esan,ish,300000,<0.01%,None,Reported
+675,Icelandic,isl,300000,<0.01%,is-IS,Reported
+676,Hyam,jab,300000,<0.01%,None,Reported
+677,Jarai,jra,300000,<0.01%,None,Reported
+678,Kadara,kad,300000,<0.01%,None,Reported
+679,Jju,kaj,300000,<0.01%,None,Reported
+680,Tem,kdh,300000,<0.01%,None,Reported
+681,Kuy,kdt,300000,<0.01%,None,Reported
+682,Bilaspuri,kfs,300000,<0.01%,None,Reported
+683,Kuranko,knk,300000,<0.01%,None,Reported
+684,Kono (Sierra Leone),kno,300000,<0.01%,None,Reported
+685,Kendayan,knx,300000,<0.01%,None,Reported
+686,Kupsabiny,kpz,300000,<0.01%,None,Reported
+687,Northern Kissi,kqs,300000,<0.01%,None,Reported
+688,Karachay-Balkar,krc,300000,<0.01%,None,Reported
+689,Lama (Togo),las,300000,<0.01%,None,Reported
+690,Tolaki,lbw,300000,<0.01%,None,Reported
+691,Aringa,luc,300000,<0.01%,None,Reported
+692,Mbunda,mck,300000,<0.01%,None,Reported
+693,Maba (Chad),mde,300000,<0.01%,None,Reported
+694,Mandjak,mfv,300000,<0.01%,None,Reported
+695,Ma'di,mhi,300000,<0.01%,None,Reported
+696,Muna,mnb,300000,<0.01%,None,Reported
+697,Naba,mne,300000,<0.01%,None,Reported
+698,Western Magar,mrd,300000,<0.01%,None,Reported
+699,Musey,mse,300000,<0.01%,None,Reported
+700,Anyin Morofo,mtb,300000,<0.01%,None,Reported
+701,Maxi Gbe,mxl,300000,<0.01%,None,Reported
+702,Mahou,mxx,300000,<0.01%,None,Reported
+703,Nama (Namibia),naq,300000,<0.01%,None,Reported
+704,Eastern Low German,nds,300000,<0.01%,None,Reported
+705,Ngoni,ngo,300000,<0.01%,None,Reported
+706,Ao Naga,njo,300000,<0.01%,None,Reported
+707,"Nahuatl, Southeastern Puebla",npl,300000,<0.01%,None,Reported
+708,Nyole,nuj,300000,<0.01%,None,Reported
+709,Naxi,nxq,300000,<0.01%,None,Reported
+710,Nyaneka,nyk,300000,<0.01%,None,Reported
+711,Kirike,okr,300000,<0.01%,None,Reported
+712,Osing,osi,300000,<0.01%,None,Reported
+713,Papiamento,pap,300000,<0.01%,None,Reported
+714,Ruching Palaung,pce,300000,<0.01%,None,Reported
+715,Phuan,phu,300000,<0.01%,None,Reported
+716,Yom,pil,300000,<0.01%,None,Reported
+717,Upper Guinea Crioulo,pov,300000,<0.01%,None,Reported
+718,Powari,pwr,300000,<0.01%,None,Reported
+719,Domari,rmt,300000,<0.01%,None,Reported
+720,Saya,say,300000,<0.01%,None,Reported
+721,Sumbawa,smw,300000,<0.01%,None,Reported
+722,Sui,swi,300000,<0.01%,None,Reported
+723,Eastern Tamang,taj,300000,<0.01%,None,Reported
+724,Taabwa,tap,300000,<0.01%,None,Reported
+725,Thado Chin,tcz,300000,<0.01%,None,Reported
+726,Western Tamang,tdg,300000,<0.01%,None,Reported
+727,Tobagonian Creole English,tgh,300000,<0.01%,None,Reported
+728,Chitwania Tharu,the,300000,<0.01%,None,Reported
+729,Kochila Tharu,thq,300000,<0.01%,None,Reported
+730,Turoyo,tru,300000,<0.01%,None,Reported
+731,Twents,twd,300000,<0.01%,None,Reported
+732,Tuvinian,tyv,300000,<0.01%,None,Reported
+733,Udmurt,udm,300000,<0.01%,None,Reported
+734,Vai,vai,300000,<0.01%,None,Reported
+735,Weme Gbe,wem,300000,<0.01%,None,Reported
+736,Ndzwani Comorian,wni,300000,<0.01%,None,Reported
+737,Wasa,wss,300000,<0.01%,None,Reported
+738,Waxianghua,wxa,300000,<0.01%,None,Reported
+739,Mingrelian,xmf,300000,<0.01%,None,Reported
+740,Yemba,ybb,300000,<0.01%,None,Reported
+741,Tarok,yer,300000,<0.01%,None,Reported
+742,Beria,zag,300000,<0.01%,None,Reported
+743,Saint Lucian Creole French,acf,200000,<0.01%,None,Reported
+744,Bori-Karko,adi,200000,<0.01%,None,Reported
+745,Awutu,afu,200000,<0.01%,None,Reported
+746,Antigua and Barbuda Creole English,aig,200000,<0.01%,None,Reported
+747,Aari,aiw,200000,<0.01%,None,Reported
+748,Western-Kambari-Cishingini,asg,200000,<0.01%,None,Reported
+749,Highland Puebla Nahuatl,azz,200000,<0.01%,None,Reported
+750,Bantawa,bap,200000,<0.01%,None,Reported
+751,Northern Bobo Madaré,bbo,200000,<0.01%,None,Reported
+752,Bade,bde,200000,<0.01%,None,Reported
+753,Indonesian Bajau,bdl,200000,<0.01%,None,Reported
+754,Bahnar,bdq,200000,<0.01%,None,Reported
+755,Bharia,bha,200000,<0.01%,None,Reported
+756,Bislama,bis,200000,<0.01%,None,Reported
+757,Southern Birifor,biv,200000,<0.01%,None,Reported
+758,Budza,bja,200000,<0.01%,None,Reported
+759,Kom (Cameroon),bkm,200000,<0.01%,None,Reported
+760,Bembe,bmb,200000,<0.01%,None,Reported
+761,Bangubangu,bnx,200000,<0.01%,None,Reported
+762,Buamu,box,200000,<0.01%,None,Reported
+763,Tiéyaxo Bozo,boz,200000,<0.01%,None,Reported
+764,Binji,bpj,200000,<0.01%,None,Reported
+765,Koronadal Blaan,bpr,200000,<0.01%,None,Reported
+766,Sarangani Blaan,bps,200000,<0.01%,None,Reported
+767,Boko (Benin),bqc,200000,<0.01%,None,Reported
+768,Breton,bre,200000,<0.01%,None,Reported
+769,Akoose,bss,200000,<0.01%,None,Reported
+770,Gagnoa Bété,btg,200000,<0.01%,None,Reported
+771,Batak Alas-Kluet,btz,200000,<0.01%,None,Reported
+772,Bushoong,buf,200000,<0.01%,None,Reported
+773,Budu,buu,200000,<0.01%,None,Reported
+774,Southern Bobo Madaré,bwq,200000,<0.01%,None,Reported
+775,Buli (Ghana),bwu,200000,<0.01%,None,Reported
+776,Bwa,bww,200000,<0.01%,None,Reported
+777,Medumba,byv,200000,<0.01%,None,Reported
+778,Jenaama Bozo,bze,200000,<0.01%,None,Reported
+779,Belize Kriol English,bzj,200000,<0.01%,None,Reported
+780,Garifuna,cab,200000,<0.01%,None,Reported
+781,Chodri,cdi,200000,<0.01%,None,Reported
+782,Cibak,ckl,200000,<0.01%,None,Reported
+783,Anufo,cko,200000,<0.01%,None,Reported
+784,Ron,cla,200000,<0.01%,None,Reported
+785,Cree,cre,200000,<0.01%,None,Reported
+786,Chol,ctu,200000,<0.01%,None,Reported
+787,Ding,diz,200000,<0.01%,None,Reported
+788,Western Dani,dnw,200000,<0.01%,None,Reported
+789,Drents,drt,200000,<0.01%,None,Reported
+790,Dubli,dub,200000,<0.01%,None,Reported
+791,Dzongkha,dzo,200000,<0.01%,None,Reported
+792,Eastern Muria,emu,200000,<0.01%,None,Reported
+793,Enga,enq,200000,<0.01%,None,Reported
+794,Eton-Mengisa,eto,200000,<0.01%,None,Reported
+795,Extremaduran,ext,200000,<0.01%,None,Reported
+796,Fipa,fip,200000,<0.01%,None,Reported
+797,German Northern Low Saxon,frs,200000,<0.01%,None,Reported
+798,Gbaya-Bossangoa,gbp,200000,<0.01%,None,Reported
+799,Guianese Creole French,gcr,200000,<0.01%,None,Reported
+800,Gera,gew,200000,<0.01%,None,Reported
+801,Irish,gle,200000,<0.01%,None,Reported
+802,Mgbo,gmz,200000,<0.01%,None,Reported
+803,Southwest Gbaya,gso,200000,<0.01%,None,Reported
+804,Northern Gumuz,guk,200000,<0.01%,None,Reported
+805,Gulay,gvl,200000,<0.01%,None,Reported
+806,Ngäbere,gym,200000,<0.01%,None,Reported
+807,Hangaza,han,200000,<0.01%,None,Reported
+808,Hemba-Yazi,hem,200000,<0.01%,None,Reported
+809,Herero,her,200000,<0.01%,None,Reported
+810,Hunde,hke,200000,<0.01%,None,Reported
+811,Caribbean Hindustani,hns,200000,<0.01%,None,Reported
+812,Huli,hui,200000,<0.01%,None,Reported
+813,Ikwere,ikw,200000,<0.01%,None,Reported
+814,Irula of the Nilgiri,iru,200000,<0.01%,None,Reported
+815,Gwak,jgk,200000,<0.01%,None,Reported
+816,Jita,jit,200000,<0.01%,None,Reported
+817,Karekare,kai,200000,<0.01%,None,Reported
+818,Seba,kdg,200000,<0.01%,None,Reported
+819,Kumam,kdi,200000,<0.01%,None,Reported
+820,Kela (Democratic Republic of Congo),kel,200000,<0.01%,None,Reported
+821,Kukele,kez,200000,<0.01%,None,Reported
+822,Kodava,kfa,200000,<0.01%,None,Reported
+823,Koromfé,kfz,200000,<0.01%,None,Reported
+824,Koyra Chiini Songhay,khq,200000,<0.01%,None,Reported
+825,Kharia,khr,200000,<0.01%,None,Reported
+826,Nkhumbi,khu,200000,<0.01%,None,Reported
+827,Khowar,khw,200000,<0.01%,None,Reported
+828,Kele-Foma,khy,200000,<0.01%,None,Reported
+829,Highland Konjo,kjk,200000,<0.01%,None,Reported
+830,Khün,kkh,200000,<0.01%,None,Reported
+831,Kagulu,kki,200000,<0.01%,None,Reported
+832,Klao,klu,200000,<0.01%,None,Reported
+833,Kankanaey,kne,200000,<0.01%,None,Reported
+834,Kanyok,kny,200000,<0.01%,None,Reported
+835,Koho,kpm,200000,<0.01%,None,Reported
+836,Ikposo,kpo,200000,<0.01%,None,Reported
+837,Kaonde,kqn,200000,<0.01%,None,Reported
+838,Koorete,kqy,200000,<0.01%,None,Reported
+839,Kölsch,ksh,200000,<0.01%,None,Reported
+840,Kunama,kun,200000,<0.01%,None,Reported
+841,Parkari Koli,kvx,200000,<0.01%,None,Reported
+842,Kwangali,kwn,200000,<0.01%,None,Reported
+843,Konso,kxc,200000,<0.01%,None,Reported
+844,Kuvi,kxv,200000,<0.01%,None,Reported
+845,Western Kayah,kyu,200000,<0.01%,None,Reported
+846,Kokola,kzn,200000,<0.01%,None,Reported
+847,Lamba,lam,200000,<0.01%,None,Reported
+848,Lak,lbe,200000,<0.01%,None,Reported
+849,Banda-Bambari,liy,200000,<0.01%,None,Reported
+850,Lolo,llb,200000,<0.01%,None,Reported
+851,South Central Banda,lnl,200000,<0.01%,None,Reported
+852,Lamnso',lns,200000,<0.01%,None,Reported
+853,Logo,log,200000,<0.01%,None,Reported
+854,Lipo,lpo,200000,<0.01%,None,Reported
+855,Larestani,lrl,200000,<0.01%,None,Reported
+856,East Latvian,ltg,200000,<0.01%,None,Reported
+857,Mafa,maf,200000,<0.01%,None,Reported
+858,Mampruli,maw,200000,<0.01%,None,Reported
+859,Mbo (Cameroon),mbo,200000,<0.01%,None,Reported
+860,Masana,mcn,200000,<0.01%,None,Reported
+861,Mbala,mdp,200000,<0.01%,None,Reported
+862,Meta',mgo,200000,<0.01%,None,Reported
+863,Matengo,mgv,200000,<0.01%,None,Reported
+864,Makhuwa-Moniga,mhm,200000,<0.01%,None,Reported
+865,Ma'anyan,mhy,200000,<0.01%,None,Reported
+866,Mískito,miq,200000,<0.01%,None,Reported
+867,Tu,mjg,200000,<0.01%,None,Reported
+868,Dhatki,mki,200000,<0.01%,None,Reported
+869,Kupang Malay,mkn,200000,<0.01%,None,Reported
+870,Konyanka Maninka,mku,200000,<0.01%,None,Reported
+871,Cao Lan,mlc,200000,<0.01%,None,Reported
+872,Manyawa,mny,200000,<0.01%,None,Reported
+873,Mongondow,mog,200000,<0.01%,None,Reported
+874,Marba,mpg,200000,<0.01%,None,Reported
+875,Maori,mri,200000,<0.01%,None,Reported
+876,Maria (India),mrr,200000,<0.01%,None,Reported
+877,Mandaya,mry,200000,<0.01%,None,Reported
+878,Mundang,mua,200000,<0.01%,None,Reported
+879,Musgu,mug,200000,<0.01%,None,Reported
+880,Indus Kohistani,mvy,200000,<0.01%,None,Reported
+881,Sar,mwm,200000,<0.01%,None,Reported
+882,Nyamwanga,mwn,200000,<0.01%,None,Reported
+883,Me'en,mym,200000,<0.01%,None,Reported
+884,Manza,mzv,200000,<0.01%,None,Reported
+885,Navajo,nav,200000,<0.01%,None,Reported
+886,Nyemba,nba,200000,<0.01%,None,Reported
+887,Konyak Naga,nbe,200000,<0.01%,None,Reported
+888,Ngbaka Ma'bo,nbm,200000,<0.01%,None,Reported
+889,Central Huasteca Nahuatl,nch,200000,<0.01%,None,Reported
+890,Ndali,ndh,200000,<0.01%,None,Reported
+891,Northern Ngbandi,ngb,200000,<0.01%,None,Reported
+892,Ngombe (Democratic Republic of Congo),ngc,200000,<0.01%,None,Reported
+893,Central Guerrero Nahuatl,ngu,200000,<0.01%,None,Reported
+894,Lotha Naga,njh,200000,<0.01%,None,Reported
+895,Nyishi-Hill Miri,njz,200000,<0.01%,None,Reported
+896,Nawdm,nmz,200000,<0.01%,None,Reported
+897,Ngiemboon,nnh,200000,<0.01%,None,Reported
+898,Ngindo,nnq,200000,<0.01%,None,Reported
+899,Southern Nuni,nnw,200000,<0.01%,None,Reported
+900,Ede Nago,nqg,200000,<0.01%,None,Reported
+901,Southern Nisu,nsd,200000,<0.01%,None,Reported
+902,Northern Nuni,nuv,200000,<0.01%,None,Reported
+903,Ngando-Lalia,nxd,200000,<0.01%,None,Reported
+904,Nyanga,nyj,200000,<0.01%,None,Reported
+905,Ogbia,ogb,200000,<0.01%,None,Reported
+906,Ogbah,ogc,200000,<0.01%,None,Reported
+907,Khana,ogo,200000,<0.01%,None,Reported
+908,Pnar,pbv,200000,<0.01%,None,Reported
+909,Kohistani Shina,plk,200000,<0.01%,None,Reported
+910,Pogolo,poy,200000,<0.01%,None,Reported
+911,Southeast Pashayi,psi,200000,<0.01%,None,Reported
+912,Punu,puu,200000,<0.01%,None,Reported
+913,Pwo Western Karen,pwo,200000,<0.01%,None,Reported
+914,Rade,rad,200000,<0.01%,None,Reported
+915,Rabha,rah,200000,<0.01%,None,Reported
+916,Marka,rkm,200000,<0.01%,None,Reported
+917,Ruund,rnd,200000,<0.01%,None,Reported
+918,Ruuli,ruc,200000,<0.01%,None,Reported
+919,Rwa,rwk,200000,<0.01%,None,Reported
+920,Samburu,saq,200000,<0.01%,None,Reported
+921,Saafi-Saafi,sav,200000,<0.01%,None,Reported
+922,Saurashtra,saz,200000,<0.01%,None,Reported
+923,Safwa,sbk,200000,<0.01%,None,Reported
+924,Dongxiang,sce,200000,<0.01%,None,Reported
+925,Oraon Sadri,sdr,200000,<0.01%,None,Reported
+926,Sallands,sdz,200000,<0.01%,None,Reported
+927,Sehwi,sfw,200000,<0.01%,None,Reported
+928,Shilluk,shk,200000,<0.01%,None,Reported
+929,Tumulung Sisaala,sil,200000,<0.01%,None,Reported
+930,Sika,ski,200000,<0.01%,None,Reported
+931,Lamaholot,slp,200000,<0.01%,None,Reported
+932,Waray Sorsogon,srv,200000,<0.01%,None,Reported
+933,Southern Sama,ssb,200000,<0.01%,None,Reported
+934,Saho,ssy,200000,<0.01%,None,Reported
+935,Shubi,suj,200000,<0.01%,None,Reported
+936,Mwaghavul,sur,200000,<0.01%,None,Reported
+937,Sumbwa,suw,200000,<0.01%,None,Reported
+938,Sangir,sxn,200000,<0.01%,None,Reported
+939,Saxwe Gbe,sxw,200000,<0.01%,None,Reported
+940,Tangale,tan,200000,<0.01%,None,Reported
+941,Tembo (Kitembo),tbt,200000,<0.01%,None,Reported
+942,Ditammari,tbz,200000,<0.01%,None,Reported
+943,Ibali Teke,tek,200000,<0.01%,None,Reported
+944,Tharaka,thk,200000,<0.01%,None,Reported
+945,Takestani,tks,200000,<0.01%,None,Reported
+946,Tontemboan,tnt,200000,<0.01%,None,Reported
+947,Coyutla Totonac,toc,200000,<0.01%,None,Reported
+948,Toma,tod,200000,<0.01%,None,Reported
+949,Tonga (Nyasa),tog,200000,<0.01%,None,Reported
+950,Tonga (Tonga Islands),ton,200000,<0.01%,None,Reported
+951,Tshangla,tsj,200000,<0.01%,None,Reported
+952,Salka-Tsishingini,tsw,200000,<0.01%,None,Reported
+953,Tupuri,tui,200000,<0.01%,None,Reported
+954,Tunen,tvu,200000,<0.01%,None,Reported
+955,Tewe,twx,200000,<0.01%,None,Reported
+956,Tzotzil,tzo,200000,<0.01%,None,Reported
+957,Ukwuani-Aboh-Ndoni,ukw,200000,<0.01%,None,Reported
+958,Urum,uum,200000,<0.01%,None,Reported
+959,Veluws,vel,200000,<0.01%,None,Reported
+960,Waddar,wbq,200000,<0.01%,None,Reported
+961,Wobe-Wè Northern,wob,200000,<0.01%,None,Reported
+962,Xamtanga,xan,200000,<0.01%,None,Reported
+963,Kambera,xbr,200000,<0.01%,None,Reported
+964,Kisan (Dravidian),xis,200000,<0.01%,None,Reported
+965,Kasem,xsm,200000,<0.01%,None,Reported
+966,Makhuwa-Saka,xsq,200000,<0.01%,None,Reported
+967,Solu-Khumbu Sherpa,xsr,200000,<0.01%,None,Reported
+968,Yala,yba,200000,<0.01%,None,Reported
+969,Northern Nisu,yiv,200000,<0.01%,None,Reported
+970,Wuding-Luquan Yi,ywq,200000,<0.01%,None,Reported
+971,Wumeng Nasu,ywu,200000,<0.01%,None,Reported
+972,Zeeuws,zea,200000,<0.01%,None,Reported
+973,Mbuun,zmp,200000,<0.01%,None,Reported
+974,Abkhaz,abk,100000,<0.01%,None,Reported
+975,Ahanta,aha,100000,<0.01%,None,Reported
+976,Amri Karbi,ajz,100000,<0.01%,None,Reported
+977,Amis,ami,100000,<0.01%,None,Reported
+978,Goemai,ank,100000,<0.01%,None,Reported
+979,Anuak,anu,100000,<0.01%,None,Reported
+980,Zaiwa,atb,100000,<0.01%,None,Reported
+981,Bokoto,bdt,100000,<0.01%,None,Reported
+982,Oroko,bdu,100000,<0.01%,None,Reported
+983,Beembe,beq,100000,<0.01%,None,Reported
+984,Daloa Bété,bev,100000,<0.01%,None,Reported
+985,Malba Birifor,bfo,100000,<0.01%,None,Reported
+986,Badaga,bfq,100000,<0.01%,None,Reported
+987,Banggai,bgz,100000,<0.01%,None,Reported
+988,Bukharic,bhh,100000,<0.01%,None,Reported
+989,Tukang Besi South,bhq,100000,<0.01%,None,Reported
+990,Bhattiyali,bht,100000,<0.01%,None,Reported
+991,Bokyi,bky,100000,<0.01%,None,Reported
+992,Bangi,bni,100000,<0.01%,None,Reported
+993,Banda-Banda,bpd,100000,<0.01%,None,Reported
+994,Bishnupriya Manipuri,bpy,100000,<0.01%,None,Reported
+995,Begbere-Ejar,bqv,100000,<0.01%,None,Reported
+996,Bera,brf,100000,<0.01%,None,Reported
+997,Burushaski,bsk,100000,<0.01%,None,Reported
+998,Sherbro,bun,100000,<0.01%,None,Reported
+999,Bilin,byn,100000,<0.01%,None,Reported
+1000,Samba Daka,ccg,100000,<0.01%,None,Reported
+1001,Chambeali,cdh,100000,<0.01%,None,Reported
+1002,Churahi,cdj,100000,<0.01%,None,Reported
+1003,Falam Chin,cfm,100000,<0.01%,None,Reported
+1004,Haka Chin,cnh,100000,<0.01%,None,Reported
+1005,Cherepon,cpn,100000,<0.01%,None,Reported
+1006,Kashubian,csb,100000,<0.01%,None,Reported
+1007,Cuyonon,cyo,100000,<0.01%,None,Reported
+1008,Davawenyo,daw,100000,<0.01%,None,Reported
+1009,Dhanki,dhn,100000,<0.01%,None,Reported
+1010,Dimasa,dis,100000,<0.01%,None,Reported
+1011,Jamsay Dogon,djm,100000,<0.01%,None,Reported
+1012,Dungan,dng,100000,<0.01%,None,Reported
+1013,Dobu,dob,100000,<0.01%,None,Reported
+1014,Tengou-Togo Dogon,dtk,100000,<0.01%,None,Reported
+1015,Tomo Kan Dogon,dtm,100000,<0.01%,None,Reported
+1016,Central Dusun,dtp,100000,<0.01%,None,Reported
+1017,Eggon,ego,100000,<0.01%,None,Reported
+1018,Ende,end,100000,<0.01%,None,Reported
+1019,Ejagham,etu,100000,<0.01%,None,Reported
+1020,Fe'fe',fmp,100000,<0.01%,None,Reported
+1021,Arpitan,frp,100000,<0.01%,None,Reported
+1022,Gaddi,gbk,100000,<0.01%,None,Reported
+1023,Mehri,gdq,100000,<0.01%,None,Reported
+1024,Gilbertese,gil,100000,<0.01%,None,Reported
+1025,Gola,gol,100000,<0.01%,None,Reported
+1026,Yocoboué Dida,gud,100000,<0.01%,None,Reported
+1027,Hiri Motu,hmo,100000,<0.01%,None,Reported
+1028,Honi,how,100000,<0.01%,None,Reported
+1029,Huastec,hus,100000,<0.01%,None,Reported
+1030,Hawu,hvn,100000,<0.01%,None,Reported
+1031,Ibaloi,ibl,100000,<0.01%,None,Reported
+1032,Ifè,ife,100000,<0.01%,None,Reported
+1033,Ila,ilb,100000,<0.01%,None,Reported
+1034,Malaysian Iranun,ilm,100000,<0.01%,None,Reported
+1035,Philippine Iranun,ilp,100000,<0.01%,None,Reported
+1036,Itawit,itv,100000,<0.01%,None,Reported
+1037,Ixil,ixl,100000,<0.01%,None,Reported
+1038,Nafusi,jbn,100000,<0.01%,None,Reported
+1039,Wojenaka,jod,100000,<0.01%,None,Reported
+1040,Tyap,kcg,100000,<0.01%,None,Reported
+1041,Chikunda,kdn,100000,<0.01%,None,Reported
+1042,Kakwa,keo,100000,<0.01%,None,Reported
+1043,Northwestern Kolami,kfb,100000,<0.01%,None,Reported
+1044,Kullu Pahari,kfx,100000,<0.01%,None,Reported
+1045,Tukang Besi North,khc,100000,<0.01%,None,Reported
+1046,Coastal Konjo,kjc,100000,<0.01%,None,Reported
+1047,Kako,kkj,100000,<0.01%,None,Reported
+1048,Kangean,kkv,100000,<0.01%,None,Reported
+1049,Kuman,kue,100000,<0.01%,None,Reported
+1050,Pan,kwl,100000,<0.01%,None,Reported
+1051,Kwaya,kya,100000,<0.01%,None,Reported
+1052,Bondoukou Kulango,kzc,100000,<0.01%,None,Reported
+1053,Leh Ladakhi,lbj,100000,<0.01%,None,Reported
+1054,Lyélé,lee,100000,<0.01%,None,Reported
+1055,Lenje,leh,100000,<0.01%,None,Reported
+1056,Li'o,ljl,100000,<0.01%,None,Reported
+1057,Limbum,lmp,100000,<0.01%,None,Reported
+1058,Loko,lok,100000,<0.01%,None,Reported
+1059,Otuho,lot,100000,<0.01%,None,Reported
+1060,Mbere,mdt,100000,<0.01%,None,Reported
+1061,Mbosi,mdw,100000,<0.01%,None,Reported
+1062,Male (Ethiopia),mdy,100000,<0.01%,None,Reported
+1063,Melpa,med,100000,<0.01%,None,Reported
+1064,Central Melanau,mel,100000,<0.01%,None,Reported
+1065,Mambae,mgm,100000,<0.01%,None,Reported
+1066,Makasae-Makalero,mkz,100000,<0.01%,None,Reported
+1067,Duri,mvp,100000,<0.01%,None,Reported
+1068,Manya,mzj,100000,<0.01%,None,Reported
+1069,Western Mambila,mzk,100000,<0.01%,None,Reported
+1070,Ngulu,ngp,100000,<0.01%,None,Reported
+1071,Hema,nix,100000,<0.01%,None,Reported
+1072,Angami Naga,njm,100000,<0.01%,None,Reported
+1073,East-Central Tangkhul Naga,nmf,100000,<0.01%,None,Reported
+1074,Phom Naga,nph,100000,<0.01%,None,Reported
+1075,Sumi Naga,nsm,100000,<0.01%,None,Reported
+1076,Pangwa Naga,nst,100000,<0.01%,None,Reported
+1077,Njebi,nzb,100000,<0.01%,None,Reported
+1078,Zeme Naga,nzm,100000,<0.01%,None,Reported
+1079,Papel,pbo,100000,<0.01%,None,Reported
+1080,Pardhan,pch,100000,<0.01%,None,Reported
+1081,Pennsylvania German,pdc,100000,<0.01%,None,Reported
+1082,Kayan Lahwi,pdu,100000,<0.01%,None,Reported
+1083,Shwe Palaung,pll,100000,<0.01%,None,Reported
+1084,Pamona,pmf,100000,<0.01%,None,Reported
+1085,Western Highland Purepecha,pua,100000,<0.01%,None,Reported
+1086,Rumai Palaung,rbb,100000,<0.01%,None,Reported
+1087,Rajbanshi,rjs,100000,<0.01%,None,Reported
+1088,Aromanian,rup,100000,<0.01%,None,Reported
+1089,Sanskrit,san,100000,<0.01%,None,Reported
+1090,Suundi,sdj,100000,<0.01%,None,Reported
+1091,Selayar,sly,100000,<0.01%,None,Reported
+1092,Sranan Tongo,srn,100000,<0.01%,None,Reported
+1093,Sirmauri,srx,100000,<0.01%,None,Reported
+1094,Suba-Simbiti,ssc,100000,<0.01%,None,Reported
+1095,Sô,sss,100000,<0.01%,None,Reported
+1096,Matya Samo,stj,100000,<0.01%,None,Reported
+1097,Western Subanon,suc,100000,<0.01%,None,Reported
+1098,Vincentian Creole English,svc,100000,<0.01%,None,Reported
+1099,Suba,sxb,100000,<0.01%,None,Reported
+1100,Central Subanen,syb,100000,<0.01%,None,Reported
+1101,Tabasaran,tab,100000,<0.01%,None,Reported
+1102,Teke-Tege,teg,100000,<0.01%,None,Reported
+1103,Tagwana Senoufo,tgw,100000,<0.01%,None,Reported
+1104,Tikar,tik,100000,<0.01%,None,Reported
+1105,Kathoriya Tharu,tkt,100000,<0.01%,None,Reported
+1106,Highland Totonac,tos,100000,<0.01%,None,Reported
+1107,Tera,ttr,100000,<0.01%,None,Reported
+1108,Tsuvadi,tvd,100000,<0.01%,None,Reported
+1109,Mom Jango,ver,100000,<0.01%,None,Reported
+1110,Wali (Ghana),wlx,100000,<0.01%,None,Reported
+1111,Mwani,wmw,100000,<0.01%,None,Reported
+1112,Yalunka,yal,100000,<0.01%,None,Reported
+1113,Lokaa,yaz,100000,<0.01%,None,Reported
+1114,Yakan,yka,100000,<0.01%,None,Reported
+1115,Kinga,zga,100000,<0.01%,None,Reported
+1116,Zinza,zin,100000,<0.01%,None,Reported
+1117,Zimba,zmb,100000,<0.01%,None,Reported
+1118,Western Algerian Berber,cnu,80000,<0.01%,None,Reported
+1119,Amarasi,aaz,55000,<0.01%,None,Midpoint
+1120,Abidji,abi,55000,<0.01%,None,Midpoint
+1121,Abua,abn,55000,<0.01%,None,Midpoint
+1122,Abaza,abq,55000,<0.01%,None,Midpoint
+1123,Ambulas,abt,55000,<0.01%,None,Midpoint
+1124,Inabaknon,abx,55000,<0.01%,None,Midpoint
+1125,Abui,abz,55000,<0.01%,None,Midpoint
+1126,Gikyode,acd,55000,<0.01%,None,Midpoint
+1127,Longchuan Achang,acn,55000,<0.01%,None,Midpoint
+1128,Achi,acr,55000,<0.01%,None,Midpoint
+1129,Achterhoeks,act,55000,<0.01%,None,Midpoint
+1130,Adele,ade,55000,<0.01%,None,Midpoint
+1131,Adioukrou,adj,55000,<0.01%,None,Midpoint
+1132,Adzera,adz,55000,<0.01%,None,Midpoint
+1133,Akeu,aeu,55000,<0.01%,None,Midpoint
+1134,Agatu,agc,55000,<0.01%,None,Midpoint
+1135,Agarabi,agd,55000,<0.01%,None,Midpoint
+1136,Agutaynen,agn,55000,<0.01%,None,Midpoint
+1137,Aghem,agq,55000,<0.01%,None,Midpoint
+1138,Aguaruna,agr,55000,<0.01%,None,Midpoint
+1139,Aghul,agx,55000,<0.01%,None,Midpoint
+1140,Akawaio,ake,55000,<0.01%,None,Midpoint
+1141,Angal Heneng,akh,55000,<0.01%,None,Midpoint
+1142,Siwu,akp,55000,<0.01%,None,Midpoint
+1143,Akhvakh,akv,55000,<0.01%,None,Midpoint
+1144,Alune,alp,55000,<0.01%,None,Midpoint
+1145,Southern Altai,alt,55000,<0.01%,None,Midpoint
+1146,Are'are,alu,55000,<0.01%,None,Midpoint
+1147,Yanesha',ame,55000,<0.01%,None,Midpoint
+1148,Hamer-Banna,amf,55000,<0.01%,None,Midpoint
+1149,Ambai,amk,55000,<0.01%,None,Midpoint
+1150,Amo,amo,55000,<0.01%,None,Midpoint
+1151,Guerrero Amuzgo,amu,55000,<0.01%,None,Midpoint
+1152,Western Neo-Aramaic,amw,55000,<0.01%,None,Midpoint
+1153,Andh,anr,55000,<0.01%,None,Midpoint
+1154,Denya,anv,55000,<0.01%,None,Midpoint
+1155,Mufian,aoj,55000,<0.01%,None,Midpoint
+1156,Sa'a,apb,55000,<0.01%,None,Midpoint
+1157,Bukiyip,ape,55000,<0.01%,None,Midpoint
+1158,Western Apache,apw,55000,<0.01%,None,Midpoint
+1159,Aragonese,arg,55000,<0.01%,None,Midpoint
+1160,Dano,aso,55000,<0.01%,None,Midpoint
+1161,Ata Manobo,atd,55000,<0.01%,None,Midpoint
+1162,Ivbie North-Okpela-Arhe,atg,55000,<0.01%,None,Midpoint
+1163,Aralle-Tabulahan,atq,55000,<0.01%,None,Midpoint
+1164,Northern Altai,atv,55000,<0.01%,None,Midpoint
+1165,Aushi,auh,55000,<0.01%,None,Midpoint
+1166,Awiyaana,auy,55000,<0.01%,None,Midpoint
+1167,Avatime,avn,55000,<0.01%,None,Midpoint
+1168,Avokaya,avu,55000,<0.01%,None,Midpoint
+1169,Cicipu,awc,55000,<0.01%,None,Midpoint
+1170,San Pedro Amuzgos Amuzgo,azg,55000,<0.01%,None,Midpoint
+1171,Awing,azo,55000,<0.01%,None,Midpoint
+1172,Vengo,bav,55000,<0.01%,None,Midpoint
+1173,Bali (Nigeria),bcn,55000,<0.01%,None,Midpoint
+1174,Bana,bcw,55000,<0.01%,None,Midpoint
+1175,Kugere-Kuxinge,bda,55000,<0.01%,None,Midpoint
+1176,Baka (Sudan),bdh,55000,<0.01%,None,Midpoint
+1177,Benabena,bef,55000,<0.01%,None,Midpoint
+1178,Biali,beh,55000,<0.01%,None,Midpoint
+1179,Besoa,bep,55000,<0.01%,None,Midpoint
+1180,Blagar,beu,55000,<0.01%,None,Midpoint
+1181,Jur Modo,bex,55000,<0.01%,None,Midpoint
+1182,Bafut,bfd,55000,<0.01%,None,Midpoint
+1183,Bunak,bfn,55000,<0.01%,None,Midpoint
+1184,Rathwi Bareli,bgd,55000,<0.01%,None,Midpoint
+1185,Bangolan,bgj,55000,<0.01%,None,Midpoint
+1186,Bawm Chin,bgr,55000,<0.01%,None,Midpoint
+1187,Tagabawa,bgs,55000,<0.01%,None,Midpoint
+1188,Buwal,bhs,55000,<0.01%,None,Midpoint
+1189,Biak,bhw,55000,<0.01%,None,Midpoint
+1190,Bhele,bhy,55000,<0.01%,None,Midpoint
+1191,Biangai,big,55000,<0.01%,None,Midpoint
+1192,Burji,bji,55000,<0.01%,None,Midpoint
+1193,Mid-Southern Banda,bjo,55000,<0.01%,None,Midpoint
+1194,Balanta-Ganja,bjt,55000,<0.01%,None,Midpoint
+1195,Nangnda,bjv,55000,<0.01%,None,Midpoint
+1196,Bakwé,bjw,55000,<0.01%,None,Midpoint
+1197,Baka (Cameroon),bkc,55000,<0.01%,None,Midpoint
+1198,Talaandig-Binukid,bkd,55000,<0.01%,None,Midpoint
+1199,Bakoko,bkh,55000,<0.01%,None,Midpoint
+1200,Bakumpai,bkr,55000,<0.01%,None,Midpoint
+1201,Bekwarra,bkv,55000,<0.01%,None,Midpoint
+1202,Kuwaa,blh,55000,<0.01%,None,Midpoint
+1203,Bolia,bli,55000,<0.01%,None,Midpoint
+1204,Blang,blr,55000,<0.01%,None,Midpoint
+1205,Balangao,blw,55000,<0.01%,None,Midpoint
+1206,Balantak,blz,55000,<0.01%,None,Midpoint
+1207,Bambalang,bmo,55000,<0.01%,None,Midpoint
+1208,Bum,bmv,55000,<0.01%,None,Midpoint
+1209,Bontok,bnc,55000,<0.01%,None,Midpoint
+1210,Eastern Tawbuid,bnj,55000,<0.01%,None,Midpoint
+1211,Batanga,bnm,55000,<0.01%,None,Midpoint
+1212,Bunun,bnn,55000,<0.01%,None,Midpoint
+1213,Bantoanon,bno,55000,<0.01%,None,Midpoint
+1214,Bola,bnp,55000,<0.01%,None,Midpoint
+1215,Bole,bol,55000,<0.01%,None,Midpoint
+1216,Tuwuli,bov,55000,<0.01%,None,Midpoint
+1217,Bandial,bqj,55000,<0.01%,None,Midpoint
+1218,Busa,bqp,55000,<0.01%,None,Midpoint
+1219,Bamukumbit,bqt,55000,<0.01%,None,Midpoint
+1220,Bakaka,bqz,55000,<0.01%,None,Midpoint
+1221,Eastern Bru,bru,55000,<0.01%,None,Midpoint
+1222,Brunei Bisaya,bsb,55000,<0.01%,None,Midpoint
+1223,Bassari-Tanda,bsc,55000,<0.01%,None,Midpoint
+1224,Baga Sitemu,bsp,55000,<0.01%,None,Midpoint
+1225,Basketo,bst,55000,<0.01%,None,Midpoint
+1226,Biatah Bidayuh,bth,55000,<0.01%,None,Midpoint
+1227,Bete-Bendi,btt,55000,<0.01%,None,Midpoint
+1228,Bateri,btv,55000,<0.01%,None,Midpoint
+1229,Kibosy Kiantalaotsy-Majunga,buc,55000,<0.01%,None,Midpoint
+1230,Bugawac,buk,55000,<0.01%,None,Midpoint
+1231,Terei,buo,55000,<0.01%,None,Midpoint
+1232,Bokobaru,bus,55000,<0.01%,None,Midpoint
+1233,Bube,bvb,55000,<0.01%,None,Midpoint
+1234,Bandi,bza,55000,<0.01%,None,Midpoint
+1235,Bribri,bzd,55000,<0.01%,None,Midpoint
+1236,Boikin,bzf,55000,<0.01%,None,Midpoint
+1237,Mapos Buang,bzh,55000,<0.01%,None,Midpoint
+1238,Basa (Nigeria),bzw,55000,<0.01%,None,Midpoint
+1239,Chortí,caa,55000,<0.01%,None,Midpoint
+1240,Chuj,cac,55000,<0.01%,None,Midpoint
+1241,Nivaclé,cag,55000,<0.01%,None,Midpoint
+1242,Car Nicobarese,caq,55000,<0.01%,None,Midpoint
+1243,Bualkhaw Chin,cbl,55000,<0.01%,None,Midpoint
+1244,Atsam,cch,55000,<0.01%,None,Midpoint
+1245,Comaltepec Chinantec,cco,55000,<0.01%,None,Midpoint
+1246,Dijim-Bwilim,cfa,55000,<0.01%,None,Midpoint
+1247,Kagayanen,cgc,55000,<0.01%,None,Midpoint
+1248,Chamorro,cha,55000,<0.01%,None,Midpoint
+1249,Tabasco Chontal,chf,55000,<0.01%,None,Midpoint
+1250,Ojitlán Chinantec,chj,55000,<0.01%,None,Midpoint
+1251,Chuukese,chk,55000,<0.01%,None,Midpoint
+1252,Choctaw,cho,55000,<0.01%,None,Midpoint
+1253,Chipewyan,chp,55000,<0.01%,None,Midpoint
+1254,Quiotepec Chinantec,chq,55000,<0.01%,None,Midpoint
+1255,Cherokee,chr,55000,<0.01%,None,Midpoint
+1256,Eastern Cham,cjm,55000,<0.01%,None,Midpoint
+1257,Chuave,cjv,55000,<0.01%,None,Midpoint
+1258,Caluyanun,clu,55000,<0.01%,None,Midpoint
+1259,Eastern Highland Chatino,cly,55000,<0.01%,None,Midpoint
+1260,Cerma,cme,55000,<0.01%,None,Midpoint
+1261,Central Mnong,cmo,55000,<0.01%,None,Midpoint
+1262,Mro Chin,cmr,55000,<0.01%,None,Midpoint
+1263,Asháninka,cni,55000,<0.01%,None,Midpoint
+1264,Khumi Chin,cnk,55000,<0.01%,None,Midpoint
+1265,Lalana Chinantec,cnl,55000,<0.01%,None,Midpoint
+1266,Ngawn Chin,cnw,55000,<0.01%,None,Midpoint
+1267,Santa Teresa Cora,cok,55000,<0.01%,None,Midpoint
+1268,Corsican,cos,55000,<0.01%,None,Midpoint
+1269,Palantla Chinantec,cpa,55000,<0.01%,None,Midpoint
+1270,Pichis Ashéninka,cpu,55000,<0.01%,None,Midpoint
+1271,Sãotomense,cri,55000,<0.01%,None,Midpoint
+1272,El Nayar Cora,crn,55000,<0.01%,None,Midpoint
+1273,Seselwa Creole French,crs,55000,<0.01%,None,Midpoint
+1274,Asho Chin,csh,55000,<0.01%,None,Midpoint
+1275,Jola-Esulalu,csk,55000,<0.01%,None,Midpoint
+1276,Sizang Chin,csy,55000,<0.01%,None,Midpoint
+1277,Emberá-Catío,cto,55000,<0.01%,None,Midpoint
+1278,Western Highland Chatino,ctp,55000,<0.01%,None,Midpoint
+1279,Cua,cua,55000,<0.01%,None,Midpoint
+1280,San Blas Kuna,cuk,55000,<0.01%,None,Midpoint
+1281,Tepeuxila Cuicatec,cux,55000,<0.01%,None,Midpoint
+1282,Kwere,cwe,55000,<0.01%,None,Midpoint
+1283,Nopala Chatino,cya,55000,<0.01%,None,Midpoint
+1284,Zotung Chin,czt,55000,<0.01%,None,Midpoint
+1285,Dangaleat,daa,55000,<0.01%,None,Midpoint
+1286,Dadiya,dbd,55000,<0.01%,None,Midpoint
+1287,Daba,dbq,55000,<0.01%,None,Midpoint
+1288,Fataluku,ddg,55000,<0.01%,None,Midpoint
+1289,Dghwede,dgh,55000,<0.01%,None,Midpoint
+1290,Dongola,dgl,55000,<0.01%,None,Midpoint
+1291,Zemba,dhm,55000,<0.01%,None,Midpoint
+1292,Dehu,dhv,55000,<0.01%,None,Midpoint
+1293,Lakota Dida,dic,55000,<0.01%,None,Midpoint
+1294,Dibo,dio,55000,<0.01%,None,Midpoint
+1295,Diriku,diu,55000,<0.01%,None,Midpoint
+1296,Aukan,djk,55000,<0.01%,None,Midpoint
+1297,Dakpakha,dka,55000,<0.01%,None,Midpoint
+1298,Ndendeule,dne,55000,<0.01%,None,Midpoint
+1299,Danu,dnv,55000,<0.01%,None,Midpoint
+1300,Lukpa,dop,55000,<0.01%,None,Midpoint
+1301,Doyayo,dow,55000,<0.01%,None,Midpoint
+1302,Rungus,drg,55000,<0.01%,None,Midpoint
+1303,C'lela,dri,55000,<0.01%,None,Midpoint
+1304,Rukai,dru,55000,<0.01%,None,Midpoint
+1305,Daasanach,dsh,55000,<0.01%,None,Midpoint
+1306,Tadaksahak,dsq,55000,<0.01%,None,Midpoint
+1307,Labuk-Kinabatangan Kadazan,dtb,55000,<0.01%,None,Midpoint
+1308,Toro So Dogon,dts,55000,<0.01%,None,Midpoint
+1309,Duala,dua,55000,<0.01%,None,Midpoint
+1310,Duna,duc,55000,<0.01%,None,Midpoint
+1311,Dungra Bhil,duh,55000,<0.01%,None,Midpoint
+1312,Dusun Deyah,dun,55000,<0.01%,None,Midpoint
+1313,Dii,dur,55000,<0.01%,None,Midpoint
+1314,Duungooma,dux,55000,<0.01%,None,Midpoint
+1315,Djimini Senoufo,dyi,55000,<0.01%,None,Midpoint
+1316,Ejamat,eja,55000,<0.01%,None,Midpoint
+1317,Ekajuk,eka,55000,<0.01%,None,Midpoint
+1318,Ekari,ekg,55000,<0.01%,None,Midpoint
+1319,Elip,ekm,55000,<0.01%,None,Midpoint
+1320,Koti,eko,55000,<0.01%,None,Midpoint
+1321,Eastern Kayah,eky,55000,<0.01%,None,Midpoint
+1322,Emai-Iuleha-Ora,ema,55000,<0.01%,None,Midpoint
+1323,Northern Emberá,emp,55000,<0.01%,None,Midpoint
+1324,Engenni,enn,55000,<0.01%,None,Midpoint
+1325,Central Alaskan Yupik,esu,55000,<0.01%,None,Midpoint
+1326,Eten,etx,55000,<0.01%,None,Midpoint
+1327,Evenki,evn,55000,<0.01%,None,Midpoint
+1328,South Fali,fal,55000,<0.01%,None,Midpoint
+1329,Faroese,fao,55000,<0.01%,None,Midpoint
+1330,Fala,fax,55000,<0.01%,None,Midpoint
+1331,Fars Dialects,fay,55000,<0.01%,None,Midpoint
+1332,Tornedalen Finnish,fit,55000,<0.01%,None,Midpoint
+1333,Foodo,fod,55000,<0.01%,None,Midpoint
+1334,Fore,for,55000,<0.01%,None,Midpoint
+1335,Pichi,fpe,55000,<0.01%,None,Midpoint
+1336,Cajun French,frc,55000,<0.01%,None,Midpoint
+1337,Northern Frisian,frr,55000,<0.01%,None,Midpoint
+1338,Fuyug,fuy,55000,<0.01%,None,Midpoint
+1339,Alekano,gah,55000,<0.01%,None,Midpoint
+1340,Gadsup,gaj,55000,<0.01%,None,Midpoint
+1341,Adiwasi Garasia,gas,55000,<0.01%,None,Midpoint
+1342,Galela,gbi,55000,<0.01%,None,Midpoint
+1343,Zoroastrian Yazdi,gbz,55000,<0.01%,None,Midpoint
+1344,Gude,gde,55000,<0.01%,None,Midpoint
+1345,Ut-Main,gel,55000,<0.01%,None,Midpoint
+1346,Guhu-Samane,ghs,55000,<0.01%,None,Midpoint
+1347,Gimi (Eastern Highlands),gim,55000,<0.01%,None,Midpoint
+1348,South Giziga,giz,55000,<0.01%,None,Midpoint
+1349,Gokana,gkn,55000,<0.01%,None,Midpoint
+1350,Scottish Gaelic,gla,55000,<0.01%,None,Midpoint
+1351,Gangte,gnb,55000,<0.01%,None,Midpoint
+1352,Zulgo-Gemzek,gnd,55000,<0.01%,None,Midpoint
+1353,Ngangam,gng,55000,<0.01%,None,Midpoint
+1354,Godié,god,55000,<0.01%,None,Midpoint
+1355,Gor,gqr,55000,<0.01%,None,Midpoint
+1356,Rajput Garasia,gra,55000,<0.01%,None,Midpoint
+1357,Ghari,gri,55000,<0.01%,None,Midpoint
+1358,Guahibo,guh,55000,<0.01%,None,Midpoint
+1359,Guambiano,gum,55000,<0.01%,None,Midpoint
+1360,Yanomamö,guu,55000,<0.01%,None,Midpoint
+1361,Golin,gvf,55000,<0.01%,None,Midpoint
+1362,Gawri,gwc,55000,<0.01%,None,Midpoint
+1363,Gyele,gyi,55000,<0.01%,None,Midpoint
+1364,Harari,har,55000,<0.01%,None,Midpoint
+1365,Hawaiian,haw,55000,<0.01%,None,Midpoint
+1366,Huichol,hch,55000,<0.01%,None,Midpoint
+1367,Helong,heg,55000,<0.01%,None,Midpoint
+1368,Lamang,hia,55000,<0.01%,None,Midpoint
+1369,Halia,hla,55000,<0.01%,None,Midpoint
+1370,Nga La,hlt,55000,<0.01%,None,Midpoint
+1371,Hmar,hmr,55000,<0.01%,None,Midpoint
+1372,Hamtai,hmt,55000,<0.01%,None,Midpoint
+1373,Mina (Cameroon),hna,55000,<0.01%,None,Midpoint
+1374,Hanunoo,hnn,55000,<0.01%,None,Midpoint
+1375,Hrangkhol,hra,55000,<0.01%,None,Midpoint
+1376,Hula,hul,55000,<0.01%,None,Midpoint
+1377,San Mateo del Mar Huave,huv,55000,<0.01%,None,Midpoint
+1378,Etkywan,ich,55000,<0.01%,None,Midpoint
+1379,San Andres Creole English,icr,55000,<0.01%,None,Midpoint
+1380,Ede Idaca,idd,55000,<0.01%,None,Midpoint
+1381,Amganad Ifugao,ifa,55000,<0.01%,None,Midpoint
+1382,Batad Ifugao,ifb,55000,<0.01%,None,Midpoint
+1383,Tuwali Ifugao,ifk,55000,<0.01%,None,Midpoint
+1384,Mayoyao Ifugao,ifu,55000,<0.01%,None,Midpoint
+1385,Keley-i Kallahan,ify,55000,<0.01%,None,Midpoint
+1386,Ignaciano,ign,55000,<0.01%,None,Midpoint
+1387,Ika,ikk,55000,<0.01%,None,Midpoint
+1388,Inuktitut,iku,55000,<0.01%,None,Midpoint
+1389,Imbongu,imo,55000,<0.01%,None,Midpoint
+1390,Inoke-Yate,ino,55000,<0.01%,None,Midpoint
+1391,Ipili,ipi,55000,<0.01%,None,Midpoint
+1392,Irigwe,iri,55000,<0.01%,None,Midpoint
+1393,Iraya,iry,55000,<0.01%,None,Midpoint
+1394,Isnag,isd,55000,<0.01%,None,Midpoint
+1395,Ibatan,ivb,55000,<0.01%,None,Midpoint
+1396,Itbayat,ivv,55000,<0.01%,None,Midpoint
+1397,Izere,izr,55000,<0.01%,None,Midpoint
+1398,Judeo-Tat,jdt,55000,<0.01%,None,Midpoint
+1399,Dza,jen,55000,<0.01%,None,Midpoint
+1400,Ngomba,jgo,55000,<0.01%,None,Midpoint
+1401,Jibu,jib,55000,<0.01%,None,Midpoint
+1402,Shuar,jiv,55000,<0.01%,None,Midpoint
+1403,Jumli,jml,55000,<0.01%,None,Midpoint
+1404,Western Juxtlahuaca Mixtec,jmx,55000,<0.01%,None,Midpoint
+1405,Jaunsari,jns,55000,<0.01%,None,Midpoint
+1406,Wapan,juk,55000,<0.01%,None,Midpoint
+1407,Juang,jun,55000,<0.01%,None,Midpoint
+1408,Caribbean Javanese,jvn,55000,<0.01%,None,Midpoint
+1409,Ahin-Kayapa Kalanguya,kak,55000,<0.01%,None,Midpoint
+1410,Kalaallisut,kal,55000,<0.01%,None,Midpoint
+1411,Capanahua,kaq,55000,<0.01%,None,Midpoint
+1412,Kamano,kbq,55000,<0.01%,None,Midpoint
+1413,Ap Ma,kbx,55000,<0.01%,None,Midpoint
+1414,Lubila,kcc,55000,<0.01%,None,Midpoint
+1415,Kutu,kdc,55000,<0.01%,None,Midpoint
+1416,Tsikimba,kdl,55000,<0.01%,None,Midpoint
+1417,Kerewe,ked,55000,<0.01%,None,Midpoint
+1418,Kei,kei,55000,<0.01%,None,Midpoint
+1419,Kemak,kem,55000,<0.01%,None,Midpoint
+1420,Kenyang,ken,55000,<0.01%,None,Midpoint
+1421,Kera,ker,55000,<0.01%,None,Midpoint
+1422,Kanikkaran,kev,55000,<0.01%,None,Midpoint
+1423,West Kewa,kew,55000,<0.01%,None,Midpoint
+1424,Koro (Côte d'Ivoire),kfo,55000,<0.01%,None,Midpoint
+1425,Kanjari,kft,55000,<0.01%,None,Midpoint
+1426,Kaiwá,kgk,55000,<0.01%,None,Midpoint
+1427,Kaingang,kgp,55000,<0.01%,None,Midpoint
+1428,Khamti,kht,55000,<0.01%,None,Midpoint
+1429,Keapara,khz,55000,<0.01%,None,Midpoint
+1430,Kim,kia,55000,<0.01%,None,Midpoint
+1431,Koalib-Rere,kib,55000,<0.01%,None,Midpoint
+1432,Kilivila,kij,55000,<0.01%,None,Midpoint
+1433,Sheshi Kham,kip,55000,<0.01%,None,Midpoint
+1434,Northeast Kiwai,kiw,55000,<0.01%,None,Midpoint
+1435,Khiamniungan Naga,kix,55000,<0.01%,None,Midpoint
+1436,Kisi,kiz,55000,<0.01%,None,Midpoint
+1437,Q'anjob'al,kjb,55000,<0.01%,None,Midpoint
+1438,Southern Kiwai,kjd,55000,<0.01%,None,Midpoint
+1439,Kisar,kje,55000,<0.01%,None,Midpoint
+1440,Khakas,kjh,55000,<0.01%,None,Midpoint
+1441,East Kewa,kjs,55000,<0.01%,None,Midpoint
+1442,Erave,kjy,55000,<0.01%,None,Midpoint
+1443,Kâte,kmg,55000,<0.01%,None,Midpoint
+1444,Kalam,kmh,55000,<0.01%,None,Midpoint
+1445,Limos Kalinga,kmk,55000,<0.01%,None,Midpoint
+1446,Kom (India),kmm,55000,<0.01%,None,Midpoint
+1447,Mankanya,knf,55000,<0.01%,None,Midpoint
+1448,Akateko,knj,55000,<0.01%,None,Midpoint
+1449,Kwanja,knp,55000,<0.01%,None,Midpoint
+1450,Komi-Permyak,koi,55000,<0.01%,None,Midpoint
+1451,Curripaco,kpc,55000,<0.01%,None,Midpoint
+1452,Komba,kpf,55000,<0.01%,None,Midpoint
+1453,Kobon,kpw,55000,<0.01%,None,Midpoint
+1454,Kalagan,kqe,55000,<0.01%,None,Midpoint
+1455,Kimre,kqp,55000,<0.01%,None,Midpoint
+1456,Karelian,krl,55000,<0.01%,None,Midpoint
+1457,Bangad,ksc,55000,<0.01%,None,Midpoint
+1458,Kuanua,ksd,55000,<0.01%,None,Midpoint
+1459,Bafia,ksf,55000,<0.01%,None,Midpoint
+1460,Kaba,ksp,55000,<0.01%,None,Midpoint
+1461,Plapo Krumen,ktj,55000,<0.01%,None,Midpoint
+1462,Kaduo,ktp,55000,<0.01%,None,Midpoint
+1463,Kutep,kub,55000,<0.01%,None,Midpoint
+1464,Kunimaipa,kup,55000,<0.01%,None,Midpoint
+1465,Border Kuna,kvn,55000,<0.01%,None,Midpoint
+1466,Kwaio,kwd,55000,<0.01%,None,Midpoint
+1467,Kwara'ae,kwf,55000,<0.01%,None,Midpoint
+1468,Awa-Cuaiquer,kwi,55000,<0.01%,None,Midpoint
+1469,Kwanga,kwj,55000,<0.01%,None,Midpoint
+1470,Likuba,kxx,55000,<0.01%,None,Midpoint
+1471,Kyaka,kyc,55000,<0.01%,None,Midpoint
+1472,Krache,kye,55000,<0.01%,None,Midpoint
+1473,Kouya,kyf,55000,<0.01%,None,Midpoint
+1474,Keyagana,kyg,55000,<0.01%,None,Midpoint
+1475,Kenga,kyq,55000,<0.01%,None,Midpoint
+1476,Kaidipang,kzp,55000,<0.01%,None,Midpoint
+1477,Karang,kzr,55000,<0.01%,None,Midpoint
+1478,Lambya,lai,55000,<0.01%,None,Midpoint
+1479,Lauje,law,55000,<0.01%,None,Midpoint
+1480,Lawangan,lbx,55000,<0.01%,None,Midpoint
+1481,Tungag,lcm,55000,<0.01%,None,Midpoint
+1482,Western Lawa,lcp,55000,<0.01%,None,Midpoint
+1483,Idun,ldb,55000,<0.01%,None,Midpoint
+1484,Lelemi,lef,55000,<0.01%,None,Midpoint
+1485,Lengola,lej,55000,<0.01%,None,Midpoint
+1486,Lepcha,lep,55000,<0.01%,None,Midpoint
+1487,Western Pantar,lev,55000,<0.01%,None,Midpoint
+1488,Luang,lex,55000,<0.01%,None,Midpoint
+1489,Ligbi,lig,55000,<0.01%,None,Midpoint
+1490,Lihir,lih,55000,<0.01%,None,Midpoint
+1491,Sekpele,lip,55000,<0.01%,None,Midpoint
+1492,Ladin,lld,55000,<0.01%,None,Midpoint
+1493,Lole,llg,55000,<0.01%,None,Midpoint
+1494,Lele (Chad),lln,55000,<0.01%,None,Midpoint
+1495,Peve,lme,55000,<0.01%,None,Midpoint
+1496,Lamkang,lmk,55000,<0.01%,None,Midpoint
+1497,Lundayeh,lnd,55000,<0.01%,None,Midpoint
+1498,Longuda,lnu,55000,<0.01%,None,Midpoint
+1499,Loloda-Laba,loa,55000,<0.01%,None,Midpoint
+1500,Saluan,loe,55000,<0.01%,None,Midpoint
+1501,Lobala,loq,55000,<0.01%,None,Midpoint
+1502,Lopit,lpx,55000,<0.01%,None,Midpoint
+1503,Lashi,lsi,55000,<0.01%,None,Midpoint
+1504,Luna,luj,55000,<0.01%,None,Midpoint
+1505,Lumbu,lup,55000,<0.01%,None,Midpoint
+1506,Eastern Lawa,lwl,55000,<0.01%,None,Midpoint
+1507,Luwo,lwo,55000,<0.01%,None,Midpoint
+1508,Laz,lzz,55000,<0.01%,None,Midpoint
+1509,San Jerónimo Tecóatl Mazatec,maa,55000,<0.01%,None,Midpoint
+1510,Marshallese,mah,55000,<0.01%,None,Midpoint
+1511,Jalapa De Díaz Mazatec,maj,55000,<0.01%,None,Midpoint
+1512,Huautla Mazatec,mau,55000,<0.01%,None,Midpoint
+1513,Central Mazahua,maz,55000,<0.01%,None,Midpoint
+1514,Western Bukidnon Manobo,mbb,55000,<0.01%,None,Midpoint
+1515,Macushi,mbc,55000,<0.01%,None,Midpoint
+1516,Dibabawon Manobo,mbd,55000,<0.01%,None,Midpoint
+1517,Ilianen Manobo,mbi,55000,<0.01%,None,Midpoint
+1518,Sarangani Manobo,mbs,55000,<0.01%,None,Midpoint
+1519,Matigsalug Manobo,mbt,55000,<0.01%,None,Midpoint
+1520,Mbula-Bwazza,mbu,55000,<0.01%,None,Midpoint
+1521,Maring,mbw,55000,<0.01%,None,Midpoint
+1522,Coatlán Mixe,mco,55000,<0.01%,None,Midpoint
+1523,Makaa,mcp,55000,<0.01%,None,Midpoint
+1524,Ese,mcq,55000,<0.01%,None,Midpoint
+1525,Menya,mcr,55000,<0.01%,None,Midpoint
+1526,Donga Mambila,mcu,55000,<0.01%,None,Midpoint
+1527,Mada (Nigeria),mda,55000,<0.01%,None,Midpoint
+1528,Mayogo,mdm,55000,<0.01%,None,Midpoint
+1529,Mbole,mdq,55000,<0.01%,None,Midpoint
+1530,Santa Lucía Monteverde Mixtec,mdv,55000,<0.01%,None,Midpoint
+1531,Dizin,mdx,55000,<0.01%,None,Midpoint
+1532,Meyah,mej,55000,<0.01%,None,Midpoint
+1533,Mekeo,mek,55000,<0.01%,None,Midpoint
+1534,Merey,meq,55000,<0.01%,None,Midpoint
+1535,Motu,meu,55000,<0.01%,None,Midpoint
+1536,Matal,mfh,55000,<0.01%,None,Midpoint
+1537,Wandala,mfi,55000,<0.01%,None,Midpoint
+1538,North Mofu,mfk,55000,<0.01%,None,Midpoint
+1539,Cross River Mbembe,mfn,55000,<0.01%,None,Midpoint
+1540,Mbe,mfo,55000,<0.01%,None,Midpoint
+1541,Mayo,mfy,55000,<0.01%,None,Midpoint
+1542,Mabaan,mfz,55000,<0.01%,None,Midpoint
+1543,Morokodo,mgc,55000,<0.01%,None,Midpoint
+1544,Moru,mgd,55000,<0.01%,None,Midpoint
+1545,Matumbi,mgw,55000,<0.01%,None,Midpoint
+1546,Mbunga,mgy,55000,<0.01%,None,Midpoint
+1547,Mashi (Zambia),mho,55000,<0.01%,None,Midpoint
+1548,Balinese Malay,mhp,55000,<0.01%,None,Midpoint
+1549,Mbukushu,mhw,55000,<0.01%,None,Midpoint
+1550,Maru,mhx,55000,<0.01%,None,Midpoint
+1551,Atatláhuca Mixtec,mib,55000,<0.01%,None,Midpoint
+1552,Ocotepec Mixtec,mie,55000,<0.01%,None,Midpoint
+1553,Mofu-Gudur,mif,55000,<0.01%,None,Midpoint
+1554,San Miguel El Grande Mixtec,mig,55000,<0.01%,None,Midpoint
+1555,Chayuco Mixtec,mih,55000,<0.01%,None,Midpoint
+1556,Peñoles Mixtec,mil,55000,<0.01%,None,Midpoint
+1557,Alacatlatzala Mixtec,mim,55000,<0.01%,None,Midpoint
+1558,Pinotepa Nacional Mixtec,mio,55000,<0.01%,None,Midpoint
+1559,Isthmus Mixe,mir,55000,<0.01%,None,Midpoint
+1560,Ayutla Mixtec,miy,55000,<0.01%,None,Midpoint
+1561,San Juan Colorado Mixtec,mjc,55000,<0.01%,None,Midpoint
+1562,Mokole,mkl,55000,<0.01%,None,Midpoint
+1563,Silacayoapan Mixtec,mks,55000,<0.01%,None,Midpoint
+1564,To'abaita,mlu,55000,<0.01%,None,Midpoint
+1565,Mmaala,mmu,55000,<0.01%,None,Midpoint
+1566,Mundani,mnf,55000,<0.01%,None,Midpoint
+1567,Sougb,mnx,55000,<0.01%,None,Midpoint
+1568,Mwan,moa,55000,<0.01%,None,Midpoint
+1569,Montagnais,moe,55000,<0.01%,None,Midpoint
+1570,Moro,mor,55000,<0.01%,None,Midpoint
+1571,Yosondúa Mixtec,mpm,55000,<0.01%,None,Midpoint
+1572,Dadibi,mps,55000,<0.01%,None,Midpoint
+1573,Misima-Paneati,mpx,55000,<0.01%,None,Midpoint
+1574,Mbuko,mqb,55000,<0.01%,None,Midpoint
+1575,Mamasa,mqj,55000,<0.01%,None,Midpoint
+1576,Mbelime,mql,55000,<0.01%,None,Midpoint
+1577,Moronene,mqn,55000,<0.01%,None,Midpoint
+1578,Mru,mro,55000,<0.01%,None,Midpoint
+1579,Mansaka,msk,55000,<0.01%,None,Midpoint
+1580,Agusan Manobo,msm,55000,<0.01%,None,Midpoint
+1581,Mansoanka,msw,55000,<0.01%,None,Midpoint
+1582,Cotabato Manobo,mta,55000,<0.01%,None,Midpoint
+1583,Mündü,muh,55000,<0.01%,None,Midpoint
+1584,Murle,mur,55000,<0.01%,None,Midpoint
+1585,Bo-Ung,mux,55000,<0.01%,None,Midpoint
+1586,Muyang,muy,55000,<0.01%,None,Midpoint
+1587,Mirandese,mwl,55000,<0.01%,None,Midpoint
+1588,Mün Chin,mwq,55000,<0.01%,None,Midpoint
+1589,Mentawai,mwv,55000,<0.01%,None,Midpoint
+1590,Tezoatlán Mixtec,mxb,55000,<0.01%,None,Midpoint
+1591,Tlahuitoltepec Mixe,mxp,55000,<0.01%,None,Midpoint
+1592,Juquila Mixe,mxq,55000,<0.01%,None,Midpoint
+1593,Jamiltepec Mixtec,mxt,55000,<0.01%,None,Midpoint
+1594,Mbay,myb,55000,<0.01%,None,Midpoint
+1595,Wichí Lhamtés Güisnay,mzh,55000,<0.01%,None,Midpoint
+1596,Mazatlán Mixe,mzl,55000,<0.01%,None,Midpoint
+1597,Deg,mzw,55000,<0.01%,None,Midpoint
+1598,Nabak,naf,55000,<0.01%,None,Midpoint
+1599,Naga Pidgin,nag,55000,<0.01%,None,Midpoint
+1600,Nakanai,nak,55000,<0.01%,None,Midpoint
+1601,Naasioi,nas,55000,<0.01%,None,Midpoint
+1602,Chang Naga,nbc,55000,<0.01%,None,Midpoint
+1603,Northern Puebla Nahuatl,ncj,55000,<0.01%,None,Midpoint
+1604,Chumburung,ncu,55000,<0.01%,None,Midpoint
+1605,Central Puebla Nahuatl,ncx,55000,<0.01%,None,Midpoint
+1606,Ndamba,ndj,55000,<0.01%,None,Midpoint
+1607,Ndo,ndp,55000,<0.01%,None,Midpoint
+1608,Lutos,ndy,55000,<0.01%,None,Midpoint
+1609,Ndogo,ndz,55000,<0.01%,None,Midpoint
+1610,Toura (Côte d'Ivoire),neb,55000,<0.01%,None,Midpoint
+1611,Nafaanra,nfr,55000,<0.01%,None,Midpoint
+1612,Ngemba,nge,55000,<0.01%,None,Midpoint
+1613,Beng,nhb,55000,<0.01%,None,Midpoint
+1614,Zacatlán-Ahuacatlán-Tepetzintla Nahuatl,nhi,55000,<0.01%,None,Midpoint
+1615,Morelos Nahuatl,nhm,55000,<0.01%,None,Midpoint
+1616,Tlaxcala-Puebla-Central Nahuatl,nhn,55000,<0.01%,None,Midpoint
+1617,Naro,nhr,55000,<0.01%,None,Midpoint
+1618,Noone,nhu,55000,<0.01%,None,Midpoint
+1619,Isthmus-Mecayapan Nahuatl,nhx,55000,<0.01%,None,Midpoint
+1620,Northern Oaxaca Nahuatl,nhy,55000,<0.01%,None,Midpoint
+1621,Nii,nii,55000,<0.01%,None,Midpoint
+1622,Ninzo,nin,55000,<0.01%,None,Midpoint
+1623,Ngiti,niy,55000,<0.01%,None,Midpoint
+1624,Nocte Naga,njb,55000,<0.01%,None,Midpoint
+1625,Kunyi,njx,55000,<0.01%,None,Midpoint
+1626,Nkoya,nka,55000,<0.01%,None,Midpoint
+1627,Nkonya,nko,55000,<0.01%,None,Midpoint
+1628,Bouna Kulango,nku,55000,<0.01%,None,Midpoint
+1629,Ngombale,nla,55000,<0.01%,None,Midpoint
+1630,Nalca,nlc,55000,<0.01%,None,Midpoint
+1631,Gela,nlg,55000,<0.01%,None,Midpoint
+1632,Maram Naga,nma,55000,<0.01%,None,Midpoint
+1633,Kwasio,nmg,55000,<0.01%,None,Midpoint
+1634,Nambya,nmq,55000,<0.01%,None,Midpoint
+1635,Wancho Naga,nnp,55000,<0.01%,None,Midpoint
+1636,Woun Meu,noa,55000,<0.01%,None,Midpoint
+1637,Nogai,nog,55000,<0.01%,None,Midpoint
+1638,Noiri,noi,55000,<0.01%,None,Midpoint
+1639,Ewage-Notu,nou,55000,<0.01%,None,Midpoint
+1640,Nara,nrb,55000,<0.01%,None,Midpoint
+1641,Jerriais,nrf,55000,<0.01%,None,Midpoint
+1642,Sangtam Naga,nsa,55000,<0.01%,None,Midpoint
+1643,Sierra Negra Nahuatl,nsu,55000,<0.01%,None,Midpoint
+1644,Nateni,ntm,55000,<0.01%,None,Midpoint
+1645,Ntomba,nto,55000,<0.01%,None,Midpoint
+1646,Northern Tepehuan,ntp,55000,<0.01%,None,Midpoint
+1647,Delo,ntr,55000,<0.01%,None,Midpoint
+1648,Tlamacazapa Nahuatl,nuz,55000,<0.01%,None,Midpoint
+1649,Nyabwa,nwb,55000,<0.01%,None,Midpoint
+1650,Nauete,nxa,55000,<0.01%,None,Midpoint
+1651,Ama (Sudan),nyi,55000,<0.01%,None,Midpoint
+1652,Obo Manobo,obo,55000,<0.01%,None,Midpoint
+1653,Ojibwe,oji,55000,<0.01%,None,Midpoint
+1654,Okpe (Southwestern Edo),oke,55000,<0.01%,None,Midpoint
+1655,Oku,oku,55000,<0.01%,None,Midpoint
+1656,Orokaiva,okv,55000,<0.01%,None,Midpoint
+1657,Livvi,olo,55000,<0.01%,None,Midpoint
+1658,South Tairora,omw,55000,<0.01%,None,Midpoint
+1659,Olo,ong,55000,<0.01%,None,Midpoint
+1660,Ono,ons,55000,<0.01%,None,Midpoint
+1661,Tohono O'odham,ood,55000,<0.01%,None,Midpoint
+1662,Orokolo,oro,55000,<0.01%,None,Midpoint
+1663,Ot Danum,otd,55000,<0.01%,None,Midpoint
+1664,Mezquital Otomi,ote,55000,<0.01%,None,Midpoint
+1665,Eastern Highland Otomi,otm,55000,<0.01%,None,Midpoint
+1666,Tenango Otomi,otn,55000,<0.01%,None,Midpoint
+1667,Querétaro Otomi,otq,55000,<0.01%,None,Midpoint
+1668,Estado de México Otomi,ots,55000,<0.01%,None,Midpoint
+1669,Koonzime,ozm,55000,<0.01%,None,Midpoint
+1670,Palauan,pau,55000,<0.01%,None,Midpoint
+1671,Páez,pbb,55000,<0.01%,None,Midpoint
+1672,Patamona,pbc,55000,<0.01%,None,Midpoint
+1673,Parkwa,pbi,55000,<0.01%,None,Midpoint
+1674,Central Pame,pbs,55000,<0.01%,None,Midpoint
+1675,Paite Chin,pck,55000,<0.01%,None,Midpoint
+1676,Petats,pex,55000,<0.01%,None,Midpoint
+1677,Eastern Penan,pez,55000,<0.01%,None,Midpoint
+1678,Peere,pfe,55000,<0.01%,None,Midpoint
+1679,Palula,phl,55000,<0.01%,None,Midpoint
+1680,Piaroa,pid,55000,<0.01%,None,Midpoint
+1681,Pero,pip,55000,<0.01%,None,Midpoint
+1682,Pokomo,pkb,55000,<0.01%,None,Midpoint
+1683,San Marcos Tlalcoyalco Popoloca,pls,55000,<0.01%,None,Midpoint
+1684,Brooke's Point Palawano,plw,55000,<0.01%,None,Midpoint
+1685,Poumei Naga,pmx,55000,<0.01%,None,Midpoint
+1686,Western Penan,pne,55000,<0.01%,None,Midpoint
+1687,Pongu,png,55000,<0.01%,None,Midpoint
+1688,Pinyin,pny,55000,<0.01%,None,Midpoint
+1689,Poqomchi',poh,55000,<0.01%,None,Midpoint
+1690,Highland Popoluca,poi,55000,<0.01%,None,Midpoint
+1691,Pohnpeian,pon,55000,<0.01%,None,Midpoint
+1692,Uma,ppk,55000,<0.01%,None,Midpoint
+1693,San Luís Temalacayuca Popoloca,pps,55000,<0.01%,None,Midpoint
+1694,Paranan,prf,55000,<0.01%,None,Midpoint
+1695,Southwest Pashayi,psh,55000,<0.01%,None,Midpoint
+1696,Bambam,ptu,55000,<0.01%,None,Midpoint
+1697,Paiwan,pwn,55000,<0.01%,None,Midpoint
+1698,Pwo Northern Karen,pww,55000,<0.01%,None,Midpoint
+1699,Ramoaaina,rai,55000,<0.01%,None,Midpoint
+1700,Southern Cook Island Maori,rar,55000,<0.01%,None,Midpoint
+1701,Sampang,rav,55000,<0.01%,None,Midpoint
+1702,Rawang,raw,55000,<0.01%,None,Midpoint
+1703,Rendille,rel,55000,<0.01%,None,Midpoint
+1704,Reshe,res,55000,<0.01%,None,Midpoint
+1705,Ringgou,rgu,55000,<0.01%,None,Midpoint
+1706,Riang (India),ria,55000,<0.01%,None,Midpoint
+1707,Archaic Angloromani,rme,55000,<0.01%,None,Midpoint
+1708,Romansh,roh,55000,<0.01%,None,Midpoint
+1709,Waima,rro,55000,<0.01%,None,Midpoint
+1710,Che,ruk,55000,<0.01%,None,Midpoint
+1711,Rutul,rut,55000,<0.01%,None,Midpoint
+1712,Rawa,rwo,55000,<0.01%,None,Midpoint
+1713,Buglere,sab,55000,<0.01%,None,Midpoint
+1714,Southern Samo,sbd,55000,<0.01%,None,Midpoint
+1715,Botolan Sambal,sbl,55000,<0.01%,None,Midpoint
+1716,Sangu (Tanzania),sbp,55000,<0.01%,None,Midpoint
+1717,Subiya,sbs,55000,<0.01%,None,Midpoint
+1718,Soli,sby,55000,<0.01%,None,Midpoint
+1719,Bukar-Sadung Bidayuh,sdo,55000,<0.01%,None,Midpoint
+1720,Shughni,sgh,55000,<0.01%,None,Midpoint
+1721,Shatt,shj,55000,<0.01%,None,Midpoint
+1722,Shipibo-Conibo,shp,55000,<0.01%,None,Midpoint
+1723,Paasaal,sig,55000,<0.01%,None,Midpoint
+1724,Xibe,sjo,55000,<0.01%,None,Midpoint
+1725,Sikule,skh,55000,<0.01%,None,Midpoint
+1726,Sissala of Burkina Faso,sld,55000,<0.01%,None,Midpoint
+1727,Lower Silesian,sli,55000,<0.01%,None,Midpoint
+1728,Pangutaran Sama,slm,55000,<0.01%,None,Midpoint
+1729,Salar,slr,55000,<0.01%,None,Midpoint
+1730,North Saami,sme,55000,<0.01%,None,Midpoint
+1731,Bolinao,smk,55000,<0.01%,None,Midpoint
+1732,Simte,smt,55000,<0.01%,None,Midpoint
+1733,Sinaugoro,snc,55000,<0.01%,None,Midpoint
+1734,Noon,snf,55000,<0.01%,None,Midpoint
+1735,Siane,snp,55000,<0.01%,None,Midpoint
+1736,Selee,snw,55000,<0.01%,None,Midpoint
+1737,Thai Song,soa,55000,<0.01%,None,Midpoint
+1738,Ohendo,soe,55000,<0.01%,None,Midpoint
+1739,Miyobe,soy,55000,<0.01%,None,Midpoint
+1740,Saramaccan,srm,55000,<0.01%,None,Midpoint
+1741,Bulo Stieng,sti,55000,<0.01%,None,Midpoint
+1742,Stellingwerfs,stl,55000,<0.01%,None,Midpoint
+1743,Southeastern Tepehuan,stp,55000,<0.01%,None,Midpoint
+1744,Siberian Tatar,sty,55000,<0.01%,None,Midpoint
+1745,Sunwar,suz,55000,<0.01%,None,Midpoint
+1746,Svan,sva,55000,<0.01%,None,Midpoint
+1747,Ngalum,szb,55000,<0.01%,None,Midpoint
+1748,Lowland Tarahumara,tac,55000,<0.01%,None,Midpoint
+1749,Tahitian,tah,55000,<0.01%,None,Midpoint
+1750,Tal,tal,55000,<0.01%,None,Midpoint
+1751,Central Tarahumara,tar,55000,<0.01%,None,Midpoint
+1752,Atayal,tay,55000,<0.01%,None,Midpoint
+1753,Takia,tbc,55000,<0.01%,None,Midpoint
+1754,North Tairora,tbg,55000,<0.01%,None,Midpoint
+1755,Calamian Tagbanwa,tbk,55000,<0.01%,None,Midpoint
+1756,Tboli,tbl,55000,<0.01%,None,Midpoint
+1757,Tawala,tbo,55000,<0.01%,None,Midpoint
+1758,Tagbanwa,tbw,55000,<0.01%,None,Midpoint
+1759,Tabaru,tby,55000,<0.01%,None,Midpoint
+1760,Ticuna,tca,55000,<0.01%,None,Midpoint
+1761,Barabayiiga-Gisamjanga,tcc,55000,<0.01%,None,Midpoint
+1762,Malinaltepec Me'phaa,tcf,55000,<0.01%,None,Midpoint
+1763,Thulung,tdh,55000,<0.01%,None,Midpoint
+1764,Tajio,tdj,55000,<0.01%,None,Midpoint
+1765,Tepo Krumen,ted,55000,<0.01%,None,Midpoint
+1766,Terena-Kinikinao-Chane,ter,55000,<0.01%,None,Midpoint
+1767,Tofin Gbe,tfi,55000,<0.01%,None,Midpoint
+1768,Sagalla,tga,55000,<0.01%,None,Midpoint
+1769,Tandaganon,tgn,55000,<0.01%,None,Midpoint
+1770,Timbe,tim,55000,<0.01%,None,Midpoint
+1771,Tiruray,tiy,55000,<0.01%,None,Midpoint
+1772,Northern Tujia,tji,55000,<0.01%,None,Midpoint
+1773,Tai Laing,tjl,55000,<0.01%,None,Midpoint
+1774,Tsakhur,tkr,55000,<0.01%,None,Midpoint
+1775,Tobelo,tlb,55000,<0.01%,None,Midpoint
+1776,Talinga-Bwisi,tlj,55000,<0.01%,None,Midpoint
+1777,Tumak,tmc,55000,<0.01%,None,Midpoint
+1778,Toba,tob,55000,<0.01%,None,Midpoint
+1779,Tojolabal,toj,55000,<0.01%,None,Midpoint
+1780,Papantla Totonac,top,55000,<0.01%,None,Midpoint
+1781,Toposa,toq,55000,<0.01%,None,Midpoint
+1782,Tlacoapa Me'phaa,tpl,55000,<0.01%,None,Midpoint
+1783,Tampulma,tpm,55000,<0.01%,None,Midpoint
+1784,Acatepec Me'phaa,tpx,55000,<0.01%,None,Midpoint
+1785,Toaripi,tqo,55000,<0.01%,None,Midpoint
+1786,Copala Triqui,trc,55000,<0.01%,None,Midpoint
+1787,Trinitario-Javeriano-Loretano,trn,55000,<0.01%,None,Midpoint
+1788,San Martín Itunyoso Triqui,trq,55000,<0.01%,None,Midpoint
+1789,Chicahuaxtla Triqui,trs,55000,<0.01%,None,Midpoint
+1790,Seediq,trv,55000,<0.01%,None,Midpoint
+1791,Torwali,trw,55000,<0.01%,None,Midpoint
+1792,Purepecha,tsz,55000,<0.01%,None,Midpoint
+1793,Tutong,ttg,55000,<0.01%,None,Midpoint
+1794,Muslim Tat,ttt,55000,<0.01%,None,Midpoint
+1795,Tula,tul,55000,<0.01%,None,Midpoint
+1796,Tedaga,tuq,55000,<0.01%,None,Midpoint
+1797,Tuvalu,tvl,55000,<0.01%,None,Midpoint
+1798,Western Tawbuid,twb,55000,<0.01%,None,Midpoint
+1799,Termanu,twu,55000,<0.01%,None,Midpoint
+1800,Tombonuo,txa,55000,<0.01%,None,Midpoint
+1801,Tii,txq,55000,<0.01%,None,Midpoint
+1802,Tai Daeng,tyr,55000,<0.01%,None,Midpoint
+1803,Tz'utujil,tzj,55000,<0.01%,None,Midpoint
+1804,Umbu-Ungu,ubu,55000,<0.01%,None,Midpoint
+1805,Wuzlam,udl,55000,<0.01%,None,Midpoint
+1806,Uduk,udu,55000,<0.01%,None,Midpoint
+1807,Etulo,utr,55000,<0.01%,None,Midpoint
+1808,Vagla,vag,55000,<0.01%,None,Midpoint
+1809,Vaiphei,vap,55000,<0.01%,None,Midpoint
+1810,Virgin Islands Creole English,vic,55000,<0.01%,None,Midpoint
+1811,Vidunda,vid,55000,<0.01%,None,Midpoint
+1812,Vili,vif,55000,<0.01%,None,Midpoint
+1813,South Estonian,vro,55000,<0.01%,None,Midpoint
+1814,Vute,vut,55000,<0.01%,None,Midpoint
+1815,Walser,wae,55000,<0.01%,None,Midpoint
+1816,Wan,wan,55000,<0.01%,None,Midpoint
+1817,Wapishana,wap,55000,<0.01%,None,Midpoint
+1818,Warao,wba,55000,<0.01%,None,Midpoint
+1819,Wakhi,wbl,55000,<0.01%,None,Midpoint
+1820,Zhenkang Wa,wbm,55000,<0.01%,None,Midpoint
+1821,Weri,wer,55000,<0.01%,None,Midpoint
+1822,Wewewa,wew,55000,<0.01%,None,Midpoint
+1823,Wahgi,wgi,55000,<0.01%,None,Midpoint
+1824,North Wahgi,whg,55000,<0.01%,None,Midpoint
+1825,Southern Toussian,wib,55000,<0.01%,None,Midpoint
+1826,Wiru,wiu,55000,<0.01%,None,Midpoint
+1827,Waja,wja,55000,<0.01%,None,Midpoint
+1828,Warji,wji,55000,<0.01%,None,Midpoint
+1829,East Uvean,wls,55000,<0.01%,None,Midpoint
+1830,Wichí Lhamtés Vejoz,wlv,55000,<0.01%,None,Midpoint
+1831,Waima'a,wmh,55000,<0.01%,None,Midpoint
+1832,Waneci,wne,55000,<0.01%,None,Midpoint
+1833,Waskia,wsk,55000,<0.01%,None,Midpoint
+1834,Waama,wwa,55000,<0.01%,None,Midpoint
+1835,Hdi,xed,55000,<0.01%,None,Midpoint
+1836,Northern Kankanay,xnn,55000,<0.01%,None,Midpoint
+1837,Eastern Karaboro,xrb,55000,<0.01%,None,Midpoint
+1838,Tinà Sambal,xsb,55000,<0.01%,None,Midpoint
+1839,Alcozauca Mixtec,xta,55000,<0.01%,None,Midpoint
+1840,Sinicahua Mixtec,xti,55000,<0.01%,None,Midpoint
+1841,San Juan Teita Mixtec,xtj,55000,<0.01%,None,Midpoint
+1842,Northern Tlaxiaco Mixtec,xtn,55000,<0.01%,None,Midpoint
+1843,Kuo,xuo,55000,<0.01%,None,Midpoint
+1844,Xwela Gbe,xwe,55000,<0.01%,None,Midpoint
+1845,Yagnobi,yai,55000,<0.01%,None,Midpoint
+1846,Yamba,yam,55000,<0.01%,None,Midpoint
+1847,Yaqui,yaq,55000,<0.01%,None,Midpoint
+1848,Nugunu (Cameroon),yas,55000,<0.01%,None,Midpoint
+1849,Yangben,yav,55000,<0.01%,None,Midpoint
+1850,Agwagwune,yay,55000,<0.01%,None,Midpoint
+1851,Gepo,ygp,55000,<0.01%,None,Midpoint
+1852,Yagaria,ygr,55000,<0.01%,None,Midpoint
+1853,Yagwoia,ygw,55000,<0.01%,None,Midpoint
+1854,Yimchungru Naga,yim,55000,<0.01%,None,Midpoint
+1855,Yakoma,yky,55000,<0.01%,None,Midpoint
+1856,Angguruk Yali,yli,55000,<0.01%,None,Midpoint
+1857,Yong,yno,55000,<0.01%,None,Midpoint
+1858,Yansi,yns,55000,<0.01%,None,Midpoint
+1859,Yaouré,yre,55000,<0.01%,None,Midpoint
+1860,Tundra Nenets,yrk,55000,<0.01%,None,Midpoint
+1861,Nhengatu,yrl,55000,<0.01%,None,Midpoint
+1862,Sani,ysn,55000,<0.01%,None,Midpoint
+1863,Yawa,yva,55000,<0.01%,None,Midpoint
+1864,Zanaki,zak,55000,<0.01%,None,Midpoint
+1865,Zou,zom,55000,<0.01%,None,Midpoint
+1866,Francisco León Zoque,zos,55000,<0.01%,None,Midpoint
+1867,Zyphe,zyp,55000,<0.01%,None,Midpoint
+1868,Senhaja De Srair,sjs,50000,<0.01%,None,Reported
+1869,Ghomara,gho,10000,<0.01%,None,Reported
+1870,Ghotuo,aaa,5000,<0.01%,None,Midpoint
+1871,Aranadan,aaf,5000,<0.01%,None,Midpoint
+1872,Arifama-Miniafia,aai,5000,<0.01%,None,Midpoint
+1873,Ankave,aak,5000,<0.01%,None,Midpoint
+1874,Abau,aau,5000,<0.01%,None,Midpoint
+1875,Western Abenaki,abe,5000,<0.01%,None,Midpoint
+1876,Abenlen Ayta,abp,5000,<0.01%,None,Midpoint
+1877,Aneme Wake,aby,5000,<0.01%,None,Midpoint
+1878,Achagua,aca,5000,<0.01%,None,Midpoint
+1879,Achuar-Shiwiar,acu,5000,<0.01%,None,Midpoint
+1880,Eastern Arrernte,aer,5000,<0.01%,None,Midpoint
+1881,Amele,aey,5000,<0.01%,None,Midpoint
+1882,Angor,agg,5000,<0.01%,None,Midpoint
+1883,Angaataha,agm,5000,<0.01%,None,Midpoint
+1884,Tainae,ago,5000,<0.01%,None,Midpoint
+1885,Central Cagayan Agta,agt,5000,<0.01%,None,Midpoint
+1886,Aguacateco,agu,5000,<0.01%,None,Midpoint
+1887,Kahua,agw,5000,<0.01%,None,Midpoint
+1888,Axamb,ahb,5000,<0.01%,None,Midpoint
+1889,Igo,ahl,5000,<0.01%,None,Midpoint
+1890,Arosi,aia,5000,<0.01%,None,Midpoint
+1891,Aimol,aim,5000,<0.01%,None,Midpoint
+1892,Hokkaido Ainu,ain,5000,<0.01%,None,Midpoint
+1893,Ajië,aji,5000,<0.01%,None,Midpoint
+1894,Araki,akr,5000,<0.01%,None,Midpoint
+1895,Alabama,akz,5000,<0.01%,None,Midpoint
+1896,Aleut,ale,5000,<0.01%,None,Midpoint
+1897,Amaimon,ali,5000,<0.01%,None,Midpoint
+1898,Alangan,alj,5000,<0.01%,None,Midpoint
+1899,Algonquin,alq,5000,<0.01%,None,Midpoint
+1900,Alutor,alr,5000,<0.01%,None,Midpoint
+1901,Alyawarr,aly,5000,<0.01%,None,Midpoint
+1902,Amahuaca,amc,5000,<0.01%,None,Midpoint
+1903,Ama (Papua New Guinea),amm,5000,<0.01%,None,Midpoint
+1904,Amanab,amn,5000,<0.01%,None,Midpoint
+1905,Alamblak,amp,5000,<0.01%,None,Midpoint
+1906,Amarakaeri,amr,5000,<0.01%,None,Midpoint
+1907,Anmatyerre,amx,5000,<0.01%,None,Midpoint
+1908,Xârâcùù,ane,5000,<0.01%,None,Midpoint
+1909,Pemon,aoc,5000,<0.01%,None,Midpoint
+1910,Anindilyakwa,aoi,5000,<0.01%,None,Midpoint
+1911,Ömie,aom,5000,<0.01%,None,Midpoint
+1912,Bumbita Arapesh,aon,5000,<0.01%,None,Midpoint
+1913,Mescalero-Chiricahua Apache,apm,5000,<0.01%,None,Midpoint
+1914,Apinayé,apn,5000,<0.01%,None,Midpoint
+1915,Arop-Lokep,apr,5000,<0.01%,None,Midpoint
+1916,Arop-Sissano,aps,5000,<0.01%,None,Midpoint
+1917,Apurinã,apu,5000,<0.01%,None,Midpoint
+1918,Apalaí,apy,5000,<0.01%,None,Midpoint
+1919,Safeyoka,apz,5000,<0.01%,None,Midpoint
+1920,Western Arrarnta,are,5000,<0.01%,None,Midpoint
+1921,Arhuaco,arh,5000,<0.01%,None,Midpoint
+1922,Arikara,ari,5000,<0.01%,None,Midpoint
+1923,Arabela,arl,5000,<0.01%,None,Midpoint
+1924,Araona,aro,5000,<0.01%,None,Midpoint
+1925,Arapaho,arp,5000,<0.01%,None,Midpoint
+1926,Assiniboine,asb,5000,<0.01%,None,Midpoint
+1927,Pele-Ata,ata,5000,<0.01%,None,Midpoint
+1928,Atikamekw,atj,5000,<0.01%,None,Midpoint
+1929,Pamplona Atta,att,5000,<0.01%,None,Midpoint
+1930,Aneityum,aty,5000,<0.01%,None,Midpoint
+1931,Waorani,auc,5000,<0.01%,None,Midpoint
+1932,Anuki,aui,5000,<0.01%,None,Midpoint
+1933,Austral,aut,5000,<0.01%,None,Midpoint
+1934,Au,avt,5000,<0.01%,None,Midpoint
+1935,Awa (Papua New Guinea),awb,5000,<0.01%,None,Midpoint
+1936,Aekyom,awi,5000,<0.01%,None,Midpoint
+1937,Awak,awo,5000,<0.01%,None,Midpoint
+1938,Awara,awx,5000,<0.01%,None,Midpoint
+1939,Ayoreo,ayo,5000,<0.01%,None,Midpoint
+1940,Eastern Durango Nahuatl,azd,5000,<0.01%,None,Midpoint
+1941,Waimaha,bao,5000,<0.01%,None,Midpoint
+1942,Barai,bbb,5000,<0.01%,None,Midpoint
+1943,Bau,bbd,5000,<0.01%,None,Midpoint
+1944,West Central Banda,bbp,5000,<0.01%,None,Midpoint
+1945,Girawa,bbr,5000,<0.01%,None,Midpoint
+1946,Bamu,bcf,5000,<0.01%,None,Midpoint
+1947,Bariai,bch,5000,<0.01%,None,Midpoint
+1948,Bardi,bcj,5000,<0.01%,None,Midpoint
+1949,Bannoni,bcm,5000,<0.01%,None,Midpoint
+1950,Kaluli,bco,5000,<0.01%,None,Midpoint
+1951,Witsuwit'en-Babine,bcr,5000,<0.01%,None,Midpoint
+1952,Awad Bing,bcu,5000,<0.01%,None,Midpoint
+1953,Bunama,bdd,5000,<0.01%,None,Midpoint
+1954,Beaver,bea,5000,<0.01%,None,Midpoint
+1955,Beami,beo,5000,<0.01%,None,Midpoint
+1956,Bughotu,bgt,5000,<0.01%,None,Midpoint
+1957,Binandere,bhg,5000,<0.01%,None,Midpoint
+1958,Bimin,bhl,5000,<0.01%,None,Midpoint
+1959,Nai,bio,5000,<0.01%,None,Midpoint
+1960,Bahinemo,bjh,5000,<0.01%,None,Midpoint
+1961,Fanamaket,bjp,5000,<0.01%,None,Midpoint
+1962,Binumarien,bjr,5000,<0.01%,None,Midpoint
+1963,Baruga,bjz,5000,<0.01%,None,Midpoint
+1964,Baki,bki,5000,<0.01%,None,Midpoint
+1965,Berik,bkl,5000,<0.01%,None,Midpoint
+1966,Bakairí,bkq,5000,<0.01%,None,Midpoint
+1967,Buhid,bku,5000,<0.01%,None,Midpoint
+1968,Siksika,bla,5000,<0.01%,None,Midpoint
+1969,Bella Coola,blc,5000,<0.01%,None,Midpoint
+1970,Kein,bmh,5000,<0.01%,None,Midpoint
+1971,Ghayavi,bmk,5000,<0.01%,None,Midpoint
+1972,Muinane,bmr,5000,<0.01%,None,Midpoint
+1973,Burum-Mindik,bmu,5000,<0.01%,None,Midpoint
+1974,Benga,bng,5000,<0.01%,None,Midpoint
+1975,Bora,boa,5000,<0.01%,None,Midpoint
+1976,Anjam,boj,5000,<0.01%,None,Midpoint
+1977,Bine,bon,5000,<0.01%,None,Midpoint
+1978,Dakaka,bpa,5000,<0.01%,None,Midpoint
+1979,Bangwinji,bsj,5000,<0.01%,None,Midpoint
+1980,Barasana-Eduria,bsn,5000,<0.01%,None,Midpoint
+1981,Baelelea,bvc,5000,<0.01%,None,Midpoint
+1982,Baeggu,bvd,5000,<0.01%,None,Midpoint
+1983,Burarra,bvr,5000,<0.01%,None,Midpoint
+1984,Bauzi,bvz,5000,<0.01%,None,Midpoint
+1985,Bwaidoka,bwd,5000,<0.01%,None,Midpoint
+1986,Bauro,bxa,5000,<0.01%,None,Midpoint
+1987,Buhutu,bxh,5000,<0.01%,None,Midpoint
+1988,Bayungu,bxj,5000,<0.01%,None,Midpoint
+1989,Burduna,bxn,5000,<0.01%,None,Midpoint
+1990,Pouye,bye,5000,<0.01%,None,Midpoint
+1991,Baruya,byr,5000,<0.01%,None,Midpoint
+1992,Burak,bys,5000,<0.01%,None,Midpoint
+1993,Qaqet,byx,5000,<0.01%,None,Midpoint
+1994,Bisu,bzi,5000,<0.01%,None,Midpoint
+1995,Caddo,cad,5000,<0.01%,None,Midpoint
+1996,Southern Carrier,caf,5000,<0.01%,None,Midpoint
+1997,Chambri,can,5000,<0.01%,None,Midpoint
+1998,Chácobo,cao,5000,<0.01%,None,Midpoint
+1999,Chipaya,cap,5000,<0.01%,None,Midpoint
+2000,Galibi Carib,car,5000,<0.01%,None,Midpoint
+2001,Mosetén-Chimané,cas,5000,<0.01%,None,Midpoint
+2002,Cavineña,cav,5000,<0.01%,None,Midpoint
+2003,Lomeriano-Ignaciano Chiquitano,cax,5000,<0.01%,None,Midpoint
+2004,Cayuga,cay,5000,<0.01%,None,Midpoint
+2005,Carapana,cbc,5000,<0.01%,None,Midpoint
+2006,Cha'palaa,cbi,5000,<0.01%,None,Midpoint
+2007,Ede Cabe,cbj,5000,<0.01%,None,Midpoint
+2008,Cashibo-Cacataibo,cbr,5000,<0.01%,None,Midpoint
+2009,Cashinahua,cbs,5000,<0.01%,None,Midpoint
+2010,Shawi,cbt,5000,<0.01%,None,Midpoint
+2011,Candoshi-Shapra,cbu,5000,<0.01%,None,Midpoint
+2012,Kakua,cbv,5000,<0.01%,None,Midpoint
+2013,Chamicuro,ccc,5000,<0.01%,None,Midpoint
+2014,Chiru,cdf,5000,<0.01%,None,Midpoint
+2015,Chamacoco,ceg,5000,<0.01%,None,Midpoint
+2016,Highland Oaxaca Chontal,chd,5000,<0.01%,None,Midpoint
+2017,Creolized Grand Ronde Chinook Jargon,chn,5000,<0.01%,None,Midpoint
+2018,Church Slavic,chu,5000,<0.01%,None,Midpoint
+2019,Cheyenne,chy,5000,<0.01%,None,Midpoint
+2020,Ozumacín Chinantec,chz,5000,<0.01%,None,Midpoint
+2021,Chickasaw,cic,5000,<0.01%,None,Midpoint
+2022,Cimbrian,cim,5000,<0.01%,None,Midpoint
+2023,Ashéninka Pajonal,cjo,5000,<0.01%,None,Midpoint
+2024,Cabécar,cjp,5000,<0.01%,None,Midpoint
+2025,Shor,cjs,5000,<0.01%,None,Midpoint
+2026,Chukchi,ckt,5000,<0.01%,None,Midpoint
+2027,Kavalan,ckv,5000,<0.01%,None,Midpoint
+2028,Cakfem-Mushere-Jibyal,cky,5000,<0.01%,None,Midpoint
+2029,Chilcotin,clc,5000,<0.01%,None,Midpoint
+2030,Lealao Chinantec,cle,5000,<0.01%,None,Midpoint
+2031,Chulym Turkic,clw,5000,<0.01%,None,Midpoint
+2032,Emberá-Chamí,cmi,5000,<0.01%,None,Midpoint
+2033,Tepetotutla Chinantec,cnt,5000,<0.01%,None,Midpoint
+2034,Koreguaje,coe,5000,<0.01%,None,Midpoint
+2035,Tsafiki,cof,5000,<0.01%,None,Midpoint
+2036,Comanche,com,5000,<0.01%,None,Midpoint
+2037,Cofán,con,5000,<0.01%,None,Midpoint
+2038,Comox,coo,5000,<0.01%,None,Midpoint
+2039,Cornish,cor,5000,<0.01%,None,Midpoint
+2040,Caquinte,cot,5000,<0.01%,None,Midpoint
+2041,Nanti,cox,5000,<0.01%,None,Midpoint
+2042,Ucayali-Yurúa Ashéninka,cpb,5000,<0.01%,None,Midpoint
+2043,Ajyíninka Apurucayali,cpc,5000,<0.01%,None,Midpoint
+2044,Michif,crg,5000,<0.01%,None,Midpoint
+2045,Crow,cro,5000,<0.01%,None,Midpoint
+2046,Iyo'wujwa Chorote,crq,5000,<0.01%,None,Midpoint
+2047,Iyojwa'ja Chorote,crt,5000,<0.01%,None,Midpoint
+2048,Central Carrier,crx,5000,<0.01%,None,Midpoint
+2049,Chiltepec Chinantec,csa,5000,<0.01%,None,Midpoint
+2050,Central Sierra Miwok,csm,5000,<0.01%,None,Midpoint
+2051,Sochiapam Chinantec,cso,5000,<0.01%,None,Midpoint
+2052,Tataltepec Chatino,cta,5000,<0.01%,None,Midpoint
+2053,Cubeo,cub,5000,<0.01%,None,Midpoint
+2054,Usila Chinantec,cuc,5000,<0.01%,None,Midpoint
+2055,Cuiba,cui,5000,<0.01%,None,Midpoint
+2056,Culina,cul,5000,<0.01%,None,Midpoint
+2057,Teutila Cuicatec,cut,5000,<0.01%,None,Midpoint
+2058,Kuwaataay,cwt,5000,<0.01%,None,Midpoint
+2059,Marik,dad,5000,<0.01%,None,Midpoint
+2060,Gwahatike,dah,5000,<0.01%,None,Midpoint
+2061,Dakota,dak,5000,<0.01%,None,Midpoint
+2062,Dedua,ded,5000,<0.01%,None,Midpoint
+2063,Common Delaware,del,5000,<0.01%,None,Midpoint
+2064,Slave,den,5000,<0.01%,None,Midpoint
+2065,Desano,des,5000,<0.01%,None,Midpoint
+2066,Dengese,dez,5000,<0.01%,None,Midpoint
+2067,Casiguran-Nagtipunan Agta,dgc,5000,<0.01%,None,Midpoint
+2068,Dogrib,dgr,5000,<0.01%,None,Midpoint
+2069,Daga,dgz,5000,<0.01%,None,Midpoint
+2070,Alu-Sinagen,dia,5000,<0.01%,None,Midpoint
+2071,Dieri,dif,5000,<0.01%,None,Midpoint
+2072,Djinang,dji,5000,<0.01%,None,Midpoint
+2073,Djeebbana,djj,5000,<0.01%,None,Midpoint
+2074,Djambarrpuyngu,djr,5000,<0.01%,None,Midpoint
+2075,Dolgan,dlg,5000,<0.01%,None,Midpoint
+2076,Darlong,dln,5000,<0.01%,None,Midpoint
+2077,Minderico,drc,5000,<0.01%,None,Midpoint
+2078,Lower Sorbian,dsb,5000,<0.01%,None,Midpoint
+2079,Umiray Dumaget Agta,due,5000,<0.01%,None,Midpoint
+2080,Dupaninan Agta,duo,5000,<0.01%,None,Midpoint
+2081,Duau,dva,5000,<0.01%,None,Midpoint
+2082,Dawawa,dww,5000,<0.01%,None,Midpoint
+2083,Dhuwaya,dwy,5000,<0.01%,None,Midpoint
+2084,Eipomek,eip,5000,<0.01%,None,Midpoint
+2085,Mussau-Emira,emi,5000,<0.01%,None,Midpoint
+2086,Forest Enets,enf,5000,<0.01%,None,Midpoint
+2087,Southern Lengua,enx,5000,<0.01%,None,Midpoint
+2088,Eravallan,era,5000,<0.01%,None,Midpoint
+2089,Sie,erg,5000,<0.01%,None,Midpoint
+2090,Ogea,eri,5000,<0.01%,None,Midpoint
+2091,South Efate,erk,5000,<0.01%,None,Midpoint
+2092,Ese Ejja,ese,5000,<0.01%,None,Midpoint
+2093,Central Siberian Yupik,ess,5000,<0.01%,None,Midpoint
+2094,Edolo,etr,5000,<0.01%,None,Midpoint
+2095,Even,eve,5000,<0.01%,None,Midpoint
+2096,Fasu,faa,5000,<0.01%,None,Midpoint
+2097,Annobonese,fab,5000,<0.01%,None,Midpoint
+2098,Wagi (Papua New Guinea),fad,5000,<0.01%,None,Midpoint
+2099,Finongan,fag,5000,<0.01%,None,Midpoint
+2100,Faiwol,fai,5000,<0.01%,None,Midpoint
+2101,Fataleka,far,5000,<0.01%,None,Midpoint
+2102,Kven Finnish,fkv,5000,<0.01%,None,Midpoint
+2103,Kalispel-Pend d'Oreille,fla,5000,<0.01%,None,Midpoint
+2104,Momu-Fas,fqs,5000,<0.01%,None,Midpoint
+2105,East Futuna,fud,5000,<0.01%,None,Midpoint
+2106,Gende,gaf,5000,<0.01%,None,Midpoint
+2107,Borei,gai,5000,<0.01%,None,Midpoint
+2108,Kandawo,gam,5000,<0.01%,None,Midpoint
+2109,Nobonob,gaw,5000,<0.01%,None,Midpoint
+2110,Gaikundi,gbf,5000,<0.01%,None,Midpoint
+2111,Ga'dang,gdg,5000,<0.01%,None,Midpoint
+2112,Umanakaina,gdn,5000,<0.01%,None,Midpoint
+2113,Wipi,gdr,5000,<0.01%,None,Midpoint
+2114,Kire,geb,5000,<0.01%,None,Midpoint
+2115,Patpatar,gfk,5000,<0.01%,None,Midpoint
+2116,Kitja,gia,5000,<0.01%,None,Midpoint
+2117,Gitxsan,git,5000,<0.01%,None,Midpoint
+2118,Nanai,gld,5000,<0.01%,None,Midpoint
+2119,Manx,glv,5000,<0.01%,None,Midpoint
+2120,Gbaya-Mbodomo,gmm,5000,<0.01%,None,Midpoint
+2121,Gumatj,gnn,5000,<0.01%,None,Midpoint
+2122,Gobasi,goi,5000,<0.01%,None,Midpoint
+2123,Gweda,grw,5000,<0.01%,None,Midpoint
+2124,Gurindji,gue,5000,<0.01%,None,Midpoint
+2125,Sea Island Creole English,gul,5000,<0.01%,None,Midpoint
+2126,Guayabero,guo,5000,<0.01%,None,Midpoint
+2127,Bininj Kun-Wok,gup,5000,<0.01%,None,Midpoint
+2128,Aché,guq,5000,<0.01%,None,Midpoint
+2129,Kotiria,gvc,5000,<0.01%,None,Midpoint
+2130,Kuku-Yalanji,gvn,5000,<0.01%,None,Midpoint
+2131,Gumawana,gvs,5000,<0.01%,None,Midpoint
+2132,Gwich'in,gwi,5000,<0.01%,None,Midpoint
+2133,Gawar-Bati,gwt,5000,<0.01%,None,Midpoint
+2134,Guarayu,gyr,5000,<0.01%,None,Midpoint
+2135,Han,haa,5000,<0.01%,None,Midpoint
+2136,Hanga,hag,5000,<0.01%,None,Midpoint
+2137,Haida,hai,5000,<0.01%,None,Midpoint
+2138,Hewa,ham,5000,<0.01%,None,Midpoint
+2139,Haisla,has,5000,<0.01%,None,Midpoint
+2140,Hoyahoya-Matakaia,hhy,5000,<0.01%,None,Midpoint
+2141,Pamosu,hih,5000,<0.01%,None,Midpoint
+2142,Hixkaryána,hix,5000,<0.01%,None,Midpoint
+2143,Hopi,hop,5000,<0.01%,None,Midpoint
+2144,Hote,hot,5000,<0.01%,None,Midpoint
+2145,Upper Sorbian,hsb,5000,<0.01%,None,Midpoint
+2146,Minica Huitoto,hto,5000,<0.01%,None,Midpoint
+2147,Huambisa,hub,5000,<0.01%,None,Midpoint
+2148,Huachipaeri,hug,5000,<0.01%,None,Midpoint
+2149,Hupa-Chilula,hup,5000,<0.01%,None,Midpoint
+2150,Halkomelem,hur,5000,<0.01%,None,Midpoint
+2151,Murui Huitoto,huu,5000,<0.01%,None,Midpoint
+2152,Nüpode Huitoto,hux,5000,<0.01%,None,Midpoint
+2153,Iaai,iai,5000,<0.01%,None,Midpoint
+2154,Iatmul,ian,5000,<0.01%,None,Midpoint
+2155,Purari,iar,5000,<0.01%,None,Midpoint
+2156,Iwaidja,ibd,5000,<0.01%,None,Midpoint
+2157,Idi-Taeme,idi,5000,<0.01%,None,Midpoint
+2158,Ido,ido,5000,<0.01%,None,Midpoint
+2159,Ik,ikx,5000,<0.01%,None,Midpoint
+2160,Ili Turki,ili,5000,<0.01%,None,Midpoint
+2161,Interlingua (International Auxiliary Language Association),ina,5000,<0.01%,None,Midpoint
+2162,Tuma-Irumu,iou,5000,<0.01%,None,Midpoint
+2163,Alaskan Inupiaq,ipk,5000,<0.01%,None,Midpoint
+2164,Istriot,ist,5000,<0.01%,None,Midpoint
+2165,Judeo-Italian,itk,5000,<0.01%,None,Midpoint
+2166,West Itelmen,itl,5000,<0.01%,None,Midpoint
+2167,Iwam,iwm,5000,<0.01%,None,Midpoint
+2168,Sepik Iwam,iws,5000,<0.01%,None,Midpoint
+2169,Ingrian,izh,5000,<0.01%,None,Midpoint
+2170,Madi,jaa,5000,<0.01%,None,Midpoint
+2171,Popti',jac,5000,<0.01%,None,Midpoint
+2172,Yabem,jae,5000,<0.01%,None,Midpoint
+2173,Yanyuwa,jao,5000,<0.01%,None,Midpoint
+2174,Jukun Takum,jbu,5000,<0.01%,None,Midpoint
+2175,Krymchak,jct,5000,<0.01%,None,Midpoint
+2176,Tol,jic,5000,<0.01%,None,Midpoint
+2177,Bu,jid,5000,<0.01%,None,Midpoint
+2178,Jejueo,jje,5000,<0.01%,None,Midpoint
+2179,Jaqaru,jqr,5000,<0.01%,None,Midpoint
+2180,Kadiwéu,kbc,5000,<0.01%,None,Midpoint
+2181,Camsá,kbh,5000,<0.01%,None,Midpoint
+2182,Iwal,kbm,5000,<0.01%,None,Midpoint
+2183,Kazym-Berezover-Suryskarer Khanty,kca,5000,<0.01%,None,Midpoint
+2184,Kela (Papua New Guinea),kcl,5000,<0.01%,None,Midpoint
+2185,Kaian,kct,5000,<0.01%,None,Midpoint
+2186,Numee,kdk,5000,<0.01%,None,Midpoint
+2187,Karaim,kdr,5000,<0.01%,None,Midpoint
+2188,Ket,ket,5000,<0.01%,None,Midpoint
+2189,Kulungtfu-Yuanggeng-Tobo,kgf,5000,<0.01%,None,Midpoint
+2190,Abun,kgr,5000,<0.01%,None,Midpoint
+2191,Kasua,khs,5000,<0.01%,None,Midpoint
+2192,Khinalugh,kjj,5000,<0.01%,None,Midpoint
+2193,Odoodee,kkc,5000,<0.01%,None,Midpoint
+2194,Kosarek Yale,kkl,5000,<0.01%,None,Midpoint
+2195,Guugu Yimidhirr,kky,5000,<0.01%,None,Midpoint
+2196,Kaska,kkz,5000,<0.01%,None,Midpoint
+2197,Kiliwa,klb,5000,<0.01%,None,Midpoint
+2198,Yuwaalaraay-Gamilaraay,kld,5000,<0.01%,None,Midpoint
+2199,Rumu,klq,5000,<0.01%,None,Midpoint
+2200,Kalasha,kls,5000,<0.01%,None,Midpoint
+2201,Nukna,klt,5000,<0.01%,None,Midpoint
+2202,Maskelynes,klv,5000,<0.01%,None,Midpoint
+2203,Koluwawa,klx,5000,<0.01%,None,Midpoint
+2204,Konni,kma,5000,<0.01%,None,Midpoint
+2205,Kwoma,kmo,5000,<0.01%,None,Midpoint
+2206,Kamasau,kms,5000,<0.01%,None,Midpoint
+2207,Kanite,kmu,5000,<0.01%,None,Midpoint
+2208,Tabo,knv,5000,<0.01%,None,Midpoint
+2209,Cogui,kog,5000,<0.01%,None,Midpoint
+2210,Kol (Papua New Guinea),kol,5000,<0.01%,None,Midpoint
+2211,Kosraean,kos,5000,<0.01%,None,Midpoint
+2212,Korak,koz,5000,<0.01%,None,Midpoint
+2213,Kapingamarangi,kpg,5000,<0.01%,None,Midpoint
+2214,Karajá,kpj,5000,<0.01%,None,Midpoint
+2215,Korafe-Yegha,kpr,5000,<0.01%,None,Midpoint
+2216,Mountain Koiali,kpx,5000,<0.01%,None,Midpoint
+2217,Koryak,kpy,5000,<0.01%,None,Midpoint
+2218,Kovai,kqb,5000,<0.01%,None,Midpoint
+2219,Doromu-Koki,kqc,5000,<0.01%,None,Midpoint
+2220,Kakabai,kqf,5000,<0.01%,None,Midpoint
+2221,Kandas,kqw,5000,<0.01%,None,Midpoint
+2222,Uare,ksj,5000,<0.01%,None,Midpoint
+2223,Borong,ksr,5000,<0.01%,None,Midpoint
+2224,Kurti,ktm,5000,<0.01%,None,Midpoint
+2225,Kuot,kto,5000,<0.01%,None,Midpoint
+2226,South-Eastern Ju,ktz,5000,<0.01%,None,Midpoint
+2227,Auhelawa,kud,5000,<0.01%,None,Midpoint
+2228,Kutenai,kut,5000,<0.01%,None,Midpoint
+2229,Kuni-Boazi,kvg,5000,<0.01%,None,Midpoint
+2230,Kwak'wala,kwk,5000,<0.01%,None,Midpoint
+2231,Kwomtari,kwo,5000,<0.01%,None,Midpoint
+2232,Kairiru,kxa,5000,<0.01%,None,Midpoint
+2233,Konai,kxw,5000,<0.01%,None,Midpoint
+2234,Kerewo,kxz,5000,<0.01%,None,Midpoint
+2235,Karok,kyh,5000,<0.01%,None,Midpoint
+2236,Klon,kyo,5000,<0.01%,None,Midpoint
+2237,Rapoisi,kyx,5000,<0.01%,None,Midpoint
+2238,Kayabí,kyz,5000,<0.01%,None,Midpoint
+2239,Kosena,kze,5000,<0.01%,None,Midpoint
+2240,Kelabit,kzi,5000,<0.01%,None,Midpoint
+2241,Lacandon,lac,5000,<0.01%,None,Midpoint
+2242,Label,lbb,5000,<0.01%,None,Midpoint
+2243,Labu,lbu,5000,<0.01%,None,Midpoint
+2244,Nomaande,lem,5000,<0.01%,None,Midpoint
+2245,Lembena,leq,5000,<0.01%,None,Midpoint
+2246,Kara (Papua New Guinea),leu,5000,<0.01%,None,Midpoint
+2247,Wala,lgl,5000,<0.01%,None,Midpoint
+2248,Nyindrou,lid,5000,<0.01%,None,Midpoint
+2249,Lillooet,lil,5000,<0.01%,None,Midpoint
+2250,Liv,liv,5000,<0.01%,None,Midpoint
+2251,Lakota,lkt,5000,<0.01%,None,Midpoint
+2252,Lele (Papua New Guinea),lle,5000,<0.01%,None,Midpoint
+2253,Lou,loj,5000,<0.01%,None,Midpoint
+2254,Téén,lor,5000,<0.01%,None,Midpoint
+2255,Loniu,los,5000,<0.01%,None,Midpoint
+2256,Louisiana Creole French,lou,5000,<0.01%,None,Midpoint
+2257,Ludian,lud,5000,<0.01%,None,Midpoint
+2258,Northern Lushootseed,lut,5000,<0.01%,None,Midpoint
+2259,Lewo,lww,5000,<0.01%,None,Midpoint
+2260,Chiquihuitlán Mazatec,maq,5000,<0.01%,None,Midpoint
+2261,Sateré-Mawé,mav,5000,<0.01%,None,Midpoint
+2262,Baba Malay,mbf,5000,<0.01%,None,Midpoint
+2263,Mangseng,mbh,5000,<0.01%,None,Midpoint
+2264,Nadëb,mbj,5000,<0.01%,None,Midpoint
+2265,Maxakalí,mbl,5000,<0.01%,None,Midpoint
+2266,Macaguán,mbn,5000,<0.01%,None,Midpoint
+2267,Malayo,mbp,5000,<0.01%,None,Midpoint
+2268,Maisin,mbq,5000,<0.01%,None,Midpoint
+2269,Amoltepec Mixtec,mbz,5000,<0.01%,None,Midpoint
+2270,Maca,mca,5000,<0.01%,None,Midpoint
+2271,Machiguenga,mcb,5000,<0.01%,None,Midpoint
+2272,Sharanahua,mcd,5000,<0.01%,None,Midpoint
+2273,Matsés,mcf,5000,<0.01%,None,Midpoint
+2274,Mese,mci,5000,<0.01%,None,Midpoint
+2275,Moksha,mdf,5000,<0.01%,None,Midpoint
+2276,Marra,mec,5000,<0.01%,None,Midpoint
+2277,Mengen,mee,5000,<0.01%,None,Midpoint
+2278,Southwestern Tlaxiaco Mixtec,meh,5000,<0.01%,None,Midpoint
+2279,Mangala,mem,5000,<0.01%,None,Midpoint
+2280,Miriwung,mep,5000,<0.01%,None,Midpoint
+2281,Mato,met,5000,<0.01%,None,Midpoint
+2282,Menominee,mez,5000,<0.01%,None,Midpoint
+2283,Maleu-Kilenge,mgl,5000,<0.01%,None,Midpoint
+2284,Mauwake,mhl,5000,<0.01%,None,Midpoint
+2285,Miami,mia,5000,<0.01%,None,Midpoint
+2286,Mi'kmaq,mic,5000,<0.01%,None,Midpoint
+2287,Mandaic,mid,5000,<0.01%,None,Midpoint
+2288,Mikasuki,mik,5000,<0.01%,None,Midpoint
+2289,Southern Puebla Mixtec,mit,5000,<0.01%,None,Midpoint
+2290,Cacaloxtepec Mixtec,miu,5000,<0.01%,None,Midpoint
+2291,Akoye,miw,5000,<0.01%,None,Midpoint
+2292,Mixtepec Mixtec,mix,5000,<0.01%,None,Midpoint
+2293,Coatzospan Mixtec,miz,5000,<0.01%,None,Midpoint
+2294,Mokilese,mkj,5000,<0.01%,None,Midpoint
+2295,Moikodi,mkp,5000,<0.01%,None,Midpoint
+2296,Manambu,mle,5000,<0.01%,None,Midpoint
+2297,Mape,mlh,5000,<0.01%,None,Midpoint
+2298,Malango,mln,5000,<0.01%,None,Midpoint
+2299,Bargam,mlp,5000,<0.01%,None,Midpoint
+2300,Mwotlap,mlv,5000,<0.01%,None,Midpoint
+2301,Mamanwa,mmn,5000,<0.01%,None,Midpoint
+2302,Mangga Buang,mmo,5000,<0.01%,None,Midpoint
+2303,Madak,mmx,5000,<0.01%,None,Midpoint
+2304,Mbula,mna,5000,<0.01%,None,Midpoint
+2305,Manchu,mnc,5000,<0.01%,None,Midpoint
+2306,Northern Mansi,mns,5000,<0.01%,None,Midpoint
+2307,Mocoví,moc,5000,<0.01%,None,Midpoint
+2308,Mohawk,moh,5000,<0.01%,None,Midpoint
+2309,Mopán Maya,mop,5000,<0.01%,None,Midpoint
+2310,Molima,mox,5000,<0.01%,None,Midpoint
+2311,Machinere,mpd,5000,<0.01%,None,Midpoint
+2312,Mawng,mph,5000,<0.01%,None,Midpoint
+2313,Martu Wangka,mpj,5000,<0.01%,None,Midpoint
+2314,Migabac,mpp,5000,<0.01%,None,Midpoint
+2315,Mian,mpt,5000,<0.01%,None,Midpoint
+2316,South Marquesan,mqm,5000,<0.01%,None,Midpoint
+2317,Western Mari,mrj,5000,<0.01%,None,Midpoint
+2318,North Marquesan,mrq,5000,<0.01%,None,Midpoint
+2319,Mangareva,mrv,5000,<0.01%,None,Midpoint
+2320,Aruamu,msy,5000,<0.01%,None,Midpoint
+2321,Munit,mtc,5000,<0.01%,None,Midpoint
+2322,Murik (Papua New Guinea),mtf,5000,<0.01%,None,Midpoint
+2323,Maiwa (Papua New Guinea),mti,5000,<0.01%,None,Midpoint
+2324,Moskona,mtj,5000,<0.01%,None,Midpoint
+2325,Totontepec Mixe,mto,5000,<0.01%,None,Midpoint
+2326,Wichí Lhamtés Nocten,mtp,5000,<0.01%,None,Midpoint
+2327,Creek,mus,5000,<0.01%,None,Midpoint
+2328,Manam,mva,5000,<0.01%,None,Midpoint
+2329,Minaveha,mvn,5000,<0.01%,None,Midpoint
+2330,Are,mwc,5000,<0.01%,None,Midpoint
+2331,Murriny Patha,mwf,5000,<0.01%,None,Midpoint
+2332,Kala Lagaw Ya,mwp,5000,<0.01%,None,Midpoint
+2333,Meramera,mxm,5000,<0.01%,None,Midpoint
+2334,Metlatónoc Mixtec,mxv,5000,<0.01%,None,Midpoint
+2335,Southeastern Nochixtlán Mixtec,mxy,5000,<0.01%,None,Midpoint
+2336,Mundurukú,myu,5000,<0.01%,None,Midpoint
+2337,Muyuw,myw,5000,<0.01%,None,Midpoint
+2338,Macuna,myy,5000,<0.01%,None,Midpoint
+2339,Santa María Zacatepec Mixtec,mza,5000,<0.01%,None,Midpoint
+2340,Ixcatlán Mazatec,mzi,5000,<0.01%,None,Midpoint
+2341,Movima,mzp,5000,<0.01%,None,Midpoint
+2342,Marúbo,mzr,5000,<0.01%,None,Midpoint
+2343,Maiadomu,mzz,5000,<0.01%,None,Midpoint
+2344,Southern Nambikuára,nab,5000,<0.01%,None,Midpoint
+2345,Narak,nac,5000,<0.01%,None,Midpoint
+2346,Nauru,nau,5000,<0.01%,None,Midpoint
+2347,Narrinyeri,nay,5000,<0.01%,None,Midpoint
+2348,Nggem,nbq,5000,<0.01%,None,Midpoint
+2349,Iyo,nca,5000,<0.01%,None,Midpoint
+2350,Yale,nce,5000,<0.01%,None,Midpoint
+2351,Notsi,ncf,5000,<0.01%,None,Midpoint
+2352,Nisga'a,ncg,5000,<0.01%,None,Midpoint
+2353,Michoacán Nahuatl,ncl,5000,<0.01%,None,Midpoint
+2354,Sibe,nco,5000,<0.01%,None,Midpoint
+2355,Negidal,neg,5000,<0.01%,None,Midpoint
+2356,Nengone,nen,5000,<0.01%,None,Midpoint
+2357,Nez Perce,nez,5000,<0.01%,None,Midpoint
+2358,Dhao,nfa,5000,<0.01%,None,Midpoint
+2359,Äiwoo,nfl,5000,<0.01%,None,Midpoint
+2360,Ngalkbun,ngk,5000,<0.01%,None,Midpoint
+2361,Tetelcingo Nahuatl,nhg,5000,<0.01%,None,Midpoint
+2362,Isthmus-Cosoleacaque Nahuatl,nhk,5000,<0.01%,None,Midpoint
+2363,Takuu,nho,5000,<0.01%,None,Midpoint
+2364,Nek,nif,5000,<0.01%,None,Midpoint
+2365,Nganasan,nio,5000,<0.01%,None,Midpoint
+2366,Niuean,niu,5000,<0.01%,None,Midpoint
+2367,Amur Nivkh,niv,5000,<0.01%,None,Midpoint
+2368,Ningil,niz,5000,<0.01%,None,Midpoint
+2369,Nekgini,nkg,5000,<0.01%,None,Midpoint
+2370,Nukuoro,nkr,5000,<0.01%,None,Midpoint
+2371,Nyamal,nly,5000,<0.01%,None,Midpoint
+2372,Moyon,nmo,5000,<0.01%,None,Midpoint
+2373,Nimoa,nmw,5000,<0.01%,None,Midpoint
+2374,Nyangumarta,nna,5000,<0.01%,None,Midpoint
+2375,West Ambae,nnd,5000,<0.01%,None,Midpoint
+2376,Ngaing,nnf,5000,<0.01%,None,Midpoint
+2377,Nankina,nnk,5000,<0.01%,None,Midpoint
+2378,Namia,nnm,5000,<0.01%,None,Midpoint
+2379,Numanggang,nop,5000,<0.01%,None,Midpoint
+2380,Nomatsiguenga,not,5000,<0.01%,None,Midpoint
+2381,Napu,npy,5000,<0.01%,None,Midpoint
+2382,Naskapi,nsk,5000,<0.01%,None,Midpoint
+2383,Nehan,nsn,5000,<0.01%,None,Midpoint
+2384,Nali,nss,5000,<0.01%,None,Midpoint
+2385,Ngaanyatjarra,ntj,5000,<0.01%,None,Midpoint
+2386,Natügu,ntu,5000,<0.01%,None,Midpoint
+2387,Yuaga,nua,5000,<0.01%,None,Midpoint
+2388,Ngumbi,nui,5000,<0.01%,None,Midpoint
+2389,Niuafo'ou,num,5000,<0.01%,None,Midpoint
+2390,Nukumanu,nuq,5000,<0.01%,None,Midpoint
+2391,Mehek,nux,5000,<0.01%,None,Midpoint
+2392,Wubuy,nuy,5000,<0.01%,None,Midpoint
+2393,Namiae,nvm,5000,<0.01%,None,Midpoint
+2394,Southwest Tanna,nwi,5000,<0.01%,None,Midpoint
+2395,Ninggerum,nxr,5000,<0.01%,None,Midpoint
+2396,Nyunga,nys,5000,<0.01%,None,Midpoint
+2397,Okanagan,oka,5000,<0.01%,None,Midpoint
+2398,Omaha-Ponca,oma,5000,<0.01%,None,Midpoint
+2399,East Ambae,omb,5000,<0.01%,None,Midpoint
+2400,Onobasulu,onn,5000,<0.01%,None,Midpoint
+2401,Oksapmin,opm,5000,<0.01%,None,Midpoint
+2402,Maijiki,ore,5000,<0.01%,None,Midpoint
+2403,Ormuri,oru,5000,<0.01%,None,Midpoint
+2404,Osage,osa,5000,<0.01%,None,Midpoint
+2405,Elfdalian,ovd,5000,<0.01%,None,Midpoint
+2406,Wayampi,oym,5000,<0.01%,None,Midpoint
+2407,Parecís,pab,5000,<0.01%,None,Midpoint
+2408,Paumari,pad,5000,<0.01%,None,Midpoint
+2409,Tenharim-Parintintin-Diahoi,pah,5000,<0.01%,None,Midpoint
+2410,Northern Paiute,pao,5000,<0.01%,None,Midpoint
+2411,Wari',pav,5000,<0.01%,None,Midpoint
+2412,Pawnee,paw,5000,<0.01%,None,Midpoint
+2413,Mala (Papua New Guinea),ped,5000,<0.01%,None,Midpoint
+2414,Yine,pib,5000,<0.01%,None,Midpoint
+2415,Pitcairn-Norfolk,pih,5000,<0.01%,None,Midpoint
+2416,Piapoco,pio,5000,<0.01%,None,Midpoint
+2417,Wa'ikhana,pir,5000,<0.01%,None,Midpoint
+2418,Pintupi-Luritja,piu,5000,<0.01%,None,Midpoint
+2419,Pitjantjatjara,pjt,5000,<0.01%,None,Midpoint
+2420,Pukapuka,pkp,5000,<0.01%,None,Midpoint
+2421,Miani,pla,5000,<0.01%,None,Midpoint
+2422,Pilagá,plg,5000,<0.01%,None,Midpoint
+2423,Palikúr,plu,5000,<0.01%,None,Midpoint
+2424,Paama,pma,5000,<0.01%,None,Midpoint
+2425,Pinai-Hagahai,pnn,5000,<0.01%,None,Midpoint
+2426,San Juan Atzingo Popoloca,poe,5000,<0.01%,None,Midpoint
+2427,Potawatomi,pot,5000,<0.01%,None,Midpoint
+2428,Pipil,ppl,5000,<0.01%,None,Midpoint
+2429,Folopa,ppo,5000,<0.01%,None,Midpoint
+2430,Paicî,pri,5000,<0.01%,None,Midpoint
+2431,Ashéninka Perené,prq,5000,<0.01%,None,Midpoint
+2432,Kaulong,pss,5000,<0.01%,None,Midpoint
+2433,Patep,ptp,5000,<0.01%,None,Midpoint
+2434,Pawaia,pwa,5000,<0.01%,None,Midpoint
+2435,Gapapaiwa,pwg,5000,<0.01%,None,Midpoint
+2436,Puyuma,pyu,5000,<0.01%,None,Midpoint
+2437,Canela-Krahô,ram,5000,<0.01%,None,Midpoint
+2438,Rao,rao,5000,<0.01%,None,Midpoint
+2439,Rapanui,rap,5000,<0.01%,None,Midpoint
+2440,Rikbaktsa,rkb,5000,<0.01%,None,Midpoint
+2441,Rakahanga-Manihiki,rkh,5000,<0.01%,None,Midpoint
+2442,Tavringer Romani,rmu,5000,<0.01%,None,Midpoint
+2443,Halam,rnl,5000,<0.01%,None,Midpoint
+2444,Rotokas,roo,5000,<0.01%,None,Midpoint
+2445,Kriol,rop,5000,<0.01%,None,Midpoint
+2446,Dela-Oenale,row,5000,<0.01%,None,Midpoint
+2447,Rotuman,rtm,5000,<0.01%,None,Midpoint
+2448,Roviana,rug,5000,<0.01%,None,Midpoint
+2449,Megleno Romanian,ruq,5000,<0.01%,None,Midpoint
+2450,Safaliba,saf,5000,<0.01%,None,Midpoint
+2451,Saliba,sbe,5000,<0.01%,None,Midpoint
+2452,Sechelt,sec,5000,<0.01%,None,Midpoint
+2453,Seneca,see,5000,<0.01%,None,Midpoint
+2454,Seri,sei,5000,<0.01%,None,Midpoint
+2455,Sekani,sek,5000,<0.01%,None,Midpoint
+2456,Selkup,sel,5000,<0.01%,None,Midpoint
+2457,Secoya,sey,5000,<0.01%,None,Midpoint
+2458,Mag-Anchi Ayta,sgb,5000,<0.01%,None,Midpoint
+2459,Sursurunga,sgz,5000,<0.01%,None,Midpoint
+2460,Shoshoni,shh,5000,<0.01%,None,Midpoint
+2461,Shuswap,shs,5000,<0.01%,None,Midpoint
+2462,Mende (Papua New Guinea),sim,5000,<0.01%,None,Midpoint
+2463,Epena,sja,5000,<0.01%,None,Midpoint
+2464,Kildin Saami,sjd,5000,<0.01%,None,Midpoint
+2465,Siar-Lak,sjr,5000,<0.01%,None,Midpoint
+2466,Ter Saami,sjt,5000,<0.01%,None,Midpoint
+2467,Ma Manda,skc,5000,<0.01%,None,Midpoint
+2468,Maia,sks,5000,<0.01%,None,Midpoint
+2469,Salt-Yui,sll,5000,<0.01%,None,Midpoint
+2470,South Saami,sma,5000,<0.01%,None,Midpoint
+2471,Lule Saami,smj,5000,<0.01%,None,Midpoint
+2472,Inari Saami,smn,5000,<0.01%,None,Midpoint
+2473,Samo,smq,5000,<0.01%,None,Midpoint
+2474,Skolt Saami,sms,5000,<0.01%,None,Midpoint
+2475,Siona-Tetete,snn,5000,<0.01%,None,Midpoint
+2476,Sam,snx,5000,<0.01%,None,Midpoint
+2477,Saniyo-Hiyewe,sny,5000,<0.01%,None,Midpoint
+2478,Sokoro,sok,5000,<0.01%,None,Midpoint
+2479,Kanasi,soq,5000,<0.01%,None,Midpoint
+2480,Saep,spd,5000,<0.01%,None,Midpoint
+2481,Selepet,spl,5000,<0.01%,None,Midpoint
+2482,Sepen,spm,5000,<0.01%,None,Midpoint
+2483,Saposa,sps,5000,<0.01%,None,Midpoint
+2484,Squamish,squ,5000,<0.01%,None,Midpoint
+2485,Siriano,sri,5000,<0.01%,None,Midpoint
+2486,Isirawa,srl,5000,<0.01%,None,Midpoint
+2487,Sirionó,srq,5000,<0.01%,None,Midpoint
+2488,Siroi,ssd,5000,<0.01%,None,Midpoint
+2489,Thao,ssf,5000,<0.01%,None,Midpoint
+2490,Seimat,ssg,5000,<0.01%,None,Midpoint
+2491,Samberigi,ssx,5000,<0.01%,None,Midpoint
+2492,Arammba,stk,5000,<0.01%,None,Midpoint
+2493,Owa,stn,5000,<0.01%,None,Midpoint
+2494,Stoney,sto,5000,<0.01%,None,Midpoint
+2495,Ems-Weser Frisian,stq,5000,<0.01%,None,Midpoint
+2496,Northern Straits Salish,str,5000,<0.01%,None,Midpoint
+2497,Sulka,sua,5000,<0.01%,None,Midpoint
+2498,Suena,sue,5000,<0.01%,None,Midpoint
+2499,Suau,swp,5000,<0.01%,None,Midpoint
+2500,Suwawa,swu,5000,<0.01%,None,Midpoint
+2501,Saaroa,sxr,5000,<0.01%,None,Midpoint
+2502,Yami,tao,5000,<0.01%,None,Midpoint
+2503,Upper Tanana,tau,5000,<0.01%,None,Midpoint
+2504,Tatuyo,tav,5000,<0.01%,None,Midpoint
+2505,Tai,taw,5000,<0.01%,None,Midpoint
+2506,Kaki Ae,tbd,5000,<0.01%,None,Midpoint
+2507,Mandara,tbf,5000,<0.01%,None,Midpoint
+2508,Southern Tutchone,tce,5000,<0.01%,None,Midpoint
+2509,Anta-Komnzo-Wára-Wérè-Kémä,tci,5000,<0.01%,None,Midpoint
+2510,Torres Strait Creole,tcs,5000,<0.01%,None,Midpoint
+2511,Huehuetla Tepehua,tee,5000,<0.01%,None,Midpoint
+2512,Rio Grande Tewa,tew,5000,<0.01%,None,Midpoint
+2513,Teribe,tfr,5000,<0.01%,None,Midpoint
+2514,Tigak,tgc,5000,<0.01%,None,Midpoint
+2515,Sudest,tgo,5000,<0.01%,None,Midpoint
+2516,Movono,tgp,5000,<0.01%,None,Midpoint
+2517,Central Tagbanwa,tgt,5000,<0.01%,None,Midpoint
+2518,Tanggu,tgu,5000,<0.01%,None,Midpoint
+2519,Thayore,thd,5000,<0.01%,None,Midpoint
+2520,Thompson,thp,5000,<0.01%,None,Midpoint
+2521,Tifal,tif,5000,<0.01%,None,Midpoint
+2522,Timugon Murut,tih,5000,<0.01%,None,Midpoint
+2523,Tindi,tin,5000,<0.01%,None,Midpoint
+2524,Teop,tio,5000,<0.01%,None,Midpoint
+2525,Tiwi,tiw,5000,<0.01%,None,Midpoint
+2526,Tokelau,tkl,5000,<0.01%,None,Midpoint
+2527,Upper Necaxa Totonac,tku,5000,<0.01%,None,Midpoint
+2528,Telefol,tlf,5000,<0.01%,None,Midpoint
+2529,Tlingit,tli,5000,<0.01%,None,Midpoint
+2530,Khehek,tlx,5000,<0.01%,None,Midpoint
+2531,Haruai,tmd,5000,<0.01%,None,Midpoint
+2532,Tami,tmy,5000,<0.01%,None,Midpoint
+2533,Tacana,tna,5000,<0.01%,None,Midpoint
+2534,Tanimuca-Retuarã,tnc,5000,<0.01%,None,Midpoint
+2535,Maiani,tnh,5000,<0.01%,None,Midpoint
+2536,Kwamera,tnk,5000,<0.01%,None,Midpoint
+2537,North Tanna,tnn,5000,<0.01%,None,Midpoint
+2538,Whitesands,tnp,5000,<0.01%,None,Midpoint
+2539,Bedik,tnr,5000,<0.01%,None,Midpoint
+2540,Gizrra,tof,5000,<0.01%,None,Midpoint
+2541,Xicotepec De Juárez Totonac,too,5000,<0.01%,None,Midpoint
+2542,Tobian,tox,5000,<0.01%,None,Midpoint
+2543,Taupota,tpa,5000,<0.01%,None,Midpoint
+2544,Pisaflores Tepehua,tpp,5000,<0.01%,None,Midpoint
+2545,Tlachichilco Tepehua,tpt,5000,<0.01%,None,Midpoint
+2546,Tinputz,tpz,5000,<0.01%,None,Midpoint
+2547,Tarao,tro,5000,<0.01%,None,Midpoint
+2548,Tsakonian,tsd,5000,<0.01%,None,Midpoint
+2549,Tsou,tsu,5000,<0.01%,None,Midpoint
+2550,Tektiteko,ttc,5000,<0.01%,None,Midpoint
+2551,Tauade,ttd,5000,<0.01%,None,Midpoint
+2552,Bwanabwana,tte,5000,<0.01%,None,Midpoint
+2553,Mutu,tuc,5000,<0.01%,None,Midpoint
+2554,Tuyuca,tue,5000,<0.01%,None,Midpoint
+2555,Central Tunebo,tuf,5000,<0.01%,None,Midpoint
+2556,Taulil,tuh,5000,<0.01%,None,Midpoint
+2557,Tucano,tuo,5000,<0.01%,None,Midpoint
+2558,Southeast Ambrym,tvk,5000,<0.01%,None,Midpoint
+2559,Tasawaq,twq,5000,<0.01%,None,Midpoint
+2560,Kayapó,txu,5000,<0.01%,None,Midpoint
+2561,Tauya,tya,5000,<0.01%,None,Midpoint
+2562,Tairuma,uar,5000,<0.01%,None,Midpoint
+2563,Ubir,ubr,5000,<0.01%,None,Midpoint
+2564,Udihe,ude,5000,<0.01%,None,Midpoint
+2565,Udi,udi,5000,<0.01%,None,Midpoint
+2566,Ulch,ulc,5000,<0.01%,None,Midpoint
+2567,Ulithian,uli,5000,<0.01%,None,Midpoint
+2568,Meriam,ulk,5000,<0.01%,None,Midpoint
+2569,Uripiv-Wala-Rano-Atchin,upv,5000,<0.01%,None,Midpoint
+2570,Urarina,ura,5000,<0.01%,None,Midpoint
+2571,Urubú-Kaapor,urb,5000,<0.01%,None,Midpoint
+2572,Urim,uri,5000,<0.01%,None,Midpoint
+2573,Urat,urt,5000,<0.01%,None,Midpoint
+2574,Sop,urw,5000,<0.01%,None,Midpoint
+2575,Orya,ury,5000,<0.01%,None,Midpoint
+2576,Usarufa,usa,5000,<0.01%,None,Midpoint
+2577,Uspanteco,usp,5000,<0.01%,None,Midpoint
+2578,Uri,uvh,5000,<0.01%,None,Midpoint
+2579,Lote,uvl,5000,<0.01%,None,Midpoint
+2580,Kuku-Uwanh,uwa,5000,<0.01%,None,Midpoint
+2581,Walman,van,5000,<0.01%,None,Midpoint
+2582,Huarijio,var,5000,<0.01%,None,Midpoint
+2583,Veps,vep,5000,<0.01%,None,Midpoint
+2584,Iduna,viv,5000,<0.01%,None,Midpoint
+2585,Ayautla Mazatec,vmy,5000,<0.01%,None,Midpoint
+2586,Votic,vot,5000,<0.01%,None,Midpoint
+2587,Waffa,waj,5000,<0.01%,None,Midpoint
+2588,Wampanoag,wam,5000,<0.01%,None,Midpoint
+2589,Kaninuwa,wat,5000,<0.01%,None,Midpoint
+2590,Waiwai,waw,5000,<0.01%,None,Midpoint
+2591,Wayana,way,5000,<0.01%,None,Midpoint
+2592,Warlpiri,wbp,5000,<0.01%,None,Midpoint
+2593,Wanman,wbt,5000,<0.01%,None,Midpoint
+2594,Yanomám,wca,5000,<0.01%,None,Midpoint
+2595,Wedau,wed,5000,<0.01%,None,Midpoint
+2596,Eastern Lowland Kenyah,whk,5000,<0.01%,None,Midpoint
+2597,Wik-Mungkan,wim,5000,<0.01%,None,Midpoint
+2598,Muduapa,wiv,5000,<0.01%,None,Midpoint
+2599,Wom (Papua New Guinea),wmo,5000,<0.01%,None,Midpoint
+2600,Walmajarri,wmt,5000,<0.01%,None,Midpoint
+2601,Wantoat,wnc,5000,<0.01%,None,Midpoint
+2602,Usan,wnu,5000,<0.01%,None,Midpoint
+2603,Hanga Hundi,wos,5000,<0.01%,None,Midpoint
+2604,Bauni,wra,5000,<0.01%,None,Midpoint
+2605,Wiradhuri,wrh,5000,<0.01%,None,Midpoint
+2606,Garrwa,wrk,5000,<0.01%,None,Midpoint
+2607,Worrorra,wro,5000,<0.01%,None,Midpoint
+2608,Waris,wrs,5000,<0.01%,None,Midpoint
+2609,Wuvulu-Aua,wuv,5000,<0.01%,None,Midpoint
+2610,Huron-Wyandot,wya,5000,<0.01%,None,Midpoint
+2611,Wymysorys,wym,5000,<0.01%,None,Midpoint
+2612,Xavánte,xav,5000,<0.01%,None,Midpoint
+2613,Kombio,xbi,5000,<0.01%,None,Midpoint
+2614,Xerénte,xer,5000,<0.01%,None,Midpoint
+2615,Kesawai,xes,5000,<0.01%,None,Midpoint
+2616,Kamula,xla,5000,<0.01%,None,Midpoint
+2617,Kanakanavu,xnb,5000,<0.01%,None,Midpoint
+2618,Pykobjê,xri,5000,<0.01%,None,Midpoint
+2619,Sio,xsi,5000,<0.01%,None,Midpoint
+2620,Sanumá,xsu,5000,<0.01%,None,Midpoint
+2621,Saisiyat,xsy,5000,<0.01%,None,Midpoint
+2622,Diuxi-Tilantongo Mixtec,xtd,5000,<0.01%,None,Midpoint
+2623,Magdalena Peñasco Mixtec,xtm,5000,<0.01%,None,Midpoint
+2624,Yaminahua,yaa,5000,<0.01%,None,Midpoint
+2625,Yagua,yad,5000,<0.01%,None,Midpoint
+2626,Mayangna,yan,5000,<0.01%,None,Midpoint
+2627,Yapese,yap,5000,<0.01%,None,Midpoint
+2628,Yambeta,yat,5000,<0.01%,None,Midpoint
+2629,Yaweyuha,yby,5000,<0.01%,None,Midpoint
+2630,Yucuna,ycn,5000,<0.01%,None,Midpoint
+2631,Yindjibarndi,yij,5000,<0.01%,None,Midpoint
+2632,Northern Yukaghir,ykg,5000,<0.01%,None,Midpoint
+2633,Yasa,yko,5000,<0.01%,None,Midpoint
+2634,Yele,yle,5000,<0.01%,None,Midpoint
+2635,Yalaku,ylg,5000,<0.01%,None,Midpoint
+2636,Yil,yll,5000,<0.01%,None,Midpoint
+2637,Iamalele,yml,5000,<0.01%,None,Midpoint
+2638,Yonggom,yon,5000,<0.01%,None,Midpoint
+2639,Yareba,yrb,5000,<0.01%,None,Midpoint
+2640,Yessan-Mayo,yss,5000,<0.01%,None,Midpoint
+2641,Yuchi,yuc,5000,<0.01%,None,Midpoint
+2642,Karkar-Yuri,yuj,5000,<0.01%,None,Midpoint
+2643,Yukpa,yup,5000,<0.01%,None,Midpoint
+2644,Yurok,yur,5000,<0.01%,None,Midpoint
+2645,Yopno,yut,5000,<0.01%,None,Midpoint
+2646,Yau (Morobe Province),yuw,5000,<0.01%,None,Midpoint
+2647,Southern Yukaghir,yux,5000,<0.01%,None,Midpoint
+2648,Yuracaré,yuz,5000,<0.01%,None,Midpoint
+2649,Zaramo,zaj,5000,<0.01%,None,Midpoint
+2650,Zia,zia,5000,<0.01%,None,Midpoint
+2651,Záparo,zro,5000,<0.01%,None,Midpoint
+2652,Zuni,zun,5000,<0.01%,None,Midpoint
