@@ -3103,7 +3103,7 @@
   "chainIdentity.action.declined": "Du afviste det i din wallet. Intet blev ændret.",
   "chainIdentity.action.done": "Færdig.",
   "chainIdentity.action.failed": "Intet blev ændret. {reason}",
-  "chainIdentity.action.failedCharged": "Ændringen blev ikke gennemført, og gebyret blev stadig opkrævet. {reason}",
+  "chainIdentity.action.failedCharged": "Ændringen blev ikke gennemført, og gebyret blev alligevel opkrævet. {reason}",
   "chainIdentity.action.feeHint": "Få $fake6529 til gebyrer.",
   "chainIdentity.action.held": "Underskrevet. Nu underskriver den nye wallet.",
   "chainIdentity.action.notKeptLapsed": "Blokken, den var i, blev ikke beholdt. Genindlæs siden for at se, om ændringen nåede at gå igennem, før du prøver igen.",
