@@ -37,6 +37,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
+      PUBLISH_HISTORY: 'yes'
       ENABLE_CORRECTIONS: ${{ vars.ENABLE_CORRECTIONS }}
       DICTIONARY_ORIGIN: https://${{ vars.TRANSLATE_DOMAIN }}
     steps:

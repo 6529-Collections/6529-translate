@@ -143,6 +143,30 @@ export function readData(commit) {
     folders.push(part);
   }
   assert.equal(ids.length, count);
+  // NFT collections cross primary topics. Preserve the original topic and
+  // the dictionary total even when a term has another route into it.
+  areas.culture = "Art and collecting";
+  areas.community = "Online communities and games";
+  for (const k of ["games", "narratives", "names", "social"])
+    topics[k].domain = "community";
+  const nftTopics = {};
+  const seen = new Set();
+  areas.nfts = "NFTs";
+  for (const [slug, { title, ids: linked }] of Object.entries(
+    json("site/nft-topics.json"),
+  )) {
+    assert(
+      /^nft-[a-z]+$/.test(slug) &&
+        !Object.hasOwn(topics, slug) &&
+        linked.length,
+    );
+    for (const i of linked) {
+      assert(terms[i] && !seen.has(i), "Check NFT entry " + i);
+      seen.add(i);
+    }
+    topics[slug] = { title, domain: "nfts" };
+    nftTopics[slug] = byTopic[slug] = linked;
+  }
   const { groups, protocols } = projects(terms);
   const reviews = loadReviews(),
     pending = reviewPlan().pending;
@@ -180,6 +204,7 @@ export function readData(commit) {
     languages,
     topics,
     areas,
+    nftTopics,
     groups,
     protocols,
     reviews,

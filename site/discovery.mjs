@@ -38,6 +38,9 @@ export function discovery(m, host, asset, folders, sample = false) {
     commit,
     sample,
     site: host,
+    ...(m.historyEnabled
+      ? { publications: host + "/assets/publications/" + commit + ".json" }
+      : {}),
     repository: repo,
     instructions: host + "/llms.txt",
     tasks: host + "/tasks.json",
@@ -45,6 +48,7 @@ export function discovery(m, host, asset, folders, sample = false) {
     count,
     partSize,
     locales: Object.keys(languages),
+    totals: m.totals,
     topics: Object.keys(topics),
     protocols: Object.keys(protocols),
     ...(m.products

@@ -43,12 +43,23 @@ Reader → CloudFront → signed GET or HEAD → private S3 bucket
               └── /releases/<commit>/…     pages for the selected release
 ```
 
-The distribution has one origin. It redirects HTTP to HTTPS and forwards
-neither cookies nor query strings to S3. The bucket blocks public access.
-Its policy permits the distribution to read objects and denies insecure
-transport. The site policy limits scripts, styles, fonts and network requests
-to the same origin. The stack creates no application roles, backend, database
-or connection to a production network. GitHub handles proposed edits.
+The base site serves files from a private bucket. CloudFront redirects HTTP
+to HTTPS and sends neither cookies nor query strings to S3. The site policy
+limits scripts, styles, fonts and network requests to the same origin.
+
+The public deployment adds two dedicated stacks. One publishes verified
+updates from GitHub. The other receives corrections at a separate origin
+on the same domain. Readers can suggest a public GitHub issue without an
+account. A queue holds each receipt until the forwarding job processes it.
+Both stacks run independently of the main 6529 application.
+
+The [publication history](https://translate.6529.io/updates) lists successful
+releases, newest first. Each update links to its changes. The footer shows
+when the current release passed its public checks.
+
+For the full setup, follow the [stack instructions](complete.txt). They
+cover [automatic publishing](automation.txt), [reader corrections](feedback.txt)
+and [alarm delivery](notifications.txt). The static version below works on its own.
 
 Set `EDGE_PROTECTION=enabled` before synthesis to add an AWS WAF web ACL and
 two CloudWatch alarms. AWS charges apply. The rules limit sustained requests
@@ -65,7 +76,7 @@ configuration uses a CloudFront hostname and does not configure access logs.
 It does not need an existing DNS zone, shared bucket, CDK bootstrap stack or
 cross-account permissions. Review the regional restrictions in
 [resources.json](resources.json) before deploying. Review the branding,
-support address and contribution links if you run a separate project.
+issue destination and contribution links if you run a separate project.
 
 Use AWS CLI v2 and Python 3.12 with boto3. Keep credentials outside the
 repository. Your AWS identity needs permission to create the stack and its
@@ -147,7 +158,9 @@ curl -fsS --compressed "https://$DOMAIN/agents.json"
 
 Compare the commit with `$SHA`. Open the home page, a term, a comparison
 and the contribution guide. Check that an unknown path returns HTTP 404.
-The selector changes one stack parameter and invalidates the distribution.
+The selector switches the release and the term page map together. It then
+clears the distribution cache. Unchanged term pages can stay in their original
+release.
 Keep earlier assets available for people who already have a page open.
 
 If a command times out, inspect the stack status, outputs, invalidation

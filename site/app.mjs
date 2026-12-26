@@ -16,6 +16,99 @@ const data = async (path) => {
   if (!response.ok) throw new Error("Could not load " + path);
   return response.json();
 };
+async function showPublications(commit, locale, labels) {
+  const list = document.getElementById("publications");
+  const footer = document.querySelector("footer .released");
+  const dates = new Intl.DateTimeFormat(locale, {
+    dateStyle: "medium",
+    timeStyle: "long",
+    timeZone: "UTC",
+  });
+  function time(value) {
+    const el = document.createElement("time");
+    el.dateTime = value;
+    el.textContent = dates.format(new Date(value));
+    return el;
+  }
+  const hash = /^[a-f0-9]{40}$/;
+  const seen = new Set();
+  async function show(id, button) {
+    if (button) button.disabled = true;
+    try {
+      if (!hash.test(id) || seen.has(id)) throw Error();
+      const { entries, older } = await data(
+        "/assets/publications/" + id + ".json",
+      );
+      if (entries[0].commit !== id) throw Error();
+      if (!button) {
+        footer.replaceChildren(
+          labels.publishedOn + " · ",
+          time(entries[0].published),
+        );
+        footer.hidden = false;
+      }
+      if (!list) return;
+      const block = document.createDocumentFragment();
+      for (const item of entries) {
+        if (
+          !hash.test(item.previous) ||
+          !hash.test(item.commit) ||
+          !/^[\w.-]+\/[\w.-]+$/.test(item.repository)
+        )
+          throw Error();
+        const article = document.createElement("article");
+        const ul = document.createElement("ul");
+        for (const text of item.changes) {
+          const li = document.createElement("li");
+          li.dir = "auto";
+          li.textContent = text;
+          ul.append(li);
+        }
+        const link = document.createElement("a");
+        link.href =
+          "https://github.com/" +
+          item.repository +
+          "/compare/" +
+          item.previous +
+          "..." +
+          item.commit;
+        link.textContent = labels.changes + " · " + item.commit.slice(0, 8);
+        article.append(time(item.published), ul, link);
+        block.append(article);
+      }
+      if (older) {
+        const more = document.createElement("button");
+        more.textContent = labels.more;
+        more.type = "button";
+        more.addEventListener("click", () => show(older, more));
+        block.append(more);
+      }
+      const first = block.firstElementChild;
+      seen.add(id);
+      if (button) {
+        button.replaceWith(block);
+        first.tabIndex = -1;
+        first.focus();
+      } else list.replaceChildren(block);
+    } catch {
+      if (!list) return;
+      if (button) {
+        button.disabled = false;
+        button.textContent = labels.retry;
+      } else {
+        list.querySelector('[role="status"]').textContent = labels.historyError;
+        const retry = document.createElement("button");
+        retry.textContent = labels.retry;
+        retry.addEventListener("click", () => {
+          retry.remove();
+          void show(id);
+        });
+        list.append(retry);
+      }
+    }
+  }
+  await show(commit);
+}
 let strings;
 async function start() {
   const params = new URLSearchParams(location.search);
@@ -24,7 +117,11 @@ async function start() {
   if (page === "search") {
     const hash = location.hash;
     for (const [key, value] of new URLSearchParams(hash.slice(1))) {
-      if (["q", "token", "group", "area", "batch", "subject"].includes(key))
+      if (
+        ["q", "token", "group", "area", "batch", "subject", "from"].includes(
+          key,
+        )
+      )
         params.set(key, value);
     }
     window.addEventListener("hashchange", () => {
@@ -94,9 +191,13 @@ async function start() {
         (params.has("subject") ||
           params.has("token") ||
           params.has("q") ||
-          ["sharedUI", "siteUI", "websiteKeys", "translateKeys"].includes(
-            params.get("group"),
-          ))))
+          [
+            "sharedUI",
+            "siteUI",
+            "websiteKeys",
+            "translateKeys",
+            "protocolTerms",
+          ].includes(params.get("group")))))
   ) {
     catalogRequest = catalog().then((items) => {
       options.messages = items ?? undefined;
@@ -156,6 +257,7 @@ async function start() {
   for (const [i, k] of m.codes.entries()) {
     (byTopic[k] ??= []).push(key(i + 1));
   }
+  Object.assign(byTopic, m.nftTopics);
   m.topicOf = Object.fromEntries(m.codes.map((k, i) => [key(i + 1), k]));
   const usingReader =
     page === "term" &&
@@ -168,6 +270,7 @@ async function start() {
     compare ||
     params.has("lang") ||
     page === "search" ||
+    params.has("from") ||
     params.has("page") ||
     page === "language";
   if (renderNow) {
@@ -187,6 +290,7 @@ async function start() {
     if (location.hash)
       document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
+  if (m.historyEnabled) void showPublications(m.commit, locale, strings);
   const menu = document.getElementById("menu");
   const nav = document.getElementById("navigation");
   function expand(open) {
@@ -200,15 +304,21 @@ async function start() {
     expand(open);
     if (open) nav.querySelector("a").focus();
   });
-  for (const link of nav.querySelectorAll("a")) {
-    const show = () => link.classList.remove("dismissed");
-    link.addEventListener("pointerenter", show);
-    link.addEventListener("focus", show);
+  if (CSS.supports("appearance", "base-select")) {
+    const marker = document.querySelector(".picker .langFlag");
+    for (const option of document.querySelectorAll("#lang option")) {
+      const icon = marker.cloneNode(true);
+      icon
+        .querySelector("use")
+        .setAttribute(
+          "href",
+          new URL("language-flags.svg#" + option.value, base).href,
+        );
+      option.prepend(icon);
+    }
   }
   document.addEventListener("keydown", (e) => {
     if (e.key !== "Escape") return;
-    for (const link of nav.querySelectorAll("a:hover, a:focus-visible"))
-      link.classList.add("dismissed");
     if (
       (nav.contains(e.target) || menu.contains(e.target)) &&
       menu.getAttribute("aria-expanded") === "true"

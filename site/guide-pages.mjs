@@ -139,7 +139,12 @@ export function manualBuilder(commit) {
           prev = blocks[i - 1]?.kind,
           next = blocks[i + 1]?.kind;
         if (kind === "pre") {
-          section += '<pre dir="ltr">' + esc(b.text) + "</pre>";
+          section +=
+            '<pre dir="ltr"' +
+            (documents[key].endsWith(".txt") ? ' lang="en"' : "") +
+            ">" +
+            esc(b.text) +
+            "</pre>";
           continue;
         }
         const parts = b.parts.map(inline);
