@@ -98,6 +98,21 @@ check the [open issues](https://github.com/6529-Collections/6529-translate/issue
 to see who else is working on the subject. The [agent guide](AGENT-GUIDE.md)
 includes instructions you can give an AI agent to review translations.
 
+## Compare parallel translation proposals
+
+Compare parallel translation-only pull requests by message ID before attempting
+a merge. Fetch the common base and the proposal commits locally, then run:
+
+```sh
+node tools/overlap.mjs sitewide BASE HEAD_A HEAD_B --json
+```
+
+The [overlap report](tools/overlap.mjs) separates identical edits from
+conflicting edits to the same locale and ID, without printing message text.
+It refuses changes to the selected catalog's source, context or manifest.
+It does not merge, check text-level Git conflicts, validate translations, or
+compare other files. Run the catalog checks on the combined result separately.
+
 ## License and attribution
 
 The [Apache 2.0 license](LICENSE) covers the software, application
