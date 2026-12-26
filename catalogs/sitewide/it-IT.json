@@ -20153,7 +20153,7 @@
   "transactions.records.refused.PTDH_NOT_GRANTEE": "Chi firma non ha ricevuto quella concessione di proxy TDH.",
   "transactions.records.refused.PTDH_NOT_PARTY": "Solo l'identità che ha concesso il proxy TDH, o quella che l'ha ricevuto, può modificarlo.",
   "transactions.records.refused.PTDH_OUT_OF_SCOPE": "Quella concessione di proxy TDH non copre questo.",
-  "transactions.records.refused.PTDH_SCOPE_OVERLAP": "Un'altra delega allo stesso destinatario copre già una parte di questo.",
+  "transactions.records.refused.PTDH_SCOPE_OVERLAP": "Un'altra concessione allo stesso destinatario copre già una parte di questo.",
   "transactions.records.refused.PTDH_SELF_GRANT": "Un'identità non può concedere proxy TDH a sé stessa.",
   "transactions.records.refused.PTDH_TOO_MANY": "Sono più concessioni di proxy TDH di quante un'identità possa avere.",
   "transactions.records.refused.RATING_LIMIT": "Chi valuta ha dato il numero massimo di valutazioni che può dare.",

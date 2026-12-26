@@ -19900,7 +19900,7 @@
   "transactions.records.PROPOSAL_APPROVE.fields.act.withdraw": "Retira su aprobación",
   "transactions.records.PROPOSAL_APPROVE.label": "Aprobación",
   "transactions.records.PROPOSAL_APPROVE.refused.APPROVAL_FORM": "La aprobación se hizo en un formato que la propuesta no admite.",
-  "transactions.records.PROPOSAL_APPROVE.refused.KEY_IN_USE": "Una clave que ya firmó se contó para la aprobación de otro miembro.",
+  "transactions.records.PROPOSAL_APPROVE.refused.KEY_IN_USE": "Una clave que firmó ya se había contado para la aprobación de otro miembro.",
   "transactions.records.PROPOSAL_APPROVE.refused.PROPOSAL_APPROVAL_INVALID": "La aprobación no coincidió con la propuesta o la cartera no pudo responderla. Solo los miembros de la cartera compartida aprueban un cambio en sus reglas, y solo el miembro que la propuso puede cerrarla.",
   "transactions.records.PROPOSAL_APPROVE.refused.PROPOSAL_CLOSED": "La propuesta no aceptó más aprobaciones: se había cerrado, su tiempo había terminado o las reglas de la cartera compartida habían cambiado.",
   "transactions.records.PROPOSAL_CREATE.ask": "hacer una propuesta para una cartera compartida",
