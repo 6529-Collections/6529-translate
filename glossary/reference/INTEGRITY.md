@@ -18,6 +18,11 @@ node --test test/reference-integrity.test.mjs
 
 Only the first command writes a file. Include the change to
 [integrity.json](integrity.json) alongside the English correction.
+If the ID occurs in [sources.json](sources.json), recheck the new wording
+against that source or remove the outdated citation. Keep a hold in place
+until someone has resolved the underlying question. To update a record,
+set its revision to the SHA-256 digest of the UTF-8 bytes of the English
+entry as returned by JavaScript’s `JSON.stringify(entry)` without indentation.
 The command needs the original English edition in local Git history.
 It reads commit `6215a627f236fdd71fc41cb964f97e21f035945e` offline.
 If you edit on GitHub or have a shallow checkout without that commit,

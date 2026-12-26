@@ -8,6 +8,25 @@ fluent speaker checking every entry in each language.
 If you spot an error, [tell us which entry you read](../../CONTRIBUTING.md#review-a-concept)
 and what you would change. Please [report sensitive errors privately](../../SECURITY.md).
 
+## What a source link means
+
+On [the dictionary site](https://translate.6529.io/), an entry with a
+source link has an English definition that we compared with a passage
+from a standard or a project’s own documentation. DeepSeek helped us
+find and check passages. A match supports the central meaning. It does
+not certify every detail of the example, the comparison or a translation.
+
+If we could not confirm the match, the page says the check is pending.
+We withhold explanations while we investigate material conflicts.
+[Source records](sources.json) identify the English revision, the source,
+the date and a digest of the evidence. A change to the English entry
+requires a new check.
+
+We count [human reviews](CONTRIBUTE.md) separately. You can see which
+language a reviewer checked and follow the link to their work.
+[Translation checks](INTEGRITY.md) track which translations still need
+attention after an English correction.
+
 ## What we checked
 
 We reviewed the English entries for relevance, duplicate meanings and

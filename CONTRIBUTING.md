@@ -24,6 +24,11 @@ issues, pull requests and Waves. Use fictional examples throughout.
 
 ## Review a concept
 
+[Choose a language](https://translate.6529.io/review) to get ten entries
+you can review. You can also pick one term you know well. The
+[review guide](glossary/reference/CONTRIBUTE.md) explains how to claim
+a set of entries and record a review.
+
 Choose a [topic](glossary/reference/TOPICS.md) and a [language](LANGUAGES.md).
 Read the translation first. Explain what you understood in your own words.
 Then compare it with the US English entry.
