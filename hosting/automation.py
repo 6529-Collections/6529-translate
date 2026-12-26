@@ -69,13 +69,16 @@ def template(site, account, subject, create_provider=False):
               "cloudfront:GetInvalidation cloudfront:ListTagsForResource", distribution),
         grant("cloudfront:DescribeFunction cloudfront:GetFunction cloudfront:UpdateFunction "
               "cloudfront:PublishFunction cloudfront:ListTagsForResource", out["Selector"])], "PromoteLog")
-    source = (HERE / "promote.py").read_text("utf8").replace(
-        "from release import boto3, json, main, re, require", (HERE / "release.py").read_text("utf8"))
+    marker = "from release import boto3, json, main, re, require"
+    source = (HERE / "promote.py").read_text("utf8")
+    if source.count(marker) != 1:
+        raise ValueError("Check the release module import before packaging")
+    source = source.replace(marker, (HERE / "release.py").read_text("utf8"))
     r["Promote"] = resource("Lambda::Function", FunctionName=name + "-Promote", Runtime="python3.12",
         Handler="index.handler", Role=arn("PromoteRole"), MemorySize=512, Timeout=900,
         ReservedConcurrentExecutions=1, Environment={"Variables": {
             "ACCOUNT": account, "DOMAIN": domain, "SITE_STACK": name}}, Code={"ZipFile": source})
-    r["Publisher"] = role(github_trust(provider, subject + ":ref:refs/heads/main"), [*reads,
+    r["Publisher"] = role(github_trust(provider, subject + ":environment:translate-production"), [*reads,
         grant("s3:PutObject", objects, Condition={"Null": {"s3:if-none-match": "false"},
             "StringEquals": {"s3:x-amz-server-side-encryption": "AES256"}}),
         grant("lambda:InvokeFunction", arn("Promote"))])

@@ -51,15 +51,6 @@ def handler(event, context):
     domain = os.environ["DOMAIN"]
     require(active() == previous, "Release changed")
     if target != previous:
-        try:
-            switch(target, previous)
-            verify_public(domain, target)
-        except Exception:
-            if active() == target:
-                print("Restoring verified predecessor", previous)
-                switch(previous, target)
-                verify_public(domain, previous)
-            raise
-    else:
-        verify_public(domain, target)
+        switch(target, previous)
+    verify_public(domain, target)
     return {"commit": target, "previous": previous, "verified": True}

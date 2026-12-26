@@ -22,7 +22,9 @@ directory outside your checkout, using your own identifiers.
   python /path/to/hosting/automation.py site.json "$ACCOUNT" "$PREFIX" > publisher.json
 
 Use the exact sub_claim_prefix from the repository, including immutable
-IDs when present. The generator expects the default ref suffix for main.
+IDs when present. Create a translate-production environment
+in GitHub with a custom deployment branch rule for main only. The role
+trusts this environment. Do not allow other branches or tags.
 If the account has no GitHub OIDC provider, add --create-provider before
 redirecting the output. Retain this setting on later updates. Do not create
 a second provider or change another application's trust policy.
@@ -34,7 +36,10 @@ TRANSLATE_STACK (site stack name) and finally TRANSLATE_ROLE (Role output).
 Never put access keys in repository variables. Clear TRANSLATE_ROLE to stop
 new builds from entering the publishing workflow. For a retry on the same
 main commit run Check translations manually after checking the stack and
-the publicly served version. Inspect Lambda logs and CloudFront invalidation
+the publicly served version. Rollback uses a separate invocation with its own timeout.
+The public checks require the Conflux page, term g00124, guides and
+the Arabic manual. Keep those URLs stable or update the probes.
+Inspect Lambda logs and CloudFront invalidation
 on failure. Do not start another switch while one is in progress.
 
 When the selection code or inventory format changes, review and update the
