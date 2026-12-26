@@ -4937,7 +4937,7 @@
   "collect.trade.reviewListing": "核对挂单",
   "collect.trade.reviewOffer": "核对出价",
   "collect.trade.reviewUpdatedTerms": "请在继续前查看更新后的条款。",
-  "collect.trade.revision": "此审核的修订版本号",
+  "collect.trade.revision": "此核对的修订版本号",
   "collect.trade.safeUnavailable": "暂不支持使用此钱包类型进行交易。",
   "collect.trade.selectOrder": "选择订单",
   "collect.trade.sellerReceives": "卖方收到",
