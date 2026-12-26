@@ -69,13 +69,14 @@ It follows the fallback declared in each catalog's `manifest.json`, through
 example, `navigation.waves.discover` has no `en-GB` entry, so a UK sheet shows
 *Discover Waves (inherited from en-US)*. In code, `lookupMessage` returns
 `inheritedFrom`, which is `en-US` here and `null` when the locale has its own
-explicit entry. Matching entries in full-copy inherited catalogs are also
-marked as inherited; sparse overrides stay explicit even when they match US
-English. An ID missing from any other locale, or from the fallback too, is an
+entry. An ID missing from any other locale, or from the fallback too, is an
 error.
 
 The tool cannot tell whether a message fits its sense. If a listed ID is renamed
 or removed, the check fails until the reference is updated.
+
+Matching entries in full-copy inherited catalogs are marked as inherited;
+sparse overrides stay explicit even when they match US English.
 
 ## License
 
