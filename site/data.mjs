@@ -34,6 +34,13 @@ function namedEntries(name, terms) {
   return Object.keys(terms).filter((id) => {
     const title = terms[id].term;
     if (!match.test(title)) return false;
+    // Transaction confirmation depth, Bitcoin Cash software and an Ethereum Classic event.
+    if (
+      (name === "Safe" && id === "g08803") ||
+      (name === "Bitcoin" && id === "g04425") ||
+      (name === "Ethereum" && id === "g14733")
+    )
+      return false;
     // These concepts describe a cognitive bias and social graph migration.
     if (name === "Optimism" && id === "g12148") return false;
     if (name === "Move" && id === "g09724") return false;
@@ -49,6 +56,7 @@ function namedEntries(name, terms) {
   });
 }
 function projects(terms) {
+  const extra = json("site/protocol-links.json");
   const groups = [],
     protocols = {};
   for (const line of text(base + "PROTOCOLS.md").split(/\r?\n/)) {
@@ -73,12 +81,18 @@ function projects(terms) {
       ids.length && key && !Object.hasOwn(protocols, key),
       "Check protocol " + name,
     );
+    const links = extra[key] || [];
+    assert.equal(new Set(links).size, links.length);
+    for (const id of links)
+      assert(Object.hasOwn(terms, id), key + " missing " + id);
     protocols[key] = {
       name,
-      ids: [...new Set([...ids, ...namedEntries(name, terms)])],
+      ids: [...new Set([...ids, ...namedEntries(name, terms), ...links])],
       group: groups.length - 1,
     };
   }
+  for (const key of Object.keys(extra))
+    assert(Object.hasOwn(protocols, key), key);
   return { protocols, groups };
 }
 

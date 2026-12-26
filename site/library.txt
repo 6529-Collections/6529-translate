@@ -1,0 +1,26 @@
+How to index terminology
+
+A dictionary entry explains a concept. A message key identifies one piece
+of interface text. Keep the key in the original catalog, even when it
+contains a name like NextGen that stays the same in several languages.
+
+Protocol pages combine the examples in glossary/reference/PROTOCOLS.md,
+titles that identify a protocol and additional links in protocol-links.json.
+Use the protocol slug and the stable dictionary ID. An entry can explain
+more than one protocol. Check the definition and its source before adding
+a link. An example, a passing comparison or a shared word is insufficient.
+
+The 6529 page also lists names and terms used in applications. In
+product-terms.json, list each term once. Link the original messages by
+catalog:key. When a sitewide label or explanation is available, include
+its key in that list and as labelKey or descriptionKey. Only set id if
+a dictionary entry describes the same 6529 meaning. For example, REP
+on 6529 and the Augur token are different concepts.
+
+The published index contains products and protocols. Each product's
+positions point into messages/en-US.json. Each row has the catalog,
+key, English wording and group. Other locales have wording in the same
+order. Positions are valid only for the build that generated the index.
+Use the catalog and key in saved links. Search terms stay in the browser.
+
+To check changes, run node --test and node tools/dictionary.mjs --sample.

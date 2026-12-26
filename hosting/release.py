@@ -78,6 +78,8 @@ def names(index, assets):
             require(re.fullmatch(r"[a-z-]+", page), "Unexpected guide path")
             expected.add("docs/" + page + ".html")
         expected.update(assets + "manual/" + tag + ".json" for tag in index["languages"])
+    if "messages" in index:
+        expected.update(assets + "messages/" + tag + ".json" for tag in index["languages"])
     for group in ("languages", "topics", "protocols"):
         expected.update(group[:-1] + "/" + key + ".html" for key in index[group])
     for tag in index["languages"]:

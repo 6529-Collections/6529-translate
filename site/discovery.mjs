@@ -47,11 +47,25 @@ export function discovery(m, host, asset, folders, sample = false) {
     locales: Object.keys(languages),
     topics: Object.keys(topics),
     protocols: Object.keys(protocols),
+    ...(m.products
+      ? {
+          library: {
+            names: m.products.length,
+            linkedKeys: m.linkedKeys,
+            counts: m.messages,
+            protocol: host + "/protocol/6529",
+            key: host + "/search#token={catalog}%3A{key}",
+            subject: host + "/search#subject={term}",
+            guide: guide + "site/library.txt",
+          },
+        }
+      : {}),
     documentation: host + "/docs",
     license: host + "/license",
     batches,
     urls: {
       names: base + "/names/{locale}.json",
+      ...(m.messages ? { messages: base + "/messages/{locale}.json" } : {}),
       records: base + "/data/{batch}/{locale}.json",
       sources: base + "/sources/{batch}.json",
       entry: host + "/term/{id}?lang={locale}",
