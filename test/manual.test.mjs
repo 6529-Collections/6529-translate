@@ -13,6 +13,15 @@ test("Documentation preserves source links, license texts and formatting tokens 
       json("site/strings/" + (tag === "en-GB" ? "en-US" : tag) + ".json"),
     );
     assert.equal(book.missing, 0, tag);
+    const number = new Intl.NumberFormat(tag);
+    assert(book.html.languages.includes(number.format(2_652)), tag);
+    assert(book.html.languages.includes(number.format(86_000_000)), tag);
+    const pct = new Intl.NumberFormat(tag, {
+      style: "percent",
+      minimumFractionDigits: 1,
+      maximumFractionDigits: 1,
+    });
+    assert(book.html.languages.includes(pct.format(0.641)), tag);
     assert.deepEqual(Object.keys(book.titles), Object.keys(documents));
     for (const f of ["LICENSE", "NOTICE", "site/CC0-1.0.txt"])
       assert(book.html.license.includes(esc(text(f))));

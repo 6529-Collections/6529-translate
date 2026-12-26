@@ -142,6 +142,21 @@ export function manualBuilder(commit) {
           continue;
         }
         const parts = b.parts.map(inline);
+        if (key === "languages" && kind === "td" && parts.length === 3) {
+          const [, count, share] = parts;
+          if (/^\d{1,3}(,\d{3})+$/.test(count) && /^\d+\.\d%$/.test(share)) {
+            parts[1] = esc(
+              Number(count.replaceAll(",", "")).toLocaleString(lang),
+            );
+            parts[2] = esc(
+              new Intl.NumberFormat(lang, {
+                style: "percent",
+                minimumFractionDigits: 1,
+                maximumFractionDigits: 1,
+              }).format(Number(share.slice(0, -1)) / 100),
+            );
+          }
+        }
         if (kind === "quote") {
           if (prev !== kind) section += "<blockquote>";
           section += "<p>" + parts[0] + "</p>";
