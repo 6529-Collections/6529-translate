@@ -233,5 +233,12 @@
   "legalText": "נוסח הרישיון המקורי באנגלית",
   "englishDocument": "קראו באנגלית",
   "issueTitle": "תכננו פרויקט תרגום",
-  "draftTitle": "הכינו תיקון"
+  "draftTitle": "הכינו תיקון",
+  "directFix": "ערוך את הערך והצע pull request, או פתח issue עם הנוסח המוצע.",
+  "reviewLink": "בדוק pull requests קיימים",
+  "availability": "זמין ב-{count} שפות וגרסאות אזוריות",
+  "entriesTotal": "רשומות בקטלוג",
+  "entriesShown": "הגדרות זמינות",
+  "entriesHold": "מוחזקות לבדיקה",
+  "legendCounts": "רשומה יכולה להימצא בקטלוג בזמן שההגדרה שלה נבדקת. הספירה של הזמינות אינה כוללת הגדרות מוחזקות ותרגומים שנופלים חזרה לאנגלית."
 }

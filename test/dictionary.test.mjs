@@ -140,7 +140,16 @@ test("Dictionary content renders as plain text with separate language direction 
         "/glossary/reference/entries/g00001/en-US.json#L125",
     ),
   );
-  assert(html.includes("/security/advisories/new"));
+  assert(!html.includes("/security/advisories/new"));
+  assert(html.includes("Available in 75 languages and regional variants"));
+  assert(
+    html.includes("/edit/main/glossary/reference/entries/g00001/ar.json#L125"),
+  );
+  assert(html.indexOf(strings.edit) < html.indexOf('class="brief feedback"'));
+  page.meta = { ...meta, pending: [{ id: "g00124", locales: ["lt-LT"] }] };
+  assert(
+    render(page).includes("Available in 74 languages and regional variants"),
+  );
 });
 test("Unavailable translations and held definitions are never presented as reviewed", () => {
   const page = entry("g00124");
@@ -222,5 +231,38 @@ test("Home presents the invitation and actual counts. Entries have no email acti
   );
   const term = render(page);
   assert(!/mailto:|support@|No human review|REVIEW\.md/.test(term));
-  assert(term.includes(strings.useGitHub) && term.includes(strings.sendHelp));
+  assert(term.includes(strings.directFix) && term.includes(strings.sendHelp));
+  assert(!term.includes(strings.useGitHub));
+  assert(term.includes(strings.edit) && term.includes(strings.suggest));
+});
+
+test("Comparison headings follow their own language and duplicate names are shown once", () => {
+  const p = entry("g00230");
+  p.locale = "az-Latn-AZ";
+  p.strings = json("site/strings/az-Latn-AZ.json");
+  p.compare = "en-GB";
+  p.comparisonStrings = strings;
+  p.records[p.locale] = p.records["en-US"];
+  p.records[p.compare] = p.records["en-US"];
+  const html = render(p);
+  const parts = html.split("<article ");
+  assert(parts[1].includes(">Tərif<"));
+  assert(parts[2].includes(">Definition<") && !parts[2].includes(">Tərif<"));
+  assert(!html.includes("English (UK) · English (UK)"));
+});
+test("Language totals exclude holds and unavailable translations once", () => {
+  const page = entry("g00001");
+  page.path = "/languages";
+  page.meta = {
+    ...meta,
+    holds: ["g00001"],
+    pending: [
+      { id: "g00001", locales: ["en-GB"] },
+      { id: "g00002", locales: ["en-GB"] },
+    ],
+  };
+  const html = render(page);
+  assert(html.includes("Catalog entries · 15,000"));
+  assert(html.includes("Available definitions · 14,998"));
+  assert(html.includes("Available definitions · 14,999"));
 });

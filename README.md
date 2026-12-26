@@ -98,9 +98,6 @@ check the [open issues](https://github.com/6529-Collections/6529-translate/issue
 to see who else is working on the subject. The [agent guide](AGENT-GUIDE.md)
 includes instructions you can give an AI agent to review translations.
 
-Please [report errors involving payments, signatures or permissions
-privately](SECURITY.md).
-
 ## License and attribution
 
 The [Apache 2.0 license](LICENSE) covers the software, application

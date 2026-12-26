@@ -17,11 +17,6 @@ without installing anything or writing code.
 | Translate into another language | [Add a language](#add-a-language) |
 | Organize a review or contribute AI time | [Contributing inference](#contributing-inference) |
 
-**Report sensitive findings privately.** If wording could mislead someone
-about a payment, a signature or the permissions they would grant, follow
-the [security policy](SECURITY.md). Keep these findings out of public
-issues, pull requests and Waves. Use fictional examples throughout.
-
 ## Review a concept
 
 [Choose a language](https://translate.6529.io/review) to get ten entries

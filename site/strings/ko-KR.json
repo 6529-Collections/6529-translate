@@ -233,5 +233,12 @@
   "legalText": "영어 원본 라이선스 텍스트",
   "englishDocument": "영어로 보기",
   "issueTitle": "번역 프로젝트 계획하기",
-  "draftTitle": "수정안 작성"
+  "draftTitle": "수정안 작성",
+  "directFix": "항목을 편집하고 풀 리퀘스트를 제안하거나, 제안하는 문구로 이슈를 여세요.",
+  "reviewLink": "기존 풀 리퀘스트 확인",
+  "availability": "{count}개 언어 및 지역 변형에서 사용 가능",
+  "entriesTotal": "카탈로그 항목",
+  "entriesShown": "사용 가능한 정의",
+  "entriesHold": "검토 보류",
+  "legendCounts": "항목이 카탈로그에 등재되어 있어도 그 정의는 검토 중일 수 있습니다. 사용 가능한 수에는 보류된 정의와 영어로 대체된 번역이 제외됩니다."
 }

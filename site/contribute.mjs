@@ -31,7 +31,7 @@ export function contributionLinks({ id, locale, commit, partSize = 250 }) {
   issue.searchParams.set(
     "body",
     [
-      `**Public issue.** For risks involving payments, signatures or permissions, stop and [report privately](${privateReport}).`,
+      "Suggest a wording change. Leave out personal information and wallet details.",
       `Check [issues](${search}) and [pull requests](${repo}/pulls?q=${query}) before posting. Use fictional examples only.`,
       "",
       `[${id} · ${locale}](${source})`,
@@ -43,7 +43,15 @@ export function contributionLinks({ id, locale, commit, partSize = 250 }) {
       "For a technical change, link the primary source and name the relevant section.",
     ].join("\n"),
   );
-  return { issue: issue.href, edit, source, search, privateReport, guide };
+  return {
+    issue: issue.href,
+    edit,
+    source,
+    search,
+    privateReport,
+    guide,
+    pulls: repo + "/pulls?q=" + query,
+  };
 }
 
 // Construct locally, only when a reader asks to copy a correction.

@@ -233,5 +233,12 @@
   "legalText": "Pôvodný text licencie v angličtine",
   "englishDocument": "Čítať v angličtine",
   "issueTitle": "Naplánovať prekladateľský projekt",
-  "draftTitle": "Pripraviť opravu"
+  "draftTitle": "Pripraviť opravu",
+  "directFix": "Upravte záznam a navrhnite pull request alebo otvorte issue s navrhovaným znením.",
+  "reviewLink": "Skontrolujte existujúce pull requesty",
+  "availability": "Dostupné v {count} jazykoch a regionálnych variantoch",
+  "entriesTotal": "Položky katalógu",
+  "entriesShown": "Dostupné definície",
+  "entriesHold": "Zadržané na kontrolu",
+  "legendCounts": "Položka môže byť v katalógu, aj keď sa jej definícia ešte overuje. Počet dostupných nezahŕňa zadržané definície ani preklady, ktoré sa namiesto toho zobrazujú v angličtine."
 }

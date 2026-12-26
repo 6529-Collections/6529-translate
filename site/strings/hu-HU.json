@@ -233,5 +233,12 @@
   "legalText": "Eredeti licencszöveg angolul",
   "englishDocument": "Olvasás angolul",
   "issueTitle": "Fordítási projekt tervezése",
-  "draftTitle": "Javítás előkészítése"
+  "draftTitle": "Javítás előkészítése",
+  "directFix": "Szerkessze a bejegyzést, és javasoljon pull requestet, vagy nyisson issue-t a javasolt szöveggel.",
+  "reviewLink": "Meglévő pull requestek ellenőrzése",
+  "availability": "{count} nyelven és regionális változatban érhető el",
+  "entriesTotal": "Katalógusbejegyzések",
+  "entriesShown": "Elérhető definíciók",
+  "entriesHold": "Ellenőrzés miatt visszatartva",
+  "legendCounts": "Egy bejegyzés szerepelhet a katalógusban, miközben a definícióját még ellenőrzik. Az elérhető darabszám nem tartalmazza a visszatartott definíciókat és azokat a fordításokat, amelyek angolra esnek vissza."
 }

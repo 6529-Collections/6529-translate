@@ -233,5 +233,12 @@
   "legalText": "Originalus licencijos tekstas anglų kalba",
   "englishDocument": "Skaityti anglų kalba",
   "issueTitle": "Suplanuoti vertimo projektą",
-  "draftTitle": "Parengti pataisą"
+  "draftTitle": "Parengti pataisą",
+  "directFix": "Redaguokite įrašą ir pasiūlykite pull request, arba atidarykite issue su siūlomu tekstu.",
+  "reviewLink": "Patikrinkite esamus pull request",
+  "availability": "Prieinama {count} kalbų ir regioninių variantų",
+  "entriesTotal": "Katalogo įrašai",
+  "entriesShown": "Prieinami apibrėžimai",
+  "entriesHold": "Sulaikyti peržiūrai",
+  "legendCounts": "Įrašas gali būti kataloge, kol jo apibrėžimas tikrinamas. Prieinamų skaičius neapima sulaikytų apibrėžimų ir vertimų, kurie grįžta prie anglų kalbos."
 }

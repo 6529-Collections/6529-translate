@@ -233,5 +233,12 @@
   "legalText": "Original license text in English",
   "englishDocument": "Read in English",
   "issueTitle": "Plan a translation project",
-  "draftTitle": "Prepare a correction"
+  "draftTitle": "Prepare a correction",
+  "directFix": "Edit the entry and propose a pull request, or open an issue with the wording you suggest.",
+  "reviewLink": "Check existing pull requests",
+  "availability": "Available in {count} languages and regional variants",
+  "entriesTotal": "Catalog entries",
+  "entriesShown": "Available definitions",
+  "entriesHold": "Withheld for review",
+  "legendCounts": "An entry can be in the catalog while its definition is being checked. The available count excludes withheld definitions and translations that fall back to English."
 }

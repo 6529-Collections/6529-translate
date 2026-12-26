@@ -233,5 +233,12 @@
   "legalText": "Maandishi asili ya leseni kwa Kiingereza",
   "englishDocument": "Soma kwa Kiingereza",
   "issueTitle": "Panga mradi wa tafsiri",
-  "draftTitle": "Andaa marekebisho"
+  "draftTitle": "Andaa marekebisho",
+  "directFix": "Hariri ingizo na pendekeza pull request, au fungua issue na maneno unayopendekeza.",
+  "reviewLink": "Angalia pull requests zilizopo",
+  "availability": "Inapatikana katika lugha {count} na aina za kikanda",
+  "entriesTotal": "Jumla ya maingizo",
+  "entriesShown": "Fasili zinazopatikana",
+  "entriesHold": "Zimezuiliwa kwa ukaguzi",
+  "legendCounts": "Ingizo linaweza kuwa kwenye katalogi huku fasili yake ikikaguliwa. Idadi inayopatikana haijumuishi fasili zilizozuiliwa na tafsiri zinazorudi kwa Kiingereza."
 }

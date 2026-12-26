@@ -233,5 +233,12 @@
   "legalText": "Lisenziyanın orijinal mətni ingilis dilində",
   "englishDocument": "İngilis dilində oxu",
   "issueTitle": "Tərcümə layihəsini planlaşdır",
-  "draftTitle": "Düzəliş hazırla"
+  "draftTitle": "Düzəliş hazırla",
+  "directFix": "Girişi redaktə edib pull request təklif edin və ya təklif etdiyiniz mətni issue kimi açın.",
+  "reviewLink": "Mövcud pull request-lərə baxın",
+  "availability": "{count} dildə və regional variantda mövcuddur",
+  "entriesTotal": "Kataloq qeydləri",
+  "entriesShown": "Mövcud təriflər",
+  "entriesHold": "Yoxlama üçün saxlanılıb",
+  "legendCounts": "Qeyd kataloqda ola bilər, tərifi isə yoxlanılır. Mövcud sayı saxlanılmış tərifləri və ingilis dilinə qayıdan tərcümələri əhatə etmir."
 }

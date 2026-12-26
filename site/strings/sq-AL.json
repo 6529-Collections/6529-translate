@@ -233,5 +233,12 @@
   "legalText": "Teksti origjinal i licencës në anglisht",
   "englishDocument": "Lexo në anglisht",
   "issueTitle": "Planifiko një projekt përkthimi",
-  "draftTitle": "Përgatit një korrigjim"
+  "draftTitle": "Përgatit një korrigjim",
+  "directFix": "Redakto zërin dhe propozo një pull request, ose hap një issue me formulimin që sugjeron.",
+  "reviewLink": "Shiko pull request-et ekzistuese",
+  "availability": "E disponueshme në {count} gjuhë dhe variante rajonale",
+  "entriesTotal": "Të gjitha hyrjet",
+  "entriesShown": "Përkufizime të disponueshme",
+  "entriesHold": "Mbajtur për rishikim",
+  "legendCounts": "Një hyrje mund të jetë në katalog ndërsa përkufizimi i saj po kontrollohet. Numri i disponueshëm përjashton përkufizimet e mbajtura dhe përkthimet që kthehen në anglisht."
 }

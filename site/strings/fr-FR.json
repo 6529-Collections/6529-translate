@@ -233,5 +233,12 @@
   "legalText": "Texte original de la licence en anglais",
   "englishDocument": "Lire en anglais",
   "issueTitle": "Planifier un projet de traduction",
-  "draftTitle": "Préparer une correction"
+  "draftTitle": "Préparer une correction",
+  "directFix": "Modifiez l’entrée et proposez une pull request, ou ouvrez une issue avec la formulation que vous suggérez.",
+  "reviewLink": "Consulter les pull requests existantes",
+  "availability": "Disponible en {count} langues et variantes régionales",
+  "entriesTotal": "Entrées du catalogue",
+  "entriesShown": "Définitions disponibles",
+  "entriesHold": "Retenues pour vérification",
+  "legendCounts": "Une entrée peut figurer dans le catalogue pendant que sa définition est en cours de vérification. Le nombre de définitions disponibles exclut les définitions retenues et les traductions qui basculent en anglais."
 }

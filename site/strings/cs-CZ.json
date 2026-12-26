@@ -233,5 +233,12 @@
   "legalText": "Původní text licence v angličtině",
   "englishDocument": "Číst v angličtině",
   "issueTitle": "Naplánovat překladatelský projekt",
-  "draftTitle": "Připravit opravu"
+  "draftTitle": "Připravit opravu",
+  "directFix": "Upravte záznam a navrhněte pull request, nebo otevřete issue s navrhovaným zněním.",
+  "reviewLink": "Zkontrolovat existující pull requesty",
+  "availability": "K dispozici v {count} jazycích a regionálních variantách",
+  "entriesTotal": "Položky katalogu",
+  "entriesShown": "Dostupné definice",
+  "entriesHold": "Pozdrženo ke kontrole",
+  "legendCounts": "Položka může být v katalogu, i když se její definice právě kontroluje. Počet dostupných nezahrnuje pozdržené definice ani překlady, které se vracejí k angličtině."
 }

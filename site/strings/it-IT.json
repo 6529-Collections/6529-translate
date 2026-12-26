@@ -233,5 +233,12 @@
   "legalText": "Testo originale della licenza in inglese",
   "englishDocument": "Leggi in inglese",
   "issueTitle": "Pianifica un progetto di traduzione",
-  "draftTitle": "Prepara una correzione"
+  "draftTitle": "Prepara una correzione",
+  "directFix": "Modifica la voce e proponi una pull request, oppure apri una issue con la formulazione che suggerisci.",
+  "reviewLink": "Controlla le pull request esistenti",
+  "availability": "Disponibile in {count} lingue e varianti regionali",
+  "entriesTotal": "Voci in catalogo",
+  "entriesShown": "Definizioni disponibili",
+  "entriesHold": "Sospese per revisione",
+  "legendCounts": "Una voce può essere in catalogo mentre la sua definizione è in fase di verifica. Il conteggio delle disponibili esclude le definizioni sospese e le traduzioni che ricadono sull'inglese."
 }

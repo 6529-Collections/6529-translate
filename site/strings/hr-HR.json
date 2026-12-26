@@ -233,5 +233,12 @@
   "legalText": "Izvorni tekst licence na engleskom",
   "englishDocument": "Čitaj na engleskom",
   "issueTitle": "Isplanirajte projekt prijevoda",
-  "draftTitle": "Pripremite ispravak"
+  "draftTitle": "Pripremite ispravak",
+  "directFix": "Uredite unos i predložite pull request ili otvorite issue s predloženim tekstom.",
+  "reviewLink": "Provjerite postojeće pull requestove",
+  "availability": "Dostupno na {count} jezika i regionalnih varijanti",
+  "entriesTotal": "Ukupno unosa u katalogu",
+  "entriesShown": "Dostupne definicije",
+  "entriesHold": "Zadržano na pregledu",
+  "legendCounts": "Unos može biti u katalogu dok se njegova definicija provjerava. Broj dostupnih isključuje zadržane definicije i prijevode koji se vraćaju na engleski."
 }

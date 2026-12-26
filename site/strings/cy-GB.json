@@ -233,5 +233,12 @@
   "legalText": "Testun gwreiddiol y drwydded yn Saesneg",
   "englishDocument": "Darllen yn Saesneg",
   "issueTitle": "Cynllunio prosiect cyfieithu",
-  "draftTitle": "Paratoi cywiriad"
+  "draftTitle": "Paratoi cywiriad",
+  "directFix": "Golygwch y cofnod a chynnig cais tynnu, neu agorwch fater gyda'r geiriad rydych yn ei awgrymu.",
+  "reviewLink": "Gwiriwch geisiadau tynnu presennol",
+  "availability": "Ar gael mewn {count} iaith a fersiwn rhanbarthol",
+  "entriesTotal": "Cofnodion y catalog",
+  "entriesShown": "Diffiniadau ar gael",
+  "entriesHold": "Wedi'u cadw'n ôl i'w hadolygu",
+  "legendCounts": "Gall cofnod fod yn y catalog tra bo ei ddiffiniad yn cael ei wirio. Mae'r cyfrif sydd ar gael yn eithrio diffiniadau a gedwir yn ôl a chyfieithiadau sy'n disgyn yn ôl i'r Saesneg."
 }

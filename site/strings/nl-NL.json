@@ -233,5 +233,12 @@
   "legalText": "Originele licentietekst in het Engels",
   "englishDocument": "Lees in het Engels",
   "issueTitle": "Plan een vertaalproject",
-  "draftTitle": "Bereid een correctie voor"
+  "draftTitle": "Bereid een correctie voor",
+  "directFix": "Bewerk de vermelding en dien een pull request in, of open een issue met de voorgestelde formulering.",
+  "reviewLink": "Bekijk bestaande pull requests",
+  "availability": "Beschikbaar in {count} talen en regionale varianten",
+  "entriesTotal": "Catalogusitems",
+  "entriesShown": "Beschikbare definities",
+  "entriesHold": "Achtergehouden voor controle",
+  "legendCounts": "Een item kan in de catalogus staan terwijl de definitie wordt gecontroleerd. Het aantal beschikbare definities is exclusief achtergehouden definities en vertalingen die terugvallen op het Engels."
 }
