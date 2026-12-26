@@ -19696,7 +19696,7 @@
   "transactions.records.IDENTITY_JOIN.did.wallet": "lade till plånboken {wallet}",
   "transactions.records.IDENTITY_JOIN.fields.wallet": "Plånbok tillagd",
   "transactions.records.IDENTITY_JOIN.label": "Plånbok tillagd",
-  "transactions.records.IDENTITY_KEEP.ask": "rösta för att behålla sin identitet",
+  "transactions.records.IDENTITY_KEEP.ask": "rösta för att hålla sin identitet samman",
   "transactions.records.IDENTITY_KEEP.did": "röstade för att hålla sin identitet samman",
   "transactions.records.IDENTITY_KEEP.label": "Hållen samman",
   "transactions.records.IDENTITY_LEAVE.ask": "lämna sin identitet",

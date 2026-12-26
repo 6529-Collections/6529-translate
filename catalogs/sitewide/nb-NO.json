@@ -19529,7 +19529,7 @@
   "transactions.records.CHAMPION_UPDATE.ask": "endre en champion",
   "transactions.records.CHAMPION_UPDATE.did": "endret en champion",
   "transactions.records.CHAMPION_UPDATE.label": "Champions",
-  "transactions.records.CHANNEL_CLAIM.ask": "kreve en betaling fra en betalt kanal",
+  "transactions.records.CHANNEL_CLAIM.ask": "kreve inn en betaling fra en betalt kanal",
   "transactions.records.CHANNEL_CLAIM.did": "gjorde krav på en betaling fra en betalt kanal",
   "transactions.records.CHANNEL_CLAIM.label": "AI-betalinger",
   "transactions.records.CHANNEL_CLAIM.refused.BAD_VOUCHER_SIG": "Kvitteringens signatur stemmer ikke med kanalens betalingsnøkkel.",
