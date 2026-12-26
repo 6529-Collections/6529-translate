@@ -37,7 +37,7 @@ def issue(data, marker):
 
 def reconcile(marker):
     # Never issue a second POST after an ambiguous GitHub response.
-    for page in range(1, 4):
+    for page in range(1, 31):
         rows = api(f"?state=all&per_page=100&page={page}&sort=created&direction=desc")
         for row in rows:
             if (row["user"]["login"] == "github-actions[bot]" and "pull_request" not in row

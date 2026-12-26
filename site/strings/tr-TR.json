@@ -250,16 +250,16 @@
   "publicConsent": "Bu metni GitHub'da herkesin yeniden kullanabilmesi için herkese açık paylaşmayı kabul ediyorum. Paylaşma hakkım var.",
   "sendPublic": "Herkese açık incelemeye gönder",
   "sendingPublic": "Gönderiliyor…",
-  "receiptLabel": "İnceleme için alındı. Bu makbuzu saklayın. Yayınlanması zaman alabilir.",
-  "invalidCorrection": "İfadenizi kontrol edin ve bağlantıları, kodu ve kişisel bilgileri kaldırın.",
-  "oldCorrection": "Kayıt değişti. Önerinizi kopyalayın ve sayfayı yeniden yükleyin.",
-  "busyCorrection": "Teslimi doğrulayamadık. Önerinizi kopyalayın ve daha sonra tekrar deneyin.",
+  "receiptLabel": "İnceleme için alındı. Bu makbuzu sakla. Yayımlanması zaman alabilir.",
+  "invalidCorrection": "Metnini kontrol et ve bağlantıları, kodu ve kişisel bilgileri kaldır.",
+  "oldCorrection": "Kayıt değişti. Önerini kopyala ve sayfayı yeniden yükle.",
+  "busyCorrection": "Teslimi doğrulayamadık. Önerini kopyala ve daha sonra tekrar dene.",
   "statusCheck": "Durumu kontrol et",
   "publicIssue": "Herkese açık sorunu görüntüle",
   "pendingIssue": "İnceleme veya yayın bekleniyor.",
   "retention": "Özel gönderim kayıtlarını en fazla 30 gün saklarız. Herkese açık sorunlar süresiz olarak çevrimiçi kalabilir.",
   "alternative": "Hesap olmadan düzeltme önerin",
-  "fieldsHelp": "Düz metin kullanın. Bağlantı, kod, kişisel bilgi veya cüzdan bilgisi eklemeyin.",
+  "fieldsHelp": "Düz metin kullan. Bağlantı, kod, kişisel bilgi veya cüzdan bilgisi ekleme.",
   "copyReason": "Neden",
-  "publicNote": "Herkese açık bir GitHub issue'sunu herkes okuyabilir. Öneriniz orada yayımlanabilir. Hesap gerekmez."
+  "publicNote": "Herkese açık GitHub sorunlarını herkes okuyabilir. Önerin orada yayımlanabilir. Hesap gerekmez."
 }

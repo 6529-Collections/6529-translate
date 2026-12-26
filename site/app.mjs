@@ -175,7 +175,7 @@ async function start() {
         commit: m.commit,
         origin: m.origin,
         comment: which
-          ? [which.value, field.value.trim(), why.value.trim()]
+          ? [which.selectedOptions[0].text, field.value.trim(), why.value.trim()]
               .filter(Boolean)
               .join("\n")
           : field.value,
@@ -215,6 +215,7 @@ async function start() {
         const lang = chosen();
         field.lang = lang;
         original.lang = lang;
+        preview.lang = lang;
         original.textContent = records[lang][which.value];
         preview.textContent = [
           id,
@@ -284,6 +285,7 @@ async function start() {
           showReceipt(strings.busyCorrection);
         } finally {
           statusButton.disabled = false;
+          (result.querySelector("a") ?? result).focus();
         }
       });
       [target, which, why, field].forEach((el) =>
@@ -320,7 +322,7 @@ async function start() {
             : strings.busyCorrection;
           for (const el of inputs) el.disabled = false;
           consent.checked = false;
-        }
+        }finally{result.focus();}
       });
       refresh();
       document.getElementById("publication").hidden = false;

@@ -276,6 +276,7 @@ test("Only enabled, available entries offer public submission", () => {
   const html = render(page);
   assert(html.includes('id="submit-correction"'));
   assert(html.includes('id="consent"'));
+  assert(html.includes('class="actions github-actions"'));
   assert(
     html.indexOf('class="actions github-actions"') <
       html.indexOf('id="submit-correction"'),

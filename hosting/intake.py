@@ -1,6 +1,7 @@
 """Public endpoint. No GitHub access, wallet access or model calls."""
 import base64
 import hashlib
+import ipaddress
 import json
 import os
 import re
@@ -60,7 +61,7 @@ def original(data):
     size = index["partSize"]
     start = 1 + (int(key[1:]) - 1) // size * size
     record = asset(prefix + f"data/g{start:05d}/{tag}.json")[key]
-    result = record[data["field"]]
+    result = record.get(data["field"])
     reject(not result or result.strip() == data["proposal"])
     return result
 
@@ -70,7 +71,14 @@ def response(status, **body):
             "cache-control": "no-store", "x-content-type-options": "nosniff"}, "body": json.dumps(body)}
 
 
-def submit(data, now):
+def quota_key(forwarded, now):
+    # CloudFront appends the connecting viewer. Do not use the first, user-supplied hop.
+    addr = ipaddress.ip_address(forwarded.split(",")[-1].strip())
+    subnet = ipaddress.ip_network((addr, 64 if addr.version == 6 else 32), strict=False)
+    return "client-" + hashlib.sha256(f"{now // 86400}:{subnet}".encode()).hexdigest()
+
+
+def submit(data, now, forwarded):
     table = os.environ["TABLE"]
     db = boto3.client("dynamodb")
     if isinstance(data, dict) and set(data) == {"receipt"}:
@@ -83,6 +91,7 @@ def submit(data, now):
     data = validate(data)
     if os.environ.get("ENABLED") != "yes":
         return response(503)
+    client_key = quota_key(forwarded, now)
     old = original(data)
     if old is None:
         return response(409)
@@ -96,13 +105,15 @@ def submit(data, now):
     dedup = {"pk": {"S": digest}, "receipt": {"S": token}, "expires": ttl}
     try:
         db.transact_write_items(TransactItems=[
-            {"Put": dict(TableName=table, Item=item, ConditionExpression="attribute_not_exists(pk)")}
+            {"Put": dict(TableName=table, Item=item, ConditionExpression="attribute_not_exists(pk) OR #e <= :now",
+                         ExpressionAttributeNames={"#e": "expires"}, ExpressionAttributeValues={":now": {"N": str(now)}})}
             for item in (row, dedup)
-        ] + [{"Update": dict(TableName=table, Key={"pk": {"S": "day-" + str(now // 86400)}},
+        ] + [{"Update": dict(TableName=table, Key={"pk": {"S": key}},
                UpdateExpression="SET #expires = :end ADD #total :one",
                ConditionExpression="attribute_not_exists(#total) OR #total < :limit",
                ExpressionAttributeNames={"#total": "total", "#expires": "expires"},
-               ExpressionAttributeValues={":one": {"N": "1"}, ":limit": {"N": "40"}, ":end": ttl})}])
+               ExpressionAttributeValues={":one": {"N": "1"}, ":limit": {"N": limit}, ":end": {"N": str(now + 86400)}})}
+              for key, limit in [(client_key, "3"), ("day-" + str(now // 86400), "40")]])
     except db.exceptions.TransactionCanceledException:
         match = db.get_item(TableName=table, Key={"pk": dedup["pk"]}, ConsistentRead=True).get("Item")
         if match and int(match["expires"]["N"]) > now:
@@ -132,7 +143,7 @@ def handler(event, context):
             raw = base64.b64decode(raw, validate=True)
         if len(raw if isinstance(raw, bytes) else raw.encode()) > 8192:
             return response(413)
-        return submit(json.loads(raw), int(time.time()))
+        return submit(json.loads(raw), int(time.time()), headers.get("x-forwarded-for", ""))
     except (ValueError, RecursionError):
         return response(400)
     except Exception:
