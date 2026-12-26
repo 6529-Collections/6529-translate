@@ -11190,7 +11190,7 @@
   "museum.catalogue.shell.decisionName.accession": "การรับเข้าคอลเลกชัน: {title}",
   "museum.catalogue.shell.decisionName.amendment": "การแก้ไข: {title}",
   "museum.catalogue.shell.decisionName.approval": "การอนุมัติ: {title}",
-  "museum.catalogue.shell.decisionName.correction": "การแก้ไข: {title}",
+  "museum.catalogue.shell.decisionName.correction": "การแก้ไขข้อผิดพลาด: {title}",
   "museum.catalogue.shell.decisionName.giftAcceptance": "การรับของขวัญ: {title}",
   "museum.catalogue.shell.decisionName.giftVote": "การลงมติรับของขวัญ: {title}",
   "museum.catalogue.shell.decisionName.governance": "{title}",
