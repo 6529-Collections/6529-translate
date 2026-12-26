@@ -101,7 +101,7 @@ export function manualBuilder(commit) {
         const shape = (s) =>
           tokens(s).filter(
             (m) =>
-              !["literal", "code", "strong"].includes(
+              !["literal", "code", "strong", "number"].includes(
                 slots[Number(m.slice(1, -1)) - 1]?.[0],
               ),
           );
@@ -116,6 +116,7 @@ export function manualBuilder(commit) {
           const [kind, v] = slots[n - 1];
           if (kind === "strong")
             return (strong = !strong) ? "<strong>" : "</strong>";
+          if (kind === "number") return esc(v.toLocaleString(lang));
           if (kind === "code") return '<code dir="ltr">' + esc(v) + "</code>";
           if (kind === "literal") return '<bdi dir="ltr">' + esc(v) + "</bdi>";
           if (kind === "link")

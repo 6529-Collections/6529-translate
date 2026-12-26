@@ -594,7 +594,7 @@
   "c228415bb83012d6": "Find et sprog efter dets engelske navn, dets lokale navn eller dets sprogkode. Koderne skelner mellem regionale varianter som amerikansk og britisk engelsk.",
   "37f9cc6f272f2c46": "Hvor mange taler disse sprog?",
   "3390162b36c75ca5": "{1}Omkring 5,1 milliarder mennesker taler et af disse sprog som førstesprog. Det er cirka 63 % af verdens befolkning.{2} Vores 75 sprogmuligheder svarer til 72 grupper i dataene. Vi tæller fx amerikansk og britisk engelsk én gang.",
-  "3668d5c08860cd37": "{1}Alle 2.652 sprog og grupper i dataene{2} · {3}Sprog, vi kan tilføje, største først{4}",
+  "3668d5c08860cd37": "{1}Alle {5} sprog og grupper i dataene{2} · {3}Sprog, vi kan tilføje, største først{4}",
   "c4fc070ba935b376": "Skønnene udgør i alt 7,49 milliarder mennesker. Af dem taler 2,38 milliarder sprog, som vi endnu ikke har tilføjet. Forskellen mellem skønnene og verdensbefolkningen i 2023 på 8,09 milliarder er omkring 606 millioner. Manglende sprog og skøn fra forskellige år er med til at forklare dette gab.",
   "63001be402b410af": "Hvilke sprog ville tilføje flest talere?",
   "0d8d40fa43933450": "Den sidste kolonne starter med vores nuværende sprog og tilføjer hver række i rækkefølge. Skønnene beskriver førstesprog. Folk kan allerede læse en oversættelse på et andet sprog eller skriftsystem.",

@@ -40,7 +40,7 @@ export function compile() {
     function phrase(source, fixed = false) {
       const slots = [];
       const slot = (kind, value = "") => "{" + slots.push([kind, value]) + "}";
-      const body = fixed
+      let body = fixed
         ? source
         : source.replace(
             /`([^`]+)`|\[([^\]]+)\]\(([^)]+)\)|(\*\*)|(https?:\/\/[^\s]+|[\w./-]+\.(?:md|json|mjs|yml)\b|6529-Collections\/6529-translate|[a-z]{2}-[A-Z]{2}\b|chainIdentity\.session\.|competitions\.vote|[0-9a-f]{40,})/g,
@@ -53,6 +53,11 @@ export function compile() {
                     ? slot("strong")
                     : slot("literal", constant),
           );
+      if (key === "languages" && source.includes("](coverage/all-languages.csv)")) {
+        body = body.replace(/\d{1,3}(?:,\d{3})+/g, (value) =>
+          slot("number", Number(value.replaceAll(",", ""))),
+        );
+      }
       const id = hash(source).slice(0, 16);
       if (!fixed && /[a-zA-Z]/.test(body)) phrases[id] = body;
       return { id, body, slots, fixed };
