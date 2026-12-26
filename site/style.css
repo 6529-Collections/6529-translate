@@ -1089,10 +1089,7 @@ footer p {
 .share button {
   width: auto;
 }
-.fieldLanguage {
-  display: none;
-}
-.entries article h1 {
+.entries h1 {
   margin: 6px 0;
 }
 .termHeading + .pairField .field {
@@ -1166,12 +1163,12 @@ footer p {
   cursor: pointer;
 }
 :is(.counts, .resources, #publication) summary::before {
-  content: "+";
+  content: "+" / "";
   font-size: 18px;
 }
 :is(.counts, .resources, #publication) details[open] > summary::before,
 details[open]:is(.counts, .resources) > summary::before {
-  content: "−";
+  content: "−" / "";
 }
 .languages .stats {
   margin-bottom: 6px;
@@ -1300,59 +1297,67 @@ details[open]:is(.counts, .resources) > summary::before {
   border-inline-start: 2px solid var(--line);
   border-radius: 0;
 }
+.filterLabel,
+.paired .fieldLanguage {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.paired {
+  gap: 0 12px;
+}
+.paired > div {
+  padding: 0 24px;
+  background: var(--surface);
+  border-inline: 1px solid var(--line);
+  color: #efeff1;
+}
+.paired > .termHeading {
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  border-radius: 12px 12px 0 0;
+}
+.paired > :nth-last-child(-n + 2) {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0 0 12px 12px;
+}
 @media (max-width: 1050px) {
-  .entries:has(article + article):has(.pairField) {
-    display: grid;
+  .entries.paired {
     grid-template-columns: 100%;
-    gap: 0;
-    grid-auto-flow: row;
   }
-  .entries:has(article + article):has(.pairField) article {
-    display: contents;
-  }
-  .entries:has(article + article) .fieldLanguage {
+  .paired .fieldLanguage {
+    position: static;
+    clip-path: none;
+    width: auto;
+    height: auto;
     display: block;
     font-size: 13px;
     color: var(--blue);
     font-weight: 600;
   }
-  .entries:has(article + article) :is(.termHeading, .pairField) {
+  .entries.paired > div {
     padding: 12px 14px;
-    background: var(--surface);
     border: 1px solid var(--line);
-  }
-  .entries:has(article + article)
-    article:first-child
-    :is(.termHeading, .pairField) {
     border-radius: 12px 12px 0 0;
   }
-  .entries:has(article + article)
-    article
-    + article
-    :is(.termHeading, .pairField) {
+  .entries.paired > div:nth-child(even) {
     border-radius: 0 0 12px 12px;
     border-top: 0;
     margin-bottom: 14px;
     background: #111114;
   }
-  .entries:has(article + article) .pairField {
-    order: 1;
-  }
-  .entries:has(article + article) .pairField + .pairField {
-    order: 2;
-  }
-  .entries:has(article + article) .pairField + .pairField + .pairField {
-    order: 3;
-  }
-  .entries:has(article + article) article .field {
+  .entries.paired .field {
     margin: 3px 0;
     font-size: 12px;
   }
-  .entries:has(article + article) article p {
+  .entries.paired p {
     margin: 2px 0;
     line-height: 1.5;
   }
-  .entries:has(article + article) article :is(h1, h2:not(.field)) {
+  .entries.paired :is(h1, h2:not(.field)) {
     font-size: 22px;
     margin: 2px 0;
   }
@@ -1492,14 +1497,14 @@ details[open]:is(.counts, .resources) > summary::before {
   text-align: start;
 }
 @media (max-width: 1050px) {
-  .entries[data-shared-title] article + article .termHeading {
+  .entries.paired[data-shared-title] .termHeading + .termHeading {
     position: absolute;
     clip-path: inset(50%);
     height: 1px;
     width: 1px;
     overflow: hidden;
   }
-  .entries[data-shared-title] article:first-child .termHeading {
+  .entries.paired[data-shared-title] .termHeading:first-child {
     display: block;
     background: transparent;
     border: 0;

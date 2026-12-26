@@ -129,7 +129,12 @@ function setupDirectory(locale, strings) {
     const tag = row.pathname.startsWith("/language/")
       ? row.pathname.split("/").pop()
       : "";
-    return { row, name: fold(row.textContent + " " + tag) };
+    return {
+      row,
+      name: fold(
+        (row.querySelector(".languageName") ?? row).textContent + " " + tag,
+      ),
+    };
   });
   const groups = [...root.querySelectorAll("section")].filter((s) =>
     s.querySelector(".directory"),
@@ -147,7 +152,7 @@ function setupDirectory(locale, strings) {
     }
     for (const group of groups)
       group.hidden = !group.querySelector(".row:not([hidden])");
-    box.querySelector("output").textContent = count
+    box.querySelector(".filterCount").textContent = count
       ? new Intl.NumberFormat(locale).format(count)
       : strings.missing;
   }
@@ -156,12 +161,18 @@ function setupDirectory(locale, strings) {
 }
 
 async function previewDefinition(m, locale, strings) {
-  const el = document.querySelector(".definitionPreview");
-  if (!el) return;
+  await Promise.all(
+    Array.from(document.querySelectorAll(".definitionPreview"), (el) =>
+      fillPreview(el, m, locale, strings),
+    ),
+  );
+}
+
+async function fillPreview(el, m, locale, strings) {
   const id = el.dataset.entry;
   if (
-    m.holds.includes(id) ||
-    m.pending.some((x) => x.id === id && x.locales.includes(locale))
+    m.holds?.includes(id) ||
+    m.pending?.some((x) => x.id === id && x.locales.includes(locale))
   )
     return;
   const folder = key(

@@ -167,6 +167,9 @@ test("Unavailable translations and held definitions are never presented as revie
   assert(!html.includes(esc(terms.g00124.definition)));
   assert(html.includes(strings.entriesHold));
   assert(html.includes(strings.pending));
+  assert(
+    !html.split('<div class="actions share">')[0].includes(strings.pending),
+  );
   assert(!html.includes(strings.held));
   assert(html.includes("/topic/" + terms.g00124.topic));
   assert(html.includes(strings.stale));
@@ -257,14 +260,21 @@ test("Comparison headings follow their own language and duplicate names are show
   p.records[p.locale] = p.records["en-US"];
   p.records[p.compare] = p.records["en-US"];
   const html = render(p);
-  const parts = html
-    .split("<article ")
-    .map((part) => part.split("</article>")[0]);
-  assert(parts[1].includes(">Tərif<"));
-  assert(parts[2].includes(">Definition<") && !parts[2].includes(">Tərif<"));
+  const fields = [
+    ...html.matchAll(
+      /<div class="pairField" lang="([^"]+)"[^>]*>.*?<h2 class="field">([^<]+)<\/h2>/g,
+    ),
+  ];
+  assert.deepEqual(
+    fields.map(([, lang, heading]) => [lang, heading]),
+    ["definition", "example", "distinction"].flatMap((k) => [
+      [p.locale, p.strings[k]],
+      [p.compare, strings[k]],
+    ]),
+  );
   assert(!html.includes("English (UK) · English (UK)"));
 });
-test("Language totals exclude holds and unavailable translations once", () => {
+test("Language rows count all keys while definition details exclude unavailable translations once", () => {
   const page = entry("g00001");
   page.path = "/languages";
   page.meta = {
@@ -276,7 +286,7 @@ test("Language totals exclude holds and unavailable translations once", () => {
     ],
   };
   const html = render(page);
-  assert.equal(html.split("15,000 Keys").length - 1, 75);
+  assert.equal(html.split("Keys · 15,000").length - 1, 75);
   assert(!html.includes("Available definitions"));
   for (const [tag, total] of [
     ["en-GB", "14,998"],
@@ -310,7 +320,7 @@ test("Counts include both apps exactly once and exclude unavailable versions", (
     path: "/languages",
     meta: { ...meta, messages: m.messages, totals: { ...totals, keys: 15025 } },
   });
-  assert.equal(html.split("15,025 Keys").length - 1, 75);
+  assert.equal(html.split("Keys · 15,025").length - 1, 75);
   assert(!html.includes(strings.entriesShown));
   assert(html.includes("<dd>60</dd>"));
   const detail = render({
