@@ -101,6 +101,9 @@ Preserve the digit groups in each field, including repeated numbers.
 You can use the decimal digits customary in the target language.
 
 ```sh
+# Quick check: selected locale and full English source only.
+node tools/reference.mjs --check es-ES
+# Full release check before proposing a change.
 node tools/reference.mjs --check
 node --test test/reference.test.mjs
 ```
