@@ -7,6 +7,22 @@
       "example": "832adaa8693ee64c3879f4a99533548558bcaa74cbaa9513a7da7e5a9afed4dd",
       "distinction": "651d732e1b7d197a587df5d05acc31aee4974075a49fd795ae8de9a353d05611"
     },
+    "g02381": {
+      "definition": "994fa0c03870a13d2eb893be2a0d93ed1ea8c92297c83f009e4f7acf875236d0",
+      "example": "fc5f6d7590076f930e496a4a490e533c981dbf75d2732b7ab3aeb7a669357e5f",
+      "distinction": "0d34626bf4416775f794476f24b5689f8ec8fd4a0de996bb594718537eec8daa"
+    },
+    "g02965": {
+      "definition": "5e512a96d25ba3d2d2315dee8c96ecf0f33c6a1bb555c35debc42a891e962460",
+      "example": "dfc690ee5287d3b2c8836aef243cff8a0b52e9329da32653483d1664a4981fe1",
+      "distinction": "56832496735ee52a85bda1f534a554906615fada2bfc25d90252a8d4a6eb0d75"
+    },
+    "g03061": {
+      "term": "e344c35db95bfd003419cc09a59e4b9ede0b36acca14cd4d1a910f2460b6e1c8",
+      "definition": "a8ead872d89746bdcd68494d5c5d9e14821ae56584b1cecbfb7e512a5adf03d8",
+      "example": "676b911fbe22bb187fc0ff580c4e930f386a8cc7ee4c91f85db980c206b1c24a",
+      "distinction": "9d8c849b3da7f79bf7a6a9bd4b8b42354edc374e0d42ac171a74dd64cf411d2b"
+    },
     "g03935": {
       "definition": "94bc2f998415be3cb0fc12ecc3b93d8a792c58e3df6fecad39ab11df006bfa46",
       "example": "43fbd67b5481f7e5bf998227d90d67800e63c41f8255b21843c0fc2b2a8020a0",
@@ -23,6 +39,23 @@
       "definition": "c8bea93d5114702ef3d5de6a3e94d9a87133489220c949b46978e1e8a264ba33",
       "example": "eee038454d92a6a2806e6f6b98207b0cf792ca473e819a5bee08e21e2aa9521c",
       "distinction": "391cdcd69c5c7ea1baaa769d2d1626c902c68ed1721b48477a3ff9b546db54a9"
+    },
+    "g05305": {
+      "term": "579956a6701e49e9ee2e7876bdb9832adb9e8b14dd08c5840e87b368a97cfa09",
+      "definition": "dc224e4051ef4669185b8c034b3b0970b97d47ceadd4d203876b7bd59705f290",
+      "example": "2194c5c3243f98a7dd92675c77a8ce7e65d5535ed9de5ad0bfb9ee2fe39b429c",
+      "distinction": "d15fed5f5cd9bc045c664042e54cd5d1fb42af98a0fc07102dd8cd03b3fe34e6"
+    },
+    "g05484": {
+      "definition": "551651f28b39935ac3816d22ba3a8da08f620b1f4fd7e68e203b3b424e3a157b",
+      "example": "3e005c3aaa941f076072dd1e23a5487fd38a7164e98599bb11c56344e8ab12e5",
+      "distinction": "8dfdca1fa29618f761bea96fbbede365a9512327946a5b3c54819a327e729ef8"
+    },
+    "g05978": {
+      "term": "7fd9499963bd528272016fd44a340b808708c5eb4cf606aae94958b3f3ce549f",
+      "definition": "5b3b6333552744215b0ccb3e87bce1d905ec588eea633be50e8b27c07361ef84",
+      "example": "da5b4f35838244f9280802697dc85540ecea269dd5a4c14d10cff92efe64fb5b",
+      "distinction": "4b88d715faf36fe8ad8855e25f325320b8b98b44b5e93329b49b90793a75f3c8"
     },
     "g06095": {
       "term": "f6fc1e39fb1c8a1b937ca15624bc350fe417d2519fbdc4ebbbacc9ab6738e98b",
@@ -45,6 +78,12 @@
       "definition": "5e06a722cdeacbdcb4785724f4ac5aff6d95cfe315ed5bdc0bde112f35f17b12",
       "example": "a1d3f2ce68692742cfe0c78d564a727f5dfa2a1f05b32f2f5f780fd3b9842ba8",
       "distinction": "1fc62a84f37713f9bd08911c1111bb1946f5e0e2011835d48eb605ec2eead172"
+    },
+    "g08533": {
+      "term": "55f28657857814d2896f28d6e4495b2d4e19cc4a03a889a4b17bbe5af702cd88",
+      "definition": "e098697cbe40a38060d8cc4fae44594c92fed89e4d66e96cc01c221fbb86bf6c",
+      "example": "a61c0134a97ef1568b62e6b10c0d2cec11017c66543a8217ad8e69040fee89f1",
+      "distinction": "18e80f0539471d029f1d89b3e874365537a9376466614f833c38530266f93856"
     },
     "g08540": {
       "term": "ae92b73c99f3691aeaa2b6e80469694f723aeaff835d413f1474db1e0cc4001c",
@@ -124,6 +163,11 @@
       "definition": "2ef0229aab828425e0ac9845f22baab2a40d189749f18593954325231fcada06",
       "example": "fc3f130ce1cfed723dc8d206e3526366ecc852cb03a72817a855d62fbf39fb06",
       "distinction": "fbcca44f00f45bb2bf83ad80593d6f5cd62cd16f992cbc9349dcb39c78edaac6"
+    },
+    "g13565": {
+      "definition": "1c8b2f72ea2abd0bcee02c3da936a0ed692deed9ecca7cf4c0fad4354b2c0b4f",
+      "example": "b3df2672cf260f38df81751b9cfebb4f8ef318e8ec03c43876a7d0a9843c3f9c",
+      "distinction": "bfaf140048c11d49e37ece344512a0ef9742606772263c923ca22365b4e98528"
     },
     "g13628": {
       "term": "9c1ab576038232fd5a5f268a0bf3b7104455fa93313bf98c99762cf3a1bc5e8f",

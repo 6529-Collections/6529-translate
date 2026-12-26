@@ -31,7 +31,7 @@
   "g08530": {"term":"声誉代币","definition":"一种可转让或不可转让的链上记录，表示在特定身份或社区系统中积累的信任、贡献或地位。","example":"用户在完成已验证任务后获得声誉代币，治理界面随后读取该余额来为其投票加权。","distinction":"与一般支付代币不同，声誉代币旨在表示地位或历史，而非主要作为货币使用。"},
   "g08531": {"term":"解析器合约","definition":"一种智能合约，将名称或标识符映射到关联记录，例如地址、公钥或个人资料元数据。","example":"当另一个合约调用其解析函数时，主名称的解析器合约会返回绑定到该名称的以太坊地址。","distinction":"与仅存储名称的解析器引用的注册表不同，解析器合约保存并返回实际的记录数据。"},
   "g08532": {"term":"JWK","definition":"JSON Web Key，一种 JSON 格式的数据结构，表示加密密钥及其关联参数，用于签名或加密。","example":"服务器发布包含 RSA 公钥的 JWK，以便客户端验证所签发身份验证令牌上的签名。","distinction":"与原始公钥不同，JWK 包含密钥类型和算法等元数据，使其可跨系统移植。"},
-  "g08533": {"term":"planck","definition":"TON 区块链上最小的不可分割记账单位，其中 1 TON 等于 1000000000 plancks，用于精确金额和费用计算。","example":"一笔 2500000000 plancks 的 TON 转账在两个钱包之间恰好转移 2.5 TON。","distinction":"与便于面向用户余额的 TON 不同，planck 是精确链上运算所需的原子单位。"},
+  "g08533": {"term":"planck（Polkadot）","definition":"Polkadot 上 DOT 的最小单位。一个 DOT 中有 10000000000 个 planck。","example":"钱包将 10000000000 个 planck 的余额显示为一个 DOT。","distinction":"Kusama 也使用 planck 这个名称，但一个完整的 KSM 包含的 planck 数量多于一个完整的 DOT。"},
   "g08534": {"term":"委托深度","definition":"在治理系统中，投票权或权限从一个代表连续重新委托给另一个代表的层级数。","example":"如果 Alice 委托给 Bob，Bob 又委托给 Carol，则 Carol 相对于 Alice 的委托深度为二。","distinction":"与衡量一个委托人任命多少代表的委托广度不同，委托深度衡量单条委托链包含多少环节。"},
   "g08535": {"term":"基于声誉的治理","definition":"一种决策模型，参与者凭借已证明的可靠性、贡献或社区地位获得影响力，而不仅仅依靠代币持有量。","example":"拥有长期被接受提案记录的贡献者，可能比持有更多代币的新持有者获得更大的投票权重。","distinction":"与影响力直接随持有量变化的代币加权治理不同，基于声誉的治理将权限与赢得的信任和过往行为挂钩。"},
   "g08536": {"term":"ICP 派生","definition":"Internet Computer 上的一种过程，canister 智能合约在程序控制下创建并初始化另一个 canister。","example":"一个去中心化应用 canister 派生一个新的 canister，以承载新用户的隔离数据空间。","distinction":"与仅调用另一个 canister 不同，派生会创建一个新的链上单元，拥有自己的状态、cycles 余额和控制设置。"},
