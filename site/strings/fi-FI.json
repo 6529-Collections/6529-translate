@@ -270,5 +270,12 @@
   "moreMessages": "Lisää vastaavia viestejä",
   "messageKey": "Viestin avain",
   "messageText": "Sivuston sanamuoto",
-  "messageLoadError": "Sivuston viestejä ei voitu ladata. Sanakirjahaku on edelleen käytettävissä."
+  "messageLoadError": "Sivuston viestejä ei voitu ladata. Sanakirjahaku on edelleen käytettävissä.",
+  "ecosystem": "6529-ekosysteemi",
+  "websiteKeys": "6529.io-avaimet",
+  "translateKeys": "6529 Translate -avaimet",
+  "allKeys": "Kaikki viestiavaimet",
+  "showSiteText": "Tutustu 6529-sovelluksissa käytettyihin sanoihin. Jokainen avain tunnistaa yhden viestin eri kielillä.",
+  "nameIndex": "Nimet ja termit",
+  "keyHelp": "Avain tunnistaa sovelluksessa olevan viestin. Se pysyy samana kaikilla kielillä."
 }

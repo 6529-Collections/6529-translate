@@ -270,5 +270,12 @@
   "moreMessages": "Más mensajes coincidentes",
   "messageKey": "Clave del mensaje",
   "messageText": "Texto del sitio web",
-  "messageLoadError": "No se han podido cargar los mensajes del sitio web. La búsqueda en el diccionario sigue disponible."
+  "messageLoadError": "No se han podido cargar los mensajes del sitio web. La búsqueda en el diccionario sigue disponible.",
+  "ecosystem": "Ecosistema 6529",
+  "websiteKeys": "Claves de 6529.io",
+  "translateKeys": "Claves de 6529 Translate",
+  "allKeys": "Todas las claves de mensaje",
+  "showSiteText": "Explora las palabras usadas en las aplicaciones de 6529. Cada clave identifica un mensaje en todos los idiomas.",
+  "nameIndex": "Nombres y términos",
+  "keyHelp": "Una clave identifica un mensaje en la aplicación. Permanece igual en todos los idiomas."
 }

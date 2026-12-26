@@ -270,5 +270,12 @@
   "moreMessages": "More matching messages",
   "messageKey": "Message key",
   "messageText": "Website wording",
-  "messageLoadError": "Website messages could not load. Dictionary search is still available."
+  "messageLoadError": "Website messages could not load. Dictionary search is still available.",
+  "ecosystem": "6529 Ecosystem",
+  "websiteKeys": "6529.io keys",
+  "translateKeys": "6529 Translate keys",
+  "allKeys": "All message keys",
+  "showSiteText": "Explore the words used in 6529 apps. Each key identifies one message across languages.",
+  "nameIndex": "Names and terms",
+  "keyHelp": "A key identifies a message in the application. It stays the same in every language."
 }

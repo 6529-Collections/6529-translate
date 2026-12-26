@@ -270,5 +270,12 @@
   "moreMessages": "Flere samsvarende meldinger",
   "messageKey": "Meldingsnøkkel",
   "messageText": "Nettstedets ordlyd",
-  "messageLoadError": "Nettstedmeldingene kunne ikke lastes. Ordboksøket er fortsatt tilgjengelig."
+  "messageLoadError": "Nettstedmeldingene kunne ikke lastes. Ordboksøket er fortsatt tilgjengelig.",
+  "ecosystem": "6529-økosystemet",
+  "websiteKeys": "Nøkler for 6529.io",
+  "translateKeys": "Nøkler for 6529 Translate",
+  "allKeys": "Alle meldingsnøkler",
+  "showSiteText": "Utforsk ordene som brukes i 6529-appene. Hver nøkkel identifiserer én melding på tvers av språk.",
+  "nameIndex": "Navn og begreper",
+  "keyHelp": "En nøkkel identifiserer en melding i applikasjonen. Den er den samme på alle språk."
 }

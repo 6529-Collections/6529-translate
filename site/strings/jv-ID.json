@@ -270,5 +270,12 @@
   "moreMessages": "Pesen liyane sing cocog",
   "messageKey": "Kunci pesen",
   "messageText": "Tembung situs web",
-  "messageLoadError": "Pesen situs web ora bisa dimuat. Panelusuran kamus isih kasedhiya."
+  "messageLoadError": "Pesen situs web ora bisa dimuat. Panelusuran kamus isih kasedhiya.",
+  "ecosystem": "Ekosistem 6529",
+  "websiteKeys": "Kunci 6529.io",
+  "translateKeys": "Kunci 6529 Translate",
+  "allKeys": "Kabeh kunci pesen",
+  "showSiteText": "Jelajahi tembung-tembung sing digunakake ing aplikasi 6529. Saben kunci ngenali siji pesen ing kabeh basa.",
+  "nameIndex": "Jeneng lan istilah",
+  "keyHelp": "Kunci ngenali pesen ing aplikasi. Kunci kasebut tetep padha ing saben basa."
 }

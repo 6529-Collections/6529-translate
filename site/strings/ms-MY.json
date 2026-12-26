@@ -270,5 +270,12 @@
   "moreMessages": "Lebih banyak mesej sepadan",
   "messageKey": "Kunci mesej",
   "messageText": "Perkataan laman web",
-  "messageLoadError": "Mesej laman web tidak dapat dimuatkan. Carian kamus masih tersedia."
+  "messageLoadError": "Mesej laman web tidak dapat dimuatkan. Carian kamus masih tersedia.",
+  "ecosystem": "Ekosistem 6529",
+  "websiteKeys": "Kunci 6529.io",
+  "translateKeys": "Kunci 6529 Translate",
+  "allKeys": "Semua kunci mesej",
+  "showSiteText": "Terokai perkataan yang digunakan dalam aplikasi 6529. Setiap kunci mengenal pasti satu mesej merentas bahasa.",
+  "nameIndex": "Nama dan istilah",
+  "keyHelp": "Kunci mengenal pasti satu mesej dalam aplikasi. Ia kekal sama dalam setiap bahasa."
 }

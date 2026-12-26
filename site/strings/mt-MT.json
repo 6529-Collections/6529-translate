@@ -270,5 +270,12 @@
   "moreMessages": "Aktar messaġġi li jaqblu",
   "messageKey": "Key tal-messaġġ",
   "messageText": "Kliem tas-sit web",
-  "messageLoadError": "Il-messaġġi tas-sit web ma setgħux jitgħabbew. It-tfittxija fid-dizzjunarju għadha disponibbli."
+  "messageLoadError": "Il-messaġġi tas-sit web ma setgħux jitgħabbew. It-tfittxija fid-dizzjunarju għadha disponibbli.",
+  "ecosystem": "Ekosistema 6529",
+  "websiteKeys": "Ċwievet 6529.io",
+  "translateKeys": "Ċwievet 6529 Translate",
+  "allKeys": "Ċwievet kollha tal-messaġġi",
+  "showSiteText": "Esplora l-kliem użat fl-apps 6529. Kull ċavetta tidentifika messaġġ wieħed fil-lingwi kollha.",
+  "nameIndex": "Ismijiet u termini",
+  "keyHelp": "Ċavetta tidentifika messaġġ fl-applikazzjoni. Tibqa' l-istess fil-lingwi kollha."
 }

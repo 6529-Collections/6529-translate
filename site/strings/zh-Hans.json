@@ -270,5 +270,12 @@
   "moreMessages": "更多匹配消息",
   "messageKey": "消息键",
   "messageText": "网站措辞",
-  "messageLoadError": "网站消息无法加载。词典搜索仍可使用。"
+  "messageLoadError": "网站消息无法加载。词典搜索仍可使用。",
+  "ecosystem": "6529 生态系统",
+  "websiteKeys": "6529.io 密钥",
+  "translateKeys": "6529 Translate 密钥",
+  "allKeys": "所有消息键",
+  "showSiteText": "探索 6529 应用中使用的词汇。每个键标识一条跨语言的消息。",
+  "nameIndex": "名称与术语",
+  "keyHelp": "键用于标识应用程序中的一条消息。它在每种语言中都保持不变。"
 }

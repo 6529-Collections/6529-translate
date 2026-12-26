@@ -270,5 +270,12 @@
   "moreMessages": "Weitere passende Nachrichten",
   "messageKey": "Nachrichtenschlüssel",
   "messageText": "Website-Formulierung",
-  "messageLoadError": "Website-Nachrichten konnten nicht geladen werden. Die Wörterbuchsuche ist weiterhin verfügbar."
+  "messageLoadError": "Website-Nachrichten konnten nicht geladen werden. Die Wörterbuchsuche ist weiterhin verfügbar.",
+  "ecosystem": "6529-Ökosystem",
+  "websiteKeys": "6529.io-Schlüssel",
+  "translateKeys": "6529 Translate-Schlüssel",
+  "allKeys": "Alle Nachrichtenschlüssel",
+  "showSiteText": "Entdecke die Begriffe, die in den 6529-Apps verwendet werden. Jeder Schlüssel kennzeichnet eine Nachricht über alle Sprachen hinweg.",
+  "nameIndex": "Namen und Begriffe",
+  "keyHelp": "Ein Schlüssel kennzeichnet eine Nachricht in der Anwendung. Er bleibt in jeder Sprache gleich."
 }

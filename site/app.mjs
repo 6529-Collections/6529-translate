@@ -91,7 +91,9 @@ async function start() {
     m.messages &&
     (params.has("token") ||
       params.has("q") ||
-      ["sharedUI", "siteUI"].includes(params.get("group")))
+      ["sharedUI", "siteUI", "websiteKeys", "translateKeys"].includes(
+        params.get("group"),
+      ))
   ) {
     options.messages = (await catalog()) ?? undefined;
     options.messageError = !options.messages;
@@ -220,7 +222,11 @@ async function start() {
         commit: m.commit,
         origin: m.origin,
         comment: which
-          ? [which.selectedOptions[0].text, field.value.trim(), why.value.trim()]
+          ? [
+              which.selectedOptions[0].text,
+              field.value.trim(),
+              why.value.trim(),
+            ]
               .filter(Boolean)
               .join("\n")
           : field.value,
@@ -367,7 +373,9 @@ async function start() {
             : strings.busyCorrection;
           for (const el of inputs) el.disabled = false;
           consent.checked = false;
-        }finally{result.focus();}
+        } finally {
+          result.focus();
+        }
       });
       refresh();
       document.getElementById("publication").hidden = false;

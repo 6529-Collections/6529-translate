@@ -270,5 +270,12 @@
   "moreMessages": "Flere matchende beskeder",
   "messageKey": "Beskednøgle",
   "messageText": "Webstedets ordlyd",
-  "messageLoadError": "Webstedsbeskederne kunne ikke indlæses. Ordbogssøgning er stadig tilgængelig."
+  "messageLoadError": "Webstedsbeskederne kunne ikke indlæses. Ordbogssøgning er stadig tilgængelig.",
+  "ecosystem": "6529-økosystem",
+  "websiteKeys": "6529.io-nøgler",
+  "translateKeys": "6529 Translate-nøgler",
+  "allKeys": "Alle beskednøgler",
+  "showSiteText": "Udforsk ordene, der bruges i 6529-apps. Hver nøgle identificerer én besked på tværs af sprog.",
+  "nameIndex": "Navne og termer",
+  "keyHelp": "En nøgle identificerer en besked i applikationen. Den er den samme på alle sprog."
 }

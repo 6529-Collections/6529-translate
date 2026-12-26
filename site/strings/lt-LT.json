@@ -270,5 +270,12 @@
   "moreMessages": "Daugiau atitinkančių pranešimų",
   "messageKey": "Pranešimo raktas",
   "messageText": "Svetainės formuluotė",
-  "messageLoadError": "Svetainės pranešimų įkelti nepavyko. Žodyno paieška vis dar veikia."
+  "messageLoadError": "Svetainės pranešimų įkelti nepavyko. Žodyno paieška vis dar veikia.",
+  "ecosystem": "6529 ekosistema",
+  "websiteKeys": "6529.io raktai",
+  "translateKeys": "6529 Translate raktai",
+  "allKeys": "Visi pranešimų raktai",
+  "showSiteText": "Naršykite žodžius, naudojamus 6529 programėlėse. Kiekvienas raktas nurodo vieną pranešimą visomis kalbomis.",
+  "nameIndex": "Vardai ir terminai",
+  "keyHelp": "Raktas nurodo pranešimą programėlėje. Jis išlieka toks pat visomis kalbomis."
 }

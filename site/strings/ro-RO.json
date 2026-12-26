@@ -270,5 +270,12 @@
   "moreMessages": "Mai multe mesaje potrivite",
   "messageKey": "Cheia mesajului",
   "messageText": "Formularea de pe site",
-  "messageLoadError": "Mesajele site-ului nu au putut fi încărcate. Căutarea în dicționar este încă disponibilă."
+  "messageLoadError": "Mesajele site-ului nu au putut fi încărcate. Căutarea în dicționar este încă disponibilă.",
+  "ecosystem": "Ecosistemul 6529",
+  "websiteKeys": "Cheile 6529.io",
+  "translateKeys": "Cheile 6529 Translate",
+  "allKeys": "Toate cheile de mesaje",
+  "showSiteText": "Explorează cuvintele folosite în aplicațiile 6529. Fiecare cheie identifică un mesaj în toate limbile.",
+  "nameIndex": "Nume și termeni",
+  "keyHelp": "O cheie identifică un mesaj în aplicație. Rămâne aceeași în fiecare limbă."
 }

@@ -270,5 +270,12 @@
   "moreMessages": "Daha çox uyğun mesaj",
   "messageKey": "Mesaj açarı",
   "messageText": "Vebsayt mətni",
-  "messageLoadError": "Vebsayt mesajları yüklənə bilmədi. Lüğət axtarışı hələ də əlçatandır."
+  "messageLoadError": "Vebsayt mesajları yüklənə bilmədi. Lüğət axtarışı hələ də əlçatandır.",
+  "ecosystem": "6529 Ekosistemi",
+  "websiteKeys": "6529.io açarları",
+  "translateKeys": "6529 Translate açarları",
+  "allKeys": "Bütün mesaj açarları",
+  "showSiteText": "6529 tətbiqlərində istifadə olunan sözləri araşdırın. Hər açar dillər üzrə bir mesajı müəyyən edir.",
+  "nameIndex": "Adlar və terminlər",
+  "keyHelp": "Açar tətbiqdə bir mesajı müəyyən edir. O, hər dildə eyni qalır."
 }

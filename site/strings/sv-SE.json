@@ -270,5 +270,12 @@
   "moreMessages": "Fler matchande meddelanden",
   "messageKey": "Meddelandenyckel",
   "messageText": "Webbplatsens ordalydelse",
-  "messageLoadError": "Webbplatsens meddelanden kunde inte läsas in. Ordbokssökningen är fortfarande tillgänglig."
+  "messageLoadError": "Webbplatsens meddelanden kunde inte läsas in. Ordbokssökningen är fortfarande tillgänglig.",
+  "ecosystem": "6529-ekosystemet",
+  "websiteKeys": "Nycklar för 6529.io",
+  "translateKeys": "Nycklar för 6529 Translate",
+  "allKeys": "Alla meddelandenycklar",
+  "showSiteText": "Utforska orden som används i 6529-appar. Varje nyckel identifierar ett meddelande på alla språk.",
+  "nameIndex": "Namn och termer",
+  "keyHelp": "En nyckel identifierar ett meddelande i applikationen. Den är densamma på alla språk."
 }

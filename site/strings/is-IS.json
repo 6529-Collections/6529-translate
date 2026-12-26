@@ -270,5 +270,12 @@
   "moreMessages": "Fleiri samsvarandi skilaboð",
   "messageKey": "Lykill skilaboða",
   "messageText": "Orðalag vefsíðunnar",
-  "messageLoadError": "Ekki tókst að hlaða skilaboðum vefsíðunnar. Leitað er enn hægt í orðabókinni."
+  "messageLoadError": "Ekki tókst að hlaða skilaboðum vefsíðunnar. Leitað er enn hægt í orðabókinni.",
+  "ecosystem": "6529 vistkerfið",
+  "websiteKeys": "Lykla fyrir 6529.io",
+  "translateKeys": "Lykla fyrir 6529 Translate",
+  "allKeys": "Allir skilaboðalyklar",
+  "showSiteText": "Skoðaðu orðin sem notuð eru í 6529 forritum. Hver lykill auðkennir eitt skilaboð á milli tungumála.",
+  "nameIndex": "Nöfn og hugtök",
+  "keyHelp": "Lykill auðkennir skilaboð í forritinu. Hann er sá sami á öllum tungumálum."
 }

@@ -270,5 +270,12 @@
   "moreMessages": "Més missatges coincidents",
   "messageKey": "Clau del missatge",
   "messageText": "Text del lloc web",
-  "messageLoadError": "No s'han pogut carregar els missatges del lloc web. La cerca al diccionari continua disponible."
+  "messageLoadError": "No s'han pogut carregar els missatges del lloc web. La cerca al diccionari continua disponible.",
+  "ecosystem": "Ecosistema 6529",
+  "websiteKeys": "Claus de 6529.io",
+  "translateKeys": "Claus de 6529 Translate",
+  "allKeys": "Totes les claus de missatge",
+  "showSiteText": "Explora les paraules que s'utilitzen a les aplicacions 6529. Cada clau identifica un missatge en tots els idiomes.",
+  "nameIndex": "Noms i termes",
+  "keyHelp": "Una clau identifica un missatge a l'aplicació. Es manté igual en tots els idiomes."
 }

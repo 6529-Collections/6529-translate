@@ -270,5 +270,12 @@
   "moreMessages": "Više odgovarajućih poruka",
   "messageKey": "Ključ poruke",
   "messageText": "Tekst web stranice",
-  "messageLoadError": "Poruke web stranice nisu se mogle učitati. Pretraga rječnika je i dalje dostupna."
+  "messageLoadError": "Poruke web stranice nisu se mogle učitati. Pretraga rječnika je i dalje dostupna.",
+  "ecosystem": "6529 Ekosistem",
+  "websiteKeys": "6529.io ključevi",
+  "translateKeys": "6529 Translate ključevi",
+  "allKeys": "Svi ključevi poruka",
+  "showSiteText": "Istražite riječi koje se koriste u 6529 aplikacijama. Svaki ključ identifikuje jednu poruku na svim jezicima.",
+  "nameIndex": "Nazivi i pojmovi",
+  "keyHelp": "Ključ identifikuje poruku u aplikaciji. Ostaje isti na svakom jeziku."
 }

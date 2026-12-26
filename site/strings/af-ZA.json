@@ -270,5 +270,12 @@
   "moreMessages": "Meer ooreenstemmende boodskappe",
   "messageKey": "Boodskapsleutel",
   "messageText": "Webwerf-bewoording",
-  "messageLoadError": "Webwerfboodskappe kon nie laai nie. Woordeboeksoektog is steeds beskikbaar."
+  "messageLoadError": "Webwerfboodskappe kon nie laai nie. Woordeboeksoektog is steeds beskikbaar.",
+  "ecosystem": "6529-ekosisteem",
+  "websiteKeys": "6529.io-sleutels",
+  "translateKeys": "6529 Translate-sleutels",
+  "allKeys": "Alle boodskap-sleutels",
+  "showSiteText": "Verken die woorde wat in 6529-toepassings gebruik word. Elke sleutel identifiseer een boodskap oor tale heen.",
+  "nameIndex": "Name en terme",
+  "keyHelp": "'n Sleutel identifiseer 'n boodskap in die toepassing. Dit bly dieselfde in elke taal."
 }

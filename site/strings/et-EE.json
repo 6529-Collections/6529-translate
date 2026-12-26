@@ -270,5 +270,12 @@
   "moreMessages": "Rohkem sobivaid sõnumeid",
   "messageKey": "Sõnumi võti",
   "messageText": "Veebisaidi sõnastus",
-  "messageLoadError": "Veebisaidi sõnumeid ei õnnestunud laadida. Sõnastikuotsing on endiselt saadaval."
+  "messageLoadError": "Veebisaidi sõnumeid ei õnnestunud laadida. Sõnastikuotsing on endiselt saadaval.",
+  "ecosystem": "6529 ökosüsteem",
+  "websiteKeys": "6529.io võtmed",
+  "translateKeys": "6529 Translate'i võtmed",
+  "allKeys": "Kõik sõnumivõtmed",
+  "showSiteText": "Tutvu 6529 rakendustes kasutatavate sõnadega. Iga võti tähistab ühte sõnumit kõigis keeltes.",
+  "nameIndex": "Nimed ja terminid",
+  "keyHelp": "Võti tähistab rakenduses sõnumit. See jääb igas keeles samaks."
 }

@@ -108,12 +108,22 @@ export function findMessages(items, query) {
   const groups = [[], [], [], [], [], []];
   for (const item of items) {
     let best = groups.length;
-    for (const [index,term] of item.terms.entries()) {
+    for (const [index, term] of item.terms.entries()) {
       const pos = term.indexOf(q);
       if (pos < 0) continue;
       best = Math.min(
         best,
-        term === q ? 0 : index>=2 ? 5 : term==="6529 "+q ? 1 : pos === 0 ? 2 : term[pos - 1] === " " ? 3 : 4,
+        term === q
+          ? 0
+          : index >= 2
+            ? 5
+            : term === "6529 " + q
+              ? 1
+              : pos === 0
+                ? 2
+                : term[pos - 1] === " "
+                  ? 3
+                  : 4,
       );
     }
     if (best < groups.length) groups[best].push(item);
@@ -525,34 +535,29 @@ export function render({
   const protocol = new Set(m.protocols["6529"]?.ids || []);
   const shelves = () =>
     m.messages
-      ? '<section class="library"><p>' +
-        t("searchGuide") +
+      ? '<section class="library"><div class="sectionTitle"><h2>' +
+        t("ecosystem") +
+        "</h2></div><p>" +
+        t("showSiteText") +
         "</p>" +
         dirList(
-          ["cryptoTerms", "protocolTerms", "sharedUI", "siteUI"].map(
-            (kind, i) => {
-              const count = [
-                m.count - protocol.size,
-                protocol.size,
-                m.messages.sharedUI,
-                m.messages.siteUI,
-              ][i];
-              return (
-                '<a class="row" href="' +
-                libraryUrl({ group: kind }) +
-                '"><span>' +
-                t(kind) +
-                "<small>" +
-                num(count) +
-                "</small></span>" +
-                icon("arrow") +
-                "</a>"
-              );
-            },
+          ["websiteKeys", "translateKeys"].map(
+            (kind) =>
+              '<a class="row" href="' +
+              libraryUrl({ group: kind }) +
+              '"><span>' +
+              t(kind) +
+              "<small>" +
+              num(m.messages[kind]) +
+              "</small></span>" +
+              icon("arrow") +
+              "</a>",
           ),
         ) +
         "</section>"
       : "";
+  const catalogGroup = (x) =>
+    x.catalog === "sitewide" ? x.id.split(".")[0] : x.catalog;
   function catalogPage() {
     const group = params.get("group"),
       token = params.get("token"),
@@ -592,8 +597,11 @@ export function render({
         esc(value) +
         "</p></article>";
       const sourceKey =
-        l === "en-GB" && item.value === item.english ? "en-US" : l;
-      const file = "catalogs/" + item.catalog + "/" + sourceKey + ".json";
+        l === "en-GB" && item.catalog === "translate" ? "en-US" : l;
+      const file =
+        item.catalog === "translate"
+          ? "site/strings/" + sourceKey + ".json"
+          : "catalogs/" + item.catalog + "/" + sourceKey + ".json";
       return (
         anchor("/search", "catalogs") +
         title(t(item.kind)) +
@@ -602,6 +610,9 @@ export function render({
         ' · <bdi dir="ltr">' +
         esc(item.token) +
         "</bdi></p>" +
+        "<p>" +
+        t("keyHelp") +
+        "</p>" +
         compareControl +
         '<div class="catalog-panels">' +
         panel(l, item.value) +
@@ -631,18 +642,45 @@ export function render({
       return title(t(group)) + list(selected);
     }
     const searching = !!query;
-    if (!searching && !["sharedUI", "siteUI"].includes(group)) return shelves();
+    if (
+      !searching &&
+      !["sharedUI", "siteUI", "translateKeys", "websiteKeys"].includes(group)
+    )
+      return title(t("catalogs")) + shelves();
     const collection = searching
       ? findMessages(messages, query)
-      : messages.filter((x) => x.kind === group);
-    if (!searching && !area) {
+      : messages.filter((x) =>
+          group === "websiteKeys"
+            ? x.catalog !== "translate"
+            : x.kind === group,
+        );
+    if (!searching && !area && group !== "translateKeys") {
       const sections = new Map();
       for (const x of collection) {
-        const name = x.catalog === "sitewide" ? x.id.split(".")[0] : x.catalog;
+        const name = catalogGroup(x);
         sections.set(name, (sections.get(name) || 0) + 1);
       }
       return (
         title(t(group)) +
+        "<p>" +
+        t("keyHelp") +
+        "</p>" +
+        (group === "websiteKeys"
+          ? '<div class="actions">' +
+            ["sharedUI", "siteUI"]
+              .map(
+                (kind) =>
+                  '<a href="' +
+                  libraryUrl({ group: kind }) +
+                  '">' +
+                  t(kind) +
+                  " · " +
+                  num(m.messages[kind]) +
+                  "</a>",
+              )
+              .join("") +
+            "</div>"
+          : "") +
         warning +
         dirList(
           [...sections]
@@ -662,13 +700,10 @@ export function render({
         )
       );
     }
-    const subset = searching
-      ? collection
-      : collection.filter(
-          (x) =>
-            (x.catalog === "sitewide" ? x.id.split(".")[0] : x.catalog) ===
-            area,
-        );
+    const subset =
+      searching || group === "translateKeys"
+        ? collection
+        : collection.filter((x) => catalogGroup(x) === area);
     const concepts = searching ? rank(en, local, query) : [];
     const chunk = Math.max(1, Number.parseInt(params.get("batch"), 10) || 1);
     const jump = (batch, k) =>
@@ -690,6 +725,10 @@ export function render({
     const part = subset.slice((chunk - 1) * 40, chunk * 40);
     const body =
       section(
+        "translateKeys",
+        part.filter((x) => x.kind === "translateKeys"),
+      ) +
+      section(
         "sharedUI",
         part.filter((x) => x.kind === "sharedUI"),
       ) +
@@ -697,8 +736,23 @@ export function render({
         "siteUI",
         part.filter((x) => x.kind === "siteUI"),
       );
+    const hits = concepts.filter((x) => protocol.has(x));
+    const general = concepts.filter((x) => !protocol.has(x));
     const dictionary = concepts.length
-      ? "<section><h2>" + t("home") + "</h2>" + list(concepts) + "</section>"
+      ? (hits.length
+          ? "<section><h2>" +
+            t("protocolTerms") +
+            "</h2>" +
+            list(hits) +
+            "</section>"
+          : "") +
+        (general.length
+          ? "<section><h2>" +
+            t("cryptoTerms") +
+            "</h2>" +
+            list(general) +
+            "</section>"
+          : "")
       : "";
     const pager =
       '<div class="pager">' +
@@ -708,12 +762,14 @@ export function render({
     return (
       (searching
         ? title(t("results"))
-        : '<a href="' +
-          libraryUrl({ group }) +
-          '">' +
-          t(group) +
-          "</a>" +
-          title(esc(area))) +
+        : group === "translateKeys"
+          ? title(t("ecosystem"), t("keyHelp"))
+          : '<a href="' +
+            libraryUrl({ group }) +
+            '">' +
+            t(group) +
+            "</a>" +
+            title(esc(area))) +
       warning +
       (!body && !dictionary && !warning
         ? '<p role="status">' + t("empty") + "</p>"
@@ -745,7 +801,6 @@ export function render({
       "</p><strong>" +
       anchor("/review", "invitation") +
       "</strong></div></div></section>" +
-      shelves() +
       '<section class="homeareas"><div class="sectionTitle"><h2>' +
       t("browse") +
       "</h2>" +
@@ -786,12 +841,17 @@ export function render({
       "</div>" +
       dirList(
         ["bitcoin", "ethereum", "solana", "ens", "ipfs", "6529"].map((k) =>
-          row("/protocol/" + k, esc(m.protocols[k].name)),
+          row(
+            "/protocol/" + k,
+            esc(m.protocols[k].name),
+            num(m.protocols[k].ids.length) + " · " + t("concepts"),
+          ),
         ),
       ) +
-      "</section>";
+      "</section>" +
+      shelves();
   } else if (page === "topics")
-    main = title(t("topics")) + areaOrder.map(areaGroup).join("");
+    main = title(t("topics")) + areaOrder.map(areaGroup).join("") + shelves();
   else if (page === "topic") {
     const area = m.topics[id].domain;
     main =
@@ -827,7 +887,8 @@ export function render({
       anchor("/protocols", "allProtocols") +
       title(esc(p.name)) +
       list(p.ids) +
-      brief(p.ids, p.name);
+      brief(p.ids, p.name) +
+      (id === "6529" ? shelves() : "");
   } else if (page === "languages" || page === "review") {
     main =
       page === "languages"
@@ -1073,10 +1134,12 @@ export function render({
       anchor("/docs/corrections", "guide") +
       "</div>" +
       '<details class="brief feedback"><summary>' +
-      t(m.corrections && evidence(id)!=="hold" ? "alternative" : "draftTitle") +
+      t(
+        m.corrections && evidence(id) !== "hold" ? "alternative" : "draftTitle",
+      ) +
       "</summary>" +
       '<p id="mail-help">' +
-      t(m.corrections && evidence(id)!=="hold" ? "fieldsHelp" : "mailHelp") +
+      t(m.corrections && evidence(id) !== "hold" ? "fieldsHelp" : "mailHelp") +
       '</p><div hidden id="editor">' +
       (!m.corrections || evidence(id) === "hold"
         ? ""
@@ -1107,7 +1170,7 @@ export function render({
                 "</option>",
             )
             .join("") +
-          "</select></label><div id="original-caption">" +
+          '</select></label><div id="original-caption">' +
           t("originalText") +
           '</div><blockquote aria-labelledby="original-caption" id="original" dir="auto"></blockquote>') +
       '<label for="comment">' +

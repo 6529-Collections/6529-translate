@@ -270,5 +270,12 @@
   "moreMessages": "Ďalšie zodpovedajúce správy",
   "messageKey": "Kľúč správy",
   "messageText": "Znenie na webovej stránke",
-  "messageLoadError": "Správy webovej stránky sa nepodarilo načítať. Vyhľadávanie v slovníku je stále dostupné."
+  "messageLoadError": "Správy webovej stránky sa nepodarilo načítať. Vyhľadávanie v slovníku je stále dostupné.",
+  "ecosystem": "Ekosystém 6529",
+  "websiteKeys": "Kľúče 6529.io",
+  "translateKeys": "Kľúče 6529 Translate",
+  "allKeys": "Všetky kľúče správ",
+  "showSiteText": "Preskúmajte slová používané v aplikáciách 6529. Každý kľúč identifikuje jednu správu vo všetkých jazykoch.",
+  "nameIndex": "Názvy a pojmy",
+  "keyHelp": "Kľúč identifikuje správu v aplikácii. V každom jazyku zostáva rovnaký."
 }

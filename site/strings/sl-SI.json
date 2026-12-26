@@ -270,5 +270,12 @@
   "moreMessages": "Več ujemajočih se sporočil",
   "messageKey": "Ključ sporočila",
   "messageText": "Besedilo spletnega mesta",
-  "messageLoadError": "Sporočil spletnega mesta ni bilo mogoče naložiti. Iskanje po slovarju je še vedno na voljo."
+  "messageLoadError": "Sporočil spletnega mesta ni bilo mogoče naložiti. Iskanje po slovarju je še vedno na voljo.",
+  "ecosystem": "Ekosistem 6529",
+  "websiteKeys": "Ključi 6529.io",
+  "translateKeys": "Ključi 6529 Translate",
+  "allKeys": "Vsi ključi sporočil",
+  "showSiteText": "Raziščite besede, ki se uporabljajo v aplikacijah 6529. Vsak ključ označuje eno sporočilo v vseh jezikih.",
+  "nameIndex": "Imena in izrazi",
+  "keyHelp": "Ključ označuje sporočilo v aplikaciji. V vseh jezikih ostane enak."
 }

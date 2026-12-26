@@ -270,5 +270,12 @@
   "moreMessages": "Ko‘proq mos xabarlar",
   "messageKey": "Xabar kaliti",
   "messageText": "Veb-sayt matni",
-  "messageLoadError": "Veb-sayt xabarlarini yuklab bo‘lmadi. Lug‘at qidiruvi hali ham mavjud."
+  "messageLoadError": "Veb-sayt xabarlarini yuklab bo‘lmadi. Lug‘at qidiruvi hali ham mavjud.",
+  "ecosystem": "6529 Ekotizimi",
+  "websiteKeys": "6529.io kalitlari",
+  "translateKeys": "6529 Translate kalitlari",
+  "allKeys": "Barcha xabar kalitlari",
+  "showSiteText": "6529 ilovalarida ishlatiladigan so‘zlarni ko‘rib chiqing. Har bir kalit tillar bo‘ylab bitta xabarni belgilaydi.",
+  "nameIndex": "Nomlar va atamalar",
+  "keyHelp": "Kalit ilovadagi xabarni belgilaydi. U har bir tilda bir xil bo‘lib qoladi."
 }

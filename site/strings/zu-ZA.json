@@ -270,5 +270,12 @@
   "moreMessages": "Eminye imilayezo efanayo",
   "messageKey": "Ukhiye womlayezo",
   "messageText": "Amagama ewebhusayithi",
-  "messageLoadError": "Imilayezo yewebhusayithi ayikwazanga ukulayishwa. Ukusesha kusichazamazwi kusatholakala."
+  "messageLoadError": "Imilayezo yewebhusayithi ayikwazanga ukulayishwa. Ukusesha kusichazamazwi kusatholakala.",
+  "ecosystem": "I-ecosystem ye-6529",
+  "websiteKeys": "Izihluthulelo ze-6529.io",
+  "translateKeys": "Izihluthulelo ze-6529 Translate",
+  "allKeys": "Zonke izihluthulelo zemiyalezo",
+  "showSiteText": "Hlola amagama asetshenziswa ezinhlelweni ze-6529. Isihluthulelo ngasinye sikhomba umyalezo owodwa ezilimini ezahlukene.",
+  "nameIndex": "Amagama nemibandela",
+  "keyHelp": "Isihluthulelo sikhomba umyalezo kuhlelo lokusebenza. Sihlala sinjalo kuzo zonke izilimi."
 }

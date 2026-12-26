@@ -270,5 +270,12 @@
   "moreMessages": "Další odpovídající zprávy",
   "messageKey": "Klíč zprávy",
   "messageText": "Znění na webu",
-  "messageLoadError": "Zprávy webu se nepodařilo načíst. Hledání ve slovníku je stále dostupné."
+  "messageLoadError": "Zprávy webu se nepodařilo načíst. Hledání ve slovníku je stále dostupné.",
+  "ecosystem": "Ekosystém 6529",
+  "websiteKeys": "Klíče 6529.io",
+  "translateKeys": "Klíče 6529 Translate",
+  "allKeys": "Všechny klíče zpráv",
+  "showSiteText": "Prozkoumejte slova používaná v aplikacích 6529. Každý klíč označuje jednu zprávu napříč jazyky.",
+  "nameIndex": "Názvy a termíny",
+  "keyHelp": "Klíč označuje zprávu v aplikaci. Zůstává stejný ve všech jazycích."
 }

@@ -270,5 +270,12 @@
   "moreMessages": "Altri messaggi corrispondenti",
   "messageKey": "Chiave del messaggio",
   "messageText": "Testo del sito",
-  "messageLoadError": "Impossibile caricare i messaggi del sito. La ricerca nel dizionario è comunque disponibile."
+  "messageLoadError": "Impossibile caricare i messaggi del sito. La ricerca nel dizionario è comunque disponibile.",
+  "ecosystem": "Ecosistema 6529",
+  "websiteKeys": "Chiavi di 6529.io",
+  "translateKeys": "Chiavi di 6529 Translate",
+  "allKeys": "Tutte le chiavi dei messaggi",
+  "showSiteText": "Esplora le parole usate nelle app 6529. Ogni chiave identifica un messaggio in tutte le lingue.",
+  "nameIndex": "Nomi e termini",
+  "keyHelp": "Una chiave identifica un messaggio nell'applicazione. Rimane la stessa in ogni lingua."
 }

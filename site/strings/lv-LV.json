@@ -270,5 +270,12 @@
   "moreMessages": "Vairāk atbilstošu ziņojumu",
   "messageKey": "Ziņojuma atslēga",
   "messageText": "Vietnes teksts",
-  "messageLoadError": "Vietnes ziņojumus neizdevās ielādēt. Vārdnīcas meklēšana joprojām ir pieejama."
+  "messageLoadError": "Vietnes ziņojumus neizdevās ielādēt. Vārdnīcas meklēšana joprojām ir pieejama.",
+  "ecosystem": "6529 ekosistēma",
+  "websiteKeys": "6529.io atslēgas",
+  "translateKeys": "6529 Translate atslēgas",
+  "allKeys": "Visas ziņojumu atslēgas",
+  "showSiteText": "Izpētiet vārdus, kas izmantoti 6529 lietotnēs. Katra atslēga identificē vienu ziņojumu visās valodās.",
+  "nameIndex": "Nosaukumi un termini",
+  "keyHelp": "Atslēga identificē ziņojumu lietotnē. Tā paliek nemainīga visās valodās."
 }

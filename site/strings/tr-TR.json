@@ -270,5 +270,12 @@
   "moreMessages": "Daha fazla eşleşen mesaj",
   "messageKey": "Mesaj anahtarı",
   "messageText": "Web sitesi ifadesi",
-  "messageLoadError": "Web sitesi mesajları yüklenemedi. Sözlük araması hâlâ kullanılabilir."
+  "messageLoadError": "Web sitesi mesajları yüklenemedi. Sözlük araması hâlâ kullanılabilir.",
+  "ecosystem": "6529 Ekosistemi",
+  "websiteKeys": "6529.io anahtarları",
+  "translateKeys": "6529 Translate anahtarları",
+  "allKeys": "Tüm mesaj anahtarları",
+  "showSiteText": "6529 uygulamalarında kullanılan kelimeleri keşfedin. Her anahtar, diller arasında tek bir mesajı tanımlar.",
+  "nameIndex": "İsimler ve terimler",
+  "keyHelp": "Bir anahtar, uygulamadaki bir mesajı tanımlar. Her dilde aynı kalır."
 }

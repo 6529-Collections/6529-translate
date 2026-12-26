@@ -270,5 +270,12 @@
   "moreMessages": "További egyező üzenetek",
   "messageKey": "Üzenetkulcs",
   "messageText": "Weboldal szövege",
-  "messageLoadError": "A weboldalüzenetek nem tölthetők be. A szótárkeresés továbbra is elérhető."
+  "messageLoadError": "A weboldalüzenetek nem tölthetők be. A szótárkeresés továbbra is elérhető.",
+  "ecosystem": "6529 ökoszisztéma",
+  "websiteKeys": "6529.io kulcsok",
+  "translateKeys": "6529 Translate kulcsok",
+  "allKeys": "Minden üzenetkulcs",
+  "showSiteText": "Fedezd fel a 6529 alkalmazásaiban használt szavakat. Minden kulcs egy üzenetet azonosít a nyelvek között.",
+  "nameIndex": "Nevek és kifejezések",
+  "keyHelp": "A kulcs egy üzenetet azonosít az alkalmazásban. Minden nyelvben ugyanaz marad."
 }

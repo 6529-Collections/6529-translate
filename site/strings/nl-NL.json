@@ -270,5 +270,12 @@
   "moreMessages": "Meer overeenkomende berichten",
   "messageKey": "Berichtsleutel",
   "messageText": "Websitebewoording",
-  "messageLoadError": "Websiteberichten konden niet worden geladen. Zoeken in het woordenboek is nog steeds beschikbaar."
+  "messageLoadError": "Websiteberichten konden niet worden geladen. Zoeken in het woordenboek is nog steeds beschikbaar.",
+  "ecosystem": "6529-ecosysteem",
+  "websiteKeys": "6529.io-sleutels",
+  "translateKeys": "6529 Translate-sleutels",
+  "allKeys": "Alle berichtensleutels",
+  "showSiteText": "Verken de woorden die in 6529-apps worden gebruikt. Elke sleutel identificeert één bericht in alle talen.",
+  "nameIndex": "Namen en termen",
+  "keyHelp": "Een sleutel identificeert een bericht in de applicatie. Hij blijft in elke taal hetzelfde."
 }

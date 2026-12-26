@@ -270,5 +270,12 @@
   "moreMessages": "Autres messages correspondants",
   "messageKey": "Clé du message",
   "messageText": "Formulation du site",
-  "messageLoadError": "Les messages du site n'ont pas pu être chargés. La recherche dans le dictionnaire reste disponible."
+  "messageLoadError": "Les messages du site n'ont pas pu être chargés. La recherche dans le dictionnaire reste disponible.",
+  "ecosystem": "Écosystème 6529",
+  "websiteKeys": "Clés 6529.io",
+  "translateKeys": "Clés 6529 Translate",
+  "allKeys": "Toutes les clés de message",
+  "showSiteText": "Explorez les mots utilisés dans les applications 6529. Chaque clé identifie un message dans toutes les langues.",
+  "nameIndex": "Noms et termes",
+  "keyHelp": "Une clé identifie un message dans l'application. Elle reste identique dans toutes les langues."
 }

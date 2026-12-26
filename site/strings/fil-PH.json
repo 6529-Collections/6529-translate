@@ -270,5 +270,12 @@
   "moreMessages": "Higit pang tumutugmang mensahe",
   "messageKey": "Key ng mensahe",
   "messageText": "Pananalita sa website",
-  "messageLoadError": "Hindi ma-load ang mga mensahe ng website. Available pa rin ang paghahanap sa diksyunaryo."
+  "messageLoadError": "Hindi ma-load ang mga mensahe ng website. Available pa rin ang paghahanap sa diksyunaryo.",
+  "ecosystem": "Ekosistema ng 6529",
+  "websiteKeys": "Mga key ng 6529.io",
+  "translateKeys": "Mga key ng 6529 Translate",
+  "allKeys": "Lahat ng key ng mensahe",
+  "showSiteText": "Tuklasin ang mga salitang ginagamit sa mga app ng 6529. Ang bawat key ay tumutukoy sa isang mensahe sa iba't ibang wika.",
+  "nameIndex": "Mga pangalan at termino",
+  "keyHelp": "Ang isang key ay tumutukoy sa isang mensahe sa aplikasyon. Nananatili itong pareho sa bawat wika."
 }

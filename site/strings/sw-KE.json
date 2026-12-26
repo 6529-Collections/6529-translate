@@ -270,5 +270,12 @@
   "moreMessages": "Ujumbe zaidi unaolingana",
   "messageKey": "Funguo ya ujumbe",
   "messageText": "Maneno ya tovuti",
-  "messageLoadError": "Ujumbe wa tovuti haukuweza kupakiwa. Utafutaji wa kamusi bado unapatikana."
+  "messageLoadError": "Ujumbe wa tovuti haukuweza kupakiwa. Utafutaji wa kamusi bado unapatikana.",
+  "ecosystem": "Mfumo wa 6529",
+  "websiteKeys": "Funguo za 6529.io",
+  "translateKeys": "Funguo za 6529 Translate",
+  "allKeys": "Funguo zote za ujumbe",
+  "showSiteText": "Chunguza maneno yanayotumika katika programu za 6529. Kila ufunguo hutambulisha ujumbe mmoja katika lugha mbalimbali.",
+  "nameIndex": "Majina na istilahi",
+  "keyHelp": "Ufunguo hutambulisha ujumbe katika programu. Hubaki sawa katika kila lugha."
 }

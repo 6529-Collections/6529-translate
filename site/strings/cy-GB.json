@@ -270,5 +270,12 @@
   "moreMessages": "Mwy o negeseuon sy'n cyfateb",
   "messageKey": "Allwedd neges",
   "messageText": "Geiriad y wefan",
-  "messageLoadError": "Nid oedd modd llwytho negeseuon y wefan. Mae chwilio'r geiriadur ar gael o hyd."
+  "messageLoadError": "Nid oedd modd llwytho negeseuon y wefan. Mae chwilio'r geiriadur ar gael o hyd.",
+  "ecosystem": "Ecosystem 6529",
+  "websiteKeys": "Allweddi 6529.io",
+  "translateKeys": "Allweddi 6529 Translate",
+  "allKeys": "Pob allwedd neges",
+  "showSiteText": "Archwiliwch y geiriau a ddefnyddir yn apiau 6529. Mae pob allwedd yn dynodi un neges ar draws ieithoedd.",
+  "nameIndex": "Enwau a thelerau",
+  "keyHelp": "Mae allwedd yn dynodi neges yn y rhaglen. Mae'n aros yr un fath ym mhob iaith."
 }

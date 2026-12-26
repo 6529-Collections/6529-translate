@@ -270,5 +270,12 @@
   "moreMessages": "Më shumë mesazhe përputhëse",
   "messageKey": "Çelësi i mesazhit",
   "messageText": "Formulimi i faqes",
-  "messageLoadError": "Mesazhet e faqes nuk mund të ngarkoheshin. Kërkimi në fjalor është ende i disponueshëm."
+  "messageLoadError": "Mesazhet e faqes nuk mund të ngarkoheshin. Kërkimi në fjalor është ende i disponueshëm.",
+  "ecosystem": "Ekosistemi 6529",
+  "websiteKeys": "Çelësat e 6529.io",
+  "translateKeys": "Çelësat e 6529 Translate",
+  "allKeys": "Të gjithë çelësat e mesazheve",
+  "showSiteText": "Eksploroni fjalët e përdorura në aplikacionet 6529. Çdo çelës identifikon një mesazh në të gjitha gjuhët.",
+  "nameIndex": "Emrat dhe termat",
+  "keyHelp": "Një çelës identifikon një mesazh në aplikacion. Ai mbetet i njëjtë në çdo gjuhë."
 }
