@@ -3,6 +3,11 @@ import assert from "node:assert/strict";
 import { checkStrings, checkCatalog, checkInstructions, checkProtectedParts, checkSitewideCoverage, revision, reviewStatus } from "../tools/catalog.mjs";
 import { makeBrief } from "../tools/brief.mjs";
 
+// Both integration tests read the same immutable checkout. Keep validation lazy
+// so running either test alone still validates the whole sitewide catalog.
+let sitewideReport;
+const getSitewideReport = () => sitewideReport ??= checkCatalog("sitewide");
+
 const source = {
   "headerSearch.clear": "Clear search",
   "headerSearch.clearShort": "Clear",
@@ -12,7 +17,7 @@ const source = {
 test("all declared translations match the source contract", () => {
   const search = checkCatalog();
   const artwork = checkCatalog("artwork-share");
-  assert.equal(search.locales, 74);
+  assert.equal(search.locales, 76);
   assert.deepEqual(Object.keys(artwork.reviews).sort(), Object.keys(search.reviews).sort());
   assert.equal(artwork.messages, 39);
   const brief = makeBrief("en-GB", "artwork-share");
@@ -214,8 +219,8 @@ test("sitewide translation excerpts keep the original formatting and meaning cue
 });
 
 test("sitewide source and translations agree with their manifest", () => {
-  const catalog = checkCatalog("sitewide");
-  assert.equal(catalog.locales, 74);
+  const catalog = getSitewideReport();
+  assert.equal(catalog.locales, 76);
   assert.equal(catalog.reviews["en-US"], "source");
   assert.equal(catalog.counts["en-US"], catalog.messages);
   for (const [locale, count] of Object.entries(catalog.counts)) {
@@ -227,7 +232,7 @@ test("sitewide source and translations agree with their manifest", () => {
 
 // This guards against identical labels. Review the meaning of each address separately.
 test("delegated minting distinguishes the represented address from the recipient", () => {
-  const catalog = checkCatalog("sitewide");
+  const catalog = getSitewideReport();
   const source = makeBrief("en-US", "sitewide").current;
   for (const locale of Object.keys(catalog.counts)) {
     const { current } = makeBrief(locale, "sitewide");
@@ -264,6 +269,15 @@ test("drag-and-drop instructions distinguish the verb from the post type", () =>
   const check = (entries) => checkStrings(source, "fr-FR", entries, false, "sitewide");
   check({ "drop.upload.dropHere": "Déposez les fichiers ici" });
   assert.throws(() => check({ "drop.title": "Voir le message" }), /Missing Drop/);
+});
+
+test("Slovenian declines Wave without its silent e", () => {
+  const source = { "wave.title": "View Wave", "waves.title": "Waves", "wave.pair": "Wave or Wave" };
+  const check = (locale, entries) => checkStrings(source, locale, entries, false, "sitewide");
+  check("sl-SI", { "wave.title": "Ogled Wava", "waves.title": "Wavi", "wave.pair": "V Wavu ali z Wavom" });
+  assert.throws(() => check("sl-SI", { "wave.title": "Ogled vala" }), /Missing Wave/);
+  assert.throws(() => check("sl-SI", { "wave.pair": "V Wavu ali valu" }), /Missing Wave/);
+  assert.throws(() => check("sr-Latn-RS", { "wave.title": "Pregled Wava" }), /Missing Wave/);
 });
 
 test("Brazilian Portuguese names a Drop post as a postagem", () => {
@@ -321,6 +335,57 @@ test("sitewide amounts preserve decimal values and distinguish ETH from WETH", (
   assert.throws(() => check("Pay 2 ETH", "2 WETH zahlen"), /Asset mismatch/);
   assert.throws(() => check("Pay 1.05 ETH", "05,1 ETH zahlen"), /Decimal mismatch/);
   assert.throws(() => check("Fee 2.5%", "Gebühr 5,2 %"), /Decimal mismatch/);
+});
+
+test("the month of a date may be a number where the language writes it that way", () => {
+  const check = (locale, english, text) => checkStrings({ date: english }, locale, { date: text }, false, "sitewide");
+  const english = "Deployed: 11 December 2026";
+  check("ja-JP", english, "デプロイ：2026年12月11日");
+  check("ko-KR", english, "배포: 2026년 12월 11일");
+  check("vi-VN", english, "Triển khai: ngày 11 tháng 12 năm 2026");
+  check("zh-Hans", english, "部署：2026年12月11日");
+  check("zh-Hant", english, "部署：2026年12月11日");
+  check("zh-Hant", english, "部署：2026 年 12 月 11 日");
+  check("ja-JP", "Released on Monday 29th April 2024.", "2024年4月29日（月）公開。");
+  check("ko-KR", "In February 2023", "2023년 2월");
+  check("zh-Hant", "About $31 (November 2026)", "約 31 美元（2026 年 11 月）");
+  check("vi-VN", "In use since November", "Được dùng từ tháng 11");
+  // The month in words stays valid.
+  check("ja-JP", english, "デプロイ：2026年十二月11日");
+  assert.throws(() => check("ja-JP", english, "デプロイ：2026年11月11日"), /Number mismatch/);
+  assert.throws(() => check("zh-Hans", english, "部署：2026年12月12日"), /Number mismatch/);
+  assert.throws(() => check("vi-VN", english, "Triển khai: tháng 12 năm 2026"), /Number mismatch/);
+  // Other languages keep the month's name.
+  assert.throws(() => check("de-DE", english, "Bereitgestellt: 11. 12. 2026"), /Number mismatch/);
+});
+
+test("a month's number needs a named month with the same day in English", () => {
+  const check = (locale, english, text) => checkStrings({ date: english }, locale, { date: text }, false, "sitewide");
+  // "May" is not always a month, and a duration never is.
+  assert.throws(() => check("ja-JP", "May be out of date.", "古い可能性があります。5月。"), /Number mismatch/);
+  assert.throws(() => check("ja-JP", "Wait a few months", "3月お待ちください"), /Number mismatch/);
+  check("ko-KR", "Wait 3 months", "3개월 기다리세요");
+  // Every month belongs to its own day.
+  const two = "From 10 May to 20 June 2026";
+  check("ja-JP", two, "2026年5月10日から6月20日まで");
+  check("vi-VN", two, "Từ ngày 10 tháng 5 đến ngày 20 tháng 6 năm 2026");
+  assert.throws(() => check("ja-JP", two, "2026年5月10日から5月20日まで"), /Number mismatch/);
+  assert.throws(() => check("ja-JP", two, "2026年6月10日から5月20日まで"), /Number mismatch/);
+  assert.throws(() => check("vi-VN", two, "Từ ngày 10 tháng 6 đến ngày 20 tháng 5 năm 2026"), /Number mismatch/);
+  // One name can cover two days, with its number written once or twice.
+  const days = "On 22 and 23 November 2026";
+  check("zh-Hans", days, "2026年11月22日和11月23日");
+  check("zh-Hans", days, "2026年11月22日和23日");
+  assert.throws(() => check("zh-Hans", days, "2026年11月22日和12月23日"), /Number mismatch/);
+  // A date that is a number in English is compared as it is, also beside a named one.
+  for (const [locale, text] of [
+    ["ja-JP", "2026年12月11日"], ["ko-KR", "2026년 12월 11일"],
+    ["vi-VN", "ngày 11 tháng 12 năm 2026"], ["zh-Hans", "2026年12月11日"], ["zh-Hant", "2026年12月11日"],
+  ]) {
+    check(locale, "Deployed: 2026-12-11", text);
+    check(locale, "11 December 2026 (2026-12-11)", text + " (2026-12-11)");
+    assert.throws(() => check(locale, "Deployed: 2026-12-11", text.replace("12", "10")), /Number mismatch/);
+  }
 });
 
 test("sitewide amounts stay paired with their own asset in either order", () => {
@@ -554,7 +619,7 @@ test("Desktop instructions follow the active controls even if the source changes
 });
 
 test("localized market metrics retain the label and distinguish missing values from zero", () => {
-  for (const locale of ["af-ZA", "ar", "as-IN", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "cy-GB", "da-DK", "de-DE", "el-GR", "es-ES", "et-EE", "fa-IR", "fi-FI", "fil-PH", "fr-FR", "gl-ES", "gu-IN", "he-IL", "hi-IN", "hr-HR", "hu-HU", "hy-AM", "id-ID", "is-IS", "it-IT", "ja-JP", "jv-ID", "ka-GE", "kk-Cyrl-KZ", "kn-IN", "ko-KR", "ky-KG", "lo-LA", "lv-LV", "mk-MK", "ml-IN", "mn-Cyrl-MN", "mr-IN", "ms-MY", "mt-MT", "my-MM", "nb-NO", "ne-NP", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sl-SI", "sq-AL", "sr-Cyrl-RS", "sv-SE", "sw-KE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "ur-PK", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant", "zu-ZA"]) {
+  for (const locale of ["af-ZA", "ar", "as-IN", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "cy-GB", "da-DK", "de-DE", "el-GR", "es-ES", "et-EE", "eu-ES", "fa-IR", "fi-FI", "fil-PH", "fr-FR", "gl-ES", "gu-IN", "he-IL", "hi-IN", "hr-HR", "hu-HU", "hy-AM", "id-ID", "is-IS", "it-IT", "ja-JP", "jv-ID", "ka-GE", "kk-Cyrl-KZ", "kn-IN", "ko-KR", "ky-KG", "lo-LA", "lt-LT", "lv-LV", "mk-MK", "ml-IN", "mn-Cyrl-MN", "mr-IN", "ms-MY", "mt-MT", "my-MM", "nb-NO", "ne-NP", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sl-SI", "sq-AL", "sr-Cyrl-RS", "sv-SE", "sw-KE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "ur-PK", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant", "zu-ZA"]) {
     const { current } = makeBrief(locale, "sitewide");
     const missing = current["theMemes.detail.live.market.unavailable"];
     assert.ok(missing && !/^(?:N\/[AD]|Н\/Д|n\. v\.|-|0)$/iu.test(missing), locale);
@@ -573,7 +638,7 @@ test("localized market metrics retain the label and distinguish missing values f
 });
 
 test("Squiggle spectrum explanations use the locale's decimal separator", () => {
-  for (const locale of ["af-ZA", "az-Latn-AZ", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "fr-FR", "gl-ES", "hi-IN", "ka-GE", "kk-Cyrl-KZ", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "or-IN", "pa-Guru-IN", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "te-IN", "tr-TR", "uz-Latn-UZ"]) {
+  for (const locale of ["af-ZA", "az-Latn-AZ", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "es-ES", "eu-ES", "fr-FR", "gl-ES", "hi-IN", "ka-GE", "kk-Cyrl-KZ", "lt-LT", "lv-LV", "mk-MK", "ml-IN", "mr-IN", "ms-MY", "or-IN", "pa-Guru-IN", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "te-IN", "tr-TR", "uz-Latn-UZ"]) {
     const { current } = makeBrief(locale, "sitewide");
     // Static numeric examples keep the source digits, as in the artwork ratios.
     const format = new Intl.NumberFormat(locale, { numberingSystem: "latn" });

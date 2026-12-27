@@ -42,9 +42,10 @@ function assetAmounts(text) {
 
 // Some locales name a product term in their own words. Brazilian Portuguese
 // calls a post a postagem, to drop is postar, and Drop stays for the release
-// of a Meme Card.
+// of a Meme Card. Slovenian declines Wave and drops its silent e: Wava, Wavu, Wavi.
 const localizedProductNames = {
   "pt-BR": { Drop: /(?<![A-Za-z])(?:Drops?|[Pp]ostage(?:m|ns)|[Pp]ostar)(?![A-Za-z])/gu },
+  "sl-SI": { Wave: /(?<![A-Za-z])(?:Waves?|Wav(?:a|u|oma?|i|ov|ih))(?![A-Za-z])/gu },
 };
 
 function productTermCount(value, term, locale) {
@@ -52,9 +53,52 @@ function productTermCount(value, term, locale) {
   return localized ? (value.match(localized) ?? []).length : value.split(term).length - 1;
 }
 
+// English names the month: 11 December 2026. These languages write its number:
+// 2026年12月11日, 2026년 12월 11일, ngày 11 tháng 12 năm 2026. English has no
+// digits for it. So a month's number is left out of the comparison, but only where
+// English names that month with the same day, and only as often as English does.
+// Every other number, also in a date like 2026-12-11, is compared as it is.
+const monthNames = "January February March April May June July August September October November December".split(" ");
+const dayNumber = "(?<![0-9])[0-9]{1,2}(?:st|nd|rd|th)?(?![0-9])";
+const dayNumbers = dayNumber + "(?:(?:, | and | or | to | ?[-–] ?)" + dayNumber + ")*";
+// A name without a number beside it can be another word: "May be out of date".
+const namedDate = new RegExp(
+  "(?:(?<before>" + dayNumbers + ") |(?<in>\\b(?:[Ii]n|[Ss]ince|[Ff]rom|[Uu]ntil|[Bb]efore|[Aa]fter) ))?" +
+  "\\b(?<name>" + monthNames.join("|") + ")\\b(?: (?<after>" + dayNumbers + "))?(?<year> [0-9]{4})?", "gu");
+const monthBeforeDay = (sign) =>
+  new RegExp("(?<![0-9])(?<month>1[0-2]|[1-9]) ?" + sign + "(?: ?(?<day>[0-9]{1,2})(?![0-9]))?", "gu");
+const numericMonths = {
+  "ja-JP": monthBeforeDay("月"),
+  "ko-KR": monthBeforeDay("월"),
+  "vi-VN": /(?:(?<![0-9])(?<day>[0-9]{1,2}) )?(?<!\p{L})[Tt]háng (?<month>1[0-2]|[1-9])(?![0-9])/gu,
+  "zh-Hans": monthBeforeDay("月"),
+  "zh-Hant": monthBeforeDay("月"),
+};
+
+// "On 22 and 23 November 2026" gives 11/22 and 11/23, "In February 2023" gives 2/.
+function namedDates(source) {
+  return [...source.matchAll(namedDate)].flatMap(({ groups }) => {
+    const month = monthNames.indexOf(groups.name) + 1;
+    const days = (groups.before ?? groups.after)?.match(/[0-9]+/gu);
+    if (days) return days.map((day) => month + "/" + Number(day));
+    return groups.in || groups.year ? [month + "/"] : [];
+  });
+}
+
+function withoutNamedMonths(source, value, locale) {
+  const pattern = numericMonths[locale];
+  if (!pattern) return value;
+  const dates = namedDates(source);
+  const take = (date) => dates.includes(date) && dates.splice(dates.indexOf(date), 1).length === 1;
+  return value.replace(pattern, (text, ...rest) => {
+    const { month, day } = rest.at(-1);
+    return (day && take(month + "/" + Number(day))) || take(month + "/") ? " " + (day ?? "") + " " : text;
+  });
+}
+
 function checkSitewide(source, value, where, locale) {
   const numbers = (text) => (text.match(/[0-9]+/gu) ?? []).sort();
-  assert.deepEqual(numbers(value), numbers(source), "Number mismatch " + where);
+  assert.deepEqual(numbers(withoutNamedMonths(source, value, locale)), numbers(source), "Number mismatch " + where);
   // ETH must not be satisfied by the last three characters of WETH.
   const assets = (s) => (s.match(/(?<![A-Za-z])W?ETH(?![A-Za-z])/gu) ?? []).sort();
   const units = assets(source);
@@ -411,8 +455,17 @@ export function checkCatalog(catalog = "header-search") {
   const root = catalogRoot(catalog);
   const read = (file) => readFileSync(new URL(file, root), "utf8").replaceAll("\r\n", "\n");
   const parse = (name) => JSON.parse(read(name));
-  const context = parse("context.json");
-  const meta = parse("manifest.json");
+  // Check the original metadata too: JSON.parse hides shadowed keys, even
+  // when their surviving values still produce the expected revision digest.
+  const parseMetadata = (name) => {
+    const text = read(name);
+    const data = JSON.parse(text);
+    assert.ok(text === JSON.stringify(data, null, 2) + "\n",
+      "Use two spaces, a final newline and no duplicate keys in " + name);
+    return data;
+  };
+  const context = parseMetadata("context.json");
+  const meta = parseMetadata("manifest.json");
   const source = parse("en-US.json");
   assert.ok(Object.keys(source).length > 0);
   for (const [key, value] of Object.entries(source)) {
@@ -434,7 +487,16 @@ export function checkCatalog(catalog = "header-search") {
   assert.equal(meta.sourceRevision, revision([source, context]), "Source or context changed. Refresh the translation review.");
   assert.deepEqual(readdirSync(root).sort(), ["context.json", "manifest.json", ...Object.keys(meta.locales).map(loc => loc + ".json")].sort());
   if (catalog === "sitewide") {
-    assert.deepEqual(Object.keys(meta.locales).sort(), ["af-ZA", "ar", "as-IN", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "cy-GB", "da-DK", "de-DE", "el-GR", "en-GB", "en-US", "es-ES", "et-EE", "fa-IR", "fi-FI", "fil-PH", "fr-FR", "gl-ES", "gu-IN", "he-IL", "hi-IN", "hr-HR", "hu-HU", "hy-AM", "id-ID", "is-IS", "it-IT", "ja-JP", "jv-ID", "ka-GE", "kk-Cyrl-KZ", "kn-IN", "ko-KR", "ky-KG", "lo-LA", "lv-LV", "mk-MK", "ml-IN", "mn-Cyrl-MN", "mr-IN", "ms-MY", "mt-MT", "my-MM", "nb-NO", "ne-NP", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sl-SI", "sq-AL", "sr-Cyrl-RS", "sv-SE", "sw-KE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "ur-PK", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant", "zu-ZA"]);
+    assert.deepEqual(Object.keys(meta.locales).sort(), ["af-ZA", "ar", "as-IN", "az-Latn-AZ", "bg-BG", "bn-BD", "bs-Latn-BA", "ca-ES", "cs-CZ", "cy-GB", "da-DK", "de-DE", "el-GR", "en-GB", "en-US", "es-ES", "et-EE", "eu-ES", "fa-IR", "fi-FI", "fil-PH", "fr-FR", "gl-ES", "gu-IN", "he-IL", "hi-IN", "hr-HR", "hu-HU", "hy-AM", "id-ID", "is-IS", "it-IT", "ja-JP", "jv-ID", "ka-GE", "kk-Cyrl-KZ", "kn-IN", "ko-KR", "ky-KG", "lo-LA", "lt-LT", "lv-LV", "mk-MK", "ml-IN", "mn-Cyrl-MN", "mr-IN", "ms-MY", "mt-MT", "my-MM", "nb-NO", "ne-NP", "nl-NL", "or-IN", "pa-Guru-IN", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "si-LK", "sk-SK", "sl-SI", "sq-AL", "sr-Cyrl-RS", "sv-SE", "sw-KE", "ta-IN", "te-IN", "th-TH", "tr-TR", "uk-UA", "ur-PK", "uz-Latn-UZ", "vi-VN", "zh-Hans", "zh-Hant", "zu-ZA"]);
+  } else {
+    // A scoped catalog can be internally consistent while missing or replacing
+    // a locale from the sitewide inventory. Compare locale IDs, not just counts.
+    const sitewide = JSON.parse(readFileSync(new URL("manifest.json", catalogRoot("sitewide")), "utf8"));
+    assert.deepEqual(
+      Object.keys(meta.locales).sort(),
+      Object.keys(sitewide.locales).sort(),
+      "Locale inventory mismatch in " + catalog,
+    );
   }
   const reviews = {};
   const counts = {};
