@@ -220,7 +220,7 @@
     },
     "hr-HR": {
       "status": "ai-reviewed",
-      "reviewRevision": "492cee9c8e02b2198cf02a5187a1d9558fc00328996d96a507674055001e5455"
+      "reviewRevision": "271a982ef64ace8e5c5c3533883fd3505851b438d9ee3aaae398a8ac79e6a805"
     },
     "ta-IN": {
       "status": "ai-reviewed",
@@ -276,7 +276,7 @@
     },
     "sl-SI": {
       "status": "ai-reviewed",
-      "reviewRevision": "356fad3086cd9535a1750d13aaf75d84f4fc79e081109684c5b12962c48b6358"
+      "reviewRevision": "ca0ec648b62c360dd81e752456c3f4b40f7f190eff46ff65eab47e86c9d633fc"
     },
     "zu-ZA": {
       "status": "ai-reviewed",
@@ -292,6 +292,12 @@
       "status": "draft"
     },
     "ur-PK": {
+      "status": "draft"
+    },
+    "lt-LT": {
+      "status": "draft"
+    },
+    "eu-ES": {
       "status": "draft"
     }
   },
