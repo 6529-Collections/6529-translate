@@ -8803,7 +8803,7 @@
   "identityPage.needs.readError": "Couldn't read what waits for you on the 6529 Network.",
   "identityPage.networkClassification": "Classification",
   "identityPage.networkDetails": "Signed network details",
-  "identityPage.networkNotice": "Signing does not verify account ownership.",
+  "identityPage.networkNotice": "The holder signed these details. Signing does not verify ownership of a linked account.",
   "identityPage.own.changeHandle": "Change your handle",
   "identityPage.own.claimHandle": "Claim a handle",
   "identityPage.own.connectForKey": "To give this browser a key, connect one of {name}'s wallets on the 6529 Network: {wallets}.",
