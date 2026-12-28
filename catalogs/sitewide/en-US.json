@@ -3353,7 +3353,7 @@
   "chainIdentity.profile.signIn": "Sign in to 6529.io with the same wallet, outside a proxy account, to upload.",
   "chainIdentity.profile.statementHelp": "Add or remove statements in this draft, then save your details. Your 6529.io statements stay separate. Adding a link does not verify ownership.",
   "chainIdentity.profile.statements": "Network statements",
-  "chainIdentity.profile.threadsHelp": "Paste a full threads.com or threads.net link. Your network profile saves it as a website.",
+  "chainIdentity.profile.threadsHelp": "Paste a full threads.com or threads.net link. Your network identity saves it as a website.",
   "chainIdentity.profile.type": "Statement type",
   "chainIdentity.profile.unreadable": "Your current document could not be verified. Reload the page to try again. Saving is unavailable to protect existing details.",
   "chainIdentity.profile.uploadBanner": "Upload banner to IPFS",
