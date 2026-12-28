@@ -1453,7 +1453,11 @@
     "headerUserMenu.connectedWallet": "Profile menu label. Match the connected wallet label in the rating forms. Keep {wallet} once for the shortened address.",
     "headerUserMenu.noConnectedWallet": "Connection status shown when no wallet is connected. A profile may still be active.",
     "headerUserMenu.connectedWalletMismatch": "The connected wallet is outside the set of wallets linked to the active profile. Describe only that mismatch.",
-    "rep.categories.grant.errors.walletTitle": "Short alert heading asking the user to check the connected wallet. The next message gives the details."
+    "rep.categories.grant.errors.walletTitle": "Short alert heading asking the user to check the connected wallet. The next message gives the details.",
+    "desktop.update.checkFailedRetry": "Retry instruction below a Desktop update check error. {action} is the visible Check now button label.",
+    "desktop.update.checking": "Button label while the Desktop app checks for a newer release.",
+    "desktop.update.lastAttempt": "Time shown after a manual Desktop update check fails. {time} is the local date and time when the attempt ended.",
+    "desktop.update.updating": "Button label while the Desktop app downloads an update."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
