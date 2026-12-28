@@ -977,7 +977,7 @@
     "waves.dropEligibility.resubmitAtLimit": "\"Resubmit\" is the name of the button this text stands under, so it must be the same word as on that button. The action needs one unused place under the submission limit, because the first submitted work stays and still counts. Wrong reading: \"free\" as costing nothing, or \"entry\" as data input.",
     "waves.drops.searchModal.searchAll": "\"6529\" is the name of the site: search everywhere on 6529. Wrong reading: 6529 as a quantity, as in \"search all 6,529 of them\".",
     "waves.explore.card.dropsCount.other": "\"Drops\" are posts in the wave, and {count} is how many there are. {timeAgo} is when the last one was posted and here reads \"Just now\", \"Yesterday\" or a date, never a length of time, so do not add \"ago\". Wrong reading: submissions to a competition, falls, drops of liquid, or product releases.",
-    "waves.explore.card.elapsed": "Time since the latest Drop in a Wave. {timeAgo} is a short duration such as 2m. Include the words that indicate past time.",
+    "waves.explore.card.elapsed": "Time since the latest Drop in a Wave. The app supplies {timeAgo} as a localized number and short unit in minutes or hours. For example, 2m in US English means two minutes. Keep the past-time wording with the duration.",
     "waves.explore.card.linkPreview.drop": "A Wave description contains a single link to a Drop. {host} is the domain and {dropTitle} is the localized Drop number. Selecting the preview opens the Wave.",
     "waves.explore.card.linkPreview.gif": "A Wave description contains a single link to a GIF. {host} is the domain. Keep GIF as the media format. Selecting the preview opens the Wave.",
     "waves.linkPreview.artBlocks.showMore": "\"+5 more\" means five further items that are not shown yet. Wrong reading: a comparison, as in greater by five or more than five.",
@@ -1027,7 +1027,8 @@
     "waves.voteInsights.topVoters": "The leading voters, those whose votes are the largest here. Wrong reading: \"the most voters\" as a number of people, or voters at the top of the page.",
     "wavesMove.entryEditLocked": "An \"entry\" is a work submitted to a competition in a wave; it cannot be edited here if that wave moves to the 6529 Network. Wrong reading: data input or a record.",
     "wavesMove.resultPending": "\"Due\" means scheduled for that day and time; the result will be counted on the 6529 Network after the second time given. The code puts in the names of the weekdays in their basic form (\"Monday\"), so choose a wording in which they need no other ending. Wrong reading: owed or payable like a debt, or lapsing or expiring.",
-    "wavesMove.writeCheck.checking": "\"This site\" is this website, and it is still checking whether the wave has moved to the 6529 Network. Wrong reading: this place, town or location."
+    "wavesMove.writeCheck.checking": "\"This site\" is this website, and it is still checking whether the wave has moved to the 6529 Network. Wrong reading: this place, town or location.",
+    "waves.explore.card.dropsCount.few": "The count is the number of posts in a Wave. Keep Drop as the product term. The app inserts the complete localized time phrase in {timeAgo}."
   },
   "controlGroups": {
     "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
