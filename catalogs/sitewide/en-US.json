@@ -20924,6 +20924,7 @@
   "user.profile.identity.statements.deleteSuccess": "ID statement deleted.",
   "user.profile.identity.statements.deleteTitle": "Delete statement?",
   "user.profile.identity.statements.description": "Public identity links and consolidated wallet addresses.",
+  "user.profile.identity.statements.empty": "No ID statements yet.",
   "user.profile.identity.statements.ensCopied": "ENS name copied",
   "user.profile.identity.statements.ensName": "ENS name",
   "user.profile.identity.statements.etherscan": "Etherscan",
