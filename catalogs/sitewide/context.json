@@ -1346,7 +1346,13 @@
     "headerUserMenu.connectedWallet": "Profile menu label. Match the connected wallet label in the rating forms. Keep {wallet} once for the shortened address.",
     "headerUserMenu.noConnectedWallet": "Connection status shown when no wallet is connected. A profile may still be active.",
     "headerUserMenu.connectedWalletMismatch": "The connected wallet is outside the set of wallets linked to the active profile. Describe only that mismatch.",
-    "rep.categories.grant.errors.walletTitle": "Short alert heading asking the user to check the connected wallet. The next message gives the details."
+    "rep.categories.grant.errors.walletTitle": "Short alert heading asking the user to check the connected wallet. The next message gives the details.",
+    "dropForge.airdrop.dismiss": "The operator confirms they closed the wallet request without signing or submitting the airdrop.",
+    "dropForge.airdrop.refresh": "Refresh means reload the Drop Forge claim page to fetch the latest reservation state.",
+    "dropForge.airdrop.release": "Release only the batch reservation, and only if the wallet request was closed before signing. This does not cancel an on-chain transaction.",
+    "dropForge.feedback.selectAirdropPhase": "Shown when an operator must select a mint phase before sending a manual airdrop.",
+    "dropForge.inline.reserved": "The batch is reserved while waiting for the operator to act in their wallet.",
+    "dropForge.saveMuseumCompletion": "Record a Network Museum airdrop that has already been verified. This action does not send another copy."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {
