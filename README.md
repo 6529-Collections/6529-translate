@@ -255,9 +255,12 @@ Select a language for sitewide messages or go straight to search or sharing.
 | [Cymraeg](catalogs/sitewide/cy-GB.json) `cy-GB` | [Search](catalogs/header-search/cy-GB.json) | [Artwork](catalogs/artwork-share/cy-GB.json) | [Page](catalogs/page-share/cy-GB.json) |
 | [isiZulu](catalogs/sitewide/zu-ZA.json) `zu-ZA` | [Search](catalogs/header-search/zu-ZA.json) | [Artwork](catalogs/artwork-share/zu-ZA.json) | [Page](catalogs/page-share/zu-ZA.json) |
 | [فارسی](catalogs/sitewide/fa-IR.json) `fa-IR` | [Search](catalogs/header-search/fa-IR.json) | [Artwork](catalogs/artwork-share/fa-IR.json) | [Page](catalogs/page-share/fa-IR.json) |
+| [العربية](catalogs/sitewide/ar.json) `ar` | [Search](catalogs/header-search/ar.json) | [Artwork](catalogs/artwork-share/ar.json) | [Page](catalogs/page-share/ar.json) |
+| [עברית](catalogs/sitewide/he-IL.json) `he-IL` | [Search](catalogs/header-search/he-IL.json) | [Artwork](catalogs/artwork-share/he-IL.json) | [Page](catalogs/page-share/he-IL.json) |
+| [اردو](catalogs/sitewide/ur-PK.json) `ur-PK` | [Search](catalogs/header-search/ur-PK.json) | [Artwork](catalogs/artwork-share/ur-PK.json) | [Page](catalogs/page-share/ur-PK.json) |
 
-The Persian community draft is open for review. Each app decides when to
-offer it in its language picker.
+The Arabic, Hebrew, Persian and Urdu community drafts are open for review.
+Each app decides when to offer them in its language picker.
 
 US English (`en-US`) supplies the source text. [UK English](CONTRIBUTING.md#uk-english)
 can inherit US wording. `zh-Hans` and `zh-Hant` identify Simplified and
