@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop'as į „Network Museum“ ×{count}",
   "dropForge.airdropTeamCount": "Airdrop'as komandai ×{count}",
   "dropForge.artistAndNetworkMuseum": "Atlikėjas ir „Network Museum“",
+  "dropForge.feedback.scheduleUnavailable": "Kaldinimo tvarkaraštis nepasiekiamas",
   "dropForge.feedback.selectAirdropPhase": "Prieš siunčiant pasirinkite airdrop'o etapą.",
   "dropForge.inline.reserved": "Laukiama piniginės",
   "dropForge.manualCategory.networkMuseum": "Tinklo muziejus",

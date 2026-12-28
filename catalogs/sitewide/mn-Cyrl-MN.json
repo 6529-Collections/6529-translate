@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museum-д аирдроп өгөх ×{count}",
   "dropForge.airdropTeamCount": "Багт аирдроп өгөх ×{count}",
   "dropForge.artistAndNetworkMuseum": "Уран бүтээлч ба Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Mint-ийн хуваарь харах боломжгүй",
   "dropForge.feedback.selectAirdropPhase": "Илгээхийн өмнө аирдропын үе шатыг сонгоно уу.",
   "dropForge.inline.reserved": "Хэтэвчийг хүлээж байна",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

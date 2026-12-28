@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Loftdrop til Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Loftdrop til teymisins ×{count}",
   "dropForge.artistAndNetworkMuseum": "Listamaður og Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Tímaáætlun fyrir mint er ekki tiltæk",
   "dropForge.feedback.selectAirdropPhase": "Veldu fasa fyrir loftdropann áður en þú sendir.",
   "dropForge.inline.reserved": "Beðið eftir veski",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop προς το Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop προς την ομάδα ×{count}",
   "dropForge.artistAndNetworkMuseum": "Καλλιτέχνης και Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Το πρόγραμμα mint δεν είναι διαθέσιμο",
   "dropForge.feedback.selectAirdropPhase": "Επιλέξτε φάση airdrop πριν από την αποστολή.",
   "dropForge.inline.reserved": "Αναμονή για το πορτοφόλι",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

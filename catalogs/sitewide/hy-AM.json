@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Էյրդրոփ Network Museum-ին ×{count}",
   "dropForge.airdropTeamCount": "Էյրդրոփ թիմին ×{count}",
   "dropForge.artistAndNetworkMuseum": "Արվեստագետ և Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Մինթի ժամանակացույցն անհասանելի է",
   "dropForge.feedback.selectAirdropPhase": "Ուղարկելուց առաջ ընտրեք էյրդրոփի փուլը։",
   "dropForge.inline.reserved": "Սպասում է դրամապանակին",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

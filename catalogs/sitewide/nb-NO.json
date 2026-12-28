@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop til Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop til teamet ×{count}",
   "dropForge.artistAndNetworkMuseum": "Kunstneren og Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Tidspunkt for minting er ikke tilgjengelig",
   "dropForge.feedback.selectAirdropPhase": "Velg en fase for airdropen før du sender.",
   "dropForge.inline.reserved": "Venter på lommeboken",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

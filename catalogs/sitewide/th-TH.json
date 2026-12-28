@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "แอร์ดรอปให้ Network Museum ×{count}",
   "dropForge.airdropTeamCount": "แอร์ดรอปให้ทีม ×{count}",
   "dropForge.artistAndNetworkMuseum": "ศิลปินและ Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "ไม่มีกำหนดการมิ้นต์ให้แสดง",
   "dropForge.feedback.selectAirdropPhase": "เลือกเฟสแอร์ดรอปก่อนส่ง",
   "dropForge.inline.reserved": "กำลังรอกระเป๋าเงิน",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

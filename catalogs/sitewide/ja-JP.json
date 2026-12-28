@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museum に{count}枚をエアドロップ",
   "dropForge.airdropTeamCount": "チームに{count}枚をエアドロップ",
   "dropForge.artistAndNetworkMuseum": "アーティストと Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "ミントのスケジュールは表示できません",
   "dropForge.feedback.selectAirdropPhase": "送信する前にエアドロップのフェーズを選択してください。",
   "dropForge.inline.reserved": "ウォレットの操作待ち",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

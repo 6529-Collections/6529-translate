@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop a Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop al equipo ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artista y Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "El calendario de acuñación no está disponible",
   "dropForge.feedback.selectAirdropPhase": "Selecciona una fase del airdrop antes de enviarlo.",
   "dropForge.inline.reserved": "Esperando a la cartera",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

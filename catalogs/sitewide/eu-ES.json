@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop-a Network Museum-era ×{count}",
   "dropForge.airdropTeamCount": "Airdrop-a taldeari ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artista eta Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Jaulkipenaren egutegia ez dago erabilgarri",
   "dropForge.feedback.selectAirdropPhase": "Hautatu airdrop fase bat bidali aurretik.",
   "dropForge.inline.reserved": "Zorroaren zain",
   "dropForge.manualCategory.networkMuseum": "Sareko Museoa",

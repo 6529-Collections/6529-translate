@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museum’a airdrop ×{count}",
   "dropForge.airdropTeamCount": "Ekibe airdrop ×{count}",
   "dropForge.artistAndNetworkMuseum": "Sanatçı ve Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Basım takvimi kullanılamıyor",
   "dropForge.feedback.selectAirdropPhase": "Göndermeden önce bir airdrop aşaması seçin.",
   "dropForge.inline.reserved": "Cüzdan bekleniyor",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

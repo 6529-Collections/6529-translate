@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop para sa Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop para sa team ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artist at Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Hindi available ang iskedyul ng mint",
   "dropForge.feedback.selectAirdropPhase": "Pumili ng yugto ng airdrop bago magpadala.",
   "dropForge.inline.reserved": "Hinihintay ang wallet",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop a Network Museumnak ×{count}",
   "dropForge.airdropTeamCount": "Airdrop a csapatnak ×{count}",
   "dropForge.artistAndNetworkMuseum": "Művész és Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "A verési ütemterv nem érhető el",
   "dropForge.feedback.selectAirdropPhase": "Küldés előtt válassza ki az airdrop szakaszát.",
   "dropForge.inline.reserved": "Várakozás a tárcára",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

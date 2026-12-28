@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop për Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop për ekipin ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artisti dhe Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Orari i mint-it nuk është i disponueshëm",
   "dropForge.feedback.selectAirdropPhase": "Zgjidhni një fazë të airdrop-it përpara se të dërgoni.",
   "dropForge.inline.reserved": "Në pritje të portofolit",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

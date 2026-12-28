@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop till Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop till teamet ×{count}",
   "dropForge.artistAndNetworkMuseum": "Konstnär och Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Mint-schemat är inte tillgängligt",
   "dropForge.feedback.selectAirdropPhase": "Välj en airdropfas innan du skickar.",
   "dropForge.inline.reserved": "Väntar på plånboken",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

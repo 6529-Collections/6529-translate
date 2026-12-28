@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop au Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop à l’équipe ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artiste et Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Calendrier du mint indisponible",
   "dropForge.feedback.selectAirdropPhase": "Sélectionnez une phase de l’airdrop avant de l’envoyer.",
   "dropForge.inline.reserved": "En attente du portefeuille",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

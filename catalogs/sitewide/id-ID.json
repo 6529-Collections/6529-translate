@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop untuk Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop untuk tim ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artis dan Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Jadwal mint tidak tersedia",
   "dropForge.feedback.selectAirdropPhase": "Pilih fase airdrop sebelum mengirim.",
   "dropForge.inline.reserved": "Menunggu dompet",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

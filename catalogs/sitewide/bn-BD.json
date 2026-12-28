@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museum-এ এয়ারড্রপ ×{count}",
   "dropForge.airdropTeamCount": "দলকে এয়ারড্রপ ×{count}",
   "dropForge.artistAndNetworkMuseum": "শিল্পী ও Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "মিন্টের সময়সূচি উপলব্ধ নেই",
   "dropForge.feedback.selectAirdropPhase": "পাঠানোর আগে এয়ারড্রপের একটি পর্যায় বেছে নিন।",
   "dropForge.inline.reserved": "ওয়ালেটের অপেক্ষায়",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

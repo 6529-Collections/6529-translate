@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "向 Network Museum 空投 {count} 張",
   "dropForge.airdropTeamCount": "向團隊空投 {count} 張",
   "dropForge.artistAndNetworkMuseum": "藝術家與 Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "無法取得鑄造時間表",
   "dropForge.feedback.selectAirdropPhase": "請先選擇空投階段，再傳送。",
   "dropForge.inline.reserved": "等待錢包回應",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

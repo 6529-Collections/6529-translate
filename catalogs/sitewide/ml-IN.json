@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museum-ലേക്ക് എയർഡ്രോപ്പ് ×{count}",
   "dropForge.airdropTeamCount": "ടീമിന് എയർഡ്രോപ്പ് ×{count}",
   "dropForge.artistAndNetworkMuseum": "കലാകാരനും Network Museum-വും",
+  "dropForge.feedback.scheduleUnavailable": "മിന്റ് സമയക്രമം ലഭ്യമല്ല",
   "dropForge.feedback.selectAirdropPhase": "അയയ്ക്കുന്നതിന് മുമ്പ് എയർഡ്രോപ്പിന്റെ ഘട്ടം തിരഞ്ഞെടുക്കുക.",
   "dropForge.inline.reserved": "വാലറ്റിനായി കാത്തിരിക്കുന്നു",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

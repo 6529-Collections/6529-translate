@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop voor Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop voor het team ×{count}",
   "dropForge.artistAndNetworkMuseum": "Kunstenaar en Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Mintplanning niet beschikbaar",
   "dropForge.feedback.selectAirdropPhase": "Kies een airdropfase voordat je verstuurt.",
   "dropForge.inline.reserved": "Wachten op wallet",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

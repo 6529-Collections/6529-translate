@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "הפצה למוזיאון הרשת ×{count}",
   "dropForge.airdropTeamCount": "הפצה לצוות ×{count}",
   "dropForge.artistAndNetworkMuseum": "אמן ומוזיאון הרשת",
+  "dropForge.feedback.scheduleUnavailable": "לוח הזמנים להנפקה אינו זמין",
   "dropForge.feedback.selectAirdropPhase": "בחר שלב הפצה לפני השליחה.",
   "dropForge.inline.reserved": "ממתין לארנק",
   "dropForge.manualCategory.networkMuseum": "מוזיאון הרשת",

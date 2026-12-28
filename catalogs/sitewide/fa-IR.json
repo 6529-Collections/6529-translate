@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "ایردراپ به Network Museum ×{count}",
   "dropForge.airdropTeamCount": "ایردراپ به تیم ×{count}",
   "dropForge.artistAndNetworkMuseum": "هنرمند و Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "زمان‌بندی مینت در دسترس نیست",
   "dropForge.feedback.selectAirdropPhase": "پیش از ارسال، مرحله ایردراپ را انتخاب کنید.",
   "dropForge.inline.reserved": "در انتظار کیف‌پول",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

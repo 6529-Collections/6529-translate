@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop pro Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop pro tým ×{count}",
   "dropForge.artistAndNetworkMuseum": "Umělec a Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Harmonogram ražby není k dispozici",
   "dropForge.feedback.selectAirdropPhase": "Před odesláním vyberte fázi airdropu.",
   "dropForge.inline.reserved": "Čeká se na peněženku",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop Network Museumile ×{count}",
   "dropForge.airdropTeamCount": "Airdrop meeskonnale ×{count}",
   "dropForge.artistAndNetworkMuseum": "Kunstnik ja Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Vermimise ajakava pole saadaval",
   "dropForge.feedback.selectAirdropPhase": "Vali enne saatmist airdrop’i etapp.",
   "dropForge.inline.reserved": "Rahakoti ootel",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Аирдроп для Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Аирдроп для команды ×{count}",
   "dropForge.artistAndNetworkMuseum": "Художник и Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Расписание минта недоступно",
   "dropForge.feedback.selectAirdropPhase": "Перед отправкой выберите фазу эйрдропа.",
   "dropForge.inline.reserved": "Ожидание кошелька",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

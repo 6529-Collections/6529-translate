@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop uz Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop komandai ×{count}",
   "dropForge.artistAndNetworkMuseum": "Mākslinieks un Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Kalšanas grafiks nav pieejams",
   "dropForge.feedback.selectAirdropPhase": "Pirms nosūtīšanas izvēlies airdrop posmu.",
   "dropForge.inline.reserved": "Gaida maka atbildi",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "إسقاط جوي لمتحف الشبكة ×{count}",
   "dropForge.airdropTeamCount": "إسقاط جوي للفريق ×{count}",
   "dropForge.artistAndNetworkMuseum": "الفنان ومتحف الشبكة",
+  "dropForge.feedback.scheduleUnavailable": "جدول السكّ غير متاح",
   "dropForge.feedback.selectAirdropPhase": "اختر مرحلة الإسقاط الجوي قبل الإرسال.",
   "dropForge.inline.reserved": "في انتظار المحفظة",
   "dropForge.manualCategory.networkMuseum": "متحف الشبكة",

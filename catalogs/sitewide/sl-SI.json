@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop za Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop ekipi ×{count}",
   "dropForge.artistAndNetworkMuseum": "Umetnik in Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Urnik mintanja ni na voljo",
   "dropForge.feedback.selectAirdropPhase": "Pred pošiljanjem izberite fazo airdropa.",
   "dropForge.inline.reserved": "Čakanje na denarnico",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

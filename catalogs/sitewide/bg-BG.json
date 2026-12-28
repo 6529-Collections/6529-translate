@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Еърдроп за Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Еърдроп за екипа ×{count}",
   "dropForge.artistAndNetworkMuseum": "Художник и Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Графикът за сечене не е наличен",
   "dropForge.feedback.selectAirdropPhase": "Изберете фаза за еърдропа, преди да изпратите.",
   "dropForge.inline.reserved": "Изчакване на портфейла",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

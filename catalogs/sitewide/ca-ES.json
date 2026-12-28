@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Envia un airdrop a Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Envia un airdrop a l’equip ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artista i Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "El calendari del mint no està disponible",
   "dropForge.feedback.selectAirdropPhase": "Selecciona una fase d’airdrop abans d’enviar.",
   "dropForge.inline.reserved": "S’està esperant la cartera",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

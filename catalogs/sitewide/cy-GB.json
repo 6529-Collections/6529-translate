@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop i Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop i’r tîm ×{count}",
   "dropForge.artistAndNetworkMuseum": "Yr artist a Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Nid yw’r amserlen fathu ar gael",
   "dropForge.feedback.selectAirdropPhase": "Dewiswch gam airdrop cyn anfon.",
   "dropForge.inline.reserved": "Yn aros am y waled",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

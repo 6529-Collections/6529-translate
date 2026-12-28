@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop către Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop către echipă ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artist și Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Calendarul de mintare nu este disponibil",
   "dropForge.feedback.selectAirdropPhase": "Alege o fază a airdropului înainte de a trimite.",
   "dropForge.inline.reserved": "Se așteaptă portofelul",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

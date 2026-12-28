@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "აირდროპი Network Museum-ისთვის ×{count}",
   "dropForge.airdropTeamCount": "აირდროპი გუნდისთვის ×{count}",
   "dropForge.artistAndNetworkMuseum": "ხელოვანი და Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "მინტის განრიგი მიუწვდომელია",
   "dropForge.feedback.selectAirdropPhase": "გაგზავნამდე აირჩიეთ აირდროპის ფაზა.",
   "dropForge.inline.reserved": "საფულის მოლოდინში",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

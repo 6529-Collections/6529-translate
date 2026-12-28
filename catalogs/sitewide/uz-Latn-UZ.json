@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museum uchun airdrop ×{count}",
   "dropForge.airdropTeamCount": "Jamoaga airdrop ×{count}",
   "dropForge.artistAndNetworkMuseum": "Rassom va Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Mint jadvali mavjud emas",
   "dropForge.feedback.selectAirdropPhase": "Yuborishdan oldin airdrop bosqichini tanlang.",
   "dropForge.inline.reserved": "Hamyon kutilmoqda",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

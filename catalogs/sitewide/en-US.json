@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop to Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop to team ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artist and Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Mint schedule unavailable",
   "dropForge.feedback.selectAirdropPhase": "Select an airdrop phase before sending.",
   "dropForge.inline.reserved": "Awaiting wallet",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

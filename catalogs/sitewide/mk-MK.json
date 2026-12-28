@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Аирдроп до Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Аирдроп за тимот ×{count}",
   "dropForge.artistAndNetworkMuseum": "Уметник и Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Распоредот за ковање не е достапен",
   "dropForge.feedback.selectAirdropPhase": "Изберете фаза на аирдроп пред да испратите.",
   "dropForge.inline.reserved": "Се чека паричникот",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

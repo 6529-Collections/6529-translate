@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "ແຈກໂທເຄັນໃຫ້ Network Museum ×{count}",
   "dropForge.airdropTeamCount": "ແຈກໂທເຄັນໃຫ້ທີມ ×{count}",
   "dropForge.artistAndNetworkMuseum": "ສິລະປິນ ແລະ Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "ບໍ່ມີຂໍ້ມູນກຳນົດການ mint",
   "dropForge.feedback.selectAirdropPhase": "ເລືອກໄລຍະການແຈກໂທເຄັນກ່ອນສົ່ງ.",
   "dropForge.inline.reserved": "ລໍຖ້າກະເປົາ",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

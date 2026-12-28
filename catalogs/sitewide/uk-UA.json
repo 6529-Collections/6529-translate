@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Аірдроп для Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Аірдроп для команди ×{count}",
   "dropForge.artistAndNetworkMuseum": "Митець і Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Графік карбування недоступний",
   "dropForge.feedback.selectAirdropPhase": "Перш ніж надсилати, виберіть фазу ейрдропу.",
   "dropForge.inline.reserved": "Очікування гаманця",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

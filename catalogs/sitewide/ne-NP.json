@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museum लाई एयरड्रप ×{count}",
   "dropForge.airdropTeamCount": "टोलीलाई एयरड्रप ×{count}",
   "dropForge.artistAndNetworkMuseum": "कलाकार र Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "मिन्टको समयतालिका उपलब्ध छैन",
   "dropForge.feedback.selectAirdropPhase": "पठाउनुअघि एयरड्रपको चरण छान्नुहोस्।",
   "dropForge.inline.reserved": "वालेटको प्रतीक्षामा",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

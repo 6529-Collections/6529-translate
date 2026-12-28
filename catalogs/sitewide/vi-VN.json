@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop cho Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop cho đội ngũ ×{count}",
   "dropForge.artistAndNetworkMuseum": "Nghệ sĩ và Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Không thể hiển thị lịch mint",
   "dropForge.feedback.selectAirdropPhase": "Chọn một giai đoạn airdrop trước khi gửi.",
   "dropForge.inline.reserved": "Đang chờ ví",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

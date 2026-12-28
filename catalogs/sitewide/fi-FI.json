@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop Network Museumille ×{count}",
   "dropForge.airdropTeamCount": "Airdrop tiimille ×{count}",
   "dropForge.artistAndNetworkMuseum": "Taiteilija ja Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Minttauksen aikataulu ei ole saatavilla",
   "dropForge.feedback.selectAirdropPhase": "Valitse airdropin vaihe ennen lähettämistä.",
   "dropForge.inline.reserved": "Odotetaan lompakkoa",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

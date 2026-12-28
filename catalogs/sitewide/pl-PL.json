@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Airdrop dla Network Museum ×{count}",
   "dropForge.airdropTeamCount": "Airdrop dla zespołu ×{count}",
   "dropForge.artistAndNetworkMuseum": "Artysta i Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "Harmonogram mintowania jest niedostępny",
   "dropForge.feedback.selectAirdropPhase": "Wybierz fazę airdropu przed wysłaniem.",
   "dropForge.inline.reserved": "Oczekiwanie na portfel",
   "dropForge.manualCategory.networkMuseum": "Network Museum",

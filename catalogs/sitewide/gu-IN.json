@@ -3385,6 +3385,7 @@
   "dropForge.airdropNetworkMuseum": "Network Museumને એરડ્રોપ ×{count}",
   "dropForge.airdropTeamCount": "ટીમને એરડ્રોપ ×{count}",
   "dropForge.artistAndNetworkMuseum": "કલાકાર અને Network Museum",
+  "dropForge.feedback.scheduleUnavailable": "મિન્ટનું સમયપત્રક ઉપલબ્ધ નથી",
   "dropForge.feedback.selectAirdropPhase": "મોકલતાં પહેલાં એરડ્રોપનો તબક્કો પસંદ કરો.",
   "dropForge.inline.reserved": "વૉલેટની રાહ છે",
   "dropForge.manualCategory.networkMuseum": "Network Museum",
