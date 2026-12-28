@@ -23822,7 +23822,7 @@
   "waves.explore.card.elapsed": "{timeAgo} siden",
   "waves.explore.card.linkPreview.drop": "{host} · {dropTitle}",
   "waves.explore.card.linkPreview.gif": "GIF · {host}",
-  "waves.explore.card.noDropsYet": "Ingen drops ennå",
+  "waves.explore.card.noDropsYet": "Ingen Drops ennå",
   "waves.explore.card.viewAriaLabel": "Vis Wave {waveName}",
   "waves.explore.card.viewWithScoreAriaLabel": "Vis Wave {waveName}. {scoreSummary}",
   "waves.featuredFallback": "Utvalgt Wave",

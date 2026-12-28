@@ -23822,7 +23822,7 @@
   "waves.explore.card.elapsed": "acum {timeAgo}",
   "waves.explore.card.linkPreview.drop": "{host} · {dropTitle}",
   "waves.explore.card.linkPreview.gif": "GIF · {host}",
-  "waves.explore.card.noDropsYet": "Încă nu există drop-uri",
+  "waves.explore.card.noDropsYet": "Încă nu există Drops",
   "waves.explore.card.viewAriaLabel": "Vezi wave-ul {waveName}",
   "waves.explore.card.viewWithScoreAriaLabel": "Vezi wave-ul {waveName}. {scoreSummary}",
   "waves.featuredFallback": "Wave recomandat",

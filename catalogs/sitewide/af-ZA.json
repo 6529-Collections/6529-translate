@@ -23822,7 +23822,7 @@
   "waves.explore.card.elapsed": "{timeAgo} gelede",
   "waves.explore.card.linkPreview.drop": "{host} · {dropTitle}",
   "waves.explore.card.linkPreview.gif": "GIF · {host}",
-  "waves.explore.card.noDropsYet": "Nog geen drops nie",
+  "waves.explore.card.noDropsYet": "Nog geen Drops nie",
   "waves.explore.card.viewAriaLabel": "Bekyk wave {waveName}",
   "waves.explore.card.viewWithScoreAriaLabel": "Bekyk wave {waveName}. {scoreSummary}",
   "waves.featuredFallback": "Uitgeligte wave",
