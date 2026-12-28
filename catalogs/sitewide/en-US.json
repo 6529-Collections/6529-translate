@@ -7052,6 +7052,7 @@
   "dropForge.feedback.researchPhase": "Airdrop Research",
   "dropForge.feedback.resolveENS": "Could not resolve ENS name",
   "dropForge.feedback.resolvePayment": "Couldn't resolve the payment address ENS.",
+  "dropForge.feedback.scheduleUnavailable": "Mint schedule unavailable",
   "dropForge.feedback.scheduled": "Scheduled for {date}",
   "dropForge.feedback.statusAirdropResearch": "Airdrop Research",
   "dropForge.feedback.statusAirdropResearchHint": "Mint phases are complete. Research airdrop is next",
