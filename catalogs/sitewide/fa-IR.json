@@ -7037,6 +7037,7 @@
   "dropForge.feedback.resolveENS": "تبدیل نام ENS به آدرس انجام نشد",
   "dropForge.feedback.resolvePayment": "نام ENS واردشده برای آدرس پرداخت، به آدرس کیف‌پول تبدیل نشد.",
   "dropForge.feedback.scheduled": "زمان‌بندی‌شده برای {date}",
+  "dropForge.feedback.scheduleUnavailable": "زمان‌بندی مینت در دسترس نیست",
   "dropForge.feedback.statusAirdropResearch": "ایردراپ پژوهش",
   "dropForge.feedback.statusAirdropResearchHint": "فازهای مینت تکمیل شده‌اند. مرحله بعدی ایردراپ پژوهش است",
   "dropForge.feedback.statusCheckingOnchain": "در حال بررسی روی زنجیره",

@@ -7037,6 +7037,7 @@
   "dropForge.feedback.resolveENS": "Nuk u arrit të gjendej adresa e emrit ENS",
   "dropForge.feedback.resolvePayment": "Nuk u arrit të gjendej adresa e pagesës për emrin ENS.",
   "dropForge.feedback.scheduled": "Planifikuar për {date}",
+  "dropForge.feedback.scheduleUnavailable": "Orari i krijimit të tokenit nuk është i disponueshëm",
   "dropForge.feedback.statusAirdropResearch": "Airdrop për Research",
   "dropForge.feedback.statusAirdropResearchHint": "Fazat e mint-it përfunduan. Pas tyre vjen airdrop-i për Research",
   "dropForge.feedback.statusCheckingOnchain": "Kontroll onchain",

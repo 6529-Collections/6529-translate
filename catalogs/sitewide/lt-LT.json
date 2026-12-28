@@ -7037,6 +7037,7 @@
   "dropForge.feedback.resolveENS": "Nepavyko nustatyti ENS vardo adreso",
   "dropForge.feedback.resolvePayment": "Nepavyko nustatyti mokėjimo adreso pagal ENS vardą.",
   "dropForge.feedback.scheduled": "Suplanuota: {date}",
+  "dropForge.feedback.scheduleUnavailable": "Kaldinimo tvarkaraštis nepasiekiamas",
   "dropForge.feedback.statusAirdropResearch": "Išsiųsti tyrimų rezervui (airdrop)",
   "dropForge.feedback.statusAirdropResearchHint": "Kaldinimo etapai baigti. Toliau – airdrop siunta tyrimų rezervui",
   "dropForge.feedback.statusCheckingOnchain": "Tikrinama grandinėje",

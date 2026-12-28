@@ -287,6 +287,7 @@
     "dropForge.feedback.noResearch": "\"Research\" is the name of the recipient of this airdrop (compare \"Airdrop to Research\"). It is not an exploratory airdrop or research work.",
     "dropForge.feedback.publicSubscriptions": "These are the airdrops for subscriptions in the Public Phase. \"Public\" describes the phase, not the airdrops or the subscriptions.",
     "dropForge.feedback.researchPhase": "This is the airdrop that goes to Research, which is the name of the recipient. It does not mean studying airdrops or an exploratory airdrop.",
+    "dropForge.feedback.scheduleUnavailable": "Status on the Drop Forge Launch claim page when the calendar cannot provide a mint date. The claim details are still available.",
     "dropForge.feedback.statusAirdropResearch": "A status for the step in which NFTs are airdropped to Research, the name of the recipient. It does not mean studying airdrops or an exploratory airdrop.",
     "dropForge.feedback.statusAirdropResearchHint": "The next step is the airdrop to Research, which is the name of the recipient. It is not an exploratory airdrop or research about airdrops.",
     "dropForge.feedback.statusLive": "A status: the claim is published and active, and all its data match. It is not a live broadcast, and not the verb to live.",

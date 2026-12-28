@@ -7037,6 +7037,7 @@
   "dropForge.feedback.resolveENS": "Akukwazekanga ukuthola ikheli lekhwama legama le-ENS",
   "dropForge.feedback.resolvePayment": "Akukwazekanga ukuthola ikheli lekhwama le-ENS yokukhokha.",
   "dropForge.feedback.scheduled": "Kuhlelelwe {date}",
+  "dropForge.feedback.scheduleUnavailable": "Ishejuli ye-mint ayitholakali",
   "dropForge.feedback.statusAirdropResearch": "I-Airdrop Eya Ku-Research",
   "dropForge.feedback.statusAirdropResearchHint": "Izigaba zokushaya seziqediwe. Okulandelayo yi-airdrop eya ku-Research",
   "dropForge.feedback.statusCheckingOnchain": "Kuyabhekwa i-onchain",

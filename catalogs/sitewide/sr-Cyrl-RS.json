@@ -7037,6 +7037,7 @@
   "dropForge.feedback.resolveENS": "Није могуће разрешити ENS име",
   "dropForge.feedback.resolvePayment": "Није могуће разрешити ENS адресу за плаћање.",
   "dropForge.feedback.scheduled": "Заказано за {date}",
+  "dropForge.feedback.scheduleUnavailable": "Распоред ковања није доступан",
   "dropForge.feedback.statusAirdropResearch": "Аирдроп за Research",
   "dropForge.feedback.statusAirdropResearchHint": "Фазе ковања су завршене. Следи аирдроп за Research",
   "dropForge.feedback.statusCheckingOnchain": "Провера на ланцу",

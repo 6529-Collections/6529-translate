@@ -7037,6 +7037,7 @@
   "dropForge.feedback.resolveENS": "Tidak dapat mencari alamat dompet bagi nama ENS",
   "dropForge.feedback.resolvePayment": "Tidak dapat mencari alamat dompet bagi nama ENS untuk pembayaran.",
   "dropForge.feedback.scheduled": "Dijadualkan untuk {date}",
+  "dropForge.feedback.scheduleUnavailable": "Jadual minting tidak tersedia",
   "dropForge.feedback.statusAirdropResearch": "Airdrop kepada Research",
   "dropForge.feedback.statusAirdropResearchHint": "Fasa mint telah selesai. Airdrop kepada Research ialah langkah seterusnya",
   "dropForge.feedback.statusCheckingOnchain": "Menyemak Onchain",
