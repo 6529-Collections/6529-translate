@@ -1671,7 +1671,7 @@
   "approvals.review.title": "Saidia kuikagua",
   "approvals.status.asOf": "Kufikia {date}:",
   "approvals.status.mainnet": "Haiko kwenye Ethereum mainnet.",
-  "approvals.status.public": "Hazina ya umma ina msimbo, majaribio na ripoti sita za ukaguzi. Kwa ukaguzi wa saba, ni muhtasari pekee unaopatikana humo. {link}.",
+  "approvals.status.public": "Hazina ya umma ina msimbo, majaribio na ripoti sita za ukaguzi. Kwa ukaguzi mwingine uliokamilika, ni muhtasari pekee unaopatikana humo. {link}.",
   "approvals.status.publicLink": "Zisome kwenye GitHub",
   "approvals.status.reader": "Wathibitishaji wana msimbo wa kukagua idhini za miamala. 6529 Network bado haijawasha msimbo huo.",
   "approvals.status.reviews": "Wakaguzi ambao hawakuandika msimbo wowote walikagua toleo la kwanza mara sita na toleo hili mara moja. Halijafanyiwa ukaguzi wa nje.",

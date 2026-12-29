@@ -1671,7 +1671,7 @@
   "approvals.review.title": "Għin fir-reviżjoni",
   "approvals.status.asOf": "Is-sitwazzjoni ({date}):",
   "approvals.status.mainnet": "Mhuwiex fuq Ethereum mainnet.",
-  "approvals.status.public": "Ir-repożitorju pubbliku jinkludi l-kodiċi, it-testijiet u sitt rapporti ta’ reviżjoni. Għas-seba’ reviżjoni hemm biss sommarju. {link}.",
+  "approvals.status.public": "Ir-repożitorju pubbliku jinkludi l-kodiċi, it-testijiet u sitt rapporti ta’ reviżjoni. Għal reviżjoni oħra li tlestiet hemm biss sommarju. {link}.",
   "approvals.status.publicLink": "Aqrahom fuq GitHub",
   "approvals.status.reader": "Il-validaturi għandhom il-kodiċi biex jiċċekkjaw l-approvazzjonijiet tat-tranżazzjonijiet. In-Network 6529 għadu ma attivahx.",
   "approvals.status.reviews": "Ir-reviżuri li ma kitbux xejn mill-kodiċi rrevedew l-ewwel verżjoni sitt darbiet u din il-verżjoni darba. Ma kellhiex audit estern.",

@@ -1639,7 +1639,7 @@
   "approvals.flow.act.body": "The proof counts as the Safe's signature. The action still has to meet the network's rules.",
   "approvals.flow.act.title": "The network checks the action",
   "approvals.flow.label": "How an approval travels",
-  "approvals.flow.notLive": "For now, steps 1 and 2 work only on Sepolia, an Ethereum test network. Steps 3 and 4 are not live yet. The 6529 Network does not accept approval proofs.",
+  "approvals.flow.notLive": "For now, steps 1 and 2 work only on Sepolia, an Ethereum test network. Steps 3 and 4 are not live yet. The 6529 Network does not yet accept approval proofs.",
   "approvals.flow.notLiveLabel": "Not live yet",
   "approvals.flow.owners.body": "Enough of the Safe's owners sign, the same way they approve anything else the Safe does.",
   "approvals.flow.owners.title": "The owners agree",

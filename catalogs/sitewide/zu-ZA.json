@@ -1671,7 +1671,7 @@
   "approvals.review.title": "Siza ukuyibuyekeza",
   "approvals.status.asOf": "Isimo ({date}):",
   "approvals.status.mainnet": "Ayikho ku-Ethereum mainnet.",
-  "approvals.status.public": "Inqolobane yomphakathi iqukethe ikhodi, izivivinyo nemibiko eyisithupha yokubuyekeza. Ngokubuyekeza kwesikhombisa, kutholakala isifinyezo kuphela. {link}.",
+  "approvals.status.public": "Inqolobane yomphakathi iqukethe ikhodi, izivivinyo nemibiko eyisithupha yokubuyekeza. Ngokunye ukubuyekeza okuqediwe, kutholakala isifinyezo kuphela. {link}.",
   "approvals.status.publicLink": "Funda ku-GitHub",
   "approvals.status.reader": "Ama-validator anekhodi yokuhlola izimvume zokuthengiselana. I-6529 Network ayikayenzi le khodi isebenze.",
   "approvals.status.reviews": "Ababuyekezi abangabhali lutho lwekhodi babuyekeze inguqulo yokuqala izikhathi eziyisithupha kanye nale nguqulo kanye. Ayikaze ihlolwe ngokuzimela.",

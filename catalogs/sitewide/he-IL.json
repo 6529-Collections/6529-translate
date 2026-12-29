@@ -1671,7 +1671,7 @@
   "approvals.review.title": "עזרה בסקירה",
   "approvals.status.asOf": "נכון ל-{date}:",
   "approvals.status.mainnet": "הוא לא נמצא ברשת הראשית של Ethereum.",
-  "approvals.status.public": "המאגר הציבורי כולל את הקוד, את הבדיקות ושישה דוחות סקירה. מהסקירה השביעית זמין רק סיכום. {link}.",
+  "approvals.status.public": "המאגר הציבורי כולל את הקוד, את הבדיקות ושישה דוחות סקירה. לסקירה נוספת שהושלמה זמין רק סיכום. {link}.",
   "approvals.status.publicLink": "קריאתם ב-GitHub",
   "approvals.status.reader": "למאמתים יש קוד לבדיקת אישורי עסקאות. רשת 6529 עדיין לא הפעילה אותו.",
   "approvals.status.reviews": "סוקרים שלא כתבו אף חלק מהקוד סקרו את הגרסה הראשונה שש פעמים ואת הגרסה הזו פעם אחת. לא נערכה ביקורת חיצונית.",

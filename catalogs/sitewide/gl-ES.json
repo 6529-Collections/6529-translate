@@ -1671,7 +1671,7 @@
   "approvals.review.title": "Axuda a revisalo",
   "approvals.status.asOf": "Situación a {date}:",
   "approvals.status.mainnet": "Non está na rede principal de Ethereum.",
-  "approvals.status.public": "O repositorio público inclúe o código, as probas e seis informes de revisión. Da sétima revisión só está dispoñible un resumo. {link}.",
+  "approvals.status.public": "O repositorio público inclúe o código, as probas e seis informes de revisión. Doutra revisión xa rematada só está dispoñible un resumo. {link}.",
   "approvals.status.publicLink": "Léaos en GitHub",
   "approvals.status.reader": "Os validadores dispoñen de código para comprobar as aprobacións de transaccións. A rede 6529 aínda non o activou.",
   "approvals.status.reviews": "Os revisores que non escribiron nada do código revisaron a primeira versión seis veces e esta versión unha vez. Non tivo auditoría externa.",
