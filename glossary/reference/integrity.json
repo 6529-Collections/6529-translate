@@ -28206,9 +28206,9 @@
     {
       "id": "g15017",
       "locale": "de-DE",
-      "revision": "ba5260ab5ee9a5b81ae771e23be9db1b812de11033dd5f08be5ab56633ab3015",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "037013047da7b5b9fc011ab0be85615d2ffef6f332383c1c3022a35b6c6b36d2",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15017",
@@ -30796,9 +30796,9 @@
     {
       "id": "g15022",
       "locale": "de-DE",
-      "revision": "3336f5fefe1159fbf69cd0a4b151af8f47035da2bae4beae5f93c88cd75fd90c",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "c92a3103472a786dbe68c6783b7099ba40f969fbd58146c2c334a2c4b9940ebb",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15022",
@@ -34940,9 +34940,9 @@
     {
       "id": "g15030",
       "locale": "de-DE",
-      "revision": "705e9d3144d5239fe59ed4f023ee13c5ffd69b67be4cb02f1e070dd9dd122ce1",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "681d94a72769f170ef0c29f3a7c1b4ca96448bd7b04cc38ea67f6a88d1ba33b5",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15030",
@@ -38566,9 +38566,9 @@
     {
       "id": "g15037",
       "locale": "de-DE",
-      "revision": "e54f0b33fbc9ea5d5c8963402bda9f98f7752e986120806fdb72f97adb65b25f",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "fcf067503f94b61494253b7a35d6934f06e7887b1d4b6fcfcc9f8fc6d3b9a1de",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15037",
@@ -40120,9 +40120,9 @@
     {
       "id": "g15040",
       "locale": "de-DE",
-      "revision": "f2ff3cafa9ca8c70b63c908aa221367fe61cc5ea8b43b50c8ed27cfc3db1d224",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "6db4b5ba796124bfc6875cc881d24f969e7fcd445c93c87575445563b5b20f76",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15040",
@@ -43746,9 +43746,9 @@
     {
       "id": "g15047",
       "locale": "de-DE",
-      "revision": "3f94af94634b38f8eabd700874936f4aee135b810292dfa5b728458e6fd38d3f",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "7d484af47f5a735feac30a6834e75ada850db778da84f2bb44c1e48401ad30aa",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15047",
@@ -46336,9 +46336,9 @@
     {
       "id": "g15052",
       "locale": "de-DE",
-      "revision": "59ab547641476fca54201fc2a4aa288aede57becd6a7ed4feebbeb9a7654fa12",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "55cff7f2ee6dcee0f8a216659caa8f74c9c7d9e203c25199a36045703053c371",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15052",
@@ -47372,9 +47372,9 @@
     {
       "id": "g15054",
       "locale": "de-DE",
-      "revision": "9a13ebf839116571926733083ba6870595ddfa2b9b68c50b52231b35eadae3e9",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "1f836a6ca66c1271785f2bd92b3ede995bc04c1b428cb07b76af0630e1610f1d",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15054",
@@ -48926,9 +48926,9 @@
     {
       "id": "g15057",
       "locale": "de-DE",
-      "revision": "1cb3ed5620dfb7327a65bcc6c617982f4d10f7371b9439ef01d46c1c76cee0d2",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "4ae3dce3de05677a9577a8838b9d9b69389ece1dd1826c0cdb3acb0f594ebde1",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15057",
@@ -49444,9 +49444,9 @@
     {
       "id": "g15058",
       "locale": "de-DE",
-      "revision": "df3fb61e121c347c6509185b613a8e6000b62593f01fb3a77811cc9bc7d3525a",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "2973fce0b7cfa14385ab7b823214412c6b252a1e4b570b54e8709baef2833b2c",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15058",
@@ -49962,9 +49962,9 @@
     {
       "id": "g15059",
       "locale": "de-DE",
-      "revision": "1aba6c04d2738545bcac0d3c8d1d1ea6f07abadaadb7c1ecf904577079ef2861",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "bdc34e32d6ef9bb779eb324d5720d4059cc311c0f463830edc98b94c2cfab518",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15059",
@@ -50480,9 +50480,9 @@
     {
       "id": "g15060",
       "locale": "de-DE",
-      "revision": "b3f0206abe07a3dffd7c47e2ccdf4fd8315da737e80e203cfe4dcf673bf3ae43",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "cfd74cef390d949f82669bbaa17c83d7aa739f084bb9a7e2f39047e40bf5b7c0",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15060",
@@ -51516,9 +51516,9 @@
     {
       "id": "g15062",
       "locale": "de-DE",
-      "revision": "355fde44288e36cf4676450a9d9938f5cc57bd19a4b34ba17caa2b5e1e4569a6",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "f26f070c370aa49477e66ba04c7d66bff84f69d6fe006c4d0ae7a75fd95abf45",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15062",
@@ -52034,9 +52034,9 @@
     {
       "id": "g15063",
       "locale": "de-DE",
-      "revision": "0dc92472fd1bd1aa3a197216e4625df896a06355f58eb017aa59b5dc42e4e01b",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "91dee3ec538250ecc965f21a00b9b7604bf27463b655b26e057583ff302bd7e6",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15063",
@@ -52552,9 +52552,9 @@
     {
       "id": "g15064",
       "locale": "de-DE",
-      "revision": "5a8207b4e6ead103c1d9a66d53197e9ca12738bb3958282962a60dccab99ca90",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "98890fb5479a8450935afc8c72447be14175d45206f5cf60329f9c64f9b7d95b",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15064",
@@ -53588,9 +53588,9 @@
     {
       "id": "g15066",
       "locale": "de-DE",
-      "revision": "bf2b4344bee29cac10423fa3e420e1c3a1b44598d922ae1b77938fccb74850ec",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "44729776be98ceebf6c08001bbcb995bffbb8059a0490d06997045c1831478bb",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15066",
@@ -54106,9 +54106,9 @@
     {
       "id": "g15067",
       "locale": "de-DE",
-      "revision": "5d2e5cf8ad2e36d9324d596a9ff7bc65a3adfee2b98cd611ddc986a9796a8c92",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "670cd2d73def6143643a513c43d1970a0de801f53776a57e1da7adf3be0037e3",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15067",
@@ -54624,9 +54624,9 @@
     {
       "id": "g15068",
       "locale": "de-DE",
-      "revision": "39cab3938a4e49e5b9909c4afb1b80321b71180607e7ebd92c8a8d5a7651a5e2",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "75fc610b6e1444e46e33f602558a63fcac0960908b9c047ae81d1a2eec6698c9",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15068",
@@ -56696,9 +56696,9 @@
     {
       "id": "g15072",
       "locale": "de-DE",
-      "revision": "6e4f4c8c88fdb84b32299e4e49a80d5f4bf68419f821ce68c6997d006b3cbb92",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "f986853e7a0ff929863f05ad7a92da8b155c54fb22f0436f55c0d9fa1296bfa9",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15072",
@@ -57214,9 +57214,9 @@
     {
       "id": "g15073",
       "locale": "de-DE",
-      "revision": "c208e1f090815c2adcfe9cb8c97609618f41f64896c3a666a03e88a3662044ec",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "761ba24ebc5873c02dc5bcd1d0b7ec0a1801509a745aec1d1ddca0f069f06e3f",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15073",
@@ -57732,9 +57732,9 @@
     {
       "id": "g15074",
       "locale": "de-DE",
-      "revision": "ef387dedc37c8742654ff7a4f20076aadb9dbd768c214af91a52c0c1969b1d77",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "7602d4d78819adaa8a110a3fadde72814483951e954efe66890773d3f3991066",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15074",
@@ -59286,9 +59286,9 @@
     {
       "id": "g15077",
       "locale": "de-DE",
-      "revision": "567349e78bf6cb39541a274bef1ac0f1cfe9c0017d76d98d9cbf1647980a6c59",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "cac3664f8045bf5fe26b9f51615128e0543406c043f6d923dd2692d24a7d9edb",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15077",
@@ -59804,9 +59804,9 @@
     {
       "id": "g15078",
       "locale": "de-DE",
-      "revision": "cdd214fef4709b37efd0bf1acd83a50524aa7f3c6acff0f28b69f25b63ffd58a",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "5ad63d59a2ee9bfb64776fc9ae9a0db9f924ff32b4ff7bad99666f6a59d17671",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15078",
@@ -60322,9 +60322,9 @@
     {
       "id": "g15079",
       "locale": "de-DE",
-      "revision": "f600c4aaae68876567621ddea849c869e2056a79f4ec4383d9b2a8afbb4d384a",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "a868ba311d2fa7c86d64afc100bf7fe125332b401650f0b122348de528dd2684",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15079",
@@ -60840,9 +60840,9 @@
     {
       "id": "g15080",
       "locale": "de-DE",
-      "revision": "5c9dd5208822669deba1cd54981e1c8294db170be8dab46b0e910ce96795cdf0",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "8b26a8081fa164eb64547812b5a2e89e6df71dbce4560fb0a508de205a8d00b0",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15080",
@@ -63430,9 +63430,9 @@
     {
       "id": "g15085",
       "locale": "de-DE",
-      "revision": "0ba78a2ac530677974dba8e9358bb0771fa71a423b8ebeaa9703a9379ced0642",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "af521463162e5feaf3b7c9ab36c90bed8c8b7913bc28197fab21bac7a1bf51a5",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15085",
@@ -66020,9 +66020,9 @@
     {
       "id": "g15090",
       "locale": "de-DE",
-      "revision": "4a09f435f45d08ae063e61ccb0b5feb39368c2163002fe194d015b74a673f411",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "0cb40393133f8a477e5394c3b66c6c9c9dbe7f4c5b7b27f5b17802d0ae3aa02e",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15090",
@@ -66538,9 +66538,9 @@
     {
       "id": "g15091",
       "locale": "de-DE",
-      "revision": "01b5e62a15c02e2aee9574183c306082866d1168f86e3cbb313661f617eb3274",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "1b0fa284e63c9cab77e0673267e4141eb007fb633b808e2b2369c45cb3ed4ef9",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15091",
@@ -68610,9 +68610,9 @@
     {
       "id": "g15095",
       "locale": "de-DE",
-      "revision": "109b0a1e1bab9b48aafc14e66d702d95d65696238023358c02781575163e876e",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "a15417ef023013fcfddad345f8819a6b824b273ceaff656e39f005217423b20c",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15095",
@@ -69128,9 +69128,9 @@
     {
       "id": "g15096",
       "locale": "de-DE",
-      "revision": "828df62490ef70417755f117dea83a3841d441b30dcd091f99f055fefd1ae105",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "f65c13c13e7a9dc146b1c43d55953b1799b39441a4626e54109d4166dcaa96df",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15096",
@@ -75862,9 +75862,9 @@
     {
       "id": "g15109",
       "locale": "de-DE",
-      "revision": "b1f02f4bdb2d2d861de9273182e040603d9d794f0f257cc591861bd1224c986d",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "7de09654b7f39515c74b6c6958b4aa68aa1de8dffb822cf4f2edb40488379f65",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15109",
@@ -76380,9 +76380,9 @@
     {
       "id": "g15110",
       "locale": "de-DE",
-      "revision": "81dc682b47dec4c3dc28de30d5010a1d68727389680c0da1c7963db85a4f854f",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "ed61f35c75b2015c0d1e471914c1b43f62f7d2951ada205ca284408ac8e5c72d",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15110",
@@ -76898,9 +76898,9 @@
     {
       "id": "g15111",
       "locale": "de-DE",
-      "revision": "6dbbbc00235b3f7b37e8705182a1e5a2e69eecd2ade13da9a2e594fbca09062e",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "209a11368d50fbc4246837f093747ffc53d1dcd493e03612bd7688fd6aeaf4f7",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15111",
@@ -79488,9 +79488,9 @@
     {
       "id": "g15116",
       "locale": "de-DE",
-      "revision": "7ee7fd3c77f550dad55c29d716b1be3ac71081cc0e1203c5fd230012b36d518c",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "b4077909dd741b20ad068897ed7f53de4ac2f7b8f29af7dc17913c5d133cc9e5",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15116",
@@ -83632,9 +83632,9 @@
     {
       "id": "g15124",
       "locale": "de-DE",
-      "revision": "e1df9a1b9109bf6971a167afcccb24c1e251d17a79e3d2d67b9f5653ce57aa75",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "c47098f9e5e4018021631bbd35f9b2a77263c5a0ffc99e3386e61400eea6e40a",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15124",
@@ -89330,9 +89330,9 @@
     {
       "id": "g15135",
       "locale": "de-DE",
-      "revision": "d12e2959d3b797d59e945068ece964933da38081ff0d9dcd6b9b1ffcb5d23771",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "f96032ce6a1b4dc87687dd9db238994e546416fa6ff616465b57a572e186e241",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15135",
@@ -90884,9 +90884,9 @@
     {
       "id": "g15138",
       "locale": "de-DE",
-      "revision": "e7ccba90a2d9f9ce11f7970d0f9e6d1f2928d20686626c03314e8d407a8fbf49",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "6ac28e8b4c462dd42db2f5d176907b31aa94851911ed3b8971da66c44559a24b",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15138",
@@ -92956,9 +92956,9 @@
     {
       "id": "g15142",
       "locale": "de-DE",
-      "revision": "2ddd534cc66fcfe3495b9637a1be496f4b402c9f665d256077c4f729927f072a",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "271783420c5b3816c79370970df2aa5f6045b2e4129d2450dd00953efba66b55",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15142",
@@ -96582,9 +96582,9 @@
     {
       "id": "g15149",
       "locale": "de-DE",
-      "revision": "d7e45004acd1d63a3aa5c6a6754051e2aa5720841876e2648724c508d53df880",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "98748b4be1b682439243b60ca1ef67b70c49c85f7e23ef7f6bd92d3b7cb26322",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15149",
@@ -97100,9 +97100,9 @@
     {
       "id": "g15150",
       "locale": "de-DE",
-      "revision": "f171c5112e9d6532df39947ce47e951ef7596d570db19d0c319b030e0ff304c1",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "1ccdf8ca36018dc0be643e1bef7deb308a8f4db118bf57f1dcd3b11121f32cd2",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15150",
@@ -97618,9 +97618,9 @@
     {
       "id": "g15151",
       "locale": "de-DE",
-      "revision": "fc814659c52f8ae2730a7534e4c27a4dddf8025779b80a228bef38eb9b4fd3f7",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "621c97290fc2429804e8c8994b361c2fc3517e8eeaca6d97243a05c19def4286",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15151",
@@ -98654,9 +98654,9 @@
     {
       "id": "g15153",
       "locale": "de-DE",
-      "revision": "d8092280ce6118c9675687ef0fb52d82437f2e9fc84c655d14bdd96c70720f46",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "07a76aff6bf04574354226c777d5eee73644115b148b7a3ad06600039902dbb4",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15153",
@@ -99172,9 +99172,9 @@
     {
       "id": "g15154",
       "locale": "de-DE",
-      "revision": "2e691e1c5584e0ce52f5b726c8194a79ee4e9edf6533ddf69c3650fb40eba61d",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "ba7d501a89ec4e9a2ac5275832c9f44a63dd41f3ef8382564baccd7a2a9c2268",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15154",
@@ -99690,9 +99690,9 @@
     {
       "id": "g15155",
       "locale": "de-DE",
-      "revision": "7e4926987af50a381e37925a5c16a163dba55d887a062a3b4bf289224c2f5dfe",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "0515a8d75e921f3416faeed5be7c5a2332283cff463a8b643374f438e7e0f8f3",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15155",
@@ -103316,9 +103316,9 @@
     {
       "id": "g15162",
       "locale": "de-DE",
-      "revision": "c2b7a9028fb34e55aaf99abca820340754c961bb6508f64a1321e7d42db2c434",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "69751d75ca39a5ab00e0d981ac103ce39cb34ca3ab13f96b6b4a80b16ccf29fa",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15162",
@@ -104352,9 +104352,9 @@
     {
       "id": "g15164",
       "locale": "de-DE",
-      "revision": "a8be979295326d4109895185560107f87dfc8d83224714696b9e9ff925412be1",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "e0f1814a3ea784f235bc2dfa78099e9f56007c0c5aae4376672fc6dec1b83ba3",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15164",
@@ -104870,9 +104870,9 @@
     {
       "id": "g15165",
       "locale": "de-DE",
-      "revision": "1221f01150c6a7d1e0094a3569436bddf17dc9ff8b11df063138dec68b9632c2",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "299a0ecf646c7374ca670d0fc86b266b600f90434d12e9856f30425f770beb62",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15165",
@@ -105388,9 +105388,9 @@
     {
       "id": "g15166",
       "locale": "de-DE",
-      "revision": "e9a33616b730e1d573d362f5f6b4c9bfd6a93d726c29011af5f5bda0b1d48c78",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "1e2f9de4418607d8ed8f49c76e01444694753c2776cdbdb8c7559eadda93e376",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15166",
@@ -105906,9 +105906,9 @@
     {
       "id": "g15167",
       "locale": "de-DE",
-      "revision": "55a401b7649e81736465c86b8dd548328849b875b5bbe1dc50d9468018013b5a",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "f70d44a55adbe0a5b4f966f28881d40a8ce66a43a497b8d4483deed8ed7a12d4",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15167",
@@ -106424,9 +106424,9 @@
     {
       "id": "g15168",
       "locale": "de-DE",
-      "revision": "ed98f81209b5990f47782a319a02afb95630a008e84ab67139d63b192bd077f6",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "ee8f8f9d24afd062c5d909d8d37a947ef929f17ab4ba712d130e0997b1d75fa9",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15168",
@@ -106942,9 +106942,9 @@
     {
       "id": "g15169",
       "locale": "de-DE",
-      "revision": "a4bb63ffbab757fe51827d8537e66e286728af6319cb3b60a52348c805cfc6e0",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "a19b909de42137421ecb7416e1f0f59f259b24c9c721068bec7cb135682d6fa8",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15169",
@@ -110568,9 +110568,9 @@
     {
       "id": "g15176",
       "locale": "de-DE",
-      "revision": "60c7525ba2cbeb0cf83f48af9cce7f391c1614729620bd0ceed2a06a1b22dc61",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "1469c4a450b9f9aae27ee3f206dcafbe5e02e3cf35464356cbe459f786b548f9",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15176",
@@ -111604,9 +111604,9 @@
     {
       "id": "g15178",
       "locale": "de-DE",
-      "revision": "79b4fb35d9f14960fdf07476b8ec4b3638d2cc24b38566e6977d6e9beb9cdd54",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "d3d5067308313baffd3b04ce4bf4263aade69871908421c77addfbb235fa387d",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15178",
@@ -112122,9 +112122,9 @@
     {
       "id": "g15179",
       "locale": "de-DE",
-      "revision": "544cc12d24170ad01e620a1348b7ca6eb17f77937a336dc2317529d681b58ca7",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "bec3e4a218eb4824153d83c13ffb734be5caecea8aba0ea06d9253dab7c3a98c",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15179",
@@ -113158,9 +113158,9 @@
     {
       "id": "g15181",
       "locale": "de-DE",
-      "revision": "f34a1ad543cf8fcc4040ae2d569cfb386d0ad1537962f82e2e4eff8cc8285040",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "3c1e1e7f26e51c67cfae18027dd708eeb1698ec2f9e9cef5c5993376d9811219",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15181",
@@ -113676,9 +113676,9 @@
     {
       "id": "g15182",
       "locale": "de-DE",
-      "revision": "d9286831eb6a890dba313a1c2195d537d9137c08adcdf1a138e2502fabfb542e",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "f93f9c099613756f55285c4e415e1f44e099790bbef044c04034b14980602c36",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15182",
@@ -114712,9 +114712,9 @@
     {
       "id": "g15184",
       "locale": "de-DE",
-      "revision": "016c99f4aee5882d0138586edb40c9f8ecfdc1005e31939ea61cfbcdb863b33e",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "e505df2961e0d3ba04772da3ef22037e92d9022544f221b2bee44cf725e7eb60",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15184",
@@ -115230,9 +115230,9 @@
     {
       "id": "g15185",
       "locale": "de-DE",
-      "revision": "0979e78ebf395fb68b8c40ad2e7303080591937fa1a62337a6a6d3ec9ae186eb",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "90eed3308a3b4ff74d2d52096d583f997ee08e13bb893eee2c0dfb7f0fde2b96",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15185",
@@ -115748,9 +115748,9 @@
     {
       "id": "g15186",
       "locale": "de-DE",
-      "revision": "80785d9c611e492798d56abbf6af3f0fa978efb7649138c797f4d944ef0388fe",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "d1564f4d7ab6249a60ce8180a89b6573c296a96b61aa839bea8948479470c133",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15186",
@@ -117820,9 +117820,9 @@
     {
       "id": "g15190",
       "locale": "de-DE",
-      "revision": "59998b4ac206f3266920fed788a60795a25b1ce632efcc37d64e65a3378dea1f",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "cfe2f134e2794e42a48be49129bce0cc9c664c5633c1d59abcce3044cc3cd27f",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15190",
@@ -119892,9 +119892,9 @@
     {
       "id": "g15194",
       "locale": "de-DE",
-      "revision": "234e2cd3073839a8fde69085bce213e042388b59ba66157602f588af944e3fbe",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "71a5b7b0ceeeb1818194454537e49356ad64845b12bfce307b8dc6946ef22245",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15194",
@@ -122482,9 +122482,9 @@
     {
       "id": "g15199",
       "locale": "de-DE",
-      "revision": "f6eeed96073f850736422b750cfbdcf52e85047bfd00b2c4e54e4019adeb435c",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "96b08ed3133715f01cc91ecde879db1125f5910e8480461fde150af4356c4ddd",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15199",
@@ -125072,9 +125072,9 @@
     {
       "id": "g15204",
       "locale": "de-DE",
-      "revision": "461918bc0f84e9b4294cd8f08b3c917655f84dea2a6b4ce3fda4251e8f941d73",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "3f2a553f02a3c34b5ac22444dc171c4f4c6e7a3aceeafc286ac37e6f2d795a58",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15204",
@@ -125590,9 +125590,9 @@
     {
       "id": "g15205",
       "locale": "de-DE",
-      "revision": "f6ae5a46f19d10df7e3608f3eb117758619cd025ed66b9525895ffa0773054ea",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/948"
+      "revision": "9bf7827e03aed908159140833c2a329013cab0588ee4082caf4520648b6beda6",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15205",
@@ -278400,9 +278400,9 @@
     {
       "id": "g15453",
       "locale": "de-DE",
-      "revision": "3902e9e20573442e7a0c4f601d1713b024025488b28413622110a2fb8db8a37d",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "e62d14d46a486f197b7478a4194498b948eca876949fe780ff444829590a9af4",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15453",
@@ -279954,9 +279954,9 @@
     {
       "id": "g15456",
       "locale": "de-DE",
-      "revision": "8be826c400a94cae5a3b90c87ca9f934872d2b6acafbfebcb1df93275ffa751e",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "04312eba3f39739c21d6e31c832bdbaa61e3e64541d879d48ee74b1a9d6dfb56",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15456",
@@ -283062,9 +283062,9 @@
     {
       "id": "g15462",
       "locale": "de-DE",
-      "revision": "e4a087b73432bfabd57a42a9a15cb493af3df60cc98842f660453e748cac5a02",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "0264578a91a08519734c586c380f40370716222c7f5fb5161b78e2a17e8e7e86",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15462",
@@ -284098,9 +284098,9 @@
     {
       "id": "g15464",
       "locale": "de-DE",
-      "revision": "06cde5fdd81d84a095894433c4da1f70f74e5ce7fb98fc832743e09fd9f62d4c",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "5d18acd76b6f297c7b3fdd91a58bc89c92f0c6d86d8f67713b3cab00ab31b50a",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15464",
@@ -287724,9 +287724,9 @@
     {
       "id": "g15471",
       "locale": "de-DE",
-      "revision": "fa99b566e0cc95e3587360b8f9692964fe37f97805c23cd99a89c46f509b0507",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "a448fe21afcc6141a3e952443416f0c9c4a68167b78d981343c6e399e58fe691",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15471",
@@ -288760,9 +288760,9 @@
     {
       "id": "g15473",
       "locale": "de-DE",
-      "revision": "130fa095b29320df4ba8fa1354e0db72fcbff4c544516f87e610d49bea47562e",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "6c439d4e4f28229e1be19d3e4986097e80e58777e477de1e5cda18a1c8399615",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15473",
@@ -292386,9 +292386,9 @@
     {
       "id": "g15480",
       "locale": "de-DE",
-      "revision": "f6f93f97f52628f9e5e49ca5f8254f352e7ccc599b85864465b54e56ee52e258",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "fd96d5d51960d6af09c1633db9179bef0a3134beb739371139df8dae1a5f1112",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15480",
@@ -293422,9 +293422,9 @@
     {
       "id": "g15482",
       "locale": "de-DE",
-      "revision": "dd7d82d68242fa1dbc24396772cc94d3514d4e3c51efdbbf9990a3520da7d2cf",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "15dd953b0da8f713f22cfab5547c26dc3d54e3e7d19e8e852ea6cb4a8c8c3d93",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15482",
@@ -294976,9 +294976,9 @@
     {
       "id": "g15485",
       "locale": "de-DE",
-      "revision": "32567de5939f5f9b79f592ba6359dadcae45f21981c8016501182a93839da8ce",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "77364e6f1252143cdaf63bba6411ed77028ae1cc9bee5c544c18943f9d4459ec",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15485",
@@ -298602,9 +298602,9 @@
     {
       "id": "g15492",
       "locale": "de-DE",
-      "revision": "b04a472eb282f4432ed3ab93943d4498f183e748de344c0dd8c9b77fc1d3e1b4",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "4906a3f420a1ce7628167090c105e46e57ec797a27e8c00a1efc0f1075393492",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15492",
@@ -303264,9 +303264,9 @@
     {
       "id": "g15501",
       "locale": "de-DE",
-      "revision": "513ba7ab54a7b2ae521f8f0d47bfbc5dbfbf262cc07e18a18c6835e5f182ad52",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "8b76a9aea8cb8f614580bcf9bc78dcfa6558ffbdbb51da4aba9b7c91a60d958f",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15501",
@@ -304300,9 +304300,9 @@
     {
       "id": "g15503",
       "locale": "de-DE",
-      "revision": "9a753f45567463add39908c26d5d6df01a060a63e4b769146c081246b5f5eda2",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "067e5551d6ef06e837c1bc1cbeff2c4dec5d12cb651b466c37d92e15931360ba",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15503",
@@ -305854,9 +305854,9 @@
     {
       "id": "g15506",
       "locale": "de-DE",
-      "revision": "4693a84479b6e70bc56bb1f108504849e5f1b5046d123852160dbc8714ca208f",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "e36018760c08b6028eecf612684d74ad4e6b5795b137dfd705ad9b3ff03e776c",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15506",
@@ -306372,9 +306372,9 @@
     {
       "id": "g15507",
       "locale": "de-DE",
-      "revision": "9ba90ef3eaeb70a3a900d6768304ff9a3461052f28dd84bd81e60c7342fd8f67",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "7d6dacbe514f2760876f2c7ac8a194fb268476498b5a88e0ec75feb6678ea680",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15507",
@@ -306890,9 +306890,9 @@
     {
       "id": "g15508",
       "locale": "de-DE",
-      "revision": "e273c8a38096530b1c0dd4761e424413b7d0ef6a548cbeec229989656ab567c5",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "8d9d37153e0992b2b3b6ef3e9fd1a888e487ecf5b6542fb37022ea689c948391",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15508",
@@ -309480,9 +309480,9 @@
     {
       "id": "g15513",
       "locale": "de-DE",
-      "revision": "d15902583ca7aa17bf8856bc7e2aa9abf9039956a5536cc74fad33e0ed901d59",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "8040b68d7dd93117890ffb6132697a3a0eab18f11add39d2a8cbc609d789a9c6",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15513",
@@ -309998,9 +309998,9 @@
     {
       "id": "g15514",
       "locale": "de-DE",
-      "revision": "6c76c8d25431b087eed4114a43ebd3e617dfe43d001cddb3635e5bdbbd0ab7d7",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "2f6b456176974b1c629d86cdb594d1a095659ba6eb4ff1a0ff5c0b2d5002c5d9",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15514",
@@ -311552,9 +311552,9 @@
     {
       "id": "g15517",
       "locale": "de-DE",
-      "revision": "44a7356ae67c50794bec686d57164233d423db17e93f52d035858b82f48752e5",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "3aeef2458d852eaf24ec0f0da9837aa67de79bef6cd59b7169dbbcde809e8e5f",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15517",
@@ -312588,9 +312588,9 @@
     {
       "id": "g15519",
       "locale": "de-DE",
-      "revision": "0467a3fb0564bd82a18d6f37147d83d88155b63c0fbc6000e9bc1994508d64f3",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "d024685ebcaf97a4251bea66a75c1733965281fe5328836a5e740276b2cff4a5",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15519",
@@ -314142,9 +314142,9 @@
     {
       "id": "g15522",
       "locale": "de-DE",
-      "revision": "76dbc039cfd0ad35d02dbc5f7f08463202a85303d30df0cb064d45e0658533ac",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "3adac46f99c721e53bab7e2dabe71ffaa73b89d475b62de5ee0cbc4fb0f3d35a",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15522",
@@ -314660,9 +314660,9 @@
     {
       "id": "g15523",
       "locale": "de-DE",
-      "revision": "91fbd72375ec80ce01b9325e10e678e0dd9951ff5e6cf3bb342e79435f8ebcb1",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "1e612216173c65602f349272f5f171fe88ff922b6a6cb43c3450a37c0765b149",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15523",
@@ -315178,9 +315178,9 @@
     {
       "id": "g15524",
       "locale": "de-DE",
-      "revision": "76d43d87f42dbfd1fd3107bab3149ca718da493a6caeb4f2027c88e2858e1555",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "579f2eb93e9d2c6c5e69633a47509cd6038f37dc0df8b0566b6579548554950a",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15524",
@@ -318286,9 +318286,9 @@
     {
       "id": "g15530",
       "locale": "de-DE",
-      "revision": "add590693fbaf8768e0f573ba7a17739d2fce9b50501df3846bf6e4d5257f9c0",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "4b99ae21fa44b299cab7f2bc925ea2e9b6ead31848e99bd367068aeeb5b54fd5",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15530",
@@ -318804,9 +318804,9 @@
     {
       "id": "g15531",
       "locale": "de-DE",
-      "revision": "0e7edf4cd69e865d8d8b419393482062d8fe64febd6f0481ce6b8b8aba5a291d",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "c2dc7893f8d42f5c55a67acf98305c4b49fd0f281c08372c6159a38377d6f727",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15531",
@@ -319322,9 +319322,9 @@
     {
       "id": "g15532",
       "locale": "de-DE",
-      "revision": "6168a62b44879fe55f7713fec4fb52b0ab5ebfde352f767192c6c454c752adf9",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "bbe97e180ec051d776e3937d8ea08594b3bbc584e63ac452ab4d878e9eaf97e5",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15532",
@@ -319840,9 +319840,9 @@
     {
       "id": "g15533",
       "locale": "de-DE",
-      "revision": "c3d3db93753c2367f33c767244385427c5f2308143ed9afa942d665f2bacb473",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "7489afb6558d6eee054f2a2319dd8f9604d5b03b5680a1c5d88a9da922810115",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15533",
@@ -320358,9 +320358,9 @@
     {
       "id": "g15534",
       "locale": "de-DE",
-      "revision": "27bd8a5f733673147c4e2c349e9c9c77daf9fbfd75d793a1a0443e4f92f2bd98",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "815ea90b20636299b48453c0a32d72c9e4c6a95e9f70bd46bc18ee713bc213f6",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15534",
@@ -320876,9 +320876,9 @@
     {
       "id": "g15535",
       "locale": "de-DE",
-      "revision": "c58abef7b394c44f883113bc4fa58d4d83c032baad6a44de285e3a1b627903f1",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "4bb6be263faf4d1a2be2d17cd66b110b10c0b9c6580189cec18c4500deb62ee3",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15535",
@@ -321394,9 +321394,9 @@
     {
       "id": "g15536",
       "locale": "de-DE",
-      "revision": "302fd777a3daefb20cf20bbd79c6107dc4226c0132e7c6c565af1ff7841c900e",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "f31d3e294efb7a798d0b701b34f4a99a0d0741318d4e7cf9f970fd5717cd6a52",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15536",
@@ -324502,9 +324502,9 @@
     {
       "id": "g15542",
       "locale": "de-DE",
-      "revision": "66b89f8f3e9900e33ecaed8385b3b56ef87069e84e8659a4583d6d7d592e0168",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "0a08a050bc6a615f94f82510d1229bf3496c9627d13314a45c5cf6ea8bfb6fc3",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15542",
@@ -328646,9 +328646,9 @@
     {
       "id": "g15550",
       "locale": "de-DE",
-      "revision": "e8422523d15bd94b89e317c86fde5b588b859ccb8bf9c2bf7ea40958af58dafe",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "5ca21bde3204d3177b869b2789d598f75f5b1df0c99954698b35e1dd2b485288",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15550",
@@ -329682,9 +329682,9 @@
     {
       "id": "g15552",
       "locale": "de-DE",
-      "revision": "86a19cb021f246765a8372104bd4c67734bf28eb03637c4521b42f8b7cd26461",
-      "method": "dual-model",
-      "pr": "https://github.com/6529-Collections/6529-translate/pull/999"
+      "revision": "8986d4e7a0047152d886bb8f00a182dd2c7caf0f211de555b1ecec7c5fa80195",
+      "method": "back-translation",
+      "pr": "https://github.com/6529-Collections/6529-translate/pull/1166"
     },
     {
       "id": "g15552",
