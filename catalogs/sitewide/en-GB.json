@@ -2293,6 +2293,7 @@
   "waves.mobile.profileFeed.subtitle": "Featured drops from profile waves",
   "waves.mobile.profileFeed.title": "Profile Waves Feed",
   "waves.myVotes.doneSelecting": "Done",
+  "waves.myVotes.editVote": "Edit vote",
   "waves.myVotes.maxRating": "{label} {value}",
   "waves.myVotes.select": "Select",
   "waves.myVotes.sort": "Sort by",

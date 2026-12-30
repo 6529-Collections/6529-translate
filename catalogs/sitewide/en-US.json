@@ -24271,6 +24271,7 @@
   "waves.myVotes.deselectAll": "Deselect all",
   "waves.myVotes.deselectForReset": "Deselect {title} from vote reset",
   "waves.myVotes.doneSelecting": "Done",
+  "waves.myVotes.editVote": "Edit vote",
   "waves.myVotes.empty": "You haven't voted on any submissions in this wave yet.",
   "waves.myVotes.inCredit": "in {credit}",
   "waves.myVotes.limit.maximum": "{label} is {value} {credit}.",
