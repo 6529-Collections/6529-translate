@@ -80,7 +80,9 @@ test("Each language has complete controls and topic names", () => {
       "site/strings/" + (tag === "en-GB" ? "en-US" : tag) + ".json",
     );
     assert.deepEqual(Object.keys(dict), Object.keys(strings));
+    const slots = (s) => (s.match(/\{[^{}]+\}/g) ?? []).sort();
     for (const [key, s] of Object.entries(dict)) {
+      assert.deepEqual(slots(s), slots(strings[key]), tag + " " + key);
       assert(
         typeof s === "string" &&
           s === s.trim() &&
@@ -102,7 +104,7 @@ test("Each language has complete controls and topic names", () => {
   );
   for (const name of ["views", "app"]) {
     for (const m of text("site/" + name + ".mjs").matchAll(
-      /(?:\bt\('([a-zA-Z]+)'\)|strings(?:\?\.|\.)([A-Za-z]+))/g,
+      /(?:\bt\(["']([a-zA-Z]+)["']\)|strings(?:\?\.|\.)([A-Za-z]+))/g,
     )) {
       assert(strings[m[1] || m[2]], "Missing " + m[0]);
     }
