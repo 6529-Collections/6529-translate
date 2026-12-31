@@ -86,7 +86,10 @@ function* parts(m) {
 // Each physical line holds one complete entry, so Git can display a focused diff.
 // Parse lines independently to catch duplicate IDs before JSON.parse hides them.
 function records(path, keys) {
-  const rows = read(path).trimEnd().split(/\r?\n/);
+  const text = read(path);
+  const body = text.trimEnd();
+  assert(!/[^ \t\r\n]/.test(text.slice(body.length)), path);
+  const rows = body.split(/\r?\n/);
   assert.equal(rows.shift(), "{", path);
   assert.equal(rows.pop(), "}", path);
   assert.equal(rows.length, keys.length, path);
