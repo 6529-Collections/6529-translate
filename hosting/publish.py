@@ -69,16 +69,33 @@ def publish():
         with urllib.request.urlopen(f"https://{domain}/version.json", timeout=15) as response:
             require(json.load(response)["commit"] == target, "Check public version")
 
+    missing_receipt = False
     def publish_and_record(target, old):
+        nonlocal missing_receipt
         invoke(target, old)
         if publication and target == sha:
             current = outputs()
             require(current["ReleaseId"] == sha, "Release changed before recording publication")
             history.record(boto3.client("s3"), current["Bucket"], *publication)
+        elif target == sha and old == sha:
+            if not history.check_receipt(domain, sha):
+                missing_receipt = True
+                print(
+                    f"::warning::Publication receipt assets/publications/{sha}.json is missing. "
+                    "Readers on /updates will see an error until a receipt is written or a new release publishes.",
+                    flush=True,
+                )
 
     deploy(sha, previous, publish_and_record, live)
-    Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf8").write(
-        f"Verified [production](https://{domain}/version.json) at `{sha}`. Previous release `{previous}`.\n")
+    summary = f"Verified [production](https://{domain}/version.json) at `{sha}`. Previous release `{previous}`.\n"
+    if missing_receipt:
+        summary += (
+            f"\nWarning: publication receipt `assets/publications/{sha}.json` is missing for this "
+            "history-enabled release. Readers on `/updates` will see an error until a receipt is "
+            "written or a new release publishes.\n"
+        )
+    with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf8") as handle:
+        handle.write(summary)
 
 
 if __name__ == "__main__":

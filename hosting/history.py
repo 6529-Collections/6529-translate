@@ -92,6 +92,26 @@ def prepare(domain, previous, target, s3=None, bucket=None):
     return {"commit": target, "previous": previous, "repository": repo, "changes": changes}, prior
 
 
+def check_receipt(domain, commit):
+    if not SHA.fullmatch(commit):
+        raise ValueError("Invalid commit")
+    index = get_json(f"https://{domain}/assets/{commit}/index.json")
+    if index.get("commit") != commit:
+        raise ValueError("Invalid release index")
+    if not index.get("historyEnabled"):
+        return True
+    try:
+        receipt = get_json(f"https://{domain}/assets/publications/{commit}.json")
+    except HTTPError as error:
+        if error.code in (403, 404):
+            return False
+        raise
+    entries = receipt.get("entries")
+    if not isinstance(entries, list) or not entries or entries[0].get("commit") != commit:
+        raise ValueError("Publication history mismatch")
+    return True
+
+
 def record(s3, bucket, entry, prior):
     commit = entry["commit"]
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")

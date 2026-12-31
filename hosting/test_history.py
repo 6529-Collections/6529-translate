@@ -76,3 +76,69 @@ class History(unittest.TestCase):
                 complete.templates(base,site,"123","subject",intake={"StackId":"another stack"})
             with self.assertRaisesRegex(ValueError,"Deploy feedback"):
                 complete.templates(base,site,"123","subject",topic="some alarm")
+
+
+class RetryReceiptCheck(unittest.TestCase):
+    def _run_retry(self, receipt_present, history_enabled=True):
+        import io
+        import tempfile
+        import publish
+
+        sha = "b" * 40
+        with tempfile.NamedTemporaryFile("w+", encoding="utf8") as summary_file:
+            env = dict(
+                GITHUB_SHA=sha,
+                GITHUB_REF="refs/heads/main",
+                SITE_STACK="Demo",
+                DOMAIN="example.org",
+                ACCOUNT="demo",
+                GITHUB_STEP_SUMMARY=summary_file.name,
+            )
+            def get_json_side_effect(url):
+                if url.endswith(f"/assets/{sha}/index.json"):
+                    return {"commit": sha, "historyEnabled": history_enabled}
+                if url.endswith(f"/assets/publications/{sha}.json"):
+                    if receipt_present:
+                        return {"entries": [{"commit": sha}]}
+                    raise history.HTTPError(url, 404, "Not Found", {}, None)
+                raise AssertionError(f"Unexpected URL: {url}")
+
+            with (
+                patch.dict("os.environ", env),
+                patch("publish.head", return_value=sha),
+                patch("publish.subprocess.run"),
+                patch("publish.history.get_json", side_effect=get_json_side_effect),
+                patch("publish.urllib.request.urlopen") as url,
+                patch("publish.boto3.client") as client,
+            ):
+                client.return_value.describe_stacks.return_value = {
+                    "Stacks": [{
+                        "StackStatus": "UPDATE_COMPLETE",
+                        "Outputs": [
+                            {"OutputKey": "ReleaseId", "OutputValue": sha},
+                            {"OutputKey": "Bucket", "OutputValue": "test"},
+                        ],
+                    }]
+                }
+                client.return_value.invoke.return_value = {
+                    "Payload": io.StringIO(json.dumps(dict(commit=sha, previous=sha, verified=True)))
+                }
+                url.side_effect = lambda *a, **k: io.StringIO(json.dumps(dict(commit=sha)))
+                publish.publish()
+            summary_file.seek(0)
+            return summary_file.read()
+
+    def test_retry_warns_when_receipt_missing(self):
+        summary = self._run_retry(receipt_present=False, history_enabled=True)
+        self.assertIn("Verified [production](https://example.org/version.json)", summary)
+        self.assertIn("Warning: publication receipt", summary)
+
+    def test_retry_quiet_when_receipt_present(self):
+        summary = self._run_retry(receipt_present=True, history_enabled=True)
+        self.assertIn("Verified [production](https://example.org/version.json)", summary)
+        self.assertNotIn("Warning: publication receipt", summary)
+
+    def test_retry_quiet_when_history_disabled(self):
+        summary = self._run_retry(receipt_present=False, history_enabled=False)
+        self.assertIn("Verified [production](https://example.org/version.json)", summary)
+        self.assertNotIn("Warning: publication receipt", summary)
