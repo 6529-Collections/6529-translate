@@ -92,6 +92,40 @@ def prepare(domain, previous, target, s3=None, bucket=None):
     return {"commit": target, "previous": previous, "repository": repo, "changes": changes}, prior
 
 
+def _validate_receipt(receipt, commit):
+    if not isinstance(receipt, dict):
+        raise ValueError("Malformed publication receipt")
+    entries = receipt.get("entries")
+    if not isinstance(entries, list) or not entries:
+        raise ValueError("Malformed publication receipt")
+    older = receipt.get("older")
+    if older is not None and (not isinstance(older, str) or not SHA.fullmatch(older)):
+        raise ValueError("Malformed publication receipt")
+    for idx, item in enumerate(entries):
+        if not isinstance(item, dict):
+            raise ValueError("Malformed publication receipt")
+        item_commit = item.get("commit")
+        previous = item.get("previous")
+        repo = item.get("repository")
+        published = item.get("published")
+        changes = item.get("changes")
+        if (
+            not isinstance(item_commit, str) or not SHA.fullmatch(item_commit)
+            or not isinstance(previous, str) or not SHA.fullmatch(previous)
+            or not isinstance(repo, str) or not re.fullmatch(r"[\w.-]+/[\w.-]+", repo)
+            or not isinstance(published, str)
+            or not isinstance(changes, list) or not changes
+            or not all(isinstance(c, str) and c.strip() for c in changes)
+        ):
+            raise ValueError("Malformed publication receipt")
+        try:
+            datetime.fromisoformat(published.replace("Z", "+00:00"))
+        except ValueError as error:
+            raise ValueError("Malformed publication receipt") from error
+        if idx == 0 and item_commit != commit:
+            raise ValueError("Publication history mismatch")
+
+
 def check_receipt(domain, commit):
     if not SHA.fullmatch(commit):
         raise ValueError("Invalid commit")
@@ -99,17 +133,17 @@ def check_receipt(domain, commit):
     if index.get("commit") != commit:
         raise ValueError("Invalid release index")
     if not index.get("historyEnabled"):
-        return True
+        return "ok"
     try:
         receipt = get_json(f"https://{domain}/assets/publications/{commit}.json")
     except HTTPError as error:
-        if error.code in (403, 404):
-            return False
+        if error.code == 404:
+            return "missing"
+        if error.code == 403:
+            return "unavailable"
         raise
-    entries = receipt.get("entries")
-    if not isinstance(entries, list) or not entries or entries[0].get("commit") != commit:
-        raise ValueError("Publication history mismatch")
-    return True
+    _validate_receipt(receipt, commit)
+    return "ok"
 
 
 def record(s3, bucket, entry, prior):
