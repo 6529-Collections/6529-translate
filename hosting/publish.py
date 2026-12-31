@@ -69,16 +69,45 @@ def publish():
         with urllib.request.urlopen(f"https://{domain}/version.json", timeout=15) as response:
             require(json.load(response)["commit"] == target, "Check public version")
 
+    receipt_status = "ok"
     def publish_and_record(target, old):
+        nonlocal receipt_status
         invoke(target, old)
         if publication and target == sha:
             current = outputs()
             require(current["ReleaseId"] == sha, "Release changed before recording publication")
             history.record(boto3.client("s3"), current["Bucket"], *publication)
+        elif target == sha and old == sha:
+            receipt_status = history.check_receipt(domain, sha)
+            if receipt_status == "missing":
+                print(
+                    f"::warning::Publication receipt assets/publications/{sha}.json is missing (HTTP 404). "
+                    "Readers on /updates will see an error until a receipt is written or a new release publishes.",
+                    flush=True,
+                )
+            elif receipt_status == "unavailable":
+                print(
+                    f"::warning::Publication receipt assets/publications/{sha}.json is unavailable (HTTP 403). "
+                    "Check bucket permissions or whether the receipt object exists; readers on /updates will see an error.",
+                    flush=True,
+                )
 
     deploy(sha, previous, publish_and_record, live)
-    Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf8").write(
-        f"Verified [production](https://{domain}/version.json) at `{sha}`. Previous release `{previous}`.\n")
+    summary = f"Verified [production](https://{domain}/version.json) at `{sha}`. Previous release `{previous}`.\n"
+    if receipt_status == "missing":
+        summary += (
+            f"\nWarning: publication receipt `assets/publications/{sha}.json` is missing (HTTP 404) for this "
+            "history-enabled release. Readers on `/updates` will see an error until a receipt is "
+            "written or a new release publishes.\n"
+        )
+    elif receipt_status == "unavailable":
+        summary += (
+            f"\nWarning: publication receipt `assets/publications/{sha}.json` is unavailable (HTTP 403) for this "
+            "history-enabled release. Check bucket permissions or whether the receipt object exists; "
+            "readers on `/updates` will see an error.\n"
+        )
+    with Path(os.environ["GITHUB_STEP_SUMMARY"]).open("a", encoding="utf8") as handle:
+        handle.write(summary)
 
 
 if __name__ == "__main__":

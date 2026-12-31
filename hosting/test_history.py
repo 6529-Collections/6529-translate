@@ -76,3 +76,116 @@ class History(unittest.TestCase):
                 complete.templates(base,site,"123","subject",intake={"StackId":"another stack"})
             with self.assertRaisesRegex(ValueError,"Deploy feedback"):
                 complete.templates(base,site,"123","subject",topic="some alarm")
+
+
+class RetryReceiptCheck(unittest.TestCase):
+    def _valid_receipt(self, sha):
+        return {
+            "entries": [{
+                "commit": sha,
+                "previous": "a" * 40,
+                "repository": "6529-Collections/6529-translate",
+                "published": "2026-12-31T20:00:00Z",
+                "changes": ["Update glossary entry (#1173)"],
+            }],
+            "older": None,
+        }
+
+    def _run_retry(self, receipt_response, history_enabled=True):
+        import io
+        import tempfile
+        from pathlib import Path
+        import publish
+
+        sha = "b" * 40
+        with tempfile.TemporaryDirectory() as tmpdir:
+            summary_path = Path(tmpdir) / "summary.md"
+            env = dict(
+                GITHUB_SHA=sha,
+                GITHUB_REF="refs/heads/main",
+                SITE_STACK="Demo",
+                DOMAIN="example.org",
+                ACCOUNT="demo",
+                GITHUB_STEP_SUMMARY=str(summary_path),
+            )
+            def get_json_side_effect(url):
+                if url.endswith(f"/assets/{sha}/index.json"):
+                    return {"commit": sha, "historyEnabled": history_enabled}
+                if url.endswith(f"/assets/publications/{sha}.json"):
+                    if isinstance(receipt_response, Exception):
+                        raise receipt_response
+                    return receipt_response
+                raise AssertionError(f"Unexpected URL: {url}")
+
+            with (
+                patch.dict("os.environ", env),
+                patch("publish.head", return_value=sha),
+                patch("publish.subprocess.run"),
+                patch("publish.history.record") as record_mock,
+                patch("publish.history.get_json", side_effect=get_json_side_effect),
+                patch("publish.urllib.request.urlopen") as url,
+                patch("publish.boto3.client") as client,
+            ):
+                client.return_value.describe_stacks.return_value = {
+                    "Stacks": [{
+                        "StackStatus": "UPDATE_COMPLETE",
+                        "Outputs": [
+                            {"OutputKey": "ReleaseId", "OutputValue": sha},
+                            {"OutputKey": "Bucket", "OutputValue": "test"},
+                        ],
+                    }]
+                }
+                client.return_value.invoke.return_value = {
+                    "Payload": io.StringIO(json.dumps(dict(commit=sha, previous=sha, verified=True)))
+                }
+                url.side_effect = lambda *a, **k: io.StringIO(json.dumps(dict(commit=sha)))
+                try:
+                    publish.publish()
+                finally:
+                    # Retries must stay read-only for history and never trigger a second promotion.
+                    self.assertEqual(record_mock.call_count, 0)
+                    self.assertEqual(client.return_value.invoke.call_count, 1)
+            return summary_path.read_text("utf8") if summary_path.exists() else ""
+
+    def test_retry_warns_when_receipt_missing_404(self):
+        summary = self._run_retry(
+            history.HTTPError("https://example.org/", 404, "Not Found", {}, None),
+            history_enabled=True,
+        )
+        self.assertIn("Verified [production](https://example.org/version.json)", summary)
+        self.assertIn("missing (HTTP 404)", summary)
+
+    def test_retry_warns_when_receipt_unavailable_403(self):
+        summary = self._run_retry(
+            history.HTTPError("https://example.org/", 403, "Forbidden", {}, None),
+            history_enabled=True,
+        )
+        self.assertIn("Verified [production](https://example.org/version.json)", summary)
+        self.assertIn("unavailable (HTTP 403)", summary)
+        self.assertNotIn("missing (HTTP 404)", summary)
+
+    def test_retry_quiet_when_receipt_present(self):
+        summary = self._run_retry(self._valid_receipt("b" * 40), history_enabled=True)
+        self.assertIn("Verified [production](https://example.org/version.json)", summary)
+        self.assertNotIn("Warning: publication receipt", summary)
+
+    def test_retry_rejects_malformed_receipt(self):
+        sha = "b" * 40
+        for bad_receipt in (
+            {"entries": [{"commit": sha}]},
+            {"entries": [{**self._valid_receipt(sha)["entries"][0], "changes": []}]},
+            {"entries": [{**self._valid_receipt(sha)["entries"][0], "published": "not-a-date"}]},
+            {"entries": [{**self._valid_receipt(sha)["entries"][0], "previous": "short"}]},
+            {"entries": [{**self._valid_receipt(sha)["entries"][0], "repository": "bad repo"}]},
+        ):
+            with self.subTest(bad_receipt=bad_receipt):
+                with self.assertRaisesRegex(ValueError, "Malformed publication receipt"):
+                    self._run_retry(bad_receipt, history_enabled=True)
+
+    def test_retry_quiet_when_history_disabled(self):
+        summary = self._run_retry(
+            history.HTTPError("https://example.org/", 404, "Not Found", {}, None),
+            history_enabled=False,
+        )
+        self.assertIn("Verified [production](https://example.org/version.json)", summary)
+        self.assertNotIn("Warning: publication receipt", summary)
