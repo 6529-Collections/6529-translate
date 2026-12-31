@@ -72,3 +72,21 @@ test("reference topics reject duplicate topic IDs and nested properties", async 
   write("topics.json", valid);
   assert.deepEqual(api.validate(), { concepts: 1, locales: 2, entries: 2 });
 });
+
+for (const variant of ["canonical", "byte order mark", "trailing byte order mark", "index byte order mark", "reversed fields"]) {
+  test("reference file format: " + variant, async (t) => {
+    const { api, write } = await fixture(t);
+    const entry = { term: "nombre", definition: "Un nombre.", example: "Una etiqueta.", distinction: "No es un número." };
+    if (variant === "index byte order mark") {
+      write("entries/g00001/index.json", "\uFEFF" + row({ topic: "names" }));
+      assert.throws(() => api.validate(), /index\.json/);
+      return;
+    }
+    const data = variant === "reversed fields" ? Object.fromEntries(Object.entries(entry).reverse()) : entry;
+    const prefix = variant === "byte order mark" ? "\uFEFF" : "";
+    const suffix = variant === "trailing byte order mark" ? "\uFEFF" : "";
+    write("entries/g00001/es-ES.json", prefix + row(data) + suffix);
+    if (variant === "canonical") assert.equal(api.validate().entries, 2);
+    else assert.throws(() => api.validate(), /es-ES\.json/);
+  });
+}
