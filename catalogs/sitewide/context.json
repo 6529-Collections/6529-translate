@@ -1504,7 +1504,11 @@
     "dropForge.airdrop.dismiss": "The operator confirms they closed the wallet request without signing or submitting the airdrop.",
     "dropForge.airdrop.release": "Release only the batch reservation, and only if the wallet request was closed before signing. This does not cancel an on-chain transaction.",
     "dropForge.saveMuseumCompletion": "Record a Network Museum airdrop that has already been verified. This action does not send another copy.",
-    "dropForge.inline.reserved": "The batch is reserved while waiting for the operator to act in their wallet."
+    "dropForge.inline.reserved": "The batch is reserved while waiting for the operator to act in their wallet.",
+    "desktop.update.checkFailedRetry": "Retry instruction below a Desktop update check error. {action} is the visible Check now button label.",
+    "desktop.update.checking": "Button label while the Desktop app checks for a newer release.",
+    "desktop.update.lastAttempt": "Time shown after a manual Desktop update check fails. {time} is the local date and time when the attempt ended.",
+    "desktop.update.updating": "Button label while the Desktop app downloads an update."
   },
   "protectedParts": {
     "ai.knownIssues.fixedUpdate": {

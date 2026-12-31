@@ -2406,5 +2406,9 @@
   "waves.voteDetails.trigger.other": "View voters and vote log for {count} voters",
   "waves.voteInsights.downloadError": "Couldn't download voters.",
   "waves.voteInsights.downloadErrorDescription": "Please try again.",
-  "waves.voteInsights.saveOrShareAllVoters": "Save or share all voters as CSV"
+  "waves.voteInsights.saveOrShareAllVoters": "Save or share all voters as CSV",
+  "desktop.update.checkFailedRetry": "Select “{action}” to retry.",
+  "desktop.update.checking": "Checking",
+  "desktop.update.lastAttempt": "Last attempt {time}.",
+  "desktop.update.updating": "Updating"
 }
