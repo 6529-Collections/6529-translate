@@ -126,6 +126,7 @@ class RetryReceiptCheck(unittest.TestCase):
                 patch("publish.urllib.request.urlopen") as url,
                 patch("publish.boto3.client") as client,
             ):
+                client.return_value.list_objects_v2.return_value = {"KeyCount": 0}
                 client.return_value.describe_stacks.return_value = {
                     "Stacks": [{
                         "StackStatus": "UPDATE_COMPLETE",
@@ -142,7 +143,7 @@ class RetryReceiptCheck(unittest.TestCase):
                 try:
                     publish.publish()
                 finally:
-                    # Retries must stay read-only for history and never trigger a second promotion.
+                    # Retries without evidence must stay read-only for history and never trigger a second promotion.
                     self.assertEqual(record_mock.call_count, 0)
                     self.assertEqual(client.return_value.invoke.call_count, 1)
             return summary_path.read_text("utf8") if summary_path.exists() else ""
@@ -190,3 +191,110 @@ class RetryReceiptCheck(unittest.TestCase):
         )
         self.assertIn("Verified [production](https://example.org/version.json)", summary)
         self.assertNotIn("Warning: publication receipt", summary)
+
+    def test_interruption_then_verified_retry(self):
+        import io
+        import publish
+
+        previous, target = "c" * 40, "b" * 40
+        live = previous
+        prior = self._valid_receipt(previous)
+        objects = {f"assets/publications/{previous}.json": prior,
+                   f"assets/publications/{'d' * 40}.json": self._valid_receipt("d" * 40)}
+        receipt = f"assets/publications/{target}.json"
+        interrupt = True
+
+        def stack(**kwargs):
+            outputs = [{"OutputKey": "ReleaseId", "OutputValue": live},
+                       {"OutputKey": "Bucket", "OutputValue": "test"}]
+            return {"Stacks": [{"StackStatus": "UPDATE_COMPLETE", "Outputs": outputs}]}
+
+        def invoke(Payload, **kwargs):
+            nonlocal live
+            self.assertTrue(any(k.startswith(f"releases/publication-intents/{target}/{previous}/")
+                                for k in objects))
+            old = live
+            self.assertEqual(json.loads(Payload)["expected"], old)
+            live = json.loads(Payload)["commit"]
+            return {"Payload": io.StringIO(json.dumps(dict(commit=live, previous=old, verified=True)))}
+
+        def put(Key, Body, IfNoneMatch, ServerSideEncryption, **kwargs):
+            self.assertEqual((IfNoneMatch, ServerSideEncryption), ("*", "AES256"))
+            self.assertNotIn(Key, objects)
+            if Key == receipt and interrupt:
+                raise KeyboardInterrupt
+            objects[Key] = json.loads(Body) if Body else None
+            return {"ETag": hashlib.md5(Body, usedforsecurity=False).hexdigest()}
+
+        def get(url):
+            if url.endswith("/index.json"):
+                return {"historyEnabled": True, "commit": url.split("/")[-2]}
+            key = url.removeprefix("https://example.org/")
+            if key not in objects:
+                raise history.HTTPError(url, 403, "Forbidden", {}, None)
+            return objects[key]
+
+        def inventory(Prefix, **kwargs):
+            rows = [{"Key": k} for k in objects if k.startswith(Prefix)]
+            return {"KeyCount": len(rows), "Contents": rows, "IsTruncated": False}
+
+        with (
+            patch.dict("os.environ", GITHUB_SHA=target, GITHUB_REF="refs/heads/main", SITE_STACK="Demo",
+                       GITHUB_REPOSITORY="6529-Collections/6529-translate", DOMAIN="example.org",
+                       ACCOUNT="demo", GITHUB_STEP_SUMMARY=history.os.devnull),
+            patch("publish.head", return_value=target) as head,
+            patch("publish.subprocess.run") as upload,
+            patch("history.subprocess.check_output", return_value='{"commits":[{"commit":{"message":"Fix"}}]}'),
+            patch("history.get_json", side_effect=get),
+            patch("publish.time.sleep"),
+            patch("publish.urllib.request.urlopen", side_effect=lambda *a, **k: io.StringIO(json.dumps(dict(commit=live)))),
+            patch("publish.boto3.client") as client,
+        ):
+            aws = client.return_value
+            aws.describe_stacks.side_effect = stack
+            aws.invoke.side_effect = invoke
+            aws.put_object.side_effect = put
+            aws.list_objects_v2.side_effect = inventory
+            with self.assertRaises(KeyboardInterrupt):
+                publish.publish()
+            self.assertEqual(live, target)
+            self.assertNotIn(receipt, objects)
+            interrupt = False
+            head.side_effect = [target, target, previous]
+            with self.assertRaisesRegex(ValueError, "Release changed"):
+                publish.publish()
+            self.assertNotIn(receipt, objects)
+            head.side_effect = None
+            publish.publish()
+            publish.publish()
+            self.assertEqual(objects[receipt]["entries"][0]["previous"], previous)
+            self.assertEqual(objects[receipt]["entries"][0]["changes"], ["Fix"])
+            self.assertEqual(objects[receipt]["entries"][1:], prior["entries"])
+            self.assertEqual(aws.put_object.call_count, 3)
+            self.assertEqual(aws.invoke.call_count, 4)
+            upload.assert_called_once()
+            aws.get_paginator.assert_not_called()
+
+    def test_unproven_or_existing_page_is_never_rebuilt(self):
+        target = "b" * 40
+        prefix = f"releases/publication-intents/{target}/"
+        key = prefix + "c" * 40 + "/" + "0" * 64
+        s3 = Mock()
+        with patch("history.prepare") as prepare:
+            for keys in ([], [key, key + "x"], [prefix + target + "/" + "0" * 64], [prefix + "bad"]):
+                s3.list_objects_v2.side_effect = [{"KeyCount": 0}, {"Contents": [{"Key": k} for k in keys]}]
+                self.assertIsNone(history.retry_page("example.org", target, s3, "test"))
+            s3.list_objects_v2.side_effect = [{"KeyCount": 1}]
+            self.assertIsNone(history.retry_page("example.org", target, s3, "test"))
+            prepare.assert_not_called()
+            prepare.return_value = ({"commit": target, "previous": "c" * 40}, {"entries": []})
+            s3.list_objects_v2.side_effect = [{"KeyCount": 0}, {"Contents": [{"Key": key}]}]
+            self.assertIsNone(history.retry_page("example.org", target, s3, "test"))
+        s3.put_object.assert_not_called()
+
+    def test_conflicting_conditional_write(self):
+        target = "b" * 40
+        receipt = self._valid_receipt(target)
+        with patch("history.get_json", side_effect=[{"commit": target, "historyEnabled": True}, receipt]):
+            with self.assertRaisesRegex(ValueError, "Conflicting publication"):
+                history.check_receipt("example.org", target, expected={"previous": "c" * 40})

@@ -42,6 +42,15 @@ the Arabic manual. Keep those URLs stable or update the probes.
 Inspect Lambda logs and CloudFront invalidation
 on failure. Do not start another switch while one is in progress.
 
+Before switching, the publisher saves a write-once marker under
+releases/publication-intents/<target>/<previous>/<digest>. Keep these keys.
+They are not receipts. On a verified same-commit retry, a missing receipt
+can be created only if the bucket confirms absence and exactly one marker
+matches the reconstructed comparison and prior page. The timestamp is the
+successful retry verification time, not the interrupted attempt's time.
+If the warning persists, inspect the original run, bucket inventory and CDN.
+Never infer a predecessor from object dates or edit an existing receipt.
+
 When the selection code or inventory format changes, review and update the
 publisher stack before changing the website output. Keep it compatible with
 the previous release until the new release has passed public checks.

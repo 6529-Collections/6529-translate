@@ -4,6 +4,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 import urllib.request
 
@@ -59,6 +60,10 @@ def publish():
     if head() != sha:
         print("Superseded before promotion")
         return
+    if publication:
+        current = outputs()
+        require(current["ReleaseId"] == previous, "Release changed before promotion")
+        history.remember(boto3.client("s3"), current["Bucket"], *publication)
     print("Promoting", sha, "from", previous, flush=True)
     fn = boto3.client("lambda", config=Config(read_timeout=915, retries={"total_max_attempts": 1}))
     def invoke(target, old):
@@ -70,8 +75,10 @@ def publish():
             require(json.load(response)["commit"] == target, "Check public version")
 
     receipt_status = "ok"
+    recovered_from = None
+
     def publish_and_record(target, old):
-        nonlocal receipt_status
+        nonlocal receipt_status, recovered_from
         invoke(target, old)
         if publication and target == sha:
             current = outputs()
@@ -79,6 +86,22 @@ def publish():
             history.record(boto3.client("s3"), current["Bucket"], *publication)
         elif target == sha and old == sha:
             receipt_status = history.check_receipt(domain, sha)
+            if receipt_status in ("missing", "unavailable"):
+                s3 = boto3.client("s3")
+                bucket = outputs()["Bucket"]
+                page = history.retry_page(domain, sha, s3, bucket)
+                if page:
+                    current = outputs()
+                    require(current["ReleaseId"] == sha and current["Bucket"] == bucket and head() == sha,
+                            "Release changed before receipt recovery")
+                    history.record(s3, bucket, *page)
+                    recovered_from = page[0]["previous"]
+                    # CloudFront may still have a cached negative response.
+                    for delay in (1, 3, 8):
+                        time.sleep(delay)
+                        receipt_status = history.check_receipt(domain, sha, expected=page[0])
+                        if receipt_status == "ok":
+                            break
             if receipt_status == "missing":
                 print(
                     f"::warning::Publication receipt assets/publications/{sha}.json is missing (HTTP 404). "
@@ -94,6 +117,9 @@ def publish():
 
     deploy(sha, previous, publish_and_record, live)
     summary = f"Verified [production](https://{domain}/version.json) at `{sha}`. Previous release `{previous}`.\n"
+    if recovered_from:
+        summary = (f"Verified [production](https://{domain}/version.json) at `{sha}`. "
+                   f"Retried receipt creation from `{recovered_from}` using the retry verification time.\n")
     if receipt_status == "missing":
         summary += (
             f"\nWarning: publication receipt `assets/publications/{sha}.json` is missing (HTTP 404) for this "
