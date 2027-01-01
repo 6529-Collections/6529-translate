@@ -1043,7 +1043,16 @@
     "validatorGuide.reading.prose.links.recover": "Inline link for {link3} in validatorGuide.reading.prose.identity.rulesForValidation only. Match the grammar of that sentence. Do not use as a standalone title.",
     "validatorGuide.reading.prose.links.cutoff": "Inline link for {link1} in validatorGuide.reading.prose.newComputer.activation only. Match the grammar of that sentence. Do not use as a standalone title.",
     "validatorGuide.reading.prose.links.wallet": "Inline link for {link1} in validatorGuide.reading.prose.troubleshooting.wallet only. Match the grammar of that sentence. Do not use as a standalone title.",
-    "validatorGuide.reading.prose.links.list": "Inline link for {link1} in validatorGuide.reading.prose.troubleshooting.activation only. Match the grammar of that sentence. Do not use as a standalone title."
+    "validatorGuide.reading.prose.links.list": "Inline link for {link1} in validatorGuide.reading.prose.troubleshooting.activation only. Match the grammar of that sentence. Do not use as a standalone title.",
+    "chainIdentity.delivery.body": "This change applies to every Meme airdrop for the identity. A card past its cutoff still goes to the address recorded at that cutoff.",
+    "chainIdentity.delivery.wallet": "The connected wallet signs the change. The address receiving cards can belong to a different wallet that need not connect.",
+    "chainIdentity.delivery.hint": "0x is the required prefix of the Ethereum address. The hardware wallet can stay disconnected.",
+    "chainIdentity.delivery.end": "The address expires at the start of that day in UTC.",
+    "chainIdentity.delivery.renew": "Review a new expiry date for the current address. Review alone does not submit the change.",
+    "chainIdentity.delivery.confirm": "{address} is the exact recipient address. The collector checks it before signing.",
+    "chainIdentity.delivery.pending": "The network confirmed the change but the subscription service still returns a different address. Check again before the next cutoff.",
+    "chainIdentity.delivery.unverified": "The network confirmed the change but the subscription address could not be read. Check again without signing a second change.",
+    "subscriptions.airdrop.change": "Open the editor for future deliveries to this identity. The same wording appears after the network confirms a change."
   },
   "controlGroups": {
     "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
