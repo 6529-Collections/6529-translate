@@ -2532,7 +2532,7 @@
   "auth.signIn.reconnectWallet": "No se pudo completar la autenticación. Vuelve a conectar tu billetera e inténtalo de nuevo.",
   "auth.signIn.saveProfileFailed": "No se pudo guardar este perfil conectado. Inténtalo de nuevo.",
   "auth.signIn.serviceUnavailable": "No se pudo establecer conexión con el servicio de autenticación. Inténtalo de nuevo.",
-  "auth.signIn.signatureFailed": "Error al solicitar la autenticación. Asegúrate de que tu billetera esté desbloqueada y conectada, e inténtalo de nuevo. Si sigue fallando, cierra sesión en 6529 y vuelve a iniciarla.",
+  "auth.signIn.signatureFailed": "No recibimos la firma de tu billetera. Vuelve a conectarla e intenta iniciar sesión de nuevo.",
   "auth.signIn.verifyResponseFailed": "No se pudo verificar la respuesta de autenticación. Inténtalo de nuevo.",
   "auth.signIn.walletCanceled": "Cancelaste la autenticación en tu billetera.",
   "auth.signModal.authLead": "Firma un mensaje para confirmar que esta dirección es tuya.",
