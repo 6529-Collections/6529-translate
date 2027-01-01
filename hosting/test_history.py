@@ -176,6 +176,7 @@ class RetryReceiptCheck(unittest.TestCase):
             {"entries": [{**self._valid_receipt(sha)["entries"][0], "changes": []}]},
             {"entries": [{**self._valid_receipt(sha)["entries"][0], "published": "not-a-date"}]},
             {"entries": [{**self._valid_receipt(sha)["entries"][0], "previous": "short"}]},
+            {"entries": [{**self._valid_receipt(sha)["entries"][0], "previous": sha}]},
             {"entries": [{**self._valid_receipt(sha)["entries"][0], "repository": "bad repo"}]},
         ):
             with self.subTest(bad_receipt=bad_receipt):
