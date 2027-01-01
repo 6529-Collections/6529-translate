@@ -48,6 +48,8 @@ async function showPublications(commit, locale, labels) {
         "/assets/publications/" + id + ".json",
       );
       if (entries[0].commit !== id) throw Error();
+      if (entries.some((item) => item.previous === item.commit))
+        throw Error();
       if (id === commit) {
         footer.replaceChildren(
           labels.publishedOn + " · ",

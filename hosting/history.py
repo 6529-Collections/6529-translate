@@ -112,6 +112,7 @@ def _validate_receipt(receipt, commit):
         if (
             not isinstance(item_commit, str) or not SHA.fullmatch(item_commit)
             or not isinstance(previous, str) or not SHA.fullmatch(previous)
+            or previous == item_commit
             or not isinstance(repo, str) or not re.fullmatch(r"[\w.-]+/[\w.-]+", repo)
             or not isinstance(published, str)
             or not isinstance(changes, list) or not changes
