@@ -44,7 +44,12 @@ on failure. Do not start another switch while one is in progress.
 
 Before switching, the publisher saves a write-once marker under
 releases/publication-intents/<target>/<previous>/<digest>. Keep these keys.
-They are not receipts. On a verified same-commit retry, a missing receipt
+A failed marker write stops promotion before the switch. The Publisher
+role in automation.py grants s3:ListBucket on releases/* and assets/*
+prefixes and s3:PutObject with If-None-Match and AES256 on both paths.
+Lookup and transport failures during recovery warn after verification.
+A moved release or conflicting recovered receipt fails the retry.
+Markers are not receipts. On a verified same-commit retry, a missing receipt
 can be created only if the bucket confirms absence and exactly one marker
 matches the reconstructed comparison and prior page. The timestamp is the
 successful retry verification time, not the interrupted attempt's time.

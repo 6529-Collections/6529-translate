@@ -10,6 +10,7 @@ import urllib.request
 
 import boto3
 from botocore.config import Config
+from botocore.exceptions import BotoCoreError, ClientError
 from release import require
 import history
 
@@ -87,21 +88,31 @@ def publish():
         elif target == sha and old == sha:
             receipt_status = history.check_receipt(domain, sha)
             if receipt_status in ("missing", "unavailable"):
-                s3 = boto3.client("s3")
-                bucket = outputs()["Bucket"]
-                page = history.retry_page(domain, sha, s3, bucket)
+                try:
+                    s3 = boto3.client("s3")
+                    bucket = outputs()["Bucket"]
+                    page = history.retry_page(domain, sha, s3, bucket)
+                    if page:
+                        current = outputs()
+                        latest = head()
+                except (BotoCoreError, ClientError, OSError, subprocess.CalledProcessError,
+                        ValueError, KeyError, IndexError, TypeError) as error:
+                    print(f"::warning::Cannot reconstruct publication ({type(error).__name__}).", flush=True)
+                    page = None
                 if page:
-                    current = outputs()
-                    require(current["ReleaseId"] == sha and current["Bucket"] == bucket and head() == sha,
+                    require(current["ReleaseId"] == sha and current["Bucket"] == bucket and latest == sha,
                             "Release changed before receipt recovery")
-                    history.record(s3, bucket, *page)
-                    recovered_from = page[0]["previous"]
-                    # CloudFront may still have a cached negative response.
-                    for delay in (1, 3, 8):
-                        time.sleep(delay)
-                        receipt_status = history.check_receipt(domain, sha, expected=page[0])
-                        if receipt_status == "ok":
-                            break
+                    try:
+                        history.record(s3, bucket, *page)
+                        recovered_from = page[0]["previous"]
+                        # CloudFront may still have a cached negative response.
+                        for delay in (1, 3, 8):
+                            time.sleep(delay)
+                            receipt_status = history.check_receipt(domain, sha, expected=page[0])
+                            if receipt_status == "ok":
+                                break
+                    except (BotoCoreError, ClientError, OSError) as error:
+                        print(f"::warning::Cannot confirm receipt write ({type(error).__name__}).", flush=True)
             if receipt_status == "missing":
                 print(
                     f"::warning::Publication receipt assets/publications/{sha}.json is missing (HTTP 404). "

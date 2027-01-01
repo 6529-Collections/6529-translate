@@ -91,7 +91,7 @@ class RetryReceiptCheck(unittest.TestCase):
             "older": None,
         }
 
-    def _run_retry(self, receipt_response, history_enabled=True):
+    def _run_retry(self, receipt_response, history_enabled=True, list_error=None):
         import io
         import tempfile
         from pathlib import Path
@@ -126,6 +126,7 @@ class RetryReceiptCheck(unittest.TestCase):
                 patch("publish.urllib.request.urlopen") as url,
                 patch("publish.boto3.client") as client,
             ):
+                client.return_value.list_objects_v2.side_effect = list_error
                 client.return_value.list_objects_v2.return_value = {"KeyCount": 0}
                 client.return_value.describe_stacks.return_value = {
                     "Stacks": [{
@@ -191,6 +192,13 @@ class RetryReceiptCheck(unittest.TestCase):
         )
         self.assertIn("Verified [production](https://example.org/version.json)", summary)
         self.assertNotIn("Warning: publication receipt", summary)
+
+    def test_retry_warns_on_inventory_failure(self):
+        summary = self._run_retry(
+            history.HTTPError("https://example.org/", 404, "Not Found", {}, None),
+            list_error=ClientError({"Error": {"Code": "AccessDenied"}}, "ListObjectsV2"),
+        )
+        self.assertIn("Warning: publication receipt", summary)
 
     def test_interruption_then_verified_retry(self):
         import io
@@ -285,6 +293,10 @@ class RetryReceiptCheck(unittest.TestCase):
                 s3.list_objects_v2.side_effect = [{"KeyCount": 0}, {"Contents": [{"Key": k} for k in keys]}]
                 self.assertIsNone(history.retry_page("example.org", target, s3, "test"))
             s3.list_objects_v2.side_effect = [{"KeyCount": 1}]
+            self.assertIsNone(history.retry_page("example.org", target, s3, "test"))
+            s3.list_objects_v2.side_effect = [
+                {"KeyCount": 0}, {"IsTruncated": True, "Contents": [{"Key": key}]},
+            ]
             self.assertIsNone(history.retry_page("example.org", target, s3, "test"))
             prepare.assert_not_called()
             prepare.return_value = ({"commit": target, "previous": "c" * 40}, {"entries": []})
