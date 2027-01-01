@@ -25300,6 +25300,6 @@
   "emma.review.publishNeedsNetworkMuseum": "Για τη δημοσίευση απαιτείται να έχει κατανεμηθεί ένα αντίτυπο στο Network Museum.",
   "dropForge.craft.checkFiles": "Έλεγχος αρχείων",
   "dropForge.craft.arweaveBlock": "Μπλοκ Arweave",
-  "dropForge.craft.downloaded": "Ολοκληρώθηκε η λήψη",
+  "dropForge.craft.downloaded": "Ολοκληρώθηκε η λήψη;",
   "dropForge.craft.matchesCard": "Αντιστοιχεί στην κάρτα"
 }
