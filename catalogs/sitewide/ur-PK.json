@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender} سے {recipient} کو اپنا پراکسی TDH دیں۔",
   "proxyTdh.grant.fromProfileRevoke": "دی گئی گرانٹ کی اجازت واپس لینے کے لیے اپنے پراکسی ٹیب میں “پراکسی ختم کریں” منتخب کریں۔",
   "waves.creationSettings.winners.positionsBounds": "{min} سے {max} تک کی پوزیشنیں درج کریں۔",
-  "waves.creationSettings.winners.positionsReversed": "ہر حد میں چھوٹا عدد پہلے لکھیں۔"
+  "waves.creationSettings.winners.positionsReversed": "ہر حد میں چھوٹا عدد پہلے لکھیں۔",
+  "dropForge.craft.checkFiles": "فائلیں چیک کریں",
+  "dropForge.craft.arweaveBlock": "Arweave بلاک",
+  "dropForge.craft.downloaded": "ڈاؤن لوڈ ہو گیا",
+  "dropForge.craft.matchesCard": "کارڈ سے مطابقت رکھتا ہے"
 }

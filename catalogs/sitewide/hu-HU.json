@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Engedélyezd a proxy TDH-dat innen: {sender}, ide: {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Az engedély visszavonásához válaszd a saját Proxy lapodon a Proxy megszüntetése lehetőséget.",
   "waves.creationSettings.winners.positionsBounds": "Add meg a helyezéseket {min} és {max} között.",
-  "waves.creationSettings.winners.positionsReversed": "Minden tartományban a kisebb számot írd előre."
+  "waves.creationSettings.winners.positionsReversed": "Minden tartományban a kisebb számot írd előre.",
+  "dropForge.craft.checkFiles": "Fájlok ellenőrzése",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Letöltve",
+  "dropForge.craft.matchesCard": "Egyezik a kártyával"
 }

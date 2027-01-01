@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Proxy TDH'nizi {sender} adından {recipient} adına ver.",
   "proxyTdh.grant.fromProfileRevoke": "Bir izni geri çekmek için kendi Proxy sekmenizde Bir proxy'yi sonlandır seçeneğini seç.",
   "waves.creationSettings.winners.positionsBounds": "{min} ile {max} arasındaki sıraları gir.",
-  "waves.creationSettings.winners.positionsReversed": "Her aralıkta önce küçük sayıyı yaz."
+  "waves.creationSettings.winners.positionsReversed": "Her aralıkta önce küçük sayıyı yaz.",
+  "dropForge.craft.checkFiles": "Dosyaları kontrol et",
+  "dropForge.craft.arweaveBlock": "Arweave bloğu",
+  "dropForge.craft.downloaded": "İndirildi",
+  "dropForge.craft.matchesCard": "Kartla eşleşiyor"
 }

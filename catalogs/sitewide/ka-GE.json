@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "მიანიჭეთ თქვენი proxy TDH {sender}-დან {recipient}-ს.",
   "proxyTdh.grant.fromProfileRevoke": "მინიჭების გასაუქმებლად აირჩიეთ „proxy-ის დასრულება“ თქვენს საკუთარ Proxy ჩანართზე.",
   "waves.creationSettings.winners.positionsBounds": "შეიყვანეთ ადგილები {min}-დან {max}-მდე.",
-  "waves.creationSettings.winners.positionsReversed": "თითოეულ დიაპაზონში ჯერ მცირე რიცხვი ჩაწერეთ."
+  "waves.creationSettings.winners.positionsReversed": "თითოეულ დიაპაზონში ჯერ მცირე რიცხვი ჩაწერეთ.",
+  "dropForge.craft.checkFiles": "ფაილების შემოწმება",
+  "dropForge.craft.arweaveBlock": "Arweave-ის ბლოკი",
+  "dropForge.craft.downloaded": "ჩამოტვირთულია",
+  "dropForge.craft.matchesCard": "ემთხვევა ბარათს"
 }

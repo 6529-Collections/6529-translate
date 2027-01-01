@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Παραχωρήστε το proxy TDH σας από {sender} σε {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Για να ανακαλέσετε μια παραχώρηση, επιλέξτε «Τερματισμός proxy» στη δική σας καρτέλα Proxy.",
   "waves.creationSettings.winners.positionsBounds": "Εισαγάγετε θέσεις από {min} έως {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Σε κάθε εύρος γράψτε πρώτα τον μικρότερο αριθμό."
+  "waves.creationSettings.winners.positionsReversed": "Σε κάθε εύρος γράψτε πρώτα τον μικρότερο αριθμό.",
+  "dropForge.craft.checkFiles": "Έλεγχος αρχείων",
+  "dropForge.craft.arweaveBlock": "Μπλοκ Arweave",
+  "dropForge.craft.downloaded": "Ολοκληρώθηκε η λήψη",
+  "dropForge.craft.matchesCard": "Αντιστοιχεί στην κάρτα"
 }

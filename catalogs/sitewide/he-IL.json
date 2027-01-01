@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "הענקת proxy TDH מהפרופיל {sender} אל {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "לביטול הענקה, יש לבחור סיום פרוקסי בכרטיסיית ה-Proxy שלך.",
   "waves.creationSettings.winners.positionsBounds": "יש להזין מיקומים מ-{min} עד {max}.",
-  "waves.creationSettings.winners.positionsReversed": "בכל טווח יש לכתוב קודם את המספר הקטן יותר."
+  "waves.creationSettings.winners.positionsReversed": "בכל טווח יש לכתוב קודם את המספר הקטן יותר.",
+  "dropForge.craft.checkFiles": "בדיקת קבצים",
+  "dropForge.craft.arweaveBlock": "בלוק Arweave",
+  "dropForge.craft.downloaded": "הורד",
+  "dropForge.craft.matchesCard": "תואם לכרטיס"
 }

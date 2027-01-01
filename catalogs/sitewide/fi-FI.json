@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Myönnä välitys-TDH:si käyttäjältä {sender} käyttäjälle {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Voit perua myöntämäsi välityksen valitsemalla omalla Proxy-välilehdelläsi painikkeen Lopeta välitys.",
   "waves.creationSettings.winners.positionsBounds": "Syötä sijoitukset väliltä {min}–{max}.",
-  "waves.creationSettings.winners.positionsReversed": "Kirjoita kunkin välin pienempi luku ensin."
+  "waves.creationSettings.winners.positionsReversed": "Kirjoita kunkin välin pienempi luku ensin.",
+  "dropForge.craft.checkFiles": "Tarkista tiedostot",
+  "dropForge.craft.arweaveBlock": "Arweave-lohko",
+  "dropForge.craft.downloaded": "Ladattu",
+  "dropForge.craft.matchesCard": "Vastaa korttia"
 }

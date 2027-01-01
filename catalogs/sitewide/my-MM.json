@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender} မှ {recipient} သို့ သင့် proxy TDH ကို ခွင့်ပြုပါ။",
   "proxyTdh.grant.fromProfileRevoke": "ခွင့်ပြုချက်ကို ရုပ်သိမ်းရန် သင့်ကိုယ်ပိုင် Proxy တဘ်တွင် End a proxy ကို ရွေးပါ။",
   "waves.creationSettings.winners.positionsBounds": "{min} မှ {max} အထိ အဆင့်များကို ထည့်ပါ။",
-  "waves.creationSettings.winners.positionsReversed": "အပိုင်းအခြားတစ်ခုစီတွင် ပိုငယ်သော ဂဏန်းကို အရင်ရေးပါ။"
+  "waves.creationSettings.winners.positionsReversed": "အပိုင်းအခြားတစ်ခုစီတွင် ပိုငယ်သော ဂဏန်းကို အရင်ရေးပါ။",
+  "dropForge.craft.checkFiles": "ဖိုင်များ စစ်ဆေးရန်",
+  "dropForge.craft.arweaveBlock": "Arweave ဘလောက်",
+  "dropForge.craft.downloaded": "ဒေါင်းလုဒ်ပြီးပါပြီ",
+  "dropForge.craft.matchesCard": "ကတ်နှင့် ကိုက်ညီသည်"
 }

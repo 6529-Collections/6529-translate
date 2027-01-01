@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Proxy TDH’ingizni {sender}dan {recipient}ga ajrating.",
   "proxyTdh.grant.fromProfileRevoke": "Ajratishni bekor qilish uchun o‘zingizning Proxy yorlig‘ingizda “Proxy’ni tugatish”ni tanlang.",
   "waves.creationSettings.winners.positionsBounds": "{min} dan {max} gacha o‘rinlarni kiriting.",
-  "waves.creationSettings.winners.positionsReversed": "Har bir oraliqda avval kichik sonni yozing."
+  "waves.creationSettings.winners.positionsReversed": "Har bir oraliqda avval kichik sonni yozing.",
+  "dropForge.craft.checkFiles": "Fayllarni tekshirish",
+  "dropForge.craft.arweaveBlock": "Arweave bloki",
+  "dropForge.craft.downloaded": "Yuklab olindi",
+  "dropForge.craft.matchesCard": "Kartaga mos"
 }

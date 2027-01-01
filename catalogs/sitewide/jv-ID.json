@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Wenehake proxy TDH sampeyan saka {sender} menyang {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Kanggo mbatalake wenehan, pilih Mungkasi proxy ing tab Proxy sampeyan dhewe.",
   "waves.creationSettings.winners.positionsBounds": "Lebokna posisi saka {min} nganti {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Tulis angka sing luwih cilik dhisik ing saben rentang."
+  "waves.creationSettings.winners.positionsReversed": "Tulis angka sing luwih cilik dhisik ing saben rentang.",
+  "dropForge.craft.checkFiles": "Priksa berkas",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Wis diundhuh",
+  "dropForge.craft.matchesCard": "Cocog karo kertu"
 }

@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Agħti l-proxy TDH tiegħek minn {sender} lil {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Biex tirrevoka għotja, agħżel Tmiem proxy fit-tab Proxy tiegħek stess.",
   "waves.creationSettings.winners.positionsBounds": "Daħħal il-pożizzjonijiet minn {min} sa {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Ikteb l-iżgħar numru l-ewwel f’kull medda."
+  "waves.creationSettings.winners.positionsReversed": "Ikteb l-iżgħar numru l-ewwel f’kull medda.",
+  "dropForge.craft.checkFiles": "Iċċekkja l-fajls",
+  "dropForge.craft.arweaveBlock": "Blokka ta’ Arweave",
+  "dropForge.craft.downloaded": "Imniżżel",
+  "dropForge.craft.matchesCard": "Jaqbel mal-karta"
 }

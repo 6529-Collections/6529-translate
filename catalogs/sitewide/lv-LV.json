@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Piešķiriet savu proxy TDH no {sender} uz {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Lai atsauktu piešķīrumu, savā Proxy cilnē izvēlieties “Beigt pilnvarojumu”.",
   "waves.creationSettings.winners.positionsBounds": "Ievadiet vietas no {min} līdz {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Katrā diapazonā vispirms rakstiet mazāko skaitli."
+  "waves.creationSettings.winners.positionsReversed": "Katrā diapazonā vispirms rakstiet mazāko skaitli.",
+  "dropForge.craft.checkFiles": "Pārbaudīt failus",
+  "dropForge.craft.arweaveBlock": "Arweave bloks",
+  "dropForge.craft.downloaded": "Lejupielādēts",
+  "dropForge.craft.matchesCard": "Atbilst kartītei"
 }

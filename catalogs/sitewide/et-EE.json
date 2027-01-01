@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Anna oma proxy TDH profiililt {sender} saajale {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Loa tühistamiseks vali omaenda Proxy vahelehel Lõpeta proxy.",
   "waves.creationSettings.winners.positionsBounds": "Sisesta kohad vahemikus {min} kuni {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Kirjuta iga vahemiku väiksem arv esimesena."
+  "waves.creationSettings.winners.positionsReversed": "Kirjuta iga vahemiku väiksem arv esimesena.",
+  "dropForge.craft.checkFiles": "Kontrolli faile",
+  "dropForge.craft.arweaveBlock": "Arweave’i plokk",
+  "dropForge.craft.downloaded": "Alla laaditud",
+  "dropForge.craft.matchesCard": "Vastab kaardile"
 }

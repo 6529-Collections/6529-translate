@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Предоставете прокси TDH от {sender} на {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "За да отмените предоставяне, изберете „Прекратяване на прокси“ в собствения си раздел „Прокси“.",
   "waves.creationSettings.winners.positionsBounds": "Въведете позиции от {min} до {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Във всеки диапазон поставете по-малкото число първо."
+  "waves.creationSettings.winners.positionsReversed": "Във всеки диапазон поставете по-малкото число първо.",
+  "dropForge.craft.checkFiles": "Проверка на файловете",
+  "dropForge.craft.arweaveBlock": "Блок в Arweave",
+  "dropForge.craft.downloaded": "Изтеглен",
+  "dropForge.craft.matchesCard": "Съвпада с картата"
 }

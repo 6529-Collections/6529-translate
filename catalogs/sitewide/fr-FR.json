@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Accordez votre TDH mandaté de {sender} à {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Pour révoquer un mandat, choisissez Mettre fin à un mandat délégué dans votre propre onglet Mandataires.",
   "waves.creationSettings.winners.positionsBounds": "Saisissez des positions de {min} à {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Commencez chaque plage par le plus petit nombre."
+  "waves.creationSettings.winners.positionsReversed": "Commencez chaque plage par le plus petit nombre.",
+  "dropForge.craft.checkFiles": "Vérifier les fichiers",
+  "dropForge.craft.arweaveBlock": "Bloc Arweave",
+  "dropForge.craft.downloaded": "Téléchargé",
+  "dropForge.craft.matchesCard": "Correspond à la carte"
 }

@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Gi proxy-TDH fra {sender} til {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "For å tilbakekalle en tildeling, velg Avslutt en proxy på Proxy-fanen din.",
   "waves.creationSettings.winners.positionsBounds": "Skriv inn plasseringer fra {min} til {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Skriv det laveste tallet først i hvert intervall."
+  "waves.creationSettings.winners.positionsReversed": "Skriv det laveste tallet først i hvert intervall.",
+  "dropForge.craft.checkFiles": "Kontroller filer",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Lastet ned",
+  "dropForge.craft.matchesCard": "Samsvarer med kortet"
 }

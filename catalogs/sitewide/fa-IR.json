@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "TDH نیابتی خود را از {sender} به {recipient} اعطا کنید.",
   "proxyTdh.grant.fromProfileRevoke": "برای لغو یک اعطا، گزینه «پایان دادن به نیابت» را در تب نیابت خودتان انتخاب کنید.",
   "waves.creationSettings.winners.positionsBounds": "رتبه‌ها را از {min} تا {max} وارد کنید.",
-  "waves.creationSettings.winners.positionsReversed": "در هر بازه ابتدا عدد کوچک‌تر را بنویسید."
+  "waves.creationSettings.winners.positionsReversed": "در هر بازه ابتدا عدد کوچک‌تر را بنویسید.",
+  "dropForge.craft.checkFiles": "بررسی فایل‌ها",
+  "dropForge.craft.arweaveBlock": "بلوک Arweave",
+  "dropForge.craft.downloaded": "دانلود شد",
+  "dropForge.craft.matchesCard": "با کارت مطابقت دارد"
 }

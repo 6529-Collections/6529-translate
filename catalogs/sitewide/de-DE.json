@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Gewähre dein Proxy-TDH von {sender} an {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Um eine Gewährung zu widerrufen, wähle Beende einen Proxy im eigenen Proxy-Tab.",
   "waves.creationSettings.winners.positionsBounds": "Gib Platzierungen von {min} bis {max} ein.",
-  "waves.creationSettings.winners.positionsReversed": "Schreibe in jedem Bereich die kleinere Zahl zuerst."
+  "waves.creationSettings.winners.positionsReversed": "Schreibe in jedem Bereich die kleinere Zahl zuerst.",
+  "dropForge.craft.checkFiles": "Dateien prüfen",
+  "dropForge.craft.arweaveBlock": "Arweave-Block",
+  "dropForge.craft.downloaded": "Heruntergeladen",
+  "dropForge.craft.matchesCard": "Passt zur Karte"
 }

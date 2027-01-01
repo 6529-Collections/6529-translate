@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Dodijelite svoj proxy TDH od {sender} do {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Da biste opozvali dodjelu, odaberite End a proxy na vlastitoj kartici Proxy.",
   "waves.creationSettings.winners.positionsBounds": "Unesite pozicije od {min} do {max}.",
-  "waves.creationSettings.winners.positionsReversed": "U svakom rasponu prvo napišite manji broj."
+  "waves.creationSettings.winners.positionsReversed": "U svakom rasponu prvo napišite manji broj.",
+  "dropForge.craft.checkFiles": "Provjeri datoteke",
+  "dropForge.craft.arweaveBlock": "Blok na Arweaveu",
+  "dropForge.craft.downloaded": "Preuzeto",
+  "dropForge.craft.matchesCard": "Odgovara kartici"
 }

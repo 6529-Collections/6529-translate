@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Прокси TDHңызды {sender}ден {recipient}ке бериңиз.",
   "proxyTdh.grant.fromProfileRevoke": "Берилген уруксатты жокко чыгаруу үчүн өзүңүздүн Proxy өтмөгүңүздөн «Проксини токтотуу»ну тандаңыз.",
   "waves.creationSettings.winners.positionsBounds": "{min} менен {max} ортосундагы орундарды киргизиңиз.",
-  "waves.creationSettings.winners.positionsReversed": "Ар бир аралыкта кичине санды биринчи жазыңыз."
+  "waves.creationSettings.winners.positionsReversed": "Ар бир аралыкта кичине санды биринчи жазыңыз.",
+  "dropForge.craft.checkFiles": "Файлдарды текшерүү",
+  "dropForge.craft.arweaveBlock": "Arweave блогу",
+  "dropForge.craft.downloaded": "Жүктөлдү",
+  "dropForge.craft.matchesCard": "Картага дал келет"
 }

@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Toa proxy TDH yako kutoka {sender} hadi {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Ili kubatilisha toleo, chagua Maliza proxy kwenye kichupo chako cha Proxy.",
   "waves.creationSettings.winners.positionsBounds": "Weka nafasi kuanzia {min} hadi {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Katika kila masafa, andika nambari ndogo kwanza."
+  "waves.creationSettings.winners.positionsReversed": "Katika kila masafa, andika nambari ndogo kwanza.",
+  "dropForge.craft.checkFiles": "Kagua faili",
+  "dropForge.craft.arweaveBlock": "Bloku ya Arweave",
+  "dropForge.craft.downloaded": "Imepakuliwa",
+  "dropForge.craft.matchesCard": "Inalingana na kadi"
 }

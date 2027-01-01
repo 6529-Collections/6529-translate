@@ -29015,5 +29015,9 @@
   "waves.creationSettings.winners.positionsBounds": "Enter positions from {min} to {max}.",
   "waves.creationSettings.winners.positionsReversed": "Put the lower position first in each range.",
   "competitions.voteBudget.balance": "{amount} {unit} left",
-  "competitions.voteBudget.spent": "{spent} of {total} spent"
+  "competitions.voteBudget.spent": "{spent} of {total} spent",
+  "dropForge.craft.checkFiles": "Check files",
+  "dropForge.craft.arweaveBlock": "Arweave block",
+  "dropForge.craft.downloaded": "Downloaded",
+  "dropForge.craft.matchesCard": "Matches card"
 }

@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "มอบ proxy TDH ของคุณจาก {sender} ถึง {recipient}",
   "proxyTdh.grant.fromProfileRevoke": "หากต้องการเพิกถอนการมอบสิทธิ์ ให้เลือก “สิ้นสุด proxy” ในแท็บ Proxy ของคุณเอง",
   "waves.creationSettings.winners.positionsBounds": "ป้อนอันดับตั้งแต่ {min} ถึง {max}",
-  "waves.creationSettings.winners.positionsReversed": "ระบุตัวเลขที่น้อยกว่าก่อนในแต่ละช่วง"
+  "waves.creationSettings.winners.positionsReversed": "ระบุตัวเลขที่น้อยกว่าก่อนในแต่ละช่วง",
+  "dropForge.craft.checkFiles": "ตรวจสอบไฟล์",
+  "dropForge.craft.arweaveBlock": "บล็อก Arweave",
+  "dropForge.craft.downloaded": "ดาวน์โหลดแล้ว",
+  "dropForge.craft.matchesCard": "ตรงกับการ์ด"
 }

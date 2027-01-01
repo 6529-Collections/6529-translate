@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Conceda seus TDH de proxy de {sender} para {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Para revogar uma concessão, escolha Encerrar um proxy na sua própria aba Proxy.",
   "waves.creationSettings.winners.positionsBounds": "Insira posições de {min} a {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Escreva primeiro o número menor de cada intervalo."
+  "waves.creationSettings.winners.positionsReversed": "Escreva primeiro o número menor de cada intervalo.",
+  "dropForge.craft.checkFiles": "Verificar arquivos",
+  "dropForge.craft.arweaveBlock": "Bloco da Arweave",
+  "dropForge.craft.downloaded": "Baixado",
+  "dropForge.craft.matchesCard": "Corresponde ao cartão"
 }

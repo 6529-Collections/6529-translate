@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Udělte svůj proxy TDH od {sender} k {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Chcete-li udělení zrušit, zvolte na své kartě Proxy možnost Ukončit proxy.",
   "waves.creationSettings.winners.positionsBounds": "Zadejte pozice od {min} do {max}.",
-  "waves.creationSettings.winners.positionsReversed": "V každém rozsahu uveďte nejdřív menší číslo."
+  "waves.creationSettings.winners.positionsReversed": "V každém rozsahu uveďte nejdřív menší číslo.",
+  "dropForge.craft.checkFiles": "Zkontrolovat soubory",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Staženo",
+  "dropForge.craft.matchesCard": "Odpovídá kartě"
 }

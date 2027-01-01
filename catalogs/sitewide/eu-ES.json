@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Esleitu zure proxy TDH {sender} identitatetik {recipient} identitatera.",
   "proxyTdh.grant.fromProfileRevoke": "Esleipen bat baliogabetzeko, aukeratu Amaitu proxy bat zure Proxy fitxan.",
   "waves.creationSettings.winners.positionsBounds": "Sartu {min} eta {max} arteko postuak.",
-  "waves.creationSettings.winners.positionsReversed": "Tarte bakoitzean, idatzi zenbaki txikiena lehenik."
+  "waves.creationSettings.winners.positionsReversed": "Tarte bakoitzean, idatzi zenbaki txikiena lehenik.",
+  "dropForge.craft.checkFiles": "Egiaztatu fitxategiak",
+  "dropForge.craft.arweaveBlock": "Arweave blokea",
+  "dropForge.craft.downloaded": "Deskargatuta",
+  "dropForge.craft.matchesCard": "Txartelarekin bat dator"
 }

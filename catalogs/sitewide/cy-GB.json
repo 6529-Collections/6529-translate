@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Rhowch eich TDH dirprwy o {sender} i {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "I ddirymu grant, dewiswch Diwedd proxy ar eich tab Proxy eich hun.",
   "waves.creationSettings.winners.positionsBounds": "Rhowch safleoedd o {min} i {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Rhowch y rhif lleiaf yn gyntaf ym mhob ystod."
+  "waves.creationSettings.winners.positionsReversed": "Rhowch y rhif lleiaf yn gyntaf ym mhob ystod.",
+  "dropForge.craft.checkFiles": "Gwirio ffeiliau",
+  "dropForge.craft.arweaveBlock": "Bloc Arweave",
+  "dropForge.craft.downloaded": "Wedi’i lawrlwytho",
+  "dropForge.craft.matchesCard": "Yn cyfateb i’r cerdyn"
 }

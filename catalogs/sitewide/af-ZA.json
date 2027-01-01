@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Ken jou volmag-TDH van {sender} aan {recipient} toe.",
   "proxyTdh.grant.fromProfileRevoke": "Om 'n toekenning te herroep, kies Beëindig 'n volmag op jou eie Volmag-oortjie.",
   "waves.creationSettings.winners.positionsBounds": "Voer posisies van {min} tot {max} in.",
-  "waves.creationSettings.winners.positionsReversed": "Plaas die kleiner getal eerste in elke reeks."
+  "waves.creationSettings.winners.positionsReversed": "Plaas die kleiner getal eerste in elke reeks.",
+  "dropForge.craft.checkFiles": "Kontroleer lêers",
+  "dropForge.craft.arweaveBlock": "Arweave-blok",
+  "dropForge.craft.downloaded": "Afgelaai",
+  "dropForge.craft.matchesCard": "Stem met kaart ooreen"
 }

@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender}-ൽ നിന്ന് {recipient}-ന് നിങ്ങളുടെ പ്രോക്സി TDH അനുവദിക്കുക.",
   "proxyTdh.grant.fromProfileRevoke": "ഒരു ഗ്രാൻറ് റദ്ദാക്കാൻ, നിങ്ങളുടെ സ്വന്തം Proxy ടാബിൽ End a proxy തിരഞ്ഞെടുക്കുക.",
   "waves.creationSettings.winners.positionsBounds": "{min} മുതൽ {max} വരെയുള്ള സ്ഥാനങ്ങൾ നൽകുക.",
-  "waves.creationSettings.winners.positionsReversed": "ഓരോ പരിധിയിലും ചെറിയ സംഖ്യ ആദ്യം എഴുതുക."
+  "waves.creationSettings.winners.positionsReversed": "ഓരോ പരിധിയിലും ചെറിയ സംഖ്യ ആദ്യം എഴുതുക.",
+  "dropForge.craft.checkFiles": "ഫയലുകൾ പരിശോധിക്കുക",
+  "dropForge.craft.arweaveBlock": "Arweave ബ്ലോക്ക്",
+  "dropForge.craft.downloaded": "ഡൗൺലോഡ് ചെയ്തു",
+  "dropForge.craft.matchesCard": "കാർഡുമായി പൊരുത്തപ്പെടുന്നു"
 }

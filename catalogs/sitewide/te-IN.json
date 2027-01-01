@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender} నుండి {recipient}కి మీ ప్రాక్సీ TDHను మంజూరు చేయండి.",
   "proxyTdh.grant.fromProfileRevoke": "గ్రాంట్‌ను రద్దు చేయడానికి, మీ స్వంత Proxy ట్యాబ్‌లో ప్రాక్సీని ముగించు ఎంచుకోండి.",
   "waves.creationSettings.winners.positionsBounds": "{min} నుండి {max} వరకు స్థానాలను నమోదు చేయండి.",
-  "waves.creationSettings.winners.positionsReversed": "ప్రతి పరిధిలో చిన్న సంఖ్యను ముందుగా రాయండి."
+  "waves.creationSettings.winners.positionsReversed": "ప్రతి పరిధిలో చిన్న సంఖ్యను ముందుగా రాయండి.",
+  "dropForge.craft.checkFiles": "ఫైళ్లను తనిఖీ చేయండి",
+  "dropForge.craft.arweaveBlock": "Arweave బ్లాక్",
+  "dropForge.craft.downloaded": "డౌన్‌లోడ్ అయింది",
+  "dropForge.craft.matchesCard": "కార్డ్‌తో సరిపోలుతోంది"
 }

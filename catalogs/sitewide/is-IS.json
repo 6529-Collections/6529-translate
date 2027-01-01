@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Veittu staðgengils-TDH frá {sender} til {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Til að afturkalla veitingu skaltu velja End a proxy á eigin Proxy-flipa.",
   "waves.creationSettings.winners.positionsBounds": "Sláðu inn sæti frá {min} til {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Skrifaðu lægri töluna fyrst á hverju bili."
+  "waves.creationSettings.winners.positionsReversed": "Skrifaðu lægri töluna fyrst á hverju bili.",
+  "dropForge.craft.checkFiles": "Athuga skrár",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Sótt",
+  "dropForge.craft.matchesCard": "Samsvarar spjaldi"
 }

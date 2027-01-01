@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender}-ээс {recipient}-д proxy TDH олгоно.",
   "proxyTdh.grant.fromProfileRevoke": "Олголтыг хүчингүй болгох бол өөрийн «Прокси» таб дээрх «Проксийг дуусгах»-ыг сонгоно уу.",
   "waves.creationSettings.winners.positionsBounds": "{min}–{max} хоорондох байрлалуудыг оруулна уу.",
-  "waves.creationSettings.winners.positionsReversed": "Муж бүрд бага тоог эхэлж бичнэ үү."
+  "waves.creationSettings.winners.positionsReversed": "Муж бүрд бага тоог эхэлж бичнэ үү.",
+  "dropForge.craft.checkFiles": "Файлуудыг шалгах",
+  "dropForge.craft.arweaveBlock": "Arweave блок",
+  "dropForge.craft.downloaded": "Татаж авсан",
+  "dropForge.craft.matchesCard": "Карттай таарч байна"
 }

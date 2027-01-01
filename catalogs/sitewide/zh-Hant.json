@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "將你的代理 TDH 從 {sender} 授予 {recipient}。",
   "proxyTdh.grant.fromProfileRevoke": "若要撤銷授予，請在你自己的「代理」分頁選擇「終止代理」。",
   "waves.creationSettings.winners.positionsBounds": "請輸入 {min} 到 {max} 之間的名次。",
-  "waves.creationSettings.winners.positionsReversed": "每個範圍請先寫較小的數字。"
+  "waves.creationSettings.winners.positionsReversed": "每個範圍請先寫較小的數字。",
+  "dropForge.craft.checkFiles": "檢查檔案",
+  "dropForge.craft.arweaveBlock": "Arweave 區塊",
+  "dropForge.craft.downloaded": "已下載",
+  "dropForge.craft.matchesCard": "與卡片相符"
 }

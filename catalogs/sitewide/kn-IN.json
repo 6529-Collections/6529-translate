@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "ನಿಮ್ಮ ಪ್ರಾಕ್ಸಿ TDH ಅನ್ನು {sender} ರಿಂದ {recipient} ಗೆ ನೀಡಿ.",
   "proxyTdh.grant.fromProfileRevoke": "ನೀಡಿಕೆಯನ್ನು ಹಿಂಪಡೆಯಲು, ನಿಮ್ಮ ಸ್ವಂತ Proxy ಟ್ಯಾಬ್‌ನಲ್ಲಿ End a proxy ಆಯ್ಕೆಮಾಡಿ.",
   "waves.creationSettings.winners.positionsBounds": "{min} ರಿಂದ {max} ವರೆಗಿನ ಸ್ಥಾನಗಳನ್ನು ನಮೂದಿಸಿ.",
-  "waves.creationSettings.winners.positionsReversed": "ಪ್ರತಿ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಚಿಕ್ಕ ಸಂಖ್ಯೆಯನ್ನು ಮೊದಲು ಬರೆಯಿರಿ."
+  "waves.creationSettings.winners.positionsReversed": "ಪ್ರತಿ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಚಿಕ್ಕ ಸಂಖ್ಯೆಯನ್ನು ಮೊದಲು ಬರೆಯಿರಿ.",
+  "dropForge.craft.checkFiles": "ಫೈಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+  "dropForge.craft.arweaveBlock": "Arweave ಬ್ಲಾಕ್",
+  "dropForge.craft.downloaded": "ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ",
+  "dropForge.craft.matchesCard": "ಕಾರ್ಡ್‌ಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ"
 }

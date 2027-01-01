@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Տրամադրեք ձեր proxy TDH-ն {sender}-ից {recipient}-ին։",
   "proxyTdh.grant.fromProfileRevoke": "Տրամադրումը հետ կանչելու համար ընտրեք «Ավարտել proxy-ն» ձեր սեփական Proxy ներդիրում։",
   "waves.creationSettings.winners.positionsBounds": "Մուտքագրեք դիրքեր՝ {min}-ից մինչև {max}։",
-  "waves.creationSettings.winners.positionsReversed": "Յուրաքանչյուր միջակայքում նախ գրեք փոքր թիվը։"
+  "waves.creationSettings.winners.positionsReversed": "Յուրաքանչյուր միջակայքում նախ գրեք փոքր թիվը։",
+  "dropForge.craft.checkFiles": "Ստուգել ֆայլերը",
+  "dropForge.craft.arweaveBlock": "Arweave բլոկ",
+  "dropForge.craft.downloaded": "Ներբեռնված է",
+  "dropForge.craft.matchesCard": "Համապատասխանում է քարտին"
 }

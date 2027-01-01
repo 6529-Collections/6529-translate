@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Ibigay ang iyong proxy TDH mula kay {sender} papunta kay {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Para bawiin ang isang ibinigay na proxy, piliin ang Tapusin ang isang proxy sa sarili mong tab na Proxy.",
   "waves.creationSettings.winners.positionsBounds": "Maglagay ng mga puwesto mula {min} hanggang {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Isulat muna ang mas maliit na numero sa bawat saklaw."
+  "waves.creationSettings.winners.positionsReversed": "Isulat muna ang mas maliit na numero sa bawat saklaw.",
+  "dropForge.craft.checkFiles": "Suriin ang mga file",
+  "dropForge.craft.arweaveBlock": "Block sa Arweave",
+  "dropForge.craft.downloaded": "Na-download",
+  "dropForge.craft.matchesCard": "Tugma sa card"
 }

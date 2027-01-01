@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "امنح TDH الوكيل الخاص بك من {sender} إلى {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "لإلغاء منحة، اختر «إنهاء وكيل» في علامة تبويب الوكيل الخاصة بك.",
   "waves.creationSettings.winners.positionsBounds": "أدخل المراكز من {min} إلى {max}.",
-  "waves.creationSettings.winners.positionsReversed": "ابدأ كل نطاق برقم المركز الأصغر."
+  "waves.creationSettings.winners.positionsReversed": "ابدأ كل نطاق برقم المركز الأصغر.",
+  "dropForge.craft.checkFiles": "تحقق من الملفات",
+  "dropForge.craft.arweaveBlock": "كتلة Arweave",
+  "dropForge.craft.downloaded": "تم التنزيل",
+  "dropForge.craft.matchesCard": "يطابق البطاقة"
 }

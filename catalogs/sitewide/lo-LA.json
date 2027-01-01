@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "ມອບ proxy TDH ຂອງທ່ານຈາກ {sender} ໃຫ້ {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "ເພື່ອຖອນການມອບ, ເລືອກ “ຢຸດ Proxy” ໃນແຖບ Proxy ຂອງທ່ານ.",
   "waves.creationSettings.winners.positionsBounds": "ໃສ່ອັນດັບຈາກ {min} ຫາ {max}.",
-  "waves.creationSettings.winners.positionsReversed": "ໃຫ້ຂຽນເລກທີ່ນ້ອຍກວ່າກ່ອນໃນແຕ່ລະຊ່ວງ."
+  "waves.creationSettings.winners.positionsReversed": "ໃຫ້ຂຽນເລກທີ່ນ້ອຍກວ່າກ່ອນໃນແຕ່ລະຊ່ວງ.",
+  "dropForge.craft.checkFiles": "ກວດສອບໄຟລ໌",
+  "dropForge.craft.arweaveBlock": "ບລັອກ Arweave",
+  "dropForge.craft.downloaded": "ດາວໂຫຼດແລ້ວ",
+  "dropForge.craft.matchesCard": "ກົງກັບບັດ"
 }

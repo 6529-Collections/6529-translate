@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Suteikite savo TDH įgaliojimą. Suteikia {sender}, gavėjas – {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Jei norite panaikinti suteiktą įgaliojimą, savo profilio skirtuke „Įgaliojimai“ pasirinkite „Nutraukti įgaliojimą“.",
   "waves.creationSettings.winners.positionsBounds": "Įveskite vietas nuo {min} iki {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Kiekviename intervale pirmiausia rašykite mažesnį skaičių."
+  "waves.creationSettings.winners.positionsReversed": "Kiekviename intervale pirmiausia rašykite mažesnį skaičių.",
+  "dropForge.craft.checkFiles": "Tikrinti failus",
+  "dropForge.craft.arweaveBlock": "„Arweave“ blokas",
+  "dropForge.craft.downloaded": "Atsisiųsta",
+  "dropForge.craft.matchesCard": "Atitinka kortelę"
 }

@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender} से {recipient} को अपना प्रॉक्सी TDH दें।",
   "proxyTdh.grant.fromProfileRevoke": "किसी अनुदान को निरस्त करने के लिए अपने प्रॉक्सी टैब में 'प्रॉक्सी समाप्त करें' चुनें।",
   "waves.creationSettings.winners.positionsBounds": "{min} से {max} तक के स्थान दर्ज करें।",
-  "waves.creationSettings.winners.positionsReversed": "हर सीमा में छोटी संख्या पहले लिखें।"
+  "waves.creationSettings.winners.positionsReversed": "हर सीमा में छोटी संख्या पहले लिखें।",
+  "dropForge.craft.checkFiles": "फ़ाइलें जाँचें",
+  "dropForge.craft.arweaveBlock": "Arweave ब्लॉक",
+  "dropForge.craft.downloaded": "डाउनलोड हुआ",
+  "dropForge.craft.matchesCard": "कार्ड से मेल खाता है"
 }

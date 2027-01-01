@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender}-இலிருந்து {recipient}-க்கு உங்கள் proxy TDH-ஐ வழங்கவும்.",
   "proxyTdh.grant.fromProfileRevoke": "வழங்கியதை ரத்து செய்ய, உங்கள் சொந்த Proxy தாவலில் End a proxy என்பதைத் தேர்ந்தெடுக்கவும்.",
   "waves.creationSettings.winners.positionsBounds": "{min} முதல் {max} வரையிலான இடங்களை உள்ளிடவும்.",
-  "waves.creationSettings.winners.positionsReversed": "ஒவ்வொரு வரம்பிலும் சிறிய எண்ணை முதலில் எழுதவும்."
+  "waves.creationSettings.winners.positionsReversed": "ஒவ்வொரு வரம்பிலும் சிறிய எண்ணை முதலில் எழுதவும்.",
+  "dropForge.craft.checkFiles": "கோப்புகளைச் சரிபார்க்கவும்",
+  "dropForge.craft.arweaveBlock": "Arweave தொகுதி",
+  "dropForge.craft.downloaded": "பதிவிறக்கப்பட்டது",
+  "dropForge.craft.matchesCard": "அட்டையுடன் பொருந்துகிறது"
 }

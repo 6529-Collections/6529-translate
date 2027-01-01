@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Berikan proxy TDH daripada {sender} kepada {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Untuk tarik balik pemberian, pilih Tamatkan proxy pada tab Proxy anda sendiri.",
   "waves.creationSettings.winners.positionsBounds": "Masukkan kedudukan dari {min} hingga {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Tulis nombor yang lebih kecil dahulu dalam setiap julat."
+  "waves.creationSettings.winners.positionsReversed": "Tulis nombor yang lebih kecil dahulu dalam setiap julat.",
+  "dropForge.craft.checkFiles": "Semak fail",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Dimuat turun",
+  "dropForge.craft.matchesCard": "Sepadan dengan kad"
 }

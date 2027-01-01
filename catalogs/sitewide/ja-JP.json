@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "{sender} のプロキシ TDH を {recipient} に付与します。",
   "proxyTdh.grant.fromProfileRevoke": "付与を取り消すには、自分のプロキシタブで「プロキシを終了」を選んでください。",
   "waves.creationSettings.winners.positionsBounds": "{min} から {max} までの順位を入力してください。",
-  "waves.creationSettings.winners.positionsReversed": "各範囲は小さい数字から入力してください。"
+  "waves.creationSettings.winners.positionsReversed": "各範囲は小さい数字から入力してください。",
+  "dropForge.craft.checkFiles": "ファイルを確認",
+  "dropForge.craft.arweaveBlock": "Arweave ブロック",
+  "dropForge.craft.downloaded": "ダウンロード済み",
+  "dropForge.craft.matchesCard": "カードと一致"
 }

@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Acordă proxy TDH din contul {sender} către {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Pentru a revoca un acord, alege Încheie un proxy din fila ta Proxy.",
   "waves.creationSettings.winners.positionsBounds": "Introdu poziții de la {min} la {max}.",
-  "waves.creationSettings.winners.positionsReversed": "Scrie mai întâi numărul mai mic din fiecare interval."
+  "waves.creationSettings.winners.positionsReversed": "Scrie mai întâi numărul mai mic din fiecare interval.",
+  "dropForge.craft.checkFiles": "Verifică fișierele",
+  "dropForge.craft.arweaveBlock": "Bloc Arweave",
+  "dropForge.craft.downloaded": "Descărcat",
+  "dropForge.craft.matchesCard": "Corespunde cardului"
 }

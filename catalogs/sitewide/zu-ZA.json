@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Nikeza i-proxy TDH yakho kusuka ku-{sender} kuya ku-{recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Ukuze uhoxise isibonelelo, khetha i-End a proxy kuthebhu yakho ye-Proxy.",
   "waves.creationSettings.winners.positionsBounds": "Faka izindawo kusukela ku-{min} kuya ku-{max}.",
-  "waves.creationSettings.winners.positionsReversed": "Bhala inombolo encane kuqala ebangeni ngalinye."
+  "waves.creationSettings.winners.positionsReversed": "Bhala inombolo encane kuqala ebangeni ngalinye.",
+  "dropForge.craft.checkFiles": "Hlola amafayela",
+  "dropForge.craft.arweaveBlock": "Ibhulokhi ye-Arweave",
+  "dropForge.craft.downloaded": "Ilandiwe",
+  "dropForge.craft.matchesCard": "Ifana nekhadi"
 }

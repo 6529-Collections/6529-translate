@@ -29015,5 +29015,9 @@
   "proxyTdh.grant.fromProfileGrant": "Ken je proxy TDH van {sender} toe aan {recipient}.",
   "proxyTdh.grant.fromProfileRevoke": "Om een toekenning in te trekken, kies Proxy beëindigen op je eigen Proxy-tab.",
   "waves.creationSettings.winners.positionsBounds": "Voer posities van {min} tot en met {max} in.",
-  "waves.creationSettings.winners.positionsReversed": "Schrijf in elk bereik het kleinste getal eerst."
+  "waves.creationSettings.winners.positionsReversed": "Schrijf in elk bereik het kleinste getal eerst.",
+  "dropForge.craft.checkFiles": "Bestanden controleren",
+  "dropForge.craft.arweaveBlock": "Arweave-blok",
+  "dropForge.craft.downloaded": "Gedownload",
+  "dropForge.craft.matchesCard": "Komt overeen met de kaart"
 }
