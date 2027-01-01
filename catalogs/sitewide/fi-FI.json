@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Valitse “{action}” yrittääksesi uudelleen.",
   "desktop.update.checking": "Tarkistetaan",
   "desktop.update.lastAttempt": "Viimeisin yritys {time}.",
-  "desktop.update.updating": "Päivitetään"
+  "desktop.update.updating": "Päivitetään",
+  "dropForge.craft.checkFiles": "Tarkista tiedostot",
+  "dropForge.craft.arweaveBlock": "Arweave-lohko",
+  "dropForge.craft.downloaded": "Ladattu",
+  "dropForge.craft.matchesCard": "Vastaa korttia"
 }

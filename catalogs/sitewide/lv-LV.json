@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Atlasiet “{action}”, lai mēģinātu vēlreiz.",
   "desktop.update.checking": "Notiek pārbaude",
   "desktop.update.lastAttempt": "Pēdējais mēģinājums: {time}.",
-  "desktop.update.updating": "Notiek atjaunināšana"
+  "desktop.update.updating": "Notiek atjaunināšana",
+  "dropForge.craft.checkFiles": "Pārbaudīt failus",
+  "dropForge.craft.arweaveBlock": "Arweave bloks",
+  "dropForge.craft.downloaded": "Lejupielādēts",
+  "dropForge.craft.matchesCard": "Atbilst kartītei"
 }

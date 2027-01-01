@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Dewiswch “{action}” i roi cynnig arall.",
   "desktop.update.checking": "Yn gwirio",
   "desktop.update.lastAttempt": "Ymdrech ddiwethaf {time}.",
-  "desktop.update.updating": "Yn diweddaru"
+  "desktop.update.updating": "Yn diweddaru",
+  "dropForge.craft.checkFiles": "Gwirio ffeiliau",
+  "dropForge.craft.arweaveBlock": "Bloc Arweave",
+  "dropForge.craft.downloaded": "Wedi’i lawrlwytho",
+  "dropForge.craft.matchesCard": "Yn cyfateb i’r cerdyn"
 }

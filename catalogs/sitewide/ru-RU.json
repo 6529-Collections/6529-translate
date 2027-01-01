@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Чтобы повторить попытку, выберите «{action}».",
   "desktop.update.checking": "Проверяется…",
   "desktop.update.lastAttempt": "Последняя попытка: {time}.",
-  "desktop.update.updating": "Обновляется…"
+  "desktop.update.updating": "Обновляется…",
+  "dropForge.craft.checkFiles": "Проверить файлы",
+  "dropForge.craft.arweaveBlock": "Блок Arweave",
+  "dropForge.craft.downloaded": "Загружено",
+  "dropForge.craft.matchesCard": "Совпадает с карточкой"
 }

@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Selecteer “{action}” om opnieuw te proberen.",
   "desktop.update.checking": "Controleren",
   "desktop.update.lastAttempt": "Laatste poging {time}.",
-  "desktop.update.updating": "Bijwerken"
+  "desktop.update.updating": "Bijwerken",
+  "dropForge.craft.checkFiles": "Bestanden controleren",
+  "dropForge.craft.arweaveBlock": "Arweave-blok",
+  "dropForge.craft.downloaded": "Gedownload",
+  "dropForge.craft.matchesCard": "Komt overeen met de kaart"
 }

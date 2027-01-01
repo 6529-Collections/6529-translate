@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Дахин оролдохын тулд “{action}” сонгоно уу.",
   "desktop.update.checking": "Шалгаж байна",
   "desktop.update.lastAttempt": "Сүүлийн оролдлого {time}.",
-  "desktop.update.updating": "Шинэчилж байна"
+  "desktop.update.updating": "Шинэчилж байна",
+  "dropForge.craft.checkFiles": "Файлуудыг шалгах",
+  "dropForge.craft.arweaveBlock": "Arweave блок",
+  "dropForge.craft.downloaded": "Татаж авсан",
+  "dropForge.craft.matchesCard": "Карттай таарч байна"
 }

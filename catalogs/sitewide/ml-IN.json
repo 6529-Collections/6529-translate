@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "വീണ്ടും ശ്രമിക്കാൻ “{action}” തിരഞ്ഞെടുക്കുക.",
   "desktop.update.checking": "പരിശോധിക്കുന്നു",
   "desktop.update.lastAttempt": "അവസാന ശ്രമം: {time}.",
-  "desktop.update.updating": "അപ്‌ഡേറ്റ് ചെയ്യുന്നു"
+  "desktop.update.updating": "അപ്‌ഡേറ്റ് ചെയ്യുന്നു",
+  "dropForge.craft.checkFiles": "ഫയലുകൾ പരിശോധിക്കുക",
+  "dropForge.craft.arweaveBlock": "Arweave ബ്ലോക്ക്",
+  "dropForge.craft.downloaded": "ഡൗൺലോഡ് ചെയ്തു",
+  "dropForge.craft.matchesCard": "കാർഡുമായി പൊരുത്തപ്പെടുന്നു"
 }

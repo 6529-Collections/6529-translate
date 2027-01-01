@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "ხელახლა საცდელად აირჩიეთ „{action}“.",
   "desktop.update.checking": "მოწმდება",
   "desktop.update.lastAttempt": "ბოლო მცდელობა: {time}.",
-  "desktop.update.updating": "ახლდება"
+  "desktop.update.updating": "ახლდება",
+  "dropForge.craft.checkFiles": "ფაილების შემოწმება",
+  "dropForge.craft.arweaveBlock": "Arweave-ის ბლოკი",
+  "dropForge.craft.downloaded": "ჩამოტვირთულია",
+  "dropForge.craft.matchesCard": "ემთხვევა ბარათს"
 }

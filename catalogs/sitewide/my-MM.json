@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "ထပ်ကြိုးစားရန် “{action}” ကို ရွေးပါ။",
   "desktop.update.checking": "စစ်ဆေးနေသည်",
   "desktop.update.lastAttempt": "နောက်ဆုံးကြိုးစားမှု {time}။",
-  "desktop.update.updating": "အပ်ဒိတ်လုပ်နေသည်"
+  "desktop.update.updating": "အပ်ဒိတ်လုပ်နေသည်",
+  "dropForge.craft.checkFiles": "ဖိုင်များ စစ်ဆေးရန်",
+  "dropForge.craft.arweaveBlock": "Arweave ဘလောက်",
+  "dropForge.craft.downloaded": "ဒေါင်းလုဒ်ပြီးပါပြီ",
+  "dropForge.craft.matchesCard": "ကတ်နှင့် ကိုက်ညီသည်"
 }

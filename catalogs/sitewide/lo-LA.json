@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "ເລືອກ “{action}” ເພື່ອລອງໃໝ່.",
   "desktop.update.checking": "ກຳລັງກວດສອບ",
   "desktop.update.lastAttempt": "ຄວາມພະຍາຍາມຄັ້ງສຸດທ້າຍ {time}.",
-  "desktop.update.updating": "ກຳລັງອັບເດດ"
+  "desktop.update.updating": "ກຳລັງອັບເດດ",
+  "dropForge.craft.checkFiles": "ກວດສອບໄຟລ໌",
+  "dropForge.craft.arweaveBlock": "ບລັອກ Arweave",
+  "dropForge.craft.downloaded": "ດາວໂຫຼດແລ້ວ",
+  "dropForge.craft.matchesCard": "ກົງກັບບັດ"
 }

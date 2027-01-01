@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Khetha u-“{action}” ukuze uzame futhi.",
   "desktop.update.checking": "Ihlola",
   "desktop.update.lastAttempt": "Umzamo wokugcina {time}.",
-  "desktop.update.updating": "Iyavuselela"
+  "desktop.update.updating": "Iyavuselela",
+  "dropForge.craft.checkFiles": "Hlola amafayela",
+  "dropForge.craft.arweaveBlock": "Ibhulokhi ye-Arweave",
+  "dropForge.craft.downloaded": "Ilandiwe",
+  "dropForge.craft.matchesCard": "Ifana nekhadi"
 }

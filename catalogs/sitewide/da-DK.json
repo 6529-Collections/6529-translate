@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Vælg »{action}« for at prøve igen.",
   "desktop.update.checking": "Søger efter opdateringer",
   "desktop.update.lastAttempt": "Seneste forsøg: {time}.",
-  "desktop.update.updating": "Opdaterer"
+  "desktop.update.updating": "Opdaterer",
+  "dropForge.craft.checkFiles": "Tjek filer",
+  "dropForge.craft.arweaveBlock": "Arweave-blok",
+  "dropForge.craft.downloaded": "Downloadet",
+  "dropForge.craft.matchesCard": "Matcher kortet"
 }

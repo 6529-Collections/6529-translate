@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Veldu „{action}“ til að reyna aftur.",
   "desktop.update.checking": "Athugar",
   "desktop.update.lastAttempt": "Síðasta tilraun {time}.",
-  "desktop.update.updating": "Uppfærir"
+  "desktop.update.updating": "Uppfærir",
+  "dropForge.craft.checkFiles": "Athuga skrár",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Sótt",
+  "dropForge.craft.matchesCard": "Samsvarar spjaldi"
 }

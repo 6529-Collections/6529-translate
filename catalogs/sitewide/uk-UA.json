@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Виберіть “{action}”, щоб повторити.",
   "desktop.update.checking": "Перевірка",
   "desktop.update.lastAttempt": "Остання спроба {time}.",
-  "desktop.update.updating": "Оновлення"
+  "desktop.update.updating": "Оновлення",
+  "dropForge.craft.checkFiles": "Перевірити файли",
+  "dropForge.craft.arweaveBlock": "Блок Arweave",
+  "dropForge.craft.downloaded": "Завантажено",
+  "dropForge.craft.matchesCard": "Збігається з карткою"
 }

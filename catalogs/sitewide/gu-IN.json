@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "ફરી પ્રયાસ કરવા માટે “{action}” પસંદ કરો.",
   "desktop.update.checking": "તપાસી રહ્યું છે",
   "desktop.update.lastAttempt": "છેલ્લો પ્રયાસ {time}.",
-  "desktop.update.updating": "અપડેટ થઈ રહ્યું છે"
+  "desktop.update.updating": "અપડેટ થઈ રહ્યું છે",
+  "dropForge.craft.checkFiles": "ફાઇલો તપાસો",
+  "dropForge.craft.arweaveBlock": "Arweave બ્લૉક",
+  "dropForge.craft.downloaded": "ડાઉનલોડ થયું",
+  "dropForge.craft.matchesCard": "કાર્ડ સાથે મેળ ખાય છે"
 }

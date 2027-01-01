@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "حدد \"{action}\" لإعادة المحاولة.",
   "desktop.update.checking": "جارٍ التحقق",
   "desktop.update.lastAttempt": "آخر محاولة {time}.",
-  "desktop.update.updating": "جارٍ التحديث"
+  "desktop.update.updating": "جارٍ التحديث",
+  "dropForge.craft.checkFiles": "تحقق من الملفات",
+  "dropForge.craft.arweaveBlock": "كتلة Arweave",
+  "dropForge.craft.downloaded": "تم التنزيل",
+  "dropForge.craft.matchesCard": "يطابق البطاقة"
 }

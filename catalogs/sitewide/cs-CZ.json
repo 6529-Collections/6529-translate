@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Zvolte „{action}“ a zkuste to znovu.",
   "desktop.update.checking": "Probíhá kontrola",
   "desktop.update.lastAttempt": "Poslední pokus: {time}.",
-  "desktop.update.updating": "Probíhá aktualizace"
+  "desktop.update.updating": "Probíhá aktualizace",
+  "dropForge.craft.checkFiles": "Zkontrolovat soubory",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Staženo",
+  "dropForge.craft.matchesCard": "Odpovídá kartě"
 }

@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Qayta urinish uchun “{action}”ni tanlang.",
   "desktop.update.checking": "Tekshirilmoqda",
   "desktop.update.lastAttempt": "Oxirgi urinish: {time}.",
-  "desktop.update.updating": "Yangilanmoqda"
+  "desktop.update.updating": "Yangilanmoqda",
+  "dropForge.craft.checkFiles": "Fayllarni tekshirish",
+  "dropForge.craft.arweaveBlock": "Arweave bloki",
+  "dropForge.craft.downloaded": "Yuklab olindi",
+  "dropForge.craft.matchesCard": "Kartaga mos"
 }

@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "পুনৰ চেষ্টা কৰিবলৈ “{action}” বাছনি কৰক।",
   "desktop.update.checking": "পৰীক্ষা কৰি আছে",
   "desktop.update.lastAttempt": "শেষ চেষ্টা {time}।",
-  "desktop.update.updating": "আপডে’ট কৰি আছে"
+  "desktop.update.updating": "আপডে’ট কৰি আছে",
+  "dropForge.craft.checkFiles": "ফাইলবোৰ পৰীক্ষা কৰক",
+  "dropForge.craft.arweaveBlock": "Arweave ব্লক",
+  "dropForge.craft.downloaded": "ডাউনলোড হৈছে",
+  "dropForge.craft.matchesCard": "কাৰ্ডৰ সৈতে মিলে"
 }

@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Chagua “{action}” ili ujaribu tena.",
   "desktop.update.checking": "Inakagua",
   "desktop.update.lastAttempt": "Jaribio la mwisho {time}.",
-  "desktop.update.updating": "Inasasisha"
+  "desktop.update.updating": "Inasasisha",
+  "dropForge.craft.checkFiles": "Kagua faili",
+  "dropForge.craft.arweaveBlock": "Bloku ya Arweave",
+  "dropForge.craft.downloaded": "Imepakuliwa",
+  "dropForge.craft.matchesCard": "Inalingana na kadi"
 }

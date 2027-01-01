@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Välj “{action}” för att försöka igen.",
   "desktop.update.checking": "Kontrollerar",
   "desktop.update.lastAttempt": "Senaste försök {time}.",
-  "desktop.update.updating": "Uppdaterar"
+  "desktop.update.updating": "Uppdaterar",
+  "dropForge.craft.checkFiles": "Kontrollera filer",
+  "dropForge.craft.arweaveBlock": "Arweave-block",
+  "dropForge.craft.downloaded": "Nedladdad",
+  "dropForge.craft.matchesCard": "Matchar kortet"
 }

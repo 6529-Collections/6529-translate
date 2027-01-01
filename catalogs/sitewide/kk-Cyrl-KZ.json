@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Қайталап көру үшін «{action}» тармағын таңдаңыз.",
   "desktop.update.checking": "Тексеріліп жатыр",
   "desktop.update.lastAttempt": "Соңғы әрекет: {time}.",
-  "desktop.update.updating": "Жаңартылып жатыр"
+  "desktop.update.updating": "Жаңартылып жатыр",
+  "dropForge.craft.checkFiles": "Файлдарды тексеру",
+  "dropForge.craft.arweaveBlock": "Arweave блогы",
+  "dropForge.craft.downloaded": "Жүктеп алынды",
+  "dropForge.craft.matchesCard": "Картаға сәйкес"
 }

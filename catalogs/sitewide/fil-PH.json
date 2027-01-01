@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Piliin ang “{action}” para subukan muli.",
   "desktop.update.checking": "Sinusuri",
   "desktop.update.lastAttempt": "Huling pagsubok {time}.",
-  "desktop.update.updating": "Ina-update"
+  "desktop.update.updating": "Ina-update",
+  "dropForge.craft.checkFiles": "Suriin ang mga file",
+  "dropForge.craft.arweaveBlock": "Block sa Arweave",
+  "dropForge.craft.downloaded": "Na-download",
+  "dropForge.craft.matchesCard": "Tugma sa card"
 }

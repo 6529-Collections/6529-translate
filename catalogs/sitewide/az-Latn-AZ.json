@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Yenidən cəhd etmək üçün “{action}” seçin.",
   "desktop.update.checking": "Yoxlanılır",
   "desktop.update.lastAttempt": "Son cəhd: {time}.",
-  "desktop.update.updating": "Yenilənir"
+  "desktop.update.updating": "Yenilənir",
+  "dropForge.craft.checkFiles": "Faylları yoxla",
+  "dropForge.craft.arweaveBlock": "Arweave bloku",
+  "dropForge.craft.downloaded": "Endirilib",
+  "dropForge.craft.matchesCard": "Karta uyğundur"
 }

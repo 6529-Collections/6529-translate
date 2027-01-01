@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "మళ్లీ ప్రయత్నించడానికి “{action}” ఎంచుకోండి.",
   "desktop.update.checking": "తనిఖీ చేస్తోంది",
   "desktop.update.lastAttempt": "చివరి ప్రయత్నం: {time}.",
-  "desktop.update.updating": "అప్‌డేట్ చేస్తోంది"
+  "desktop.update.updating": "అప్‌డేట్ చేస్తోంది",
+  "dropForge.craft.checkFiles": "ఫైళ్లను తనిఖీ చేయండి",
+  "dropForge.craft.arweaveBlock": "Arweave బ్లాక్",
+  "dropForge.craft.downloaded": "డౌన్‌లోడ్ అయింది",
+  "dropForge.craft.matchesCard": "కార్డ్‌తో సరిపోలుతోంది"
 }

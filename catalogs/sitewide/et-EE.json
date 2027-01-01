@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Vali „{action}”, et uuesti proovida.",
   "desktop.update.checking": "Kontrollimine",
   "desktop.update.lastAttempt": "Viimane katse {time}.",
-  "desktop.update.updating": "Uuendamine"
+  "desktop.update.updating": "Uuendamine",
+  "dropForge.craft.checkFiles": "Kontrolli faile",
+  "dropForge.craft.arweaveBlock": "Arweave’i plokk",
+  "dropForge.craft.downloaded": "Alla laaditud",
+  "dropForge.craft.matchesCard": "Vastab kaardile"
 }

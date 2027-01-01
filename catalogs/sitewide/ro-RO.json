@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Selectați „{action}” pentru a încerca din nou.",
   "desktop.update.checking": "Se verifică",
   "desktop.update.lastAttempt": "Ultima încercare: {time}.",
-  "desktop.update.updating": "Se actualizează"
+  "desktop.update.updating": "Se actualizează",
+  "dropForge.craft.checkFiles": "Verifică fișierele",
+  "dropForge.craft.arweaveBlock": "Bloc Arweave",
+  "dropForge.craft.downloaded": "Descărcat",
+  "dropForge.craft.matchesCard": "Corespunde cardului"
 }

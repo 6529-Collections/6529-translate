@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Изберете „{action}“, за да опитате отново.",
   "desktop.update.checking": "Проверка",
   "desktop.update.lastAttempt": "Последен опит {time}.",
-  "desktop.update.updating": "Актуализиране"
+  "desktop.update.updating": "Актуализиране",
+  "dropForge.craft.checkFiles": "Проверка на файловете",
+  "dropForge.craft.arweaveBlock": "Блок в Arweave",
+  "dropForge.craft.downloaded": "Изтеглен",
+  "dropForge.craft.matchesCard": "Съвпада с картата"
 }

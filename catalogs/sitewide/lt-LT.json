@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Pasirinkite „{action}“, kad bandytumėte dar kartą.",
   "desktop.update.checking": "Tikrinama",
   "desktop.update.lastAttempt": "Paskutinis bandymas {time}.",
-  "desktop.update.updating": "Atnaujinama"
+  "desktop.update.updating": "Atnaujinama",
+  "dropForge.craft.checkFiles": "Tikrinti failus",
+  "dropForge.craft.arweaveBlock": "„Arweave“ blokas",
+  "dropForge.craft.downloaded": "Atsisiųsta",
+  "dropForge.craft.matchesCard": "Atitinka kortelę"
 }

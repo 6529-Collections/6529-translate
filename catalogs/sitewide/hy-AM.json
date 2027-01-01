@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Ընտրեք “{action}”՝ կրկին փորձելու համար։",
   "desktop.update.checking": "Ստուգում",
   "desktop.update.lastAttempt": "Վերջին փորձը՝ {time}։",
-  "desktop.update.updating": "Թարմացում"
+  "desktop.update.updating": "Թարմացում",
+  "dropForge.craft.checkFiles": "Ստուգել ֆայլերը",
+  "dropForge.craft.arweaveBlock": "Arweave բլոկ",
+  "dropForge.craft.downloaded": "Ներբեռնված է",
+  "dropForge.craft.matchesCard": "Համապատասխանում է քարտին"
 }

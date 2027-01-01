@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "برای تلاش مجدد، «{action}» را انتخاب کنید.",
   "desktop.update.checking": "در حال بررسی",
   "desktop.update.lastAttempt": "آخرین تلاش {time}.",
-  "desktop.update.updating": "در حال به‌روزرسانی"
+  "desktop.update.updating": "در حال به‌روزرسانی",
+  "dropForge.craft.checkFiles": "بررسی فایل‌ها",
+  "dropForge.craft.arweaveBlock": "بلوک Arweave",
+  "dropForge.craft.downloaded": "دانلود شد",
+  "dropForge.craft.matchesCard": "با کارت مطابقت دارد"
 }

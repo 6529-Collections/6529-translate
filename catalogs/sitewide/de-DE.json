@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Wähle „{action}“, um es erneut zu versuchen.",
   "desktop.update.checking": "Wird geprüft",
   "desktop.update.lastAttempt": "Letzter Versuch: {time}.",
-  "desktop.update.updating": "Wird aktualisiert"
+  "desktop.update.updating": "Wird aktualisiert",
+  "dropForge.craft.checkFiles": "Dateien prüfen",
+  "dropForge.craft.arweaveBlock": "Arweave-Block",
+  "dropForge.craft.downloaded": "Heruntergeladen",
+  "dropForge.craft.matchesCard": "Passt zur Karte"
 }

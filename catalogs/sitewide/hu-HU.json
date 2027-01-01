@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Válaszd a(z) „{action}” lehetőséget az újrapróbálkozáshoz.",
   "desktop.update.checking": "Ellenőrzés",
   "desktop.update.lastAttempt": "Utolsó próbálkozás: {time}.",
-  "desktop.update.updating": "Frissítés"
+  "desktop.update.updating": "Frissítés",
+  "dropForge.craft.checkFiles": "Fájlok ellenőrzése",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Letöltve",
+  "dropForge.craft.matchesCard": "Egyezik a kártyával"
 }

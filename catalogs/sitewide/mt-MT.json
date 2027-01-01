@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Agħżel “{action}” biex terġa’ tipprova.",
   "desktop.update.checking": "Qed tiċċekkja",
   "desktop.update.lastAttempt": "L-aħħar tentattiv {time}.",
-  "desktop.update.updating": "Qed taġġorna"
+  "desktop.update.updating": "Qed taġġorna",
+  "dropForge.craft.checkFiles": "Iċċekkja l-fajls",
+  "dropForge.craft.arweaveBlock": "Blokka ta’ Arweave",
+  "dropForge.craft.downloaded": "Imniżżel",
+  "dropForge.craft.matchesCard": "Jaqbel mal-karta"
 }

@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Pilih “{action}” untuk mencoba lagi.",
   "desktop.update.checking": "Memeriksa",
   "desktop.update.lastAttempt": "Percobaan terakhir {time}.",
-  "desktop.update.updating": "Memperbarui"
+  "desktop.update.updating": "Memperbarui",
+  "dropForge.craft.checkFiles": "Periksa file",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Diunduh",
+  "dropForge.craft.matchesCard": "Sesuai dengan kartu"
 }

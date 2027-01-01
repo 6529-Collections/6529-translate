@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Zgjidhni “{action}” për të riprovuar.",
   "desktop.update.checking": "Duke kontrolluar",
   "desktop.update.lastAttempt": "Përpjekja e fundit {time}.",
-  "desktop.update.updating": "Duke përditësuar"
+  "desktop.update.updating": "Duke përditësuar",
+  "dropForge.craft.checkFiles": "Kontrollo skedarët",
+  "dropForge.craft.arweaveBlock": "Blloku Arweave",
+  "dropForge.craft.downloaded": "U shkarkua",
+  "dropForge.craft.matchesCard": "Përputhet me kartën"
 }

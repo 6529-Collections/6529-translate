@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "மீண்டும் முயற்சிக்க “{action}” என்பதைத் தேர்ந்தெடுக்கவும்.",
   "desktop.update.checking": "சரிபார்க்கிறது",
   "desktop.update.lastAttempt": "கடைசி முயற்சி {time}.",
-  "desktop.update.updating": "புதுப்பிக்கிறது"
+  "desktop.update.updating": "புதுப்பிக்கிறது",
+  "dropForge.craft.checkFiles": "கோப்புகளைச் சரிபார்க்கவும்",
+  "dropForge.craft.arweaveBlock": "Arweave தொகுதி",
+  "dropForge.craft.downloaded": "பதிவிறக்கப்பட்டது",
+  "dropForge.craft.matchesCard": "அட்டையுடன் பொருந்துகிறது"
 }

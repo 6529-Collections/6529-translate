@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "選取「{action}」以重試。",
   "desktop.update.checking": "正在檢查",
   "desktop.update.lastAttempt": "上次嘗試時間：{time}。",
-  "desktop.update.updating": "正在更新"
+  "desktop.update.updating": "正在更新",
+  "dropForge.craft.checkFiles": "檢查檔案",
+  "dropForge.craft.arweaveBlock": "Arweave 區塊",
+  "dropForge.craft.downloaded": "已下載",
+  "dropForge.craft.matchesCard": "與卡片相符"
 }

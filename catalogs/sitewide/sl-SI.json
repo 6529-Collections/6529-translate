@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Izberite »{action}« za ponovni poskus.",
   "desktop.update.checking": "Preverjanje",
   "desktop.update.lastAttempt": "Zadnji poskus {time}.",
-  "desktop.update.updating": "Posodabljanje"
+  "desktop.update.updating": "Posodabljanje",
+  "dropForge.craft.checkFiles": "Preveri datoteke",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Preneseno",
+  "dropForge.craft.matchesCard": "Ustreza kartici"
 }

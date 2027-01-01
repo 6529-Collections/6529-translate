@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "เลือก “{action}” เพื่อลองอีกครั้ง",
   "desktop.update.checking": "กำลังตรวจสอบ",
   "desktop.update.lastAttempt": "ความพยายามครั้งล่าสุด {time}",
-  "desktop.update.updating": "กำลังอัปเดต"
+  "desktop.update.updating": "กำลังอัปเดต",
+  "dropForge.craft.checkFiles": "ตรวจสอบไฟล์",
+  "dropForge.craft.arweaveBlock": "บล็อก Arweave",
+  "dropForge.craft.downloaded": "ดาวน์โหลดแล้ว",
+  "dropForge.craft.matchesCard": "ตรงกับการ์ด"
 }

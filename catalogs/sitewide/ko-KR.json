@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "다시 시도하려면 ‘{action}’을 선택하세요.",
   "desktop.update.checking": "확인 중",
   "desktop.update.lastAttempt": "마지막 시도: {time}.",
-  "desktop.update.updating": "업데이트 중"
+  "desktop.update.updating": "업데이트 중",
+  "dropForge.craft.checkFiles": "파일 확인",
+  "dropForge.craft.arweaveBlock": "Arweave 블록",
+  "dropForge.craft.downloaded": "다운로드 완료",
+  "dropForge.craft.matchesCard": "카드와 일치"
 }

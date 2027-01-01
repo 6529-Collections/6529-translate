@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Odaberite “{action}” za ponovni pokušaj.",
   "desktop.update.checking": "Provjera",
   "desktop.update.lastAttempt": "Posljednji pokušaj {time}.",
-  "desktop.update.updating": "Ažuriranje"
+  "desktop.update.updating": "Ažuriranje",
+  "dropForge.craft.checkFiles": "Provjeri datoteke",
+  "dropForge.craft.arweaveBlock": "Blok na Arweaveu",
+  "dropForge.craft.downloaded": "Preuzeto",
+  "dropForge.craft.matchesCard": "Odgovara kartici"
 }

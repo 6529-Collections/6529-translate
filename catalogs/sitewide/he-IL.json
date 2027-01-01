@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "בחר \"{action}\" כדי לנסות שוב.",
   "desktop.update.checking": "בודק",
   "desktop.update.lastAttempt": "ניסיון אחרון {time}.",
-  "desktop.update.updating": "מעדכן"
+  "desktop.update.updating": "מעדכן",
+  "dropForge.craft.checkFiles": "בדיקת קבצים",
+  "dropForge.craft.arweaveBlock": "בלוק Arweave",
+  "dropForge.craft.downloaded": "הורד",
+  "dropForge.craft.matchesCard": "תואם לכרטיס"
 }

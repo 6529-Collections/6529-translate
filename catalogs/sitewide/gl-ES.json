@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Selecciona «{action}» para tentalo de novo.",
   "desktop.update.checking": "Comprobando",
   "desktop.update.lastAttempt": "Último intento: {time}.",
-  "desktop.update.updating": "Actualizando"
+  "desktop.update.updating": "Actualizando",
+  "dropForge.craft.checkFiles": "Comprobar ficheiros",
+  "dropForge.craft.arweaveBlock": "Bloque de Arweave",
+  "dropForge.craft.downloaded": "Descargado",
+  "dropForge.craft.matchesCard": "Coincide coa tarxeta"
 }

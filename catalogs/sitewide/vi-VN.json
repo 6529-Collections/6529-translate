@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Chọn “{action}” để thử lại.",
   "desktop.update.checking": "Đang kiểm tra",
   "desktop.update.lastAttempt": "Lần thử cuối {time}.",
-  "desktop.update.updating": "Đang cập nhật"
+  "desktop.update.updating": "Đang cập nhật",
+  "dropForge.craft.checkFiles": "Kiểm tra tệp",
+  "dropForge.craft.arweaveBlock": "Khối Arweave",
+  "dropForge.craft.downloaded": "Đã tải xuống",
+  "dropForge.craft.matchesCard": "Khớp với thẻ"
 }

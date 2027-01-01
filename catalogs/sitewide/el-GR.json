@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Επιλέξτε «{action}» για να δοκιμάσετε ξανά.",
   "desktop.update.checking": "Γίνεται έλεγχος",
   "desktop.update.lastAttempt": "Τελευταία προσπάθεια: {time}.",
-  "desktop.update.updating": "Γίνεται ενημέρωση"
+  "desktop.update.updating": "Γίνεται ενημέρωση",
+  "dropForge.craft.checkFiles": "Έλεγχος αρχείων",
+  "dropForge.craft.arweaveBlock": "Μπλοκ Arweave",
+  "dropForge.craft.downloaded": "Ολοκληρώθηκε η λήψη",
+  "dropForge.craft.matchesCard": "Αντιστοιχεί στην κάρτα"
 }

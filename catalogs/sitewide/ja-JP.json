@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "「{action}」を選択して再試行してください。",
   "desktop.update.checking": "確認中",
   "desktop.update.lastAttempt": "前回の試行：{time}。",
-  "desktop.update.updating": "更新中"
+  "desktop.update.updating": "更新中",
+  "dropForge.craft.checkFiles": "ファイルを確認",
+  "dropForge.craft.arweaveBlock": "Arweave ブロック",
+  "dropForge.craft.downloaded": "ダウンロード済み",
+  "dropForge.craft.matchesCard": "カードと一致"
 }

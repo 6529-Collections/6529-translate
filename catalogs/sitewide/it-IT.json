@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Seleziona “{action}” per riprovare.",
   "desktop.update.checking": "Verifica in corso",
   "desktop.update.lastAttempt": "Ultimo tentativo {time}.",
-  "desktop.update.updating": "Aggiornamento in corso"
+  "desktop.update.updating": "Aggiornamento in corso",
+  "dropForge.craft.checkFiles": "Verifica file",
+  "dropForge.craft.arweaveBlock": "Blocco Arweave",
+  "dropForge.craft.downloaded": "Scaricato",
+  "dropForge.craft.matchesCard": "Corrisponde alla carta"
 }

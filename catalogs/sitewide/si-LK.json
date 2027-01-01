@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "නැවත උත්සාහ කිරීමට “{action}” තෝරන්න.",
   "desktop.update.checking": "පරීක්ෂා කරමින්",
   "desktop.update.lastAttempt": "අවසන් උත්සාහය: {time}.",
-  "desktop.update.updating": "යාවත්කාලීන කරමින්"
+  "desktop.update.updating": "යාවත්කාලීන කරමින්",
+  "dropForge.craft.checkFiles": "ගොනු පරීක්ෂා කරන්න",
+  "dropForge.craft.arweaveBlock": "Arweave බ්ලොක් එක",
+  "dropForge.craft.downloaded": "බාගත කළා",
+  "dropForge.craft.matchesCard": "කාඩ්පතට ගැළපේ"
 }

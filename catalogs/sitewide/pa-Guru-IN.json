@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਲਈ “{action}” ਚੁਣੋ।",
   "desktop.update.checking": "ਜਾਂਚ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ",
   "desktop.update.lastAttempt": "ਪਿਛਲੀ ਕੋਸ਼ਿਸ਼: {time}।",
-  "desktop.update.updating": "ਅੱਪਡੇਟ ਹੋ ਰਿਹਾ ਹੈ"
+  "desktop.update.updating": "ਅੱਪਡੇਟ ਹੋ ਰਿਹਾ ਹੈ",
+  "dropForge.craft.checkFiles": "ਫ਼ਾਈਲਾਂ ਦੀ ਜਾਂਚ ਕਰੋ",
+  "dropForge.craft.arweaveBlock": "Arweave ਬਲਾਕ",
+  "dropForge.craft.downloaded": "ਡਾਊਨਲੋਡ ਹੋਇਆ",
+  "dropForge.craft.matchesCard": "ਕਾਰਡ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ"
 }
