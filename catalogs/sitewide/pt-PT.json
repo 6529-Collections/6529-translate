@@ -2532,7 +2532,7 @@
   "auth.signIn.reconnectWallet": "Não foi possível autenticar. Volte a ligar a sua carteira e tente novamente.",
   "auth.signIn.saveProfileFailed": "Não foi possível guardar este perfil ligado. Tente novamente.",
   "auth.signIn.serviceUnavailable": "Não foi possível contactar o serviço de autenticação. Tente novamente.",
-  "auth.signIn.signatureFailed": "Erro ao pedir a autenticação. Confirme que a sua carteira está desbloqueada e ligada e tente novamente. Se o erro persistir, termine a sessão no 6529 e volte a iniciá-la.",
+  "auth.signIn.signatureFailed": "Não recebemos a assinatura da sua carteira. Volte a ligar a carteira e tente iniciar sessão novamente.",
   "auth.signIn.verifyResponseFailed": "Não foi possível verificar a resposta de autenticação. Tente novamente.",
   "auth.signIn.walletCanceled": "A autenticação foi cancelada na sua carteira.",
   "auth.signModal.authLead": "Assine uma mensagem para confirmar que este endereço é seu.",
@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Selecione “{action}” para tentar novamente.",
   "desktop.update.checking": "A verificar",
   "desktop.update.lastAttempt": "Última tentativa {time}.",
-  "desktop.update.updating": "A atualizar"
+  "desktop.update.updating": "A atualizar",
+  "dropForge.craft.checkFiles": "Verificar ficheiros",
+  "dropForge.craft.arweaveBlock": "Bloco da Arweave",
+  "dropForge.craft.downloaded": "Transferido",
+  "dropForge.craft.matchesCard": "Corresponde ao cartão"
 }

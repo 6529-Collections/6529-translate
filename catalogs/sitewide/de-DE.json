@@ -2532,7 +2532,7 @@
   "auth.signIn.reconnectWallet": "Authentifizierung fehlgeschlagen. Verbinde deine Wallet erneut und versuche es noch einmal.",
   "auth.signIn.saveProfileFailed": "Dieses verbundene Profil konnte nicht gespeichert werden. Versuche es erneut.",
   "auth.signIn.serviceUnavailable": "Der Authentifizierungsdienst ist nicht erreichbar. Versuche es erneut.",
-  "auth.signIn.signatureFailed": "Fehler bei der Authentifizierungsanfrage. Prüfe, ob deine Wallet entsperrt und verbunden ist, und versuche es erneut. Falls es weiterhin nicht klappt, melde dich bei 6529 ab und wieder an.",
+  "auth.signIn.signatureFailed": "Wir haben keine Signatur von deiner Wallet erhalten. Verbinde deine Wallet erneut und versuche noch einmal, dich anzumelden.",
   "auth.signIn.verifyResponseFailed": "Die Antwort auf die Authentifizierungsanfrage konnte nicht überprüft werden. Versuche es erneut.",
   "auth.signIn.walletCanceled": "Die Authentifizierung wurde in deiner Wallet abgebrochen.",
   "auth.signModal.authLead": "Signiere eine Nachricht, um zu bestätigen, dass diese Adresse dir gehört.",
@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Wähle „{action}“, um es erneut zu versuchen.",
   "desktop.update.checking": "Wird geprüft",
   "desktop.update.lastAttempt": "Letzter Versuch: {time}.",
-  "desktop.update.updating": "Wird aktualisiert"
+  "desktop.update.updating": "Wird aktualisiert",
+  "dropForge.craft.checkFiles": "Dateien prüfen",
+  "dropForge.craft.arweaveBlock": "Arweave-Block",
+  "dropForge.craft.downloaded": "Heruntergeladen",
+  "dropForge.craft.matchesCard": "Passt zur Karte"
 }

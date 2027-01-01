@@ -2532,7 +2532,7 @@
   "auth.signIn.reconnectWallet": "Nem sikerült hitelesíteni. Csatlakoztassa újra a tárcáját, és próbálja újra.",
   "auth.signIn.saveProfileFailed": "Nem sikerült menteni ezt a csatlakoztatott profilt. Próbálja újra.",
   "auth.signIn.serviceUnavailable": "Nem sikerült elérni a hitelesítési szolgáltatást. Próbálja újra.",
-  "auth.signIn.signatureFailed": "Hiba a hitelesítés kérésekor. Győződjön meg arról, hogy a tárcája fel van oldva és csatlakoztatva van, majd próbálja újra. Ha továbbra sem sikerül, jelentkezzen ki a 6529-ből, és jelentkezzen be újra.",
+  "auth.signIn.signatureFailed": "Nem kaptuk meg az aláírást a tárcájából. Csatlakoztassa újra a tárcáját, és próbáljon meg ismét bejelentkezni.",
   "auth.signIn.verifyResponseFailed": "Nem sikerült ellenőrizni a hitelesítési választ. Próbálja újra.",
   "auth.signIn.walletCanceled": "A hitelesítést megszakították a tárcájában.",
   "auth.signModal.authLead": "Írjon alá egy üzenetet annak megerősítéséhez, hogy ez a cím az Öné.",
@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Válaszd a(z) „{action}” lehetőséget az újrapróbálkozáshoz.",
   "desktop.update.checking": "Ellenőrzés",
   "desktop.update.lastAttempt": "Utolsó próbálkozás: {time}.",
-  "desktop.update.updating": "Frissítés"
+  "desktop.update.updating": "Frissítés",
+  "dropForge.craft.checkFiles": "Fájlok ellenőrzése",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Letöltve",
+  "dropForge.craft.matchesCard": "Egyezik a kártyával"
 }

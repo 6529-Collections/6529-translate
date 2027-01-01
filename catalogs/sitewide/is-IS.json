@@ -2532,7 +2532,7 @@
   "auth.signIn.reconnectWallet": "Ekki tókst að sannvotta. Tengdu veskið þitt aftur og reyndu aftur.",
   "auth.signIn.saveProfileFailed": "Ekki tókst að vista þennan tengda prófíl. Reyndu aftur.",
   "auth.signIn.serviceUnavailable": "Ekki tókst að ná sambandi við auðkenningarþjónustuna. Reyndu aftur.",
-  "auth.signIn.signatureFailed": "Villa kom upp við að biðja um auðkenningu. Gakktu úr skugga um að veskið þitt sé ólæst og tengt og reyndu aftur. Ef það virkar enn ekki skaltu skrá þig út af 6529 og skrá þig inn aftur.",
+  "auth.signIn.signatureFailed": "Við fengum ekki undirskriftina úr veskinu þínu. Tengdu veskið aftur og reyndu að skrá þig inn á ný.",
   "auth.signIn.verifyResponseFailed": "Ekki tókst að sannreyna auðkenningarsvarið. Reyndu aftur.",
   "auth.signIn.walletCanceled": "Auðkenningu var hætt við í veskinu þínu.",
   "auth.signModal.authLead": "Skrifaðu undir skilaboð til að staðfesta að þetta heimilisfang sé þitt.",
@@ -25261,5 +25261,9 @@
   "desktop.update.checkFailedRetry": "Veldu „{action}“ til að reyna aftur.",
   "desktop.update.checking": "Athugar",
   "desktop.update.lastAttempt": "Síðasta tilraun {time}.",
-  "desktop.update.updating": "Uppfærir"
+  "desktop.update.updating": "Uppfærir",
+  "dropForge.craft.checkFiles": "Athuga skrár",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Sótt",
+  "dropForge.craft.matchesCard": "Samsvarar spjaldi"
 }

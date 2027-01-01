@@ -1558,7 +1558,12 @@
     "validatorGuide.reading.prose.links.recover": "Inline link for {link3} in validatorGuide.reading.prose.identity.rulesForValidation only. Match the grammar of that sentence. Do not use as a standalone title.",
     "validatorGuide.reading.prose.links.cutoff": "Inline link for {link1} in validatorGuide.reading.prose.newComputer.activation only. Match the grammar of that sentence. Do not use as a standalone title.",
     "validatorGuide.reading.prose.links.wallet": "Inline link for {link1} in validatorGuide.reading.prose.troubleshooting.wallet only. Match the grammar of that sentence. Do not use as a standalone title.",
-    "validatorGuide.reading.prose.links.list": "Inline link for {link1} in validatorGuide.reading.prose.troubleshooting.activation only. Match the grammar of that sentence. Do not use as a standalone title."
+    "validatorGuide.reading.prose.links.list": "Inline link for {link1} in validatorGuide.reading.prose.troubleshooting.activation only. Match the grammar of that sentence. Do not use as a standalone title.",
+    "dropForge.craft.checkFiles": "Button to retrieve published claim files and compare them with the card. Reads only.",
+    "dropForge.craft.arweaveBlock": "The block number that confirms the transaction on Arweave.",
+    "dropForge.craft.downloaded": "Yes or no. Did this browser download the file?",
+    "dropForge.craft.matchesCard": "Yes or no. Does the metadata identify the expected card and artwork?",
+    "auth.signIn.signatureFailed": "The sign-in request returned no wallet signature. Ask the user to reconnect and retry. The app has no evidence that they rejected the prompt."
   },
   "controlGroups": {
     "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
