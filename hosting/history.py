@@ -92,6 +92,52 @@ def prepare(domain, previous, target, s3=None, bucket=None):
     return {"commit": target, "previous": previous, "repository": repo, "changes": changes}, prior
 
 
+def _intent_key(entry, prior):
+    # The publisher can list keys but cannot read object bodies. Bind the
+    # predecessor to the entire prepared page without exposing it as a receipt.
+    data = json.dumps([entry, prior], sort_keys=True, separators=(",", ":")).encode()
+    digest = hashlib.sha256(data).hexdigest()
+    return f"releases/publication-intents/{entry['commit']}/{entry['previous']}/{digest}"
+
+
+def remember(s3, bucket, entry, prior):
+    try:
+        s3.put_object(Bucket=bucket, Key=_intent_key(entry, prior), Body=b"",
+                      IfNoneMatch="*", ServerSideEncryption="AES256")
+    except ClientError as error:
+        if error.response["Error"]["Code"] != "PreconditionFailed":
+            raise
+
+
+def retry_page(domain, commit, s3, bucket):
+    # A CloudFront 403/404 alone does not establish that the object is absent.
+    key = f"assets/publications/{commit}.json"
+    if s3.list_objects_v2(Bucket=bucket, Prefix=key, MaxKeys=1).get("KeyCount") != 0:
+        return None
+    prefix = f"releases/publication-intents/{commit}/"
+    page = s3.list_objects_v2(Bucket=bucket, Prefix=prefix, MaxKeys=2)
+    if page.get("IsTruncated") or len(page.get("Contents", [])) != 1:
+        return None
+    intent = page["Contents"][0]["Key"]
+    match = re.fullmatch(re.escape(prefix) + r"([0-9a-f]{40})/[0-9a-f]{64}", intent)
+    if not match or match[1] == commit:
+        return None
+    try:
+        # No latest-by-date fallback when reconstructing a particular page.
+        entry, prior = prepare(domain, match[1], commit)
+    except HTTPError as error:
+        if error.code in (403, 404):
+            return None
+        raise
+    if _intent_key(entry, prior) != intent:
+        return None
+    if prior["entries"]:
+        _validate_receipt(prior, match[1])
+        if any(item["commit"] == commit for item in prior["entries"]) or prior.get("older") == commit:
+            raise ValueError("Circular publication history")
+    return entry, prior
+
+
 def _validate_receipt(receipt, commit):
     if not isinstance(receipt, dict):
         raise ValueError("Malformed publication receipt")
@@ -127,13 +173,15 @@ def _validate_receipt(receipt, commit):
             raise ValueError("Publication history mismatch")
 
 
-def check_receipt(domain, commit):
+def check_receipt(domain, commit, expected=None):
     if not SHA.fullmatch(commit):
         raise ValueError("Invalid commit")
     index = get_json(f"https://{domain}/assets/{commit}/index.json")
     if index.get("commit") != commit:
         raise ValueError("Invalid release index")
     if not index.get("historyEnabled"):
+        if expected:
+            raise ValueError("Publication history disabled during recovery")
         return "ok"
     try:
         receipt = get_json(f"https://{domain}/assets/publications/{commit}.json")
@@ -144,6 +192,8 @@ def check_receipt(domain, commit):
             return "unavailable"
         raise
     _validate_receipt(receipt, commit)
+    if expected and any(receipt["entries"][0].get(k) != v for k, v in expected.items()):
+        raise ValueError("Conflicting publication receipt")
     return "ok"
 
 
