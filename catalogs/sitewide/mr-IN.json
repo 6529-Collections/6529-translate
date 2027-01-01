@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum च्या पूर्णत्वाची स्थिती जतन करा",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "टीम एअरड्रॉप अपलोड करण्यापूर्वी किंवा प्रकाशित करण्यापूर्वी या एपॉक 1 कार्डवरील Network Museum चे वाटप तपासा.",
-  "emma.review.publishNeedsNetworkMuseum": "प्रकाशित करण्यापूर्वी Network Museum साठी एक प्रत वाटप केलेली असावी."
+  "emma.review.publishNeedsNetworkMuseum": "प्रकाशित करण्यापूर्वी Network Museum साठी एक प्रत वाटप केलेली असावी.",
+  "dropForge.craft.checkFiles": "फाइल तपासा",
+  "dropForge.craft.arweaveBlock": "Arweave ब्लॉक",
+  "dropForge.craft.downloaded": "डाउनलोड झाले",
+  "dropForge.craft.matchesCard": "कार्डशी जुळते"
 }

@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum முடிந்ததைச் சேமி",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "குழுவின் ஏர்டிராப்களைப் பதிவேற்றுவதற்கு அல்லது வெளியிடுவதற்கு முன் இந்த சகாப்தம் 1 அட்டையின் Network Museum ஒதுக்கீட்டைச் சரிபார்க்கவும்.",
-  "emma.review.publishNeedsNetworkMuseum": "வெளியிடுவதற்கு முன் Network Museum க்கு சரியாக ஒரு பிரதி ஒதுக்கப்பட்டிருக்க வேண்டும்."
+  "emma.review.publishNeedsNetworkMuseum": "வெளியிடுவதற்கு முன் Network Museum க்கு சரியாக ஒரு பிரதி ஒதுக்கப்பட்டிருக்க வேண்டும்.",
+  "dropForge.craft.checkFiles": "கோப்புகளைச் சரிபார்க்கவும்",
+  "dropForge.craft.arweaveBlock": "Arweave தொகுதி",
+  "dropForge.craft.downloaded": "பதிவிறக்கப்பட்டது",
+  "dropForge.craft.matchesCard": "அட்டையுடன் பொருந்துகிறது"
 }

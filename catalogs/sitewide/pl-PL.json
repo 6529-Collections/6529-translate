@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Zapisz zakończenie dla Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Sprawdź przydział dla Network Museum na tej karcie z epoki 1 przed przesłaniem airdropów zespołowych lub publikacją.",
-  "emma.review.publishNeedsNetworkMuseum": "Przed publikacją należy przydzielić jeden egzemplarz dla Network Museum."
+  "emma.review.publishNeedsNetworkMuseum": "Przed publikacją należy przydzielić jeden egzemplarz dla Network Museum.",
+  "dropForge.craft.checkFiles": "Sprawdź pliki",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Pobrano",
+  "dropForge.craft.matchesCard": "Zgodność z kartą"
 }

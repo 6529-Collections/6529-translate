@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Cadw statws cwblhau Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Gwiriwch ddyraniad Network Museum ar y cerdyn hwn o Gyfnod 1 cyn uwchlwytho airdrops y tîm neu gyhoeddi.",
-  "emma.review.publishNeedsNetworkMuseum": "Rhaid dyrannu un copi i Network Museum cyn cyhoeddi."
+  "emma.review.publishNeedsNetworkMuseum": "Rhaid dyrannu un copi i Network Museum cyn cyhoeddi.",
+  "dropForge.craft.checkFiles": "Gwirio ffeiliau",
+  "dropForge.craft.arweaveBlock": "Bloc Arweave",
+  "dropForge.craft.downloaded": "Wedi’i lawrlwytho",
+  "dropForge.craft.matchesCard": "Yn cyfateb i’r cerdyn"
 }

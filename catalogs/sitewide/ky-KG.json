@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum аякташын сактоо",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Команданын аирдропторун жүктөөдөн же жарыялоодон мурун бул 1-доордун картасындагы Network Museum үлүшүн текшериңиз.",
-  "emma.review.publishNeedsNetworkMuseum": "Жарыялоодон мурун Network Museum үчүн так бир нуска бөлүнүшү керек."
+  "emma.review.publishNeedsNetworkMuseum": "Жарыялоодон мурун Network Museum үчүн так бир нуска бөлүнүшү керек.",
+  "dropForge.craft.checkFiles": "Файлдарды текшерүү",
+  "dropForge.craft.arweaveBlock": "Arweave блогу",
+  "dropForge.craft.downloaded": "Жүктөлдү",
+  "dropForge.craft.matchesCard": "Картага дал келет"
 }

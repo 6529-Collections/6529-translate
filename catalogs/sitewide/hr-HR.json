@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Spremi dovršetak Network Museuma",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Prije učitavanja timskih airdropova ili objave provjerite raspodjelu za Network Museum na kartici iz Epohe 1.",
-  "emma.review.publishNeedsNetworkMuseum": "Prije objave za Network Museum mora biti dodijeljen točno jedan primjerak."
+  "emma.review.publishNeedsNetworkMuseum": "Prije objave za Network Museum mora biti dodijeljen točno jedan primjerak.",
+  "dropForge.craft.checkFiles": "Provjeri datoteke",
+  "dropForge.craft.arweaveBlock": "Blok na Arweaveu",
+  "dropForge.craft.downloaded": "Preuzeto",
+  "dropForge.craft.matchesCard": "Odgovara kartici"
 }

@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "حفظ إكمال متحف الشبكة",
   "emma.review.assetNetworkMuseum": "متحف الشبكة",
   "emma.review.epochOneMuseumConflict": "تحقق من تخصيص متحف الشبكة على بطاقة الحقبة 1 هذه قبل تحميل إسقاطات الفريق الجوية أو النشر.",
-  "emma.review.publishNeedsNetworkMuseum": "يجب أن يحتوي تخصيص متحف الشبكة على نسخة واحدة قبل النشر."
+  "emma.review.publishNeedsNetworkMuseum": "يجب أن يحتوي تخصيص متحف الشبكة على نسخة واحدة قبل النشر.",
+  "dropForge.craft.checkFiles": "تحقق من الملفات",
+  "dropForge.craft.arweaveBlock": "كتلة Arweave",
+  "dropForge.craft.downloaded": "تم التنزيل",
+  "dropForge.craft.matchesCard": "يطابق البطاقة"
 }

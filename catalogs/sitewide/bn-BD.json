@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum-এর কাজ সম্পন্ন হওয়ার তথ্য সংরক্ষণ করুন",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "টিম এয়ারড্রপ আপলোড বা প্রকাশ করার আগে এপক 1-এর এই কার্ডে Network Museum-এর বরাদ্দ দেখুন।",
-  "emma.review.publishNeedsNetworkMuseum": "প্রকাশের আগে Network Museum-এর জন্য একটি কপি বরাদ্দ থাকতে হবে।"
+  "emma.review.publishNeedsNetworkMuseum": "প্রকাশের আগে Network Museum-এর জন্য একটি কপি বরাদ্দ থাকতে হবে।",
+  "dropForge.craft.checkFiles": "ফাইল যাচাই করুন",
+  "dropForge.craft.arweaveBlock": "Arweave ব্লক",
+  "dropForge.craft.downloaded": "ডাউনলোড হয়েছে",
+  "dropForge.craft.matchesCard": "কার্ডের সঙ্গে মেলে"
 }

@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum పూర్తయిన స్థితిని సేవ్ చేయండి",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "టీమ్ ఎయిర్‌డ్రాప్‌లను అప్‌లోడ్ చేసే ముందు లేదా ప్రచురించే ముందు ఈ ఎపాక్ 1 కార్డ్‌లో Network Museum కేటాయింపును తనిఖీ చేయండి.",
-  "emma.review.publishNeedsNetworkMuseum": "ప్రచురించే ముందు Network Museum కోసం ఒక కాపీ కేటాయించాలి."
+  "emma.review.publishNeedsNetworkMuseum": "ప్రచురించే ముందు Network Museum కోసం ఒక కాపీ కేటాయించాలి.",
+  "dropForge.craft.checkFiles": "ఫైళ్లను తనిఖీ చేయండి",
+  "dropForge.craft.arweaveBlock": "Arweave బ్లాక్",
+  "dropForge.craft.downloaded": "డౌన్‌లోడ్ అయింది",
+  "dropForge.craft.matchesCard": "కార్డ్‌తో సరిపోలుతోంది"
 }

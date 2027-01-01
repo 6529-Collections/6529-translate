@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Зачувајте го статусот на завршување за Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Проверете ја распределбата за Network Museum на оваа картичка од епоха 1 пред да ги прикачите тимските аирдропови или да објавите.",
-  "emma.review.publishNeedsNetworkMuseum": "За објавување мора да има еден примерок доделен на Network Museum."
+  "emma.review.publishNeedsNetworkMuseum": "За објавување мора да има еден примерок доделен на Network Museum.",
+  "dropForge.craft.checkFiles": "Провери ги датотеките",
+  "dropForge.craft.arweaveBlock": "Блок на Arweave",
+  "dropForge.craft.downloaded": "Преземено",
+  "dropForge.craft.matchesCard": "Се совпаѓа со картичката"
 }

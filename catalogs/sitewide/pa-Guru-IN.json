@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum ਲਈ ਕੰਮ ਪੂਰਾ ਹੋਣ ਦੀ ਸਥਿਤੀ ਸੰਭਾਲੋ",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "ਟੀਮ ਏਅਰਡ੍ਰੌਪ ਅੱਪਲੋਡ ਕਰਨ ਜਾਂ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਐਪੋਕ 1 ਕਾਰਡ ’ਤੇ Network Museum ਦੀ ਵੰਡ ਦੀ ਜਾਂਚ ਕਰੋ।",
-  "emma.review.publishNeedsNetworkMuseum": "ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ Network Museum ਲਈ ਇੱਕ ਕਾਪੀ ਨਿਰਧਾਰਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+  "emma.review.publishNeedsNetworkMuseum": "ਪ੍ਰਕਾਸ਼ਿਤ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ Network Museum ਲਈ ਇੱਕ ਕਾਪੀ ਨਿਰਧਾਰਤ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।",
+  "dropForge.craft.checkFiles": "ਫ਼ਾਈਲਾਂ ਦੀ ਜਾਂਚ ਕਰੋ",
+  "dropForge.craft.arweaveBlock": "Arweave ਬਲਾਕ",
+  "dropForge.craft.downloaded": "ਡਾਊਨਲੋਡ ਹੋਇਆ",
+  "dropForge.craft.matchesCard": "ਕਾਰਡ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਹੈ"
 }

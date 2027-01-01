@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Salvesta Network Museumi lõpetamise olek",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Enne meeskonna airdropide üleslaadimist või avaldamist kontrolli selle epohh 1 kaardi Network Museumi eraldist.",
-  "emma.review.publishNeedsNetworkMuseum": "Enne avaldamist peab Network Museumile olema eraldatud üks eksemplar."
+  "emma.review.publishNeedsNetworkMuseum": "Enne avaldamist peab Network Museumile olema eraldatud üks eksemplar.",
+  "dropForge.craft.checkFiles": "Kontrolli faile",
+  "dropForge.craft.arweaveBlock": "Arweave’i plokk",
+  "dropForge.craft.downloaded": "Alla laaditud",
+  "dropForge.craft.matchesCard": "Vastab kaardile"
 }

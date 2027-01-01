@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "บันทึกสถานะเสร็จสิ้นสำหรับ Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "ตรวจสอบการจัดสรรให้ Network Museum บนการ์ดยุค 1 นี้ก่อนอัปโหลดแอร์ดรอปของทีมหรือเผยแพร่",
-  "emma.review.publishNeedsNetworkMuseum": "ต้องจัดสรรหนึ่งสำเนาให้ Network Museum ก่อนเผยแพร่"
+  "emma.review.publishNeedsNetworkMuseum": "ต้องจัดสรรหนึ่งสำเนาให้ Network Museum ก่อนเผยแพร่",
+  "dropForge.craft.checkFiles": "ตรวจสอบไฟล์",
+  "dropForge.craft.arweaveBlock": "บล็อก Arweave",
+  "dropForge.craft.downloaded": "ดาวน์โหลดแล้ว",
+  "dropForge.craft.matchesCard": "ตรงกับการ์ด"
 }

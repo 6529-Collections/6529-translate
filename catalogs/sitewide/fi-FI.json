@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Tallenna Network Museumin valmistumistieto",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Tarkista tämän jakson 1 kortin Network Museum -osuus ennen tiimin airdropien lataamista tai julkaisemista.",
-  "emma.review.publishNeedsNetworkMuseum": "Network Museumille on varattava yksi kappale ennen julkaisua."
+  "emma.review.publishNeedsNetworkMuseum": "Network Museumille on varattava yksi kappale ennen julkaisua.",
+  "dropForge.craft.checkFiles": "Tarkista tiedostot",
+  "dropForge.craft.arweaveBlock": "Arweave-lohko",
+  "dropForge.craft.downloaded": "Ladattu",
+  "dropForge.craft.matchesCard": "Vastaa korttia"
 }

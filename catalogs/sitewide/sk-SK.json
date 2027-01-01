@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Uložiť dokončenie pre Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Pred nahraním tímových airdropov alebo zverejnením skontrolujte pridelenie pre Network Museum na tejto karte z Epochy 1.",
-  "emma.review.publishNeedsNetworkMuseum": "Pred zverejnením musí byť pre Network Museum pridelená jedna kópia."
+  "emma.review.publishNeedsNetworkMuseum": "Pred zverejnením musí byť pre Network Museum pridelená jedna kópia.",
+  "dropForge.craft.checkFiles": "Skontrolovať súbory",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Stiahnuté",
+  "dropForge.craft.matchesCard": "Zodpovedá karte"
 }

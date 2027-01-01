@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Сохранить завершение Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Перед загрузкой списка аирдропов для команды или публикацией проверьте, сколько экземпляров этой карты Epoch 1 выделено для Network Museum.",
-  "emma.review.publishNeedsNetworkMuseum": "Для публикации распределение Network Museum должно содержать одну копию."
+  "emma.review.publishNeedsNetworkMuseum": "Для публикации распределение Network Museum должно содержать одну копию.",
+  "dropForge.craft.checkFiles": "Проверить файлы",
+  "dropForge.craft.arweaveBlock": "Блок Arweave",
+  "dropForge.craft.downloaded": "Загружено",
+  "dropForge.craft.matchesCard": "Совпадает с карточкой"
 }

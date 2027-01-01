@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum үшін аяқталу күйін сақтау",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Команда аирдроптарын жүктемес немесе жарияламас бұрын осы 1-дәуір картасындағы Network Museum үлесін тексеріңіз.",
-  "emma.review.publishNeedsNetworkMuseum": "Жарияламас бұрын Network Museum үшін бір дана бөлінуі керек."
+  "emma.review.publishNeedsNetworkMuseum": "Жарияламас бұрын Network Museum үшін бір дана бөлінуі керек.",
+  "dropForge.craft.checkFiles": "Файлдарды тексеру",
+  "dropForge.craft.arweaveBlock": "Arweave блогы",
+  "dropForge.craft.downloaded": "Жүктеп алынды",
+  "dropForge.craft.matchesCard": "Картаға сәйкес"
 }

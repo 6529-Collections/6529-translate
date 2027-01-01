@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Skrá að loftdropi til Network Museum sé lokið",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Athugaðu úthlutun til Network Museum fyrir þetta kort úr tímabili 1 áður en þú hleður upp loftdropum fyrir teymið eða birtir kortið.",
-  "emma.review.publishNeedsNetworkMuseum": "Úthluta þarf nákvæmlega einu eintaki til Network Museum fyrir birtingu."
+  "emma.review.publishNeedsNetworkMuseum": "Úthluta þarf nákvæmlega einu eintaki til Network Museum fyrir birtingu.",
+  "dropForge.craft.checkFiles": "Athuga skrár",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Sótt",
+  "dropForge.craft.matchesCard": "Samsvarar spjaldi"
 }

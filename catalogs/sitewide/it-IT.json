@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Salva il completamento per Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Controlla l’assegnazione a Network Museum su questa carta dell’epoca 1 prima di caricare gli airdrop del team o pubblicare.",
-  "emma.review.publishNeedsNetworkMuseum": "L’assegnazione a Network Museum deve comprendere una copia prima della pubblicazione."
+  "emma.review.publishNeedsNetworkMuseum": "L’assegnazione a Network Museum deve comprendere una copia prima della pubblicazione.",
+  "dropForge.craft.checkFiles": "Verifica file",
+  "dropForge.craft.arweaveBlock": "Blocco Arweave",
+  "dropForge.craft.downloaded": "Scaricato",
+  "dropForge.craft.matchesCard": "Corrisponde alla carta"
 }

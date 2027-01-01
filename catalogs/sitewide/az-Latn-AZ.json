@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum üçün tamamlanmanı saxla",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Komanda airdrop-larını yükləməzdən və ya dərc etməzdən əvvəl bu Epoxa 1 kartında Network Museum üçün ayrılan payı yoxlayın.",
-  "emma.review.publishNeedsNetworkMuseum": "Dərc etməzdən əvvəl Network Museum üçün bir nüsxə ayrılmalıdır."
+  "emma.review.publishNeedsNetworkMuseum": "Dərc etməzdən əvvəl Network Museum üçün bir nüsxə ayrılmalıdır.",
+  "dropForge.craft.checkFiles": "Faylları yoxla",
+  "dropForge.craft.arweaveBlock": "Arweave bloku",
+  "dropForge.craft.downloaded": "Endirilib",
+  "dropForge.craft.matchesCard": "Karta uyğundur"
 }

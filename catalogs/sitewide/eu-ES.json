@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Gorde Sareko Museoaren osaketa",
   "emma.review.assetNetworkMuseum": "Sareko Museoa",
   "emma.review.epochOneMuseumConflict": "Egiaztatu Sareko Museoaren esleipena 1. Aroko txartel honetan, taldeko airdrop-ak kargatu edo argitaratu aurretik.",
-  "emma.review.publishNeedsNetworkMuseum": "Sareko Museoaren esleipenak ale bat eduki behar du argitaratu aurretik."
+  "emma.review.publishNeedsNetworkMuseum": "Sareko Museoaren esleipenak ale bat eduki behar du argitaratu aurretik.",
+  "dropForge.craft.checkFiles": "Egiaztatu fitxategiak",
+  "dropForge.craft.arweaveBlock": "Arweave blokea",
+  "dropForge.craft.downloaded": "Deskargatuta",
+  "dropForge.craft.matchesCard": "Txartelarekin bat dator"
 }

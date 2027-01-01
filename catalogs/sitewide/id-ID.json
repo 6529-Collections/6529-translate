@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Simpan status penyelesaian Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Periksa alokasi Network Museum pada kartu Epok 1 ini sebelum mengunggah airdrop tim atau menerbitkannya.",
-  "emma.review.publishNeedsNetworkMuseum": "Satu salinan harus dialokasikan untuk Network Museum sebelum penerbitan."
+  "emma.review.publishNeedsNetworkMuseum": "Satu salinan harus dialokasikan untuk Network Museum sebelum penerbitan.",
+  "dropForge.craft.checkFiles": "Periksa file",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Diunduh",
+  "dropForge.craft.matchesCard": "Sesuai dengan kartu"
 }

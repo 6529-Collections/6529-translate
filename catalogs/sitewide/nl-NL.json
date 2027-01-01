@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Voltooiing voor Network Museum opslaan",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Controleer de toewijzing aan Network Museum op deze kaart uit epoch 1 voordat je teamairdrops uploadt of publiceert.",
-  "emma.review.publishNeedsNetworkMuseum": "Vóór publicatie moet één exemplaar aan Network Museum zijn toegewezen."
+  "emma.review.publishNeedsNetworkMuseum": "Vóór publicatie moet één exemplaar aan Network Museum zijn toegewezen.",
+  "dropForge.craft.checkFiles": "Bestanden controleren",
+  "dropForge.craft.arweaveBlock": "Arweave-blok",
+  "dropForge.craft.downloaded": "Gedownload",
+  "dropForge.craft.matchesCard": "Komt overeen met de kaart"
 }

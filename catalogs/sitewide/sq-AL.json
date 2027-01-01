@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Ruaj përfundimin e Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Kontrolloni ndarjen për Network Museum për këtë kartë të Epokës 1 para se të ngarkoni airdrop-et e ekipit ose të publikoni.",
-  "emma.review.publishNeedsNetworkMuseum": "Alokimi i Network Museum duhet të përmbajë një kopje para publikimit."
+  "emma.review.publishNeedsNetworkMuseum": "Alokimi i Network Museum duhet të përmbajë një kopje para publikimit.",
+  "dropForge.craft.checkFiles": "Kontrollo skedarët",
+  "dropForge.craft.arweaveBlock": "Blloku Arweave",
+  "dropForge.craft.downloaded": "U shkarkua",
+  "dropForge.craft.matchesCard": "Përputhet me kartën"
 }

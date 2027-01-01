@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Spara slutförandet för Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Kontrollera tilldelningen till Network Museum på det här kortet från epok 1 innan du laddar upp teamets airdrops eller publicerar.",
-  "emma.review.publishNeedsNetworkMuseum": "Ett exemplar måste tilldelas Network Museum före publicering."
+  "emma.review.publishNeedsNetworkMuseum": "Ett exemplar måste tilldelas Network Museum före publicering.",
+  "dropForge.craft.checkFiles": "Kontrollera filer",
+  "dropForge.craft.arweaveBlock": "Arweave-block",
+  "dropForge.craft.downloaded": "Nedladdad",
+  "dropForge.craft.matchesCard": "Matchar kortet"
 }

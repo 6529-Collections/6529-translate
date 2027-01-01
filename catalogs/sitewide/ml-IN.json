@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum-ന്റെ പൂർത്തീകരണ നില സൂക്ഷിക്കുക",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "ടീം എയർഡ്രോപ്പുകൾ അപ്‌ലോഡ് ചെയ്യുന്നതിനോ പ്രസിദ്ധീകരിക്കുന്നതിനോ മുമ്പ് എപ്പോക്ക് 1-ലെ ഈ കാർഡിൽ Network Museum-നുള്ള വിഹിതം പരിശോധിക്കുക.",
-  "emma.review.publishNeedsNetworkMuseum": "പ്രസിദ്ധീകരിക്കുന്നതിന് മുമ്പ് Network Museum-ന് ഒരു പകർപ്പ് അനുവദിച്ചിരിക്കണം."
+  "emma.review.publishNeedsNetworkMuseum": "പ്രസിദ്ധീകരിക്കുന്നതിന് മുമ്പ് Network Museum-ന് ഒരു പകർപ്പ് അനുവദിച്ചിരിക്കണം.",
+  "dropForge.craft.checkFiles": "ഫയലുകൾ പരിശോധിക്കുക",
+  "dropForge.craft.arweaveBlock": "Arweave ബ്ലോക്ക്",
+  "dropForge.craft.downloaded": "ഡൗൺലോഡ് ചെയ്തു",
+  "dropForge.craft.matchesCard": "കാർഡുമായി പൊരുത്തപ്പെടുന്നു"
 }

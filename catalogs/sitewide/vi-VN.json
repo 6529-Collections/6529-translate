@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Lưu trạng thái hoàn tất cho Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Kiểm tra phần phân bổ cho Network Museum trên thẻ Kỷ nguyên 1 này trước khi tải lên airdrop của đội ngũ hoặc công bố.",
-  "emma.review.publishNeedsNetworkMuseum": "Phải phân bổ một bản cho Network Museum trước khi công bố."
+  "emma.review.publishNeedsNetworkMuseum": "Phải phân bổ một bản cho Network Museum trước khi công bố.",
+  "dropForge.craft.checkFiles": "Kiểm tra tệp",
+  "dropForge.craft.arweaveBlock": "Khối Arweave",
+  "dropForge.craft.downloaded": "Đã tải xuống",
+  "dropForge.craft.matchesCard": "Khớp với thẻ"
 }

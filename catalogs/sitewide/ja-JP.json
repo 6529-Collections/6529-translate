@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum への送信完了を記録",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "チームのエアドロップをアップロードする前、または公開する前に、この Epoch 1 カードの Network Museum への割り当てを確認してください。",
-  "emma.review.publishNeedsNetworkMuseum": "公開するには、Network Museum への割り当てがちょうど一枚である必要があります。"
+  "emma.review.publishNeedsNetworkMuseum": "公開するには、Network Museum への割り当てがちょうど一枚である必要があります。",
+  "dropForge.craft.checkFiles": "ファイルを確認",
+  "dropForge.craft.arweaveBlock": "Arweave ブロック",
+  "dropForge.craft.downloaded": "ダウンロード済み",
+  "dropForge.craft.matchesCard": "カードと一致"
 }

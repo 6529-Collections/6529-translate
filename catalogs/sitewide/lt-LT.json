@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Išsaugoti Tinklo muziejaus užbaigimą",
   "emma.review.assetNetworkMuseum": "Tinklo muziejus",
   "emma.review.epochOneMuseumConflict": "Prieš įkeliant komandos airdrop'us ar publikuojant, patikrinkite Tinklo muziejaus paskirstymą šioje 1-osios epochos kortelėje.",
-  "emma.review.publishNeedsNetworkMuseum": "Prieš publikuojant, Tinklo muziejaus paskirstyme turi būti viena kopija."
+  "emma.review.publishNeedsNetworkMuseum": "Prieš publikuojant, Tinklo muziejaus paskirstyme turi būti viena kopija.",
+  "dropForge.craft.checkFiles": "Tikrinti failus",
+  "dropForge.craft.arweaveBlock": "„Arweave“ blokas",
+  "dropForge.craft.downloaded": "Atsisiųsta",
+  "dropForge.craft.matchesCard": "Atitinka kortelę"
 }

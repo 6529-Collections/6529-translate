@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Запазване на завършването за Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Проверете разпределението за Network Museum на тази карта от Епоха 1, преди да качите еърдропите за екипа или да публикувате.",
-  "emma.review.publishNeedsNetworkMuseum": "Преди публикуване за Network Museum трябва да е разпределено едно копие."
+  "emma.review.publishNeedsNetworkMuseum": "Преди публикуване за Network Museum трябва да е разпределено едно копие.",
+  "dropForge.craft.checkFiles": "Проверка на файловете",
+  "dropForge.craft.arweaveBlock": "Блок в Arweave",
+  "dropForge.craft.downloaded": "Изтеглен",
+  "dropForge.craft.matchesCard": "Съвпада с картата"
 }

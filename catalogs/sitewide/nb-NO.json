@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Lagre fullføring av Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Sjekk tildelingen til Network Museum for dette kortet fra Epoke 1 før du laster opp airdropene til teamet eller publiserer.",
-  "emma.review.publishNeedsNetworkMuseum": "Nøyaktig ett eksemplar må være tildelt Network Museum før publisering."
+  "emma.review.publishNeedsNetworkMuseum": "Nøyaktig ett eksemplar må være tildelt Network Museum før publisering.",
+  "dropForge.craft.checkFiles": "Kontroller filer",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Lastet ned",
+  "dropForge.craft.matchesCard": "Samsvarer med kortet"
 }

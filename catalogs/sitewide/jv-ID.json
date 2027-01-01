@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Simpen rampunge Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Priksa jatah Network Museum kanggo kertu Epok 1 iki sadurunge ngunggah airdrop tim utawa nerbitake kertu.",
-  "emma.review.publishNeedsNetworkMuseum": "Network Museum kudu entuk pas siji salinan sadurunge kertu diterbitake."
+  "emma.review.publishNeedsNetworkMuseum": "Network Museum kudu entuk pas siji salinan sadurunge kertu diterbitake.",
+  "dropForge.craft.checkFiles": "Priksa berkas",
+  "dropForge.craft.arweaveBlock": "Blok Arweave",
+  "dropForge.craft.downloaded": "Wis diundhuh",
+  "dropForge.craft.matchesCard": "Cocog karo kertu"
 }

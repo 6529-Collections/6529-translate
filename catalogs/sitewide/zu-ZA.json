@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Londoloza ukuqedwa kwe-Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Hlola isabelo se-Network Museum saleli khadi leNkathi 1 ngaphambi kokulayisha ama-airdrop eqembu noma ukushicilela.",
-  "emma.review.publishNeedsNetworkMuseum": "Kufanele kwabelwe i-Network Museum ikhophi eyodwa ngaphambi kokushicilela."
+  "emma.review.publishNeedsNetworkMuseum": "Kufanele kwabelwe i-Network Museum ikhophi eyodwa ngaphambi kokushicilela.",
+  "dropForge.craft.checkFiles": "Hlola amafayela",
+  "dropForge.craft.arweaveBlock": "Ibhulokhi ye-Arweave",
+  "dropForge.craft.downloaded": "Ilandiwe",
+  "dropForge.craft.matchesCard": "Ifana nekhadi"
 }

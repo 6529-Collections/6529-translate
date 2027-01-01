@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Issejvja t-tlestija tan-Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Iċċekkja l-allokazzjoni lil Network Museum għal din il-karta tal-Epoka 1 qabel ittella’ l-airdrops tat-tim jew tippubblika.",
-  "emma.review.publishNeedsNetworkMuseum": "Qabel il-pubblikazzjoni trid tiġi allokata kopja waħda eżatt lil Network Museum."
+  "emma.review.publishNeedsNetworkMuseum": "Qabel il-pubblikazzjoni trid tiġi allokata kopja waħda eżatt lil Network Museum.",
+  "dropForge.craft.checkFiles": "Iċċekkja l-fajls",
+  "dropForge.craft.arweaveBlock": "Blokka ta’ Arweave",
+  "dropForge.craft.downloaded": "Imniżżel",
+  "dropForge.craft.matchesCard": "Jaqbel mal-karta"
 }

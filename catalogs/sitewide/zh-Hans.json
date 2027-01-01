@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "保存 Network Museum 完成状态",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "上传团队空投名单或发布前，请检查这张 Epoch 1 卡为 Network Museum 分配的数量。",
-  "emma.review.publishNeedsNetworkMuseum": "发布前，Network Museum 的分配数量必须恰好为一张。"
+  "emma.review.publishNeedsNetworkMuseum": "发布前，Network Museum 的分配数量必须恰好为一张。",
+  "dropForge.craft.checkFiles": "检查文件",
+  "dropForge.craft.arweaveBlock": "Arweave 区块",
+  "dropForge.craft.downloaded": "已下载",
+  "dropForge.craft.matchesCard": "与卡片相符"
 }

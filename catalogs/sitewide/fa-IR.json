@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "ثبت تکمیل Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "پیش از بارگذاری ایردراپ‌های تیم یا انتشار، سهم Network Museum را در این کارت دوره 1 بررسی کنید.",
-  "emma.review.publishNeedsNetworkMuseum": "پیش از انتشار باید دقیقاً یک نسخه به Network Museum اختصاص یافته باشد."
+  "emma.review.publishNeedsNetworkMuseum": "پیش از انتشار باید دقیقاً یک نسخه به Network Museum اختصاص یافته باشد.",
+  "dropForge.craft.checkFiles": "بررسی فایل‌ها",
+  "dropForge.craft.arweaveBlock": "بلوک Arweave",
+  "dropForge.craft.downloaded": "دانلود شد",
+  "dropForge.craft.matchesCard": "با کارت مطابقت دارد"
 }

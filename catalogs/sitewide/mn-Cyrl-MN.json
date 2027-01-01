@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum-ийн дууссаныг хадгалах",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Багийн аирдропыг байршуулах эсвэл нийтлэхээс өмнө 1-р үеийн энэ картын Network Museum-д хуваарилсан хувийг шалгана уу.",
-  "emma.review.publishNeedsNetworkMuseum": "Нийтлэхээс өмнө Network Museum-д яг нэг хувь хуваарилсан байх ёстой."
+  "emma.review.publishNeedsNetworkMuseum": "Нийтлэхээс өмнө Network Museum-д яг нэг хувь хуваарилсан байх ёстой.",
+  "dropForge.craft.checkFiles": "Файлуудыг шалгах",
+  "dropForge.craft.arweaveBlock": "Arweave блок",
+  "dropForge.craft.downloaded": "Татаж авсан",
+  "dropForge.craft.matchesCard": "Карттай таарч байна"
 }

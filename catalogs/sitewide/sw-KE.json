@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Hifadhi hali ya kukamilika kwa Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Kagua mgao wa Network Museum kwenye kadi hii ya enzi ya 1 kabla ya kupakia airdrop za timu au kuchapisha.",
-  "emma.review.publishNeedsNetworkMuseum": "Nakala moja lazima itengewe Network Museum kabla ya kuchapisha."
+  "emma.review.publishNeedsNetworkMuseum": "Nakala moja lazima itengewe Network Museum kabla ya kuchapisha.",
+  "dropForge.craft.checkFiles": "Kagua faili",
+  "dropForge.craft.arweaveBlock": "Bloku ya Arweave",
+  "dropForge.craft.downloaded": "Imepakuliwa",
+  "dropForge.craft.matchesCard": "Inalingana na kadi"
 }

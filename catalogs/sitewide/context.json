@@ -1074,7 +1074,11 @@
     "chainIdentity.delivery.confirm": "{address} is the exact recipient address. The collector checks it before signing.",
     "chainIdentity.delivery.pending": "The network confirmed the change but the subscription service still returns a different address. Check again before the next cutoff.",
     "chainIdentity.delivery.unverified": "The network confirmed the change but the subscription address could not be read. Check again without signing a second change.",
-    "subscriptions.airdrop.change": "Open the editor for future deliveries to this identity. The same wording appears after the network confirms a change."
+    "subscriptions.airdrop.change": "Open the editor for future deliveries to this identity. The same wording appears after the network confirms a change.",
+    "dropForge.craft.checkFiles": "Button to retrieve published claim files and compare them with the card. Reads only.",
+    "dropForge.craft.arweaveBlock": "The block number that confirms the transaction on Arweave.",
+    "dropForge.craft.downloaded": "Yes or no. Did this browser download the file?",
+    "dropForge.craft.matchesCard": "Yes or no. Does the metadata identify the expected card and artwork?"
   },
   "controlGroups": {
     "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",

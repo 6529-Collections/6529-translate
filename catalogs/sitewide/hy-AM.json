@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Պահպանել Network Museum-ի ավարտի կարգավիճակը",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Թիմի էյրդրոփները վերբեռնելուց կամ հրապարակելուց առաջ ստուգեք այս՝ դարաշրջան 1-ի քարտում Network Museum-ի հատկացումը։",
-  "emma.review.publishNeedsNetworkMuseum": "Հրապարակելուց առաջ Network Museum-ին պետք է հատկացվի մեկ օրինակ։"
+  "emma.review.publishNeedsNetworkMuseum": "Հրապարակելուց առաջ Network Museum-ին պետք է հատկացվի մեկ օրինակ։",
+  "dropForge.craft.checkFiles": "Ստուգել ֆայլերը",
+  "dropForge.craft.arweaveBlock": "Arweave բլոկ",
+  "dropForge.craft.downloaded": "Ներբեռնված է",
+  "dropForge.craft.matchesCard": "Համապատասխանում է քարտին"
 }

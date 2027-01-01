@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Зберегти стан завершення для Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Перед завантаженням командних аірдропів або публікацією перевірте розподіл для Network Museum на цій картці з епохи 1.",
-  "emma.review.publishNeedsNetworkMuseum": "Перед публікацією для Network Museum має бути виділено один примірник."
+  "emma.review.publishNeedsNetworkMuseum": "Перед публікацією для Network Museum має бути виділено один примірник.",
+  "dropForge.craft.checkFiles": "Перевірити файли",
+  "dropForge.craft.arweaveBlock": "Блок Arweave",
+  "dropForge.craft.downloaded": "Завантажено",
+  "dropForge.craft.matchesCard": "Збігається з карткою"
 }

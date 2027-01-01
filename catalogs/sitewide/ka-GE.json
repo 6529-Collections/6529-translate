@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum-ის დასრულების სტატუსის შენახვა",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "გუნდის აირდროპების ატვირთვამდე ან გამოქვეყნებამდე შეამოწმეთ Network Museum-ისთვის გამოყოფილი წილი ამ ეპოქა 1-ის ბარათზე.",
-  "emma.review.publishNeedsNetworkMuseum": "გამოქვეყნებამდე Network Museum-ისთვის ერთი ასლი უნდა იყოს გამოყოფილი."
+  "emma.review.publishNeedsNetworkMuseum": "გამოქვეყნებამდე Network Museum-ისთვის ერთი ასლი უნდა იყოს გამოყოფილი.",
+  "dropForge.craft.checkFiles": "ფაილების შემოწმება",
+  "dropForge.craft.arweaveBlock": "Arweave-ის ბლოკი",
+  "dropForge.craft.downloaded": "ჩამოტვირთულია",
+  "dropForge.craft.matchesCard": "ემთხვევა ბარათს"
 }

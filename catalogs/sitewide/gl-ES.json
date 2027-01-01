@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Gardar a finalización para Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Comproba a asignación para Network Museum nesta tarxeta da época 1 antes de cargar os airdrops do equipo ou de publicar.",
-  "emma.review.publishNeedsNetworkMuseum": "A asignación para Network Museum debe conter unha copia antes de publicar."
+  "emma.review.publishNeedsNetworkMuseum": "A asignación para Network Museum debe conter unha copia antes de publicar.",
+  "dropForge.craft.checkFiles": "Comprobar ficheiros",
+  "dropForge.craft.arweaveBlock": "Bloque de Arweave",
+  "dropForge.craft.downloaded": "Descargado",
+  "dropForge.craft.matchesCard": "Coincide coa tarxeta"
 }

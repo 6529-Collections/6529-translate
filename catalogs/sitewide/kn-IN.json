@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum ಪೂರ್ಣಗೊಂಡುದನ್ನು ಉಳಿಸಿ",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "ತಂಡದ ಏರ್‌ಡ್ರಾಪ್‌ಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಅಥವಾ ಪ್ರಕಟಿಸುವ ಮೊದಲು ಈ ಯುಗ 1 ಕಾರ್ಡ್‌ಗೆ Network Museum ಹಂಚಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
-  "emma.review.publishNeedsNetworkMuseum": "ಪ್ರಕಟಿಸುವ ಮೊದಲು Network Museum ಗೆ ನಿಖರವಾಗಿ ಒಂದು ಪ್ರತಿಯನ್ನು ಹಂಚಿಕೆ ಮಾಡಬೇಕು."
+  "emma.review.publishNeedsNetworkMuseum": "ಪ್ರಕಟಿಸುವ ಮೊದಲು Network Museum ಗೆ ನಿಖರವಾಗಿ ಒಂದು ಪ್ರತಿಯನ್ನು ಹಂಚಿಕೆ ಮಾಡಬೇಕು.",
+  "dropForge.craft.checkFiles": "ಫೈಲ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+  "dropForge.craft.arweaveBlock": "Arweave ಬ್ಲಾಕ್",
+  "dropForge.craft.downloaded": "ಡೌನ್‌ಲೋಡ್ ಆಗಿದೆ",
+  "dropForge.craft.matchesCard": "ಕಾರ್ಡ್‌ಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ"
 }

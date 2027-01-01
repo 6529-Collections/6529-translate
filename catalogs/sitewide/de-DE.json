@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network-Museum-Vervollständigung speichern",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Prüfe für diese Karte aus Epoch 1 die Zuteilung an das Network Museum, bevor du die Team-Airdrops hochlädst oder die Verteilung veröffentlichst.",
-  "emma.review.publishNeedsNetworkMuseum": "Vor der Veröffentlichung muss die Zuteilung für das Network Museum genau ein Exemplar umfassen."
+  "emma.review.publishNeedsNetworkMuseum": "Vor der Veröffentlichung muss die Zuteilung für das Network Museum genau ein Exemplar umfassen.",
+  "dropForge.craft.checkFiles": "Dateien prüfen",
+  "dropForge.craft.arweaveBlock": "Arweave-Block",
+  "dropForge.craft.downloaded": "Heruntergeladen",
+  "dropForge.craft.matchesCard": "Passt zur Karte"
 }

@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Αποθήκευση ολοκλήρωσης για το Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Ελέγξτε την κατανομή για το Network Museum σε αυτήν την κάρτα της Εποχής 1 πριν ανεβάσετε τα airdrop της ομάδας ή τη δημοσιεύσετε.",
-  "emma.review.publishNeedsNetworkMuseum": "Για τη δημοσίευση απαιτείται να έχει κατανεμηθεί ένα αντίτυπο στο Network Museum."
+  "emma.review.publishNeedsNetworkMuseum": "Για τη δημοσίευση απαιτείται να έχει κατανεμηθεί ένα αντίτυπο στο Network Museum.",
+  "dropForge.craft.checkFiles": "Έλεγχος αρχείων",
+  "dropForge.craft.arweaveBlock": "Μπλοκ Arweave",
+  "dropForge.craft.downloaded": "Ολοκληρώθηκε η λήψη",
+  "dropForge.craft.matchesCard": "Αντιστοιχεί στην κάρτα"
 }

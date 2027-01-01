@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "ບັນທຶກການສຳເລັດຂອງ Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "ກວດສອບສ່ວນຂອງ Network Museum ສຳລັບບັດຍຸກ 1 ນີ້ ກ່ອນອັບໂຫຼດການແຈກຂອງທີມ ຫຼື ເຜີຍແຜ່.",
-  "emma.review.publishNeedsNetworkMuseum": "ກ່ອນເຜີຍແຜ່ ຕ້ອງຈັດສັນໃຫ້ Network Museum ໜຶ່ງສະບັບພໍດີ."
+  "emma.review.publishNeedsNetworkMuseum": "ກ່ອນເຜີຍແຜ່ ຕ້ອງຈັດສັນໃຫ້ Network Museum ໜຶ່ງສະບັບພໍດີ.",
+  "dropForge.craft.checkFiles": "ກວດສອບໄຟລ໌",
+  "dropForge.craft.arweaveBlock": "ບລັອກ Arweave",
+  "dropForge.craft.downloaded": "ດາວໂຫຼດແລ້ວ",
+  "dropForge.craft.matchesCard": "ກົງກັບບັດ"
 }

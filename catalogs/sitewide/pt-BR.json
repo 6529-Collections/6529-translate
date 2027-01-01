@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Salvar conclusão do Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Confira a alocação do Network Museum para este cartão da Epoch 1 antes de enviar os airdrops da equipe ou publicar.",
-  "emma.review.publishNeedsNetworkMuseum": "A alocação para o Network Museum deve conter uma cópia antes da publicação."
+  "emma.review.publishNeedsNetworkMuseum": "A alocação para o Network Museum deve conter uma cópia antes da publicação.",
+  "dropForge.craft.checkFiles": "Verificar arquivos",
+  "dropForge.craft.arweaveBlock": "Bloco da Arweave",
+  "dropForge.craft.downloaded": "Baixado",
+  "dropForge.craft.matchesCard": "Corresponde ao cartão"
 }

@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum teljesítési állapotának mentése",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "A csapat airdropjainak feltöltése vagy a közzététel előtt ellenőrizd a Network Museum számára elkülönített példányszámot ezen az 1. korszakbeli kártyán.",
-  "emma.review.publishNeedsNetworkMuseum": "Közzététel előtt egy példányt kell elkülöníteni a Network Museum számára."
+  "emma.review.publishNeedsNetworkMuseum": "Közzététel előtt egy példányt kell elkülöníteni a Network Museum számára.",
+  "dropForge.craft.checkFiles": "Fájlok ellenőrzése",
+  "dropForge.craft.arweaveBlock": "Arweave-blokk",
+  "dropForge.craft.downloaded": "Letöltve",
+  "dropForge.craft.matchesCard": "Egyezik a kártyával"
 }

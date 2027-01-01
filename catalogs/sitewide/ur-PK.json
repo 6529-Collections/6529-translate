@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "نیٹ ورک میوزیم کی تکمیل محفوظ کریں",
   "emma.review.assetNetworkMuseum": "نیٹ ورک میوزیم",
   "emma.review.epochOneMuseumConflict": "ٹیم ایئر ڈراپس اپ لوڈ کرنے یا شائع کرنے سے پہلے اس ایپوک 1 کارڈ پر نیٹ ورک میوزیم کی تقسیم چیک کریں۔",
-  "emma.review.publishNeedsNetworkMuseum": "شائع کرنے سے پہلے نیٹ ورک میوزیم کی تقسیم میں ایک کاپی ہونی چاہیے۔"
+  "emma.review.publishNeedsNetworkMuseum": "شائع کرنے سے پہلے نیٹ ورک میوزیم کی تقسیم میں ایک کاپی ہونی چاہیے۔",
+  "dropForge.craft.checkFiles": "فائلیں چیک کریں",
+  "dropForge.craft.arweaveBlock": "Arweave بلاک",
+  "dropForge.craft.downloaded": "ڈاؤن لوڈ ہو گیا",
+  "dropForge.craft.matchesCard": "کارڈ سے مطابقت رکھتا ہے"
 }

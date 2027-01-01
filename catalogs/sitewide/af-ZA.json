@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Stoor voltooiing vir Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Gaan die Network Museum-toekenning op hierdie Epog 1-kaart na voordat jy span-airdrops oplaai of publiseer.",
-  "emma.review.publishNeedsNetworkMuseum": "Die Network Museum-toekenning moet een kopie bevat voordat jy publiseer."
+  "emma.review.publishNeedsNetworkMuseum": "Die Network Museum-toekenning moet een kopie bevat voordat jy publiseer.",
+  "dropForge.craft.checkFiles": "Kontroleer lêers",
+  "dropForge.craft.arweaveBlock": "Arweave-blok",
+  "dropForge.craft.downloaded": "Afgelaai",
+  "dropForge.craft.matchesCard": "Stem met kaart ooreen"
 }

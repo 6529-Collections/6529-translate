@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Salvează starea de finalizare pentru Network Museum",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "Verifică alocarea pentru Network Museum pe această carte din Epoca 1 înainte de a încărca airdropurile echipei sau de a publica.",
-  "emma.review.publishNeedsNetworkMuseum": "Trebuie să aloci un exemplar pentru Network Museum înainte de publicare."
+  "emma.review.publishNeedsNetworkMuseum": "Trebuie să aloci un exemplar pentru Network Museum înainte de publicare.",
+  "dropForge.craft.checkFiles": "Verifică fișierele",
+  "dropForge.craft.arweaveBlock": "Bloc Arweave",
+  "dropForge.craft.downloaded": "Descărcat",
+  "dropForge.craft.matchesCard": "Corespunde cardului"
 }

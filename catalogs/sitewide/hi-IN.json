@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum की पूर्णता स्थिति सहेजें",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "टीम के एयरड्रॉप अपलोड करने या प्रकाशित करने से पहले एपॉक 1 के इस कार्ड में Network Museum का आवंटन जाँचें।",
-  "emma.review.publishNeedsNetworkMuseum": "प्रकाशित करने से पहले Network Museum के लिए एक प्रति आवंटित होनी चाहिए।"
+  "emma.review.publishNeedsNetworkMuseum": "प्रकाशित करने से पहले Network Museum के लिए एक प्रति आवंटित होनी चाहिए।",
+  "dropForge.craft.checkFiles": "फ़ाइलें जाँचें",
+  "dropForge.craft.arweaveBlock": "Arweave ब्लॉक",
+  "dropForge.craft.downloaded": "डाउनलोड हुआ",
+  "dropForge.craft.matchesCard": "कार्ड से मेल खाता है"
 }

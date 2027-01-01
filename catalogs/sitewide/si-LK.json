@@ -25297,5 +25297,9 @@
   "dropForge.saveMuseumCompletion": "Network Museum සඳහා සම්පූර්ණ කිරීමේ තත්ත්වය සුරකින්න",
   "emma.review.assetNetworkMuseum": "Network Museum",
   "emma.review.epochOneMuseumConflict": "කණ්ඩායමේ එයාර්ඩ්‍රොප් උඩුගත කිරීමට හෝ ප්‍රකාශ කිරීමට පෙර යුගය 1 හි මෙම කාඩ්පතේ Network Museum සඳහා වෙන් කළ ප්‍රමාණය පරීක්ෂා කරන්න.",
-  "emma.review.publishNeedsNetworkMuseum": "ප්‍රකාශ කිරීමට පෙර Network Museum සඳහා එක් පිටපතක් වෙන් කළ යුතුය."
+  "emma.review.publishNeedsNetworkMuseum": "ප්‍රකාශ කිරීමට පෙර Network Museum සඳහා එක් පිටපතක් වෙන් කළ යුතුය.",
+  "dropForge.craft.checkFiles": "ගොනු පරීක්ෂා කරන්න",
+  "dropForge.craft.arweaveBlock": "Arweave බ්ලොක් එක",
+  "dropForge.craft.downloaded": "බාගත කළා",
+  "dropForge.craft.matchesCard": "කාඩ්පතට ගැළපේ"
 }
