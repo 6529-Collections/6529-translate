@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ví này không phải là một trong các ví của hồ sơ đang hoạt động.",
   "network.groupFilter.inactiveHint": "Quy tắc này không còn cấp quyền truy cập.",
   "network.groupFilter.inactiveRule": "Quy tắc không hoạt động",
-  "network.groupFilter.ruleRemoved": "Bạn đã bị gỡ",
+  "network.groupFilter.ruleRemoved": "Đã xóa quy tắc",
   "rep.categories.grant.errors.walletTitle": "Kiểm tra ví đã kết nối của bạn",
   "chainIdentity.rating.formNote": "Trên 6529 Network, ví của bạn hoặc khóa của trình duyệt này ký từng lượt đánh giá. Phí được lấy từ $fake6529 của danh tính bạn.",
   "chainIdentity.rating.formNoteUnknown": "Trên 6529 Network, ví của bạn hoặc khóa của trình duyệt này ký từng lượt đánh giá.",

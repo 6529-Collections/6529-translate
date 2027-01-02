@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Questo wallet non è tra i wallet del profilo attivo.",
   "network.groupFilter.inactiveHint": "Questa regola non dà più accesso.",
   "network.groupFilter.inactiveRule": "Regola inattiva",
-  "network.groupFilter.ruleRemoved": "Ti hanno rimosso",
+  "network.groupFilter.ruleRemoved": "Regola rimossa",
   "rep.categories.grant.errors.walletTitle": "Controlla il wallet connesso",
   "chainIdentity.rating.formNote": "Sulla 6529 Network il tuo wallet, o la chiave di questo browser, firma ogni valutazione. La commissione proviene dal saldo di $fake6529 della tua identità.",
   "chainIdentity.rating.formNoteUnknown": "Sulla 6529 Network il tuo wallet, o la chiave di questo browser, firma ogni valutazione.",

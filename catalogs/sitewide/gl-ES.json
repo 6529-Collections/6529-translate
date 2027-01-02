@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Esta carteira non é unha das carteiras do perfil activo.",
   "network.groupFilter.inactiveHint": "Esta regra xa non dá acceso.",
   "network.groupFilter.inactiveRule": "Regra inactiva",
-  "network.groupFilter.ruleRemoved": "Retiráronte do chat",
+  "network.groupFilter.ruleRemoved": "Eliminouse a regra",
   "rep.categories.grant.errors.walletTitle": "Comproba a túa carteira conectada",
   "chainIdentity.rating.formNote": "Na Rede 6529, a túa carteira ou a chave deste navegador asina cada valoración. A taxa sae do $fake6529 da túa identidade.",
   "chainIdentity.rating.formNoteUnknown": "Na Rede 6529, a túa carteira ou a chave deste navegador asina cada valoración.",

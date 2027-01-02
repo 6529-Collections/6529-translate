@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Den här plånboken är inte en av den aktiva profilens plånböcker.",
   "network.groupFilter.inactiveHint": "Den här regeln ger inte längre åtkomst.",
   "network.groupFilter.inactiveRule": "Inaktiv regel",
-  "network.groupFilter.ruleRemoved": "Du togs bort",
+  "network.groupFilter.ruleRemoved": "Regeln har tagits bort",
   "rep.categories.grant.errors.walletTitle": "Kontrollera din anslutna plånbok",
   "chainIdentity.rating.formNote": "I 6529 Network signerar din plånbok, eller den här webbläsarens nyckel, varje betyg. Avgiften tas från din identitets $fake6529.",
   "chainIdentity.rating.formNoteUnknown": "I 6529-nätverket signerar din plånbok eller den här webbläsarens nyckel varje betyg.",

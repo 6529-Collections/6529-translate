@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Táto peňaženka nie je prepojená s aktívnym profilom.",
   "network.groupFilter.inactiveHint": "Toto pravidlo už neudeľuje prístup.",
   "network.groupFilter.inactiveRule": "Neaktívne pravidlo",
-  "network.groupFilter.ruleRemoved": "Odstránili vás",
+  "network.groupFilter.ruleRemoved": "Pravidlo bolo odstránené",
   "rep.categories.grant.errors.walletTitle": "Skontrolujte pripojenú peňaženku",
   "chainIdentity.rating.formNote": "V sieti 6529 podpisuje každé hodnotenie vaša peňaženka alebo kľúč tohto prehliadača. Poplatok sa hradí z $fake6529 vašej identity.",
   "chainIdentity.rating.formNoteUnknown": "V sieti 6529 podpisuje každé hodnotenie vaša peňaženka alebo kľúč tohto prehliadača.",

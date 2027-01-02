@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Šis maks nav viens no aktīvā profila makiem.",
   "network.groupFilter.inactiveHint": "Šī kārtula vairs nepiešķir piekļuvi.",
   "network.groupFilter.inactiveRule": "Neaktīva kārtula",
-  "network.groupFilter.ruleRemoved": "Jūs noņēma no tērzēšanas",
+  "network.groupFilter.ruleRemoved": "Noteikums noņemts",
   "rep.categories.grant.errors.walletTitle": "Pārbaudiet pievienoto maku",
   "chainIdentity.rating.formNote": "6529 Network katru vērtējumu paraksta tavs maks vai šīs pārlūkprogrammas atslēga. Maksa tiek segta no tavas identitātes $fake6529.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network katru vērtējumu paraksta tavs maks vai šīs pārlūkprogrammas atslēga.",

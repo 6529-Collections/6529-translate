@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "ಈ ವಾಲೆಟ್ ಸಕ್ರಿಯ ಪ್ರೊಫೈಲ್‌ಗೆ ಲಿಂಕ್ ಆಗಿರುವ ವಾಲೆಟ್‌ಗಳಲ್ಲಿ ಒಂದಲ್ಲ.",
   "network.groupFilter.inactiveHint": "ಈ ನಿಯಮವು ಇನ್ನು ಮುಂದೆ ಪ್ರವೇಶ ನೀಡುವುದಿಲ್ಲ.",
   "network.groupFilter.inactiveRule": "ನಿಷ್ಕ್ರಿಯ ನಿಯಮ",
-  "network.groupFilter.ruleRemoved": "ನಿಮ್ಮನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ",
+  "network.groupFilter.ruleRemoved": "ನಿಯಮವನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ",
   "rep.categories.grant.errors.walletTitle": "ನಿಮ್ಮ ಸಂಪರ್ಕಿತ ವಾಲೆಟ್ ಪರಿಶೀಲಿಸಿ",
   "chainIdentity.rating.formNote": "6529 Network ನಲ್ಲಿ ನಿಮ್ಮ ವಾಲೆಟ್, ಅಥವಾ ಈ ಬ್ರೌಸರ್‌ನ ಕೀ, ಪ್ರತಿ ರೇಟಿಂಗ್‌ಗೆ ಸಹಿ ಮಾಡುತ್ತದೆ. ಶುಲ್ಕ ನಿಮ್ಮ ಗುರುತಿನ $fake6529 ನಿಂದ ಬರುತ್ತದೆ.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network ನಲ್ಲಿ ನಿಮ್ಮ ವಾಲೆಟ್, ಅಥವಾ ಈ ಬ್ರೌಸರ್‌ನ ಕೀ, ಪ್ರತಿ ರೇಟಿಂಗ್‌ಗೆ ಸಹಿ ಮಾಡುತ್ತದೆ.",

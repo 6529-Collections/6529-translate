@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "הארנק הזה אינו אחד מהארנקים של הפרופיל הפעיל.",
   "network.groupFilter.inactiveHint": "כלל זה כבר לא מעניק גישה.",
   "network.groupFilter.inactiveRule": "כלל לא פעיל",
-  "network.groupFilter.ruleRemoved": "הוסרת",
+  "network.groupFilter.ruleRemoved": "הכלל הוסר",
   "rep.categories.grant.errors.walletTitle": "יש לבדוק את הארנק המחובר שלך",
   "chainIdentity.rating.formNote": "ב-6529 Network הארנק שלך, או המפתח של הדפדפן הזה, חותם על כל דירוג. העמלה מגיעה מה-$fake6529 של הזהות שלך.",
   "chainIdentity.rating.formNoteUnknown": "ב-6529 Network הארנק שלך, או המפתח של הדפדפן הזה, חותם על כל דירוג.",

@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "हे वॉलेट सक्रिय प्रोफाइलच्या वॉलेटपैकी नाही.",
   "network.groupFilter.inactiveHint": "या नियमामुळे आता प्रवेश मिळत नाही.",
   "network.groupFilter.inactiveRule": "निष्क्रिय नियम",
-  "network.groupFilter.ruleRemoved": "तुम्हाला काढून टाकले",
+  "network.groupFilter.ruleRemoved": "नियम काढला",
   "rep.categories.grant.errors.walletTitle": "तुमचे जोडलेले वॉलेट तपासा",
   "chainIdentity.rating.formNote": "6529 Network वर तुमचे वॉलेट किंवा या ब्राउझरची की प्रत्येक रेटिंगवर स्वाक्षरी करते. शुल्क तुमच्या ओळखीच्या $fake6529 मधून येते.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network वर तुमचे वॉलेट किंवा या ब्राउझरची की प्रत्येक रेटिंगवर स्वाक्षरी करते.",

@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Esta carteira não está vinculada ao perfil ativo.",
   "network.groupFilter.inactiveHint": "Esta regra não dá mais acesso.",
   "network.groupFilter.inactiveRule": "Regra inativa",
-  "network.groupFilter.ruleRemoved": "Removeram você",
+  "network.groupFilter.ruleRemoved": "Regra removida",
   "rep.categories.grant.errors.walletTitle": "Verifique sua carteira conectada",
   "chainIdentity.rating.formNote": "Na 6529 Network, sua carteira ou a chave deste navegador assina cada avaliação. A taxa vem do $fake6529 da sua identidade.",
   "chainIdentity.rating.formNoteUnknown": "Na 6529 Network, sua carteira ou a chave deste navegador assina cada avaliação.",

@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Бул капчык активдүү профилге байланган капчыктардын бири эмес.",
   "network.groupFilter.inactiveHint": "Бул эреже мындан ары кирүүгө уруксат бербейт.",
   "network.groupFilter.inactiveRule": "Жигерсиз эреже",
-  "network.groupFilter.ruleRemoved": "Сиз чаттан чыгарылдыңыз",
+  "network.groupFilter.ruleRemoved": "Эреже өчүрүлдү",
   "rep.categories.grant.errors.walletTitle": "Туташтырылган капчыкты текшериңиз",
   "chainIdentity.rating.formNote": "6529 Network'тө ар бир бааны капчыгыңыз же бул браузердин ачкычы кол коёт. Төлөм идентичтигиңиздеги $fake6529'дан алынат.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network'тө ар бир бааны капчыгыңыз же бул браузердин ачкычы кол коёт.",

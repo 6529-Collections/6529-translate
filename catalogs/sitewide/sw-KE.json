@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Pochi hii si mojawapo ya pochi za wasifu unaotumika.",
   "network.groupFilter.inactiveHint": "Kanuni hii haitoi tena ruhusa ya kuingia.",
   "network.groupFilter.inactiveRule": "Kanuni isiyotumika",
-  "network.groupFilter.ruleRemoved": "Umeondolewa",
+  "network.groupFilter.ruleRemoved": "Kanuni imeondolewa",
   "rep.categories.grant.errors.walletTitle": "Angalia pochi yako iliyounganishwa",
   "chainIdentity.rating.formNote": "Kwenye 6529 Network, pochi yako au ufunguo wa kivinjari hiki husaini kila tathmini. Ada inatoka kwenye $fake6529 ya utambulisho wako.",
   "chainIdentity.rating.formNoteUnknown": "Kwenye 6529 Network, pochi yako au ufunguo wa kivinjari hiki husaini kila tathmini.",

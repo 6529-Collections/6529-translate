@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "இந்த வாலட் செயலில் உள்ள சுயவிவரத்தின் வாலட்டுகளில் ஒன்றல்ல.",
   "network.groupFilter.inactiveHint": "இந்த விதி இனி அணுகலை வழங்காது.",
   "network.groupFilter.inactiveRule": "செயலற்ற விதி",
-  "network.groupFilter.ruleRemoved": "நீங்கள் நீக்கப்பட்டீர்கள்",
+  "network.groupFilter.ruleRemoved": "விதி அகற்றப்பட்டது",
   "rep.categories.grant.errors.walletTitle": "உங்கள் இணைக்கப்பட்ட வாலட்டைச் சரிபார்க்கவும்",
   "chainIdentity.rating.formNote": "6529 Network-இல் உங்கள் வாலட் அல்லது இந்த உலாவியின் விசை, ஒவ்வொரு மதிப்பீட்டிலும் கையொப்பமிடும். கட்டணம் உங்கள் அடையாளத்தின் $fake6529 இலிருந்து வரும்.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network-இல் உங்கள் வாலட் அல்லது இந்த உலாவியின் விசை, ஒவ்வொரு மதிப்பீட்டிலும் கையொப்பமிடும்.",

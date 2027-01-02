@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ten portfel nie jest powiązany z aktywnym profilem.",
   "network.groupFilter.inactiveHint": "Ta reguła nie przyznaje już dostępu.",
   "network.groupFilter.inactiveRule": "Nieaktywna reguła",
-  "network.groupFilter.ruleRemoved": "Usunięto Cię",
+  "network.groupFilter.ruleRemoved": "Usunięto regułę",
   "rep.categories.grant.errors.walletTitle": "Sprawdź połączony portfel",
   "chainIdentity.rating.formNote": "W sieci 6529 Twój portfel albo klucz tej przeglądarki podpisuje każdą ocenę. Opłata pochodzi z $fake6529 Twojej tożsamości.",
   "chainIdentity.rating.formNoteUnknown": "W sieci 6529 Twój portfel albo klucz tej przeglądarki podpisuje każdą ocenę.",

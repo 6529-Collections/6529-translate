@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Бұл әмиян белсенді профильге байланыстырылған әмияндардың бірі емес.",
   "network.groupFilter.inactiveHint": "Бұл ереже енді кіруге рұқсат бермейді.",
   "network.groupFilter.inactiveRule": "Белсенді емес ереже",
-  "network.groupFilter.ruleRemoved": "Сіз шығарылдыңыз",
+  "network.groupFilter.ruleRemoved": "Ереже жойылды",
   "rep.categories.grant.errors.walletTitle": "Қосылған әмиянды тексеріңіз",
   "chainIdentity.rating.formNote": "6529 Network желісінде әр бағаға әмияныңыз немесе осы браузердің кілті қол қояды. Алым сәйкестігіңіздің $fake6529 қаражатынан алынады.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network желісінде әр бағаға әмияныңыз немесе осы браузердің кілті қол қояды.",

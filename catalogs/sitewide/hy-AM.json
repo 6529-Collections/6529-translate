@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Այս դրամապանակը ակտիվ պրոֆիլի դրամապանակներից չէ։",
   "network.groupFilter.inactiveHint": "Այս կանոնն այլևս մուտքի իրավունք չի տալիս։",
   "network.groupFilter.inactiveRule": "Ոչ ակտիվ կանոն",
-  "network.groupFilter.ruleRemoved": "Դուք հեռացված եք",
+  "network.groupFilter.ruleRemoved": "Կանոնը հեռացվել է",
   "rep.categories.grant.errors.walletTitle": "Ստուգեք ձեր միացված դրամապանակը",
   "chainIdentity.rating.formNote": "6529 Network-ում ձեր դրամապանակը կամ այս զննարկիչի բանալին ստորագրում է յուրաքանչյուր գնահատական։ Վճարը գալիս է ձեր ինքնության $fake6529-ից։",
   "chainIdentity.rating.formNoteUnknown": "6529 Network-ում յուրաքանչյուր գնահատական ստորագրում է ձեր դրամապանակը կամ այս զննարկիչի բանալին։",

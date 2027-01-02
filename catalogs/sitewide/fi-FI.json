@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Tämä lompakko ei kuulu aktiivisen profiilin lompakoihin.",
   "network.groupFilter.inactiveHint": "Tämä sääntö ei enää anna käyttöoikeutta.",
   "network.groupFilter.inactiveRule": "Käytöstä poistettu sääntö",
-  "network.groupFilter.ruleRemoved": "Sinut poistettiin",
+  "network.groupFilter.ruleRemoved": "Sääntö poistettu",
   "rep.categories.grant.errors.walletTitle": "Tarkista yhdistetty lompakko",
   "chainIdentity.rating.formNote": "6529 Networkissa lompakkosi tai tämän selaimen avain allekirjoittaa jokaisen arvion. Maksu tulee identiteettisi $fake6529-saldosta.",
   "chainIdentity.rating.formNoteUnknown": "6529 Networkissa lompakkosi tai tämän selaimen avain allekirjoittaa jokaisen arvion.",

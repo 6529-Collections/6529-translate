@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Dompet ini bukan salah satu dompet profil aktif.",
   "network.groupFilter.inactiveHint": "Peraturan ini tidak lagi memberikan akses.",
   "network.groupFilter.inactiveRule": "Peraturan tidak aktif",
-  "network.groupFilter.ruleRemoved": "Anda telah dialih keluar",
+  "network.groupFilter.ruleRemoved": "Peraturan dialih keluar",
   "rep.categories.grant.errors.walletTitle": "Semak dompet anda yang disambungkan",
   "chainIdentity.rating.formNote": "Di 6529 Network, dompet anda atau kunci pelayar ini menandatangani setiap penilaian. Yuran diambil daripada $fake6529 milik identiti anda.",
   "chainIdentity.rating.formNoteUnknown": "Di 6529 Network, dompet anda atau kunci pelayar ini menandatangani setiap penilaian.",

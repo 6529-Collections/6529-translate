@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "This wallet isn't one of the active profile's wallets.",
   "network.groupFilter.inactiveHint": "This rule no longer grants access.",
   "network.groupFilter.inactiveRule": "Inactive rule",
-  "network.groupFilter.ruleRemoved": "Removed",
+  "network.groupFilter.ruleRemoved": "Rule removed",
   "rep.categories.grant.errors.walletTitle": "Check your connected wallet",
   "chainIdentity.rating.formNote": "On the 6529 Network your wallet, or this browser's key, signs each rating. The fee comes from your identity's $fake6529.",
   "chainIdentity.rating.formNoteUnknown": "On the 6529 Network your wallet, or this browser's key, signs each rating.",

@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ta denarnica ni med denarnicami, povezanimi z aktivnim profilom.",
   "network.groupFilter.inactiveHint": "To pravilo ne omogoča več dostopa.",
   "network.groupFilter.inactiveRule": "Neaktivno pravilo",
-  "network.groupFilter.ruleRemoved": "Odstranjeno",
+  "network.groupFilter.ruleRemoved": "Pravilo je odstranjeno",
   "rep.categories.grant.errors.walletTitle": "Preverite povezano denarnico",
   "chainIdentity.rating.formNote": "V omrežju 6529 vsako oceno podpiše vaša denarnica ali ključ tega brskalnika. Pristojbina se poravna iz $fake6529 vaše identitete.",
   "chainIdentity.rating.formNoteUnknown": "V omrežju 6529 vsako oceno podpiše vaša denarnica ali ključ tega brskalnika.",

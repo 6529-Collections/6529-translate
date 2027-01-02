@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Цей гаманець не належить до гаманців активного профілю.",
   "network.groupFilter.inactiveHint": "Це правило більше не надає доступу.",
   "network.groupFilter.inactiveRule": "Неактивне правило",
-  "network.groupFilter.ruleRemoved": "Вас вилучено",
+  "network.groupFilter.ruleRemoved": "Правило видалено",
   "rep.categories.grant.errors.walletTitle": "Перевірте підключений гаманець",
   "chainIdentity.rating.formNote": "У мережі 6529 кожну оцінку підписує ваш гаманець або ключ цього браузера. Комісія сплачується з $fake6529 вашої ідентичності.",
   "chainIdentity.rating.formNoteUnknown": "У мережі 6529 кожну оцінку підписує ваш гаманець або ключ цього браузера.",

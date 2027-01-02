@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Diese Wallet gehört nicht zum aktiven Profil.",
   "network.groupFilter.inactiveHint": "Diese Regel gewährt keinen Zugriff mehr.",
   "network.groupFilter.inactiveRule": "Inaktive Regel",
-  "network.groupFilter.ruleRemoved": "Du wurdest entfernt",
+  "network.groupFilter.ruleRemoved": "Regel entfernt",
   "rep.categories.grant.errors.walletTitle": "Prüfe deine verbundene Wallet",
   "chainIdentity.rating.formNote": "Im 6529 Network signiert deine Wallet oder der Schlüssel dieses Browsers jede Bewertung. Die Gebühr wird aus den $fake6529 deiner Identität beglichen.",
   "chainIdentity.rating.formNoteUnknown": "Im 6529 Network signiert deine Wallet oder der Schlüssel dieses Browsers jede Bewertung.",

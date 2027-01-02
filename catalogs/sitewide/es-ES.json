@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Esta billetera no está vinculada al perfil activo.",
   "network.groupFilter.inactiveHint": "Esta regla ya no da acceso.",
   "network.groupFilter.inactiveRule": "Regla inactiva",
-  "network.groupFilter.ruleRemoved": "Te han eliminado del chat",
+  "network.groupFilter.ruleRemoved": "Se eliminó la regla",
   "rep.categories.grant.errors.walletTitle": "Comprueba tu billetera conectada",
   "chainIdentity.rating.formNote": "En la 6529 Network tu cartera, o la clave de este navegador, firma cada valoración. La comisión sale del $fake6529 de tu identidad.",
   "chainIdentity.rating.formNoteUnknown": "En la 6529 Network tu cartera, o la clave de este navegador, firma cada valoración.",

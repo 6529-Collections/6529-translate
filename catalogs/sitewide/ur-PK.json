@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "یہ والیٹ فعال پروفائل کے والیٹس میں سے نہیں ہے۔",
   "network.groupFilter.inactiveHint": "یہ اصول اب رسائی نہیں دیتا۔",
   "network.groupFilter.inactiveRule": "غیر فعال اصول",
-  "network.groupFilter.ruleRemoved": "ہٹا دیا گیا",
+  "network.groupFilter.ruleRemoved": "قاعدہ ہٹا دیا گیا",
   "rep.categories.grant.errors.walletTitle": "اپنا منسلک والیٹ چیک کریں",
   "chainIdentity.rating.formNote": "6529 Network پر آپ کا والیٹ، یا اس براؤزر کی کلید، ہر درجہ بندی پر دستخط کرتی ہے۔ فیس آپ کی شناخت کے $fake6529 سے آتی ہے۔",
   "chainIdentity.rating.formNoteUnknown": "6529 Network پر آپ کا والیٹ، یا اس براؤزر کی کلید، ہر درجہ بندی پر دستخط کرتی ہے۔",

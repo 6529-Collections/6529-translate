@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Този портфейл не е сред портфейлите на активния профил.",
   "network.groupFilter.inactiveHint": "Това правило вече не дава достъп.",
   "network.groupFilter.inactiveRule": "Неактивно правило",
-  "network.groupFilter.ruleRemoved": "Премахнаха ви",
+  "network.groupFilter.ruleRemoved": "Правилото е премахнато",
   "rep.categories.grant.errors.walletTitle": "Проверете свързания портфейл",
   "chainIdentity.rating.formNote": "В 6529 Network портфейлът ви или ключът на този браузър подписва всяка оценка. Таксата идва от $fake6529 на вашата идентичност.",
   "chainIdentity.rating.formNoteUnknown": "В 6529 Network портфейлът ви или ключът на този браузър подписва всяка оценка.",

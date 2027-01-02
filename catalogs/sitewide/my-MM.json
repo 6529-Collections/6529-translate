@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "ဤပိုက်ဆံအိတ်သည် လက်ရှိအသုံးပြုနေသော ပရိုဖိုင်နှင့် ချိတ်ဆက်ထားသော ပိုက်ဆံအိတ်များထဲတွင် မပါဝင်ပါ",
   "network.groupFilter.inactiveHint": "ဤစည်းမျဉ်းအရ ဝင်ရောက်ခွင့် မပေးတော့ပါ။",
   "network.groupFilter.inactiveRule": "အသုံးမပြုတော့သော စည်းမျဉ်း",
-  "network.groupFilter.ruleRemoved": "သင့်ကို ဖယ်ရှားခဲ့သည်",
+  "network.groupFilter.ruleRemoved": "စည်းမျဉ်းကို ဖယ်ရှားပြီးပါပြီ",
   "rep.categories.grant.errors.walletTitle": "ချိတ်ဆက်ထားသော ပိုက်ဆံအိတ်ကို စစ်ဆေးပါ",
   "chainIdentity.rating.formNote": "6529 Network တွင် သင့်ဝေါလက် သို့မဟုတ် ဤဘရောက်ဇာ၏ သော့က အဆင့်သတ်မှတ်ချက်တစ်ခုစီကို လက်မှတ်ရေးထိုးသည်။ အခကြေးငွေကို သင့်အထောက်အထား၏ $fake6529 မှ ပေးချေသည်။",
   "chainIdentity.rating.formNoteUnknown": "6529 Network တွင် သင့်ဝေါလက် သို့မဟုတ် ဤဘရောက်ဇာ၏ သော့က အဆင့်သတ်မှတ်ချက်တစ်ခုစီကို လက်မှတ်ရေးထိုးသည်။",

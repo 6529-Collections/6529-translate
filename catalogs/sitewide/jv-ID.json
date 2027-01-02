@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Dompet iki dudu salah siji dompet profil aktif.",
   "network.groupFilter.inactiveHint": "Aturan iki wis ora menehi akses maneh.",
   "network.groupFilter.inactiveRule": "Aturan ora aktif",
-  "network.groupFilter.ruleRemoved": "Sampeyan wis dicopot",
+  "network.groupFilter.ruleRemoved": "Aturan wis dibusak",
   "rep.categories.grant.errors.walletTitle": "Priksa dompet sing kasambung",
   "chainIdentity.rating.formNote": "Ing Jaringan 6529, dompet panjenengan utawa kunci browser iki nandatangani saben rating. Ragad kasebut dijupuk saka $fake6529 identitas panjenengan.",
   "chainIdentity.rating.formNoteUnknown": "Ing Jaringan 6529, dompet panjenengan utawa kunci browser iki nandatangani saben rating.",

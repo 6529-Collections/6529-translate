@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "See rahakott ei ole aktiivse profiili rahakottide hulgas.",
   "network.groupFilter.inactiveHint": "See reegel ei anna enam juurdepääsu.",
   "network.groupFilter.inactiveRule": "Mitteaktiivne reegel",
-  "network.groupFilter.ruleRemoved": "Sind eemaldati",
+  "network.groupFilter.ruleRemoved": "Reegel eemaldatud",
   "rep.categories.grant.errors.walletTitle": "Kontrolli ühendatud rahakotti",
   "chainIdentity.rating.formNote": "6529 võrgus allkirjastab iga hinnangu sinu rahakott või selle brauseri võti. Tasu tuleb sinu identiteedi $fake6529-st.",
   "chainIdentity.rating.formNoteUnknown": "6529 võrgus allkirjastab iga hinnangu sinu rahakott või selle brauseri võti.",

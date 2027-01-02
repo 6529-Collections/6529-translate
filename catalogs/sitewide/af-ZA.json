@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Hierdie beursie is nie een van die aktiewe profiel se beursies nie.",
   "network.groupFilter.inactiveHint": "Hierdie reël verleen nie meer toegang nie.",
   "network.groupFilter.inactiveRule": "Onaktiewe reël",
-  "network.groupFilter.ruleRemoved": "Jy is verwyder",
+  "network.groupFilter.ruleRemoved": "Reël verwyder",
   "rep.categories.grant.errors.walletTitle": "Kontroleer jou gekoppelde beursie",
   "chainIdentity.rating.formNote": "Op die 6529 Network onderteken jou beursie, of hierdie blaaier se sleutel, elke gradering. Die fooi kom uit jou identiteit se $fake6529.",
   "chainIdentity.rating.formNoteUnknown": "Op die 6529 Network onderteken jou beursie, of hierdie blaaier se sleutel, elke gradering.",

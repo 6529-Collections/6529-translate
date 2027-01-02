@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "ეს საფულე აქტიური პროფილის საფულეებს შორის არ არის.",
   "network.groupFilter.inactiveHint": "ეს წესი წვდომას აღარ იძლევა.",
   "network.groupFilter.inactiveRule": "არააქტიური წესი",
-  "network.groupFilter.ruleRemoved": "თქვენ ამოგიღეს ჩატიდან",
+  "network.groupFilter.ruleRemoved": "წესი წაიშალა",
   "rep.categories.grant.errors.walletTitle": "შეამოწმეთ დაკავშირებული საფულე",
   "chainIdentity.rating.formNote": "6529 Network-ზე თქვენი საფულე ან ამ ბრაუზერის გასაღები ხელს აწერს თითოეულ შეფასებას. საფასური მოდის თქვენი იდენტობის $fake6529-იდან.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network-ზე თქვენი საფულე ან ამ ბრაუზერის გასაღები ხელს აწერს თითოეულ შეფასებას.",

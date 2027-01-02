@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Deze wallet is niet gekoppeld aan het actieve profiel.",
   "network.groupFilter.inactiveHint": "Deze regel geeft geen toegang meer.",
   "network.groupFilter.inactiveRule": "Inactieve regel",
-  "network.groupFilter.ruleRemoved": "Je bent verwijderd",
+  "network.groupFilter.ruleRemoved": "Regel verwijderd",
   "rep.categories.grant.errors.walletTitle": "Controleer je verbonden wallet",
   "chainIdentity.rating.formNote": "Op het 6529-netwerk ondertekent je wallet, of de sleutel van deze browser, elke beoordeling. De kosten komen uit de $fake6529 van je identiteit.",
   "chainIdentity.rating.formNoteUnknown": "Op het 6529-netwerk ondertekent je wallet, of de sleutel van deze browser, elke beoordeling.",

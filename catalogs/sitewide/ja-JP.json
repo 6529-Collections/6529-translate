@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "このウォレットはアクティブなプロフィールに紐づいていません。",
   "network.groupFilter.inactiveHint": "このルールではアクセス権が付与されなくなりました。",
   "network.groupFilter.inactiveRule": "無効なルール",
-  "network.groupFilter.ruleRemoved": "チャットから外されました",
+  "network.groupFilter.ruleRemoved": "ルールを削除しました",
   "rep.categories.grant.errors.walletTitle": "接続済みのウォレットを確認してください",
   "chainIdentity.rating.formNote": "6529 Network では、ウォレットまたはこのブラウザーのキーが各評価に署名します。手数料はアイデンティティの $fake6529 から支払われます。",
   "chainIdentity.rating.formNoteUnknown": "6529 Network では、ウォレットまたはこのブラウザーのキーが各評価に署名します。",

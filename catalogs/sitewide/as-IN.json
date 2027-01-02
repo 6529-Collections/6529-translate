@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "এই ৱালেটটো সক্ৰিয় প্ৰফাইলৰ ৱালেটসমূহৰ এটা নহয়।",
   "network.groupFilter.inactiveHint": "এই নিয়মে এতিয়া প্ৰৱেশৰ অনুমতি নিদিয়ে।",
   "network.groupFilter.inactiveRule": "নিষ্ক্ৰিয় নিয়ম",
-  "network.groupFilter.ruleRemoved": "আপোনাক আঁতৰোৱা হৈছে",
+  "network.groupFilter.ruleRemoved": "নিয়ম আঁতৰোৱা হৈছে",
   "rep.categories.grant.errors.walletTitle": "আপোনাৰ সংযুক্ত ৱালেট পৰীক্ষা কৰক",
   "chainIdentity.rating.formNote": "6529 Network ত আপোনাৰ ৱালেট, বা এই ব্ৰাউজাৰৰ চাবিয়ে, প্ৰতিটো ৰেটিঙত স্বাক্ষৰ কৰে। মাচুল আপোনাৰ পৰিচয়ৰ $fake6529 ৰ পৰা আহে।",
   "chainIdentity.rating.formNoteUnknown": "6529 Network ত আপোনাৰ ৱালেট, বা এই ব্ৰাউজাৰৰ চাবিয়ে, প্ৰতিটো ৰেটিং স্বাক্ষৰ কৰে.",

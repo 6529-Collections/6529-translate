@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Этот кошелёк не привязан к активному профилю.",
   "network.groupFilter.inactiveHint": "Это правило больше не даёт доступа.",
   "network.groupFilter.inactiveRule": "Неактивное правило",
-  "network.groupFilter.ruleRemoved": "Вас удалили",
+  "network.groupFilter.ruleRemoved": "Правило удалено",
   "rep.categories.grant.errors.walletTitle": "Проверьте подключённый кошелёк",
   "chainIdentity.rating.formNote": "В 6529 Network каждую оценку подписывает ваш кошелек или ключ этого браузера. Комиссия списывается с $fake6529 вашей идентичности.",
   "chainIdentity.rating.formNoteUnknown": "В 6529 Network каждую оценку подписывает ваш кошелек или ключ этого браузера.",

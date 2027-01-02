@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Овој паричник не е еден од паричниците на активниот профил.",
   "network.groupFilter.inactiveHint": "Ова правило повеќе не дава пристап.",
   "network.groupFilter.inactiveRule": "Неактивно правило",
-  "network.groupFilter.ruleRemoved": "Отстрането",
+  "network.groupFilter.ruleRemoved": "Правилото е отстрането",
   "rep.categories.grant.errors.walletTitle": "Проверете го поврзаниот паричник",
   "chainIdentity.rating.formNote": "На 6529 Network, вашиот паричник или клучот на овој прелистувач ја потпишува секоја оценка. Таксата доаѓа од $fake6529 на вашиот идентитет.",
   "chainIdentity.rating.formNoteUnknown": "На 6529 Network, вашиот паричник или клучот на овој прелистувач ја потпишува секоја оценка.",

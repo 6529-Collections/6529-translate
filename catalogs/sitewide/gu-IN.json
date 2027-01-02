@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "આ વૉલેટ સક્રિય પ્રોફાઇલ સાથે જોડાયેલું નથી.",
   "network.groupFilter.inactiveHint": "આ નિયમ હવે પ્રવેશની મંજૂરી આપતો નથી.",
   "network.groupFilter.inactiveRule": "નિષ્ક્રિય નિયમ",
-  "network.groupFilter.ruleRemoved": "તમને દૂર કરાયા",
+  "network.groupFilter.ruleRemoved": "નિયમ દૂર કર્યો",
   "rep.categories.grant.errors.walletTitle": "તમારું જોડાયેલું વૉલેટ તપાસો",
   "chainIdentity.rating.formNote": "6529 Network પર તમારું વૉલેટ, અથવા આ બ્રાઉઝરની કી, દરેક રેટિંગ પર સહી કરે છે. ફી તમારી ઓળખના $fake6529માંથી આવે છે.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network પર તમારું વૉલેટ, અથવા આ બ્રાઉઝરની કી, દરેક રેટિંગ પર સહી કરે છે.",

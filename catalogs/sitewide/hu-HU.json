@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ez a tárca nem az aktív profil tárcái közé tartozik.",
   "network.groupFilter.inactiveHint": "Ez a szabály már nem biztosít hozzáférést.",
   "network.groupFilter.inactiveRule": "Inaktív szabály",
-  "network.groupFilter.ruleRemoved": "Eltávolítottak",
+  "network.groupFilter.ruleRemoved": "Szabály eltávolítva",
   "rep.categories.grant.errors.walletTitle": "Ellenőrizd a csatlakoztatott tárcádat",
   "chainIdentity.rating.formNote": "A 6529 Networkön a tárcád vagy ennek a böngészőnek a kulcsa írja alá az egyes értékeléseket. A díj az identitásod $fake6529 egyenlegéből származik.",
   "chainIdentity.rating.formNoteUnknown": "A 6529 Networkön a tárcád vagy ennek a böngészőnek a kulcsa írja alá az egyes értékeléseket.",

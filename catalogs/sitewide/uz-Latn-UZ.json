@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Bu hamyon faol profilga ulangan hamyonlardan biri emas.",
   "network.groupFilter.inactiveHint": "Bu qoida endi kirish huquqini bermaydi.",
   "network.groupFilter.inactiveRule": "Faol bo‘lmagan qoida",
-  "network.groupFilter.ruleRemoved": "Siz chatdan chiqarildingiz",
+  "network.groupFilter.ruleRemoved": "Qoida olib tashlandi",
   "rep.categories.grant.errors.walletTitle": "Ulangan hamyoningizni tekshiring",
   "chainIdentity.rating.formNote": "6529 Network’da har bir reytingni hamyoningiz yoki ushbu brauzer kaliti imzolaydi. To‘lov identifikatsiyangizning $fake6529 dan olinadi.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network’da har bir reytingni hamyoningiz yoki ushbu brauzer kaliti imzolaydi.",

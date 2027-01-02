@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Acest portofel nu este unul dintre portofelele profilului activ.",
   "network.groupFilter.inactiveHint": "Această regulă nu mai acordă acces.",
   "network.groupFilter.inactiveRule": "Regulă inactivă",
-  "network.groupFilter.ruleRemoved": "Ai fost eliminat din chat",
+  "network.groupFilter.ruleRemoved": "Regula a fost eliminată",
   "rep.categories.grant.errors.walletTitle": "Verifică portofelul conectat",
   "chainIdentity.rating.formNote": "Pe 6529 Network, portofelul tău sau cheia acestui browser semnează fiecare evaluare. Taxa se plătește cu $fake6529 din identitatea ta.",
   "chainIdentity.rating.formNoteUnknown": "Pe 6529 Network, portofelul tău sau cheia acestui browser semnează fiecare evaluare.",

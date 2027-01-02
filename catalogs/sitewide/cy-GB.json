@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Nid yw'r waled hon yn un o waledi'r proffil gweithredol.",
   "network.groupFilter.inactiveHint": "Nid yw’r rheol hon yn rhoi mynediad mwyach.",
   "network.groupFilter.inactiveRule": "Rheol anweithredol",
-  "network.groupFilter.ruleRemoved": "Cawsoch eich tynnu",
+  "network.groupFilter.ruleRemoved": "Tynnwyd y rheol",
   "rep.categories.grant.errors.walletTitle": "Gwiriwch eich waled gysylltiedig",
   "chainIdentity.rating.formNote": "Ar y 6529 Network, mae eich waled, neu allwedd y porwr hwn, yn llofnodi pob sgôr. Daw'r ffi o $fake6529 eich hunaniaeth.",
   "chainIdentity.rating.formNoteUnknown": "Ar y 6529 Network, mae eich waled, neu allwedd y porwr hwn, yn llofnodi pob sgôr.",

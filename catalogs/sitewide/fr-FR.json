@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ce portefeuille n’est pas associé au profil actif.",
   "network.groupFilter.inactiveHint": "Cette règle ne donne plus accès au groupe.",
   "network.groupFilter.inactiveRule": "Règle inactive",
-  "network.groupFilter.ruleRemoved": "Vous avez été retiré(e)",
+  "network.groupFilter.ruleRemoved": "Règle supprimée",
   "rep.categories.grant.errors.walletTitle": "Vérifiez votre portefeuille connecté",
   "chainIdentity.rating.formNote": "Sur le 6529 Network, votre portefeuille ou la clé de ce navigateur signe chaque notation. Les frais sont prélevés sur les $fake6529 de votre identité.",
   "chainIdentity.rating.formNoteUnknown": "Sur le 6529 Network, votre portefeuille ou la clé de ce navigateur signe chaque notation.",

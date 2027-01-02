@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Zorro hau ez da profil aktiboaren zorroetako bat.",
   "network.groupFilter.inactiveHint": "Arau honek jada ez du sarbiderik ematen.",
   "network.groupFilter.inactiveRule": "Arau inaktiboa",
-  "network.groupFilter.ruleRemoved": "Kenduta",
+  "network.groupFilter.ruleRemoved": "Araua kendu da",
   "rep.categories.grant.errors.walletTitle": "Egiaztatu konektatutako zorroa",
   "chainIdentity.rating.formNote": "6529 sarean, zure zorroak edo nabigatzaile honen gakoak sinatzen du balorazio bakoitza. Komisioa zure identitatearen $fake6529 saldotik ordaintzen da.",
   "chainIdentity.rating.formNoteUnknown": "6529 sarean, zure zorroak edo nabigatzaile honen gakoak sinatzen du balorazio bakoitza.",

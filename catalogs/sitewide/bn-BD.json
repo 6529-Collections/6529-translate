@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "এই ওয়ালেটটি সক্রিয় প্রোফাইলের ওয়ালেটগুলোর মধ্যে নেই।",
   "network.groupFilter.inactiveHint": "এই নিয়ম আর প্রবেশের অনুমতি দেয় না।",
   "network.groupFilter.inactiveRule": "নিষ্ক্রিয় নিয়ম",
-  "network.groupFilter.ruleRemoved": "আপনাকে সরানো হয়েছে",
+  "network.groupFilter.ruleRemoved": "নিয়ম সরানো হয়েছে",
   "rep.categories.grant.errors.walletTitle": "আপনার সংযুক্ত ওয়ালেটটি পরীক্ষা করুন",
   "chainIdentity.rating.formNote": "6529 Network-এ আপনার ওয়ালেট বা এই ব্রাউজারের কী প্রতিটি রেটিং স্বাক্ষর করে। ফি আসে আপনার পরিচয়ের $fake6529 থেকে।",
   "chainIdentity.rating.formNoteUnknown": "6529 Network-এ আপনার ওয়ালেট বা এই ব্রাউজারের কী প্রতিটি রেটিং স্বাক্ষর করে।",

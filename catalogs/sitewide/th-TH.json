@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "กระเป๋าเงินนี้ไม่ได้ผูกกับโปรไฟล์ที่ใช้งานอยู่",
   "network.groupFilter.inactiveHint": "กฎนี้ไม่ให้สิทธิ์เข้าถึงอีกต่อไป",
   "network.groupFilter.inactiveRule": "กฎที่ปิดใช้งาน",
-  "network.groupFilter.ruleRemoved": "คุณถูกนำออกแล้ว",
+  "network.groupFilter.ruleRemoved": "นำกฎออกแล้ว",
   "rep.categories.grant.errors.walletTitle": "ตรวจสอบกระเป๋าเงินที่เชื่อมต่อ",
   "chainIdentity.rating.formNote": "บน 6529 Network กระเป๋าเงินของคุณหรือคีย์ของเบราว์เซอร์นี้จะลงนามการให้คะแนนแต่ละครั้ง ค่าธรรมเนียมมาจาก $fake6529 ของตัวตนของคุณ",
   "chainIdentity.rating.formNoteUnknown": "บน 6529 Network กระเป๋าเงินของคุณหรือคีย์ของเบราว์เซอร์นี้จะลงนามการให้คะแนนแต่ละครั้ง",

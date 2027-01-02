@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Bu cüzdan aktiv profilin cüzdanlarından biri deyil.",
   "network.groupFilter.inactiveHint": "Bu qayda artıq giriş icazəsi vermir.",
   "network.groupFilter.inactiveRule": "Qeyri-aktiv qayda",
-  "network.groupFilter.ruleRemoved": "Siz çıxarıldınız",
+  "network.groupFilter.ruleRemoved": "Qayda silindi",
   "rep.categories.grant.errors.walletTitle": "Qoşulmuş cüzdanınızı yoxlayın",
   "chainIdentity.rating.formNote": "6529 Network-də hər reytinqi pul kisəniz və ya bu brauzerin açarı imzalayır. Haqq kimliyinizin $fake6529-undan tutulur.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network-də hər reytinqi pul kisəniz və ya bu brauzerin açarı imzalayır.",

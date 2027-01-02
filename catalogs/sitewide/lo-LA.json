@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "ກະເປົ໋າເງິນນີ້ບໍ່ແມ່ນໜຶ່ງໃນກະເປົ໋າເງິນຂອງໂປຣໄຟລ໌ທີ່ເຄື່ອນໄຫວຢູ່.",
   "network.groupFilter.inactiveHint": "ກົດນີ້ບໍ່ໃຫ້ສິດເຂົ້າເຖິງອີກຕໍ່ໄປ.",
   "network.groupFilter.inactiveRule": "ກົດທີ່ບໍ່ໃຊ້ງານ",
-  "network.groupFilter.ruleRemoved": "ທ່ານຖືກເອົາອອກແລ້ວ",
+  "network.groupFilter.ruleRemoved": "ລຶບກົດແລ້ວ",
   "rep.categories.grant.errors.walletTitle": "ກວດສອບກະເປົ໋າເງິນທີ່ເຊື່ອມຕໍ່",
   "chainIdentity.rating.formNote": "ໃນ 6529 Network, ກະເປົ໋າເງິນຂອງທ່ານ ຫຼື ກະແຈຂອງບຣາວເຊີນີ້ລົງລາຍເຊັນແຕ່ລະຄັ້ງທີ່ໃຫ້ຄະແນນ. ຄ່າທຳນຽມມາຈາກ $fake6529 ຂອງຕົວຕົນຂອງທ່ານ.",
   "chainIdentity.rating.formNoteUnknown": "ໃນ 6529 Network, ກະເປົ໋າເງິນຂອງທ່ານ ຫຼື ກະແຈຂອງບຣາວເຊີນີ້ລົງລາຍເຊັນການໃຫ້ຄະແນນແຕ່ລະຄັ້ງ.",

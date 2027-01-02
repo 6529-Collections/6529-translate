@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ang wallet na ito ay hindi isa sa mga wallet ng aktibong profile.",
   "network.groupFilter.inactiveHint": "Hindi na nagbibigay ng access ang panuntunang ito.",
   "network.groupFilter.inactiveRule": "Hindi aktibong panuntunan",
-  "network.groupFilter.ruleRemoved": "Inalis ka",
+  "network.groupFilter.ruleRemoved": "Inalis ang panuntunan",
   "rep.categories.grant.errors.walletTitle": "Suriin ang nakakonektang wallet",
   "chainIdentity.rating.formNote": "Sa 6529 Network, ang iyong wallet o ang key ng browser na ito ang pumipirma sa bawat rating. Galing ang bayad sa $fake6529 ng iyong identity.",
   "chainIdentity.rating.formNoteUnknown": "Sa 6529 Network, ang iyong wallet o ang key ng browser na ito ang pumipirma sa bawat rating.",

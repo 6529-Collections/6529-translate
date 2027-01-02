@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "ഈ വാലറ്റ് സജീവ പ്രൊഫൈലിന്റെ വാലറ്റുകളിൽ ഒന്നല്ല.",
   "network.groupFilter.inactiveHint": "ഈ നിയമം ഇനി പ്രവേശനാനുമതി നൽകുന്നില്ല.",
   "network.groupFilter.inactiveRule": "നിഷ്‌ക്രിയ നിയമം",
-  "network.groupFilter.ruleRemoved": "നിങ്ങളെ നീക്കം ചെയ്തു",
+  "network.groupFilter.ruleRemoved": "നിയമം നീക്കി",
   "rep.categories.grant.errors.walletTitle": "കണക്റ്റ് ചെയ്ത വാലറ്റ് പരിശോധിക്കുക",
   "chainIdentity.rating.formNote": "6529 Network-ൽ നിങ്ങളുടെ വാലറ്റോ ഈ ബ്രൗസറിന്റെ കീയോ ഓരോ റേറ്റിംഗും സൈൻ ചെയ്യുന്നു. ഫീസ് നിങ്ങളുടെ ഐഡന്റിറ്റിയിലെ $fake6529-ൽ നിന്നാണ് വരുന്നത്.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network-ൽ നിങ്ങളുടെ വാലറ്റോ ഈ ബ്രൗസറിന്റെ കീയോ ഓരോ റേറ്റിംഗും സൈൻ ചെയ്യുന്നു.",

@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Dan il-wallet mhuwiex marbut mal-profil attiv.",
   "network.groupFilter.inactiveHint": "Din ir-regola m’għadhiex tagħti aċċess.",
   "network.groupFilter.inactiveRule": "Regola inattiva",
-  "network.groupFilter.ruleRemoved": "Tneħħejt",
+  "network.groupFilter.ruleRemoved": "Ir-regola tneħħiet",
   "rep.categories.grant.errors.walletTitle": "Iċċekkja l-wallet imqabbad tiegħek",
   "chainIdentity.rating.formNote": "Fuq in-6529 Network il-wallet tiegħek, jew iċ-ċavetta ta' dan il-browser, tiffirma kull valutazzjoni. Il-miżata tiġi minn $fake6529 tal-identità tiegħek.",
   "chainIdentity.rating.formNoteUnknown": "Fuq in-6529 Network il-wallet tiegħek, jew iċ-ċavetta ta' dan il-browser, tiffirma kull valutazzjoni.",

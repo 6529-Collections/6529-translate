@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "ଏହି ୱାଲେଟ୍ ସକ୍ରିୟ ପ୍ରୋଫାଇଲ୍ ସହିତ ଲିଙ୍କ୍ ହୋଇନାହିଁ।",
   "network.groupFilter.inactiveHint": "ଏହି ନିୟମ ଆଉ ପ୍ରବେଶ ଅନୁମତି ଦିଏ ନାହିଁ।",
   "network.groupFilter.inactiveRule": "ନିଷ୍କ୍ରିୟ ନିୟମ",
-  "network.groupFilter.ruleRemoved": "ଆପଣଙ୍କୁ ହଟାଯାଇଛି",
+  "network.groupFilter.ruleRemoved": "ନିୟମ ହଟାଗଲା",
   "rep.categories.grant.errors.walletTitle": "ସଂଯୁକ୍ତ ୱାଲେଟ୍ ଯାଞ୍ଚ କରନ୍ତୁ",
   "chainIdentity.rating.formNote": "6529 Network ରେ ଆପଣଙ୍କ ୱାଲେଟ୍, କିମ୍ବା ଏହି ବ୍ରାଉଜରର କି, ପ୍ରତ୍ୟେକ ରେଟିଂ ସାଇନ୍ କରେ। ଫି ଆପଣଙ୍କ ପରିଚୟର $fake6529 ରୁ ଆସେ।",
   "chainIdentity.rating.formNoteUnknown": "6529 Network ରେ ଆପଣଙ୍କ ୱାଲେଟ୍, କିମ୍ବା ଏହି ବ୍ରାଉଜରର କି, ପ୍ରତ୍ୟେକ ରେଟିଂ ସାଇନ୍ କରେ।",

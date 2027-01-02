@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ovaj novčanik nije jedan od novčanika aktivnog profila.",
   "network.groupFilter.inactiveHint": "Ovo pravilo više ne omogućuje pristup.",
   "network.groupFilter.inactiveRule": "Neaktivno pravilo",
-  "network.groupFilter.ruleRemoved": "Uklonjeni ste",
+  "network.groupFilter.ruleRemoved": "Pravilo je uklonjeno",
   "rep.categories.grant.errors.walletTitle": "Provjerite svoj povezani novčanik",
   "chainIdentity.rating.formNote": "Na 6529 Networku svaku ocjenu potpisuje vaš novčanik ili ključ ovog preglednika. Naknada se plaća iz $fake6529 vašeg identiteta.",
   "chainIdentity.rating.formNoteUnknown": "Na 6529 Networku svaku ocjenu potpisuje vaš novčanik ili ključ ovog preglednika.",

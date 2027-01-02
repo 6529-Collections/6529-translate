@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Denne lommeboken er ikke knyttet til den aktive profilen.",
   "network.groupFilter.inactiveHint": "Denne regelen gir ikke lenger tilgang.",
   "network.groupFilter.inactiveRule": "Inaktiv regel",
-  "network.groupFilter.ruleRemoved": "Du ble fjernet",
+  "network.groupFilter.ruleRemoved": "Regelen er fjernet",
   "rep.categories.grant.errors.walletTitle": "Kontroller den tilkoblede lommeboken",
   "chainIdentity.rating.formNote": "På 6529 Network signerer lommeboken din, eller denne nettleserens nøkkel, hver vurdering. Gebyret trekkes fra identitetens $fake6529.",
   "chainIdentity.rating.formNoteUnknown": "På 6529 Network signerer lommeboken din, eller denne nettleserens nøkkel, hver vurdering.",

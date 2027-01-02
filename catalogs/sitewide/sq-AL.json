@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ky portofol nuk është i lidhur me profilin aktiv.",
   "network.groupFilter.inactiveHint": "Ky rregull nuk jep më qasje.",
   "network.groupFilter.inactiveRule": "Rregull joaktiv",
-  "network.groupFilter.ruleRemoved": "Të hoqën",
+  "network.groupFilter.ruleRemoved": "Rregulli u hoq",
   "rep.categories.grant.errors.walletTitle": "Kontrollo portofolin e lidhur",
   "chainIdentity.rating.formNote": "Në 6529 Network, portofoli juaj ose çelësi i këtij shfletuesi nënshkruan çdo vlerësim. Tarifa vjen nga $fake6529 e identitetit tuaj.",
   "chainIdentity.rating.formNoteUnknown": "Në 6529 Network, portofoli yt ose çelësi i këtij shfletuesi nënshkruan çdo vlerësim.",

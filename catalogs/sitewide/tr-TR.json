@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Bu cüzdan, etkin profilin cüzdanlarından biri değil.",
   "network.groupFilter.inactiveHint": "Bu kural artık erişim sağlamıyor.",
   "network.groupFilter.inactiveRule": "Etkin olmayan kural",
-  "network.groupFilter.ruleRemoved": "Çıkarıldın",
+  "network.groupFilter.ruleRemoved": "Kural kaldırıldı",
   "rep.categories.grant.errors.walletTitle": "Bağlı cüzdanını kontrol et",
   "chainIdentity.rating.formNote": "6529 Network'te her değerlendirmeyi cüzdanın veya bu tarayıcının anahtarı imzalar. Ücret, kimliğinin $fake6529 bakiyesinden alınır.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network'te her değerlendirmeyi cüzdanın veya bu tarayıcının anahtarı imzalar.",

@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Aquesta cartera no està vinculada al perfil actiu.",
   "network.groupFilter.inactiveHint": "Aquesta regla ja no dona accés.",
   "network.groupFilter.inactiveRule": "Regla inactiva",
-  "network.groupFilter.ruleRemoved": "T'han tret del xat",
+  "network.groupFilter.ruleRemoved": "S'ha eliminat la regla",
   "rep.categories.grant.errors.walletTitle": "Comprova la cartera connectada",
   "chainIdentity.rating.formNote": "A la 6529 Network, la teva cartera o la clau d'aquest navegador signa cada valoració. La comissió surt dels $fake6529 de la teva identitat.",
   "chainIdentity.rating.formNoteUnknown": "A la 6529 Network, la teva cartera o la clau d'aquest navegador signa cada valoració.",

@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "此錢包未與作用中的個人檔案連結。",
   "network.groupFilter.inactiveHint": "此規則不再授予存取權限。",
   "network.groupFilter.inactiveRule": "已停用的規則",
-  "network.groupFilter.ruleRemoved": "你已被移除",
+  "network.groupFilter.ruleRemoved": "已移除規則",
   "rep.categories.grant.errors.walletTitle": "檢查已連結的錢包",
   "chainIdentity.rating.formNote": "在 6529 Network 上，你的錢包或此瀏覽器的金鑰會簽署每次評分。費用來自你身分的 $fake6529。",
   "chainIdentity.rating.formNoteUnknown": "在 6529 Network 上，你的錢包或此瀏覽器的金鑰會簽署每次評分。",

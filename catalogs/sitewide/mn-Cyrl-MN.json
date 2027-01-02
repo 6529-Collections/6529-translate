@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Энэ түрийвч идэвхтэй профайлын түрийвчний нэг биш.",
   "network.groupFilter.inactiveHint": "Энэ дүрэм цаашид нэвтрэх эрх олгохгүй.",
   "network.groupFilter.inactiveRule": "Идэвхгүй дүрэм",
-  "network.groupFilter.ruleRemoved": "Таныг хассан",
+  "network.groupFilter.ruleRemoved": "Дүрмийг хаслаа",
   "rep.categories.grant.errors.walletTitle": "Холбогдсон түрийвчээ шалгана уу",
   "chainIdentity.rating.formNote": "6529 Network дээр таны түрийвч, эсвэл энэ хөтчийн түлхүүр үнэлгээ бүрд гарын үсэг зурна. Шимтгэлийг таны таниулын $fake6529-аас гаргана.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network дээр таны түрийвч, эсвэл энэ хөтчийн түлхүүр үнэлгээ бүрт гарын үсэг зурна.",

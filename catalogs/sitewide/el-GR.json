@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Αυτό το πορτοφόλι δεν ανήκει στο ενεργό προφίλ.",
   "network.groupFilter.inactiveHint": "Αυτός ο κανόνας δεν παρέχει πλέον πρόσβαση.",
   "network.groupFilter.inactiveRule": "Ανενεργός κανόνας",
-  "network.groupFilter.ruleRemoved": "Έχετε αφαιρεθεί",
+  "network.groupFilter.ruleRemoved": "Ο κανόνας αφαιρέθηκε",
   "rep.categories.grant.errors.walletTitle": "Έλεγξε το συνδεδεμένο πορτοφόλι σου",
   "chainIdentity.rating.formNote": "Στο 6529 Network, το πορτοφόλι σου ή το κλειδί αυτού του προγράμματος περιήγησης υπογράφει κάθε αξιολόγηση. Το τέλος προέρχεται από τα $fake6529 της ταυτότητάς σου.",
   "chainIdentity.rating.formNoteUnknown": "Στο 6529 Network, το πορτοφόλι σου ή το κλειδί αυτού του προγράμματος περιήγησης υπογράφει κάθε αξιολόγηση.",

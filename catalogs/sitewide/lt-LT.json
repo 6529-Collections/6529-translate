@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Ši piniginė nėra viena iš aktyvaus profilio piniginių.",
   "network.groupFilter.inactiveHint": "Ši taisyklė nebesuteikia prieigos.",
   "network.groupFilter.inactiveRule": "Neaktyvi taisyklė",
-  "network.groupFilter.ruleRemoved": "Jus pašalino",
+  "network.groupFilter.ruleRemoved": "Taisyklė pašalinta",
   "rep.categories.grant.errors.walletTitle": "Patikrinkite prijungtą piniginę",
   "chainIdentity.rating.formNote": "6529 Network tinkle kiekvieną įvertinimą pasirašo jūsų piniginė arba šios naršyklės raktas. Mokestis nuskaičiuojamas iš jūsų tapatybės $fake6529 likučio.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network tinkle kiekvieną įvertinimą pasirašo jūsų piniginė arba šios naršyklės raktas.",

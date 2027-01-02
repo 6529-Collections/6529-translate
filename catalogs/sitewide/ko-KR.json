@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "이 지갑은 활성 프로필에 연결된 지갑 중 하나가 아니에요.",
   "network.groupFilter.inactiveHint": "이 규칙으로는 더 이상 접근 권한이 부여되지 않습니다.",
   "network.groupFilter.inactiveRule": "비활성 규칙",
-  "network.groupFilter.ruleRemoved": "채팅에서 제거됨",
+  "network.groupFilter.ruleRemoved": "규칙을 삭제했습니다",
   "rep.categories.grant.errors.walletTitle": "연결된 지갑을 확인하세요",
   "chainIdentity.rating.formNote": "6529 Network에서 지갑 또는 이 브라우저의 키가 각 평가에 서명해요. 수수료는 신원의 $fake6529에서 나와요.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network에서 지갑 또는 이 브라우저의 키가 각 평가에 서명해요.",

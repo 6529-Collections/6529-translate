@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "این کیف‌پول یکی از کیف‌پول‌های پروفایل فعال نیست.",
   "network.groupFilter.inactiveHint": "این قانون دیگر دسترسی نمی‌دهد.",
   "network.groupFilter.inactiveRule": "قانون غیرفعال",
-  "network.groupFilter.ruleRemoved": "شما حذف شدید",
+  "network.groupFilter.ruleRemoved": "قانون حذف شد",
   "rep.categories.grant.errors.walletTitle": "کیف‌پول متصل خود را بررسی کنید",
   "chainIdentity.rating.formNote": "در شبکه 6529، کیف‌پول شما یا کلید این مرورگر هر امتیازدهی را امضا می‌کند. کارمزد از $fake6529 هویت شما پرداخت می‌شود.",
   "chainIdentity.rating.formNoteUnknown": "در شبکه 6529، کیف‌پول شما یا کلید این مرورگر هر امتیازدهی را امضا می‌کند.",

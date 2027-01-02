@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "यो वालेट सक्रिय प्रोफाइलसँग जोडिएका वालेटहरूमध्ये छैन।",
   "network.groupFilter.inactiveHint": "यो नियमले अब प्रवेश अनुमति दिँदैन।",
   "network.groupFilter.inactiveRule": "निष्क्रिय नियम",
-  "network.groupFilter.ruleRemoved": "तपाईंलाई हटाइयो",
+  "network.groupFilter.ruleRemoved": "नियम हटाइयो",
   "rep.categories.grant.errors.walletTitle": "जोडिएको वालेट जाँच्नुहोस्",
   "chainIdentity.rating.formNote": "6529 Network मा तपाईंको वालेट वा यो ब्राउजरको कुञ्जीले प्रत्येक मूल्याङ्कनमा हस्ताक्षर गर्छ। शुल्क तपाईंको पहिचानको $fake6529 बाट आउँछ।",
   "chainIdentity.rating.formNoteUnknown": "6529 Network मा तपाईंको वालेट वा यो ब्राउजरको कुञ्जीले प्रत्येक मूल्याङ्कनमा हस्ताक्षर गर्छ।",

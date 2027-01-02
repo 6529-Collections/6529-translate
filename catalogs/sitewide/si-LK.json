@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "මෙම පසුම්බිය ක්‍රියාකාරී පැතිකඩට සම්බන්ධ පසුම්බි අතර නොමැත.",
   "network.groupFilter.inactiveHint": "මෙම රීතිය තවදුරටත් ප්‍රවේශය ලබා නොදෙයි.",
   "network.groupFilter.inactiveRule": "අක්‍රිය රීතිය",
-  "network.groupFilter.ruleRemoved": "ඔබව ඉවත් කරන ලදි",
+  "network.groupFilter.ruleRemoved": "රීතිය ඉවත් කරන ලදී",
   "rep.categories.grant.errors.walletTitle": "සම්බන්ධ කළ පසුම්බිය පරීක්ෂා කරන්න",
   "chainIdentity.rating.formNote": "6529 Network තුළ, ඔබගේ පසුම්බිය හෝ මෙම බ්‍රවුසරයේ යතුර එක් එක් ශ්‍රේණිගත කිරීම අත්සන් කරයි. ගාස්තුව ඔබගේ අනන්‍යතාවේ $fake6529 වෙතින් ලැබේ.",
   "chainIdentity.rating.formNoteUnknown": "6529 Network තුළ, ඔබගේ පසුම්බිය හෝ මෙම බ්‍රවුසරයේ යතුර එක් එක් ශ්‍රේණිගත කිරීම අත්සන් කරයි.",

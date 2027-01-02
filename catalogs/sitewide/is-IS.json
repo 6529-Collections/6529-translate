@@ -3395,7 +3395,7 @@
   "headerUserMenu.connectedWalletMismatch": "Þetta veski er ekki tengt virka prófílnum.",
   "network.groupFilter.inactiveHint": "Þessi regla veitir ekki lengur aðgang.",
   "network.groupFilter.inactiveRule": "Óvirk regla",
-  "network.groupFilter.ruleRemoved": "Þér var vikið úr spjallinu",
+  "network.groupFilter.ruleRemoved": "Regla fjarlægð",
   "rep.categories.grant.errors.walletTitle": "Athugaðu tengda veskið þitt",
   "chainIdentity.rating.formNote": "Á 6529 Network undirritar veskið þitt, eða lykill þessa vafra, hvert mat. Gjaldið kemur úr $fake6529 auðkennisins þíns.",
   "chainIdentity.rating.formNoteUnknown": "Á 6529 Network undirritar veskið þitt, eða lykill þessa vafra, hvert mat.",
