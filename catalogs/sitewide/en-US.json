@@ -12397,6 +12397,7 @@
   "network.definitions.terms.uniqueMemes.term": "Unique Memes:",
   "network.groupFilter.all": "All filters",
   "network.groupFilter.collections": "Collection Access",
+  "network.groupFilter.confirmLimit": "Confirm the TDH limit before saving.",
   "network.groupFilter.countTdh": "Count TDH alone",
   "network.groupFilter.createErrorDescription": "Please check the group setup and try again.",
   "network.groupFilter.createErrorTitle": "Couldn't create this group.",

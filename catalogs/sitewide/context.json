@@ -1076,7 +1076,8 @@
     "dropForge.craft.checkFiles": "Button to retrieve published claim files and compare them with the card. Reads only.",
     "dropForge.craft.arweaveBlock": "The block number that confirms the transaction on Arweave.",
     "dropForge.craft.downloaded": "Yes or no. Did this browser download the file?",
-    "dropForge.craft.matchesCard": "Yes or no. Does the metadata identify the expected card and artwork?"
+    "dropForge.craft.matchesCard": "Yes or no. Does the metadata identify the expected card and artwork?",
+    "network.groupFilter.confirmLimit": "For a saved group threshold measured with retired credit. The editor requires confirmation before saving a TDH-only threshold."
   },
   "controlGroups": {
     "profileCms.interactive": "Look changes the viewing direction in an interactive artwork. Pan shifts the visible area without turning it. Pan buttons also work on enlarged images. Keep actions and directions clear and distinct.",
